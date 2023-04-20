@@ -87,6 +87,7 @@ Examples:
 ## List<[String](#String)>
 `No description provided`
 
+`No examples provided`
 ---
 ## UUID
 `No description provided`
@@ -109,6 +110,7 @@ Examples:
 ## String\[GuildCoalition\]
 `No description provided`
 
+`No examples provided`
 ---
 ## Set<[Member](#Member)>
 `No description provided`
@@ -190,6 +192,7 @@ Examples:
 ## Category
 `No description provided`
 
+`No examples provided`
 ---
 ## Guild
 `No description provided`
@@ -197,17 +200,23 @@ Examples:
 Examples:
 - 647252780817448972
 ---
+## Role
+`No description provided`
+
+Examples:
+- @role
+---
 ## Set<[Role](#Role)>
 `No description provided`
 
 Examples:
 - @role1,@role2
 ---
-## Role
+## ICategorizableChannel
 `No description provided`
 
 Examples:
-- @role
+- #channel
 ---
 ## OnlineStatus
 `No description provided`
@@ -225,23 +234,12 @@ Options:
 Examples:
 - #channel
 ---
-## ICategorizableChannel
-`No description provided`
-
-Examples:
-- #channel
----
 ## DBAlliancePosition
 `No description provided`
 
+`No examples provided`
 ---
 ## Map<[ResourceType](#ResourceType), [Double](#Double)>
-`No description provided`
-
-Examples:
-- {money=1.2,food=6}
----
-## Map<[ResourceType](#ResourceType), [Double](#Double)>\[AllianceDepositLimit\]
 `No description provided`
 
 Examples:
@@ -253,7 +251,13 @@ Examples:
 Examples:
 - {money=1.2,food=6}
 ---
-## GuildDKey
+## Map<[ResourceType](#ResourceType), [Double](#Double)>\[AllianceDepositLimit\]
+`No description provided`
+
+Examples:
+- {money=1.2,food=6}
+---
+## Key
 `No description provided`
 
 Options:
@@ -698,10 +702,10 @@ Setting is retroactive. See also: `/nation set taxinternal`
 > Amount of warchest to recommend per city in form `{steel=1234,aluminum=5678,gasoline=69,munitions=420}`
 
 - **REWARD_REFERRAL**
-> The reward (resources) for referring a nation in the form `{food=1,money=3.2}
+> The reward (resources) for referring a nation in the form `{food=1,money=3.2}`
 
 - **REWARD_MENTOR**
-> The reward (resources) for mentoring a nation in the form `{food=1,money=3.2}
+> The reward (resources) for mentoring a nation in the form `{food=1,money=3.2}`
 
 - **PUBLIC_OFFSHORING**
 > Public offshores allow other alliances to see and register to use this alliance as an offshore without approval
@@ -762,6 +766,7 @@ Examples:
 ## Set<[AllianceMetric](#AllianceMetric)>
 `No description provided`
 
+`No examples provided`
 ---
 ## ResourceType
 `No description provided`
@@ -806,7 +811,108 @@ Examples:
 ## TaxBracket
 `No description provided`
 
+`No examples provided`
 ---
+## List<[ResourceType](#ResourceType)>
+`No description provided`
+
+Examples:
+- aluminum
+- money
+- *
+- manu
+- raws
+- !food
+---
+## Set<[DBNation](#DBNation)>
+`No description provided`
+
+Examples:
+- borg,AA:Cataclysm,#position>1
+---
+## Set<[Project](#Project)>
+`No description provided`
+
+`No examples provided`
+---
+## DBAlliance
+`No description provided`
+
+Examples:
+- 'Error 404'
+- 7413
+- https://politicsandwar.com/alliance/id=7413
+---
+## CityBuild
+City build json or url
+Examples:
+- city/id=371923
+- {city-json}
+- city/id=1{json-modifiers}
+---
+## Set<[DBAlliance](#DBAlliance)>
+`No description provided`
+
+Examples:
+- Cataclysm,790
+---
+## Project
+`No description provided`
+
+`No examples provided`
+---
+## DBWar
+War
+Examples:
+- https://politicsandwar.com/nation/war/timeline/war=1234
+---
+## WarType
+`No description provided`
+
+Options:
+- **raid**
+- **ordinary**
+- **attrition**
+- **nuclear**
+## NationPlaceholder
+`No description provided`
+
+Examples:
+- {nation}
+---
+## Set<[Operation](#Operation)>
+Spy operation
+`No examples provided`
+---
+## NationList
+`No description provided`
+
+Examples:
+- borg,AA:Cataclysm,#position>1
+---
+## Coalition
+`No description provided`
+
+Options:
+- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
+- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
+- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
+- **FA_FIRST: `Alliances to e.g. request peace before countering`**
+- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
+- **COUNTER: `Alliances to always counter`**
+- **IGNORE_FA: `Alliances to not ping fa for`**
+- **ENEMIES: `Enemies`**
+- **ALLIES: `Allies`**
+- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
+- **TRADE: ``**
+- **OFFSHORE: `Alliances that this guild offshores to`**
+- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
+- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
+- **UNTRACKED: `Dont track war alerts from these alliances`**
+- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
+- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
+- **RAIDPERMS: `Root coalition - for allowing access to raid tools`**
+- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
 ## Roles
 `No description provided`
 
@@ -848,145 +954,62 @@ Options:
 - **TREASURE_ALERT: `Gets alerts in the TREASURE_ALERT_CHANNEL if a treasure is spawning in their range`**
 - **TREASURE_ALERT_OPT_OUT: `Does not receive treasure alerts (even with the treasure alert role)`**
 - **ENEMY_BEIGE_ALERT_AUDITOR: `Role to receive pings when an enemy gets beiged`**
-## Project
+## Set<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)>
 `No description provided`
 
----
-## DBWar
-War
 Examples:
-- https://politicsandwar.com/nation/war/timeline/war=1234
+- borg,AA:Cataclysm,647252780817448972
 ---
-## WarType
+## NationOrAllianceOrGuild
+`No description provided`
+
+Examples:
+- Borg
+- alliance/id=7452
+- 647252780817448972
+---
+## Set<[NationAttributeDouble](#NationAttributeDouble)>
+`No description provided`
+
+Examples:
+- score,soldiers
+---
+## BeigeAlertRequiredStatus
 `No description provided`
 
 Options:
-- **raid**
-- **ordinary**
-- **attrition**
-- **nuclear**
-## Set<[DBNation](#DBNation)>
+- **ONLINE**
+- **ONLINE_AWAY**
+- **ONLINE_AWAY_DND**
+- **ANY**
+## Set<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)>
 `No description provided`
 
 Examples:
-- borg,AA:Cataclysm,#position>1
+- borg,AA:Cataclysm,647252780817448972
 ---
-## Set<[Project](#Project)>
-`No description provided`
-
----
-## DBAlliance
+## NationOrAllianceOrGuildOrTaxid
 `No description provided`
 
 Examples:
-- 'Error 404'
-- 7413
-- https://politicsandwar.com/alliance/id=7413
----
-## CityBuild
-City build json or url
-Examples:
-- city/id=371923
-- {city-json}
-- city/id=1{json-modifiers}
----
-## Set<[DBAlliance](#DBAlliance)>
-`No description provided`
-
-Examples:
-- Cataclysm,790
----
-## SpyCounSafety
-`No description provided`
-
-Options:
-- **QUICK**
-- **NORMAL**
-- **COVERT**
-## Coalition
-`No description provided`
-
-Options:
-- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
-- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
-- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
-- **FA_FIRST: `Alliances to e.g. request peace before countering`**
-- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
-- **COUNTER: `Alliances to always counter`**
-- **IGNORE_FA: `Alliances to not ping fa for`**
-- **ENEMIES: `Enemies`**
-- **ALLIES: `Allies`**
-- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
-- **TRADE: ``**
-- **OFFSHORE: `Alliances that this guild offshores to`**
-- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
-- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
-- **UNTRACKED: `Dont track war alerts from these alliances`**
-- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
-- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
-- **RAIDPERMS: `Root coalition - for allowing access to raid tools`**
-- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
-## NationList
-`No description provided`
-
-Examples:
-- borg,AA:Cataclysm,#position>1
----
-## NationPlaceholder
-`No description provided`
-
-Examples:
-- {nation}
----
-## Set<[SpyCounOperation](#SpyCounOperation)>
-Spy operation
----
-## NationOrAlliance
-`No description provided`
-
----
-## Set<[NationOrAlliance](#NationOrAlliance)>
-`No description provided`
-
-Examples:
-- borg,AA:Cataclysm
----
-## DepositTypDepositTypeInfo
-`No description provided`
-
----
-## List<[ResourceType](#ResourceType)>
-`No description provided`
-
-Examples:
-- aluminum
-- money
-- *
-- manu
-- raws
-- !food
----
-## NationAttributeDouble
-`No description provided`
-
+- Borg
+- alliance/id=7452
+- 647252780817448972
 ---
 ## NationAttribute
 `No description provided`
 
+`No examples provided`
+---
+## NationAttributeDouble
+`No description provided`
+
+`No examples provided`
 ---
 ## DBCity
 City url
 Examples:
 - city/id=371923
----
-## MMRDouble
-Four numbers representing barracks, factory, hangar, drydock
-Examples:
-- 0.0/2.0/5.0/0.0
-- 5553
----
-## Set<[IACheckuAuditType](#IACheckuAuditType)>
-Audit types
 ---
 ## CityRanges
 City ranges
@@ -1006,26 +1029,25 @@ Examples:
 - 5553
 - 0/2/5/0
 ---
+## MMRDouble
+Four numbers representing barracks, factory, hangar, drydock
+Examples:
+- 0.0/2.0/5.0/0.0
+- 5553
+---
 ## Set<[Continent](#Continent)>
 Continent types
+`No examples provided`
 ---
-## Set<[NationAttribute](#NationAttribute)>
-`No description provided`
-
-Examples:
-- warpolicy,color
+## Set<[AuditType](#AuditType)>
+Audit types
+`No examples provided`
 ---
 ## Set<[WarType](#WarType)>
 `No description provided`
 
 Examples:
 - ATTRITION,RAID
----
-## Set<[WarStatus](#WarStatus)>
-`No description provided`
-
-Examples:
-- ACTIVE,EXPIRED
 ---
 ## Set<[AttackType](#AttackType)>
 `No description provided`
@@ -1049,6 +1071,80 @@ Options:
 - **BUILD**
 - **WARCHEST**
 - **EXPIRE**
+## Set<[WarStatus](#WarStatus)>
+`No description provided`
+
+Examples:
+- ACTIVE,EXPIRED
+---
+## Set<[NationAttribute](#NationAttribute)>
+`No description provided`
+
+Examples:
+- warpolicy,color
+---
+## AttackType
+`No description provided`
+
+Options:
+- **GROUND**
+- **VICTORY**
+- **FORTIFY**
+- **Alliance Loot**
+- **Airstrike Infrastructure**
+- **Airstrike Soldiers**
+- **Airstrike Tanks**
+- **Airstrike Money**
+- **Airstrike Ships**
+- **Dogfight**
+- **NAVAL**
+- **PEACE**
+- **MISSILE**
+- **NUKE**
+## ReportType
+`No description provided`
+
+Options:
+- **MULTI**
+- **REROLL**
+- **STEALING**
+- **DEFAULT**
+- **LEAKING**
+- **BEHAVIOR**
+- **FA_BLUNDER**
+## AlliancePermission
+`No description provided`
+
+Options:
+- **VIEW_BANK**
+- **WITHDRAW_BANK**
+- **CHANGE_PERMISSIONS**
+- **SEE_SPIES**
+- **SEE_RESET_TIMERS**
+- **TAX_BRACKETS**
+- **POST_ANNOUNCEMENTS**
+- **MANAGE_ANNOUNCEMENTS**
+- **ACCEPT_APPLICANTS**
+- **REMOVE_MEMBERS**
+- **EDIT_ALLIANCE_INFO**
+- **MANAGE_TREATIES**
+- **MANAGE_MARKET_SHARE**
+- **MANAGE_EMBARGOES**
+- **PROMOTE_SELF_TO_LEADER**
+## ClearRolesEnum
+`No description provided`
+
+Options:
+- **UNUSED**
+- **ALLIANCE**
+- **UNREGISTERED**
+## NationLootType
+`No description provided`
+
+Options:
+- **ESPIONAGE**
+- **WAR_LOSS**
+- **ESTIMATE**
 ## AllianceMetric
 `No description provided`
 
@@ -1101,68 +1197,6 @@ Options:
 - **LAND_VALUE**
 - **PROJECT_VALUE**
 - **CITY_VALUE**
-## AttackType
-`No description provided`
-
-Options:
-- **GROUND**
-- **VICTORY**
-- **FORTIFY**
-- **Alliance Loot**
-- **Airstrike Infrastructure**
-- **Airstrike Soldiers**
-- **Airstrike Tanks**
-- **Airstrike Money**
-- **Airstrike Ships**
-- **Dogfight**
-- **NAVAL**
-- **PEACE**
-- **MISSILE**
-- **NUKE**
-## AlliancePermission
-`No description provided`
-
-Options:
-- **VIEW_BANK**
-- **WITHDRAW_BANK**
-- **CHANGE_PERMISSIONS**
-- **SEE_SPIES**
-- **SEE_RESET_TIMERS**
-- **TAX_BRACKETS**
-- **POST_ANNOUNCEMENTS**
-- **MANAGE_ANNOUNCEMENTS**
-- **ACCEPT_APPLICANTS**
-- **REMOVE_MEMBERS**
-- **EDIT_ALLIANCE_INFO**
-- **MANAGE_TREATIES**
-- **MANAGE_MARKET_SHARE**
-- **MANAGE_EMBARGOES**
-- **PROMOTE_SELF_TO_LEADER**
-## ReportCommandReportType
-`No description provided`
-
-Options:
-- **MULTI**
-- **REROLL**
-- **STEALING**
-- **DEFAULT**
-- **LEAKING**
-- **BEHAVIOR**
-- **FA_BLUNDER**
-## NationLootType
-`No description provided`
-
-Options:
-- **ESPIONAGE**
-- **WAR_LOSS**
-- **ESTIMATE**
-## UnsortedCommandClearRolesEnum
-`No description provided`
-
-Options:
-- **UNUSED**
-- **ALLIANCE**
-- **UNREGISTERED**
 ## Continent
 `No description provided`
 
@@ -1174,6 +1208,15 @@ Options:
 - **ASIA**
 - **AUSTRALIA**
 - **ANTARCTICA**
+## BeigeAlertMode
+`No description provided`
+
+Options:
+- **NO_ALERTS**
+- **INACTIVE_NONES**
+- **NONES**
+- **NONES_INACTIVE_APPS**
+- **ANYONE_NOT_BLACKLISTED**
 ## TreatyType
 `No description provided`
 
@@ -1187,83 +1230,35 @@ Options:
 - **PIAT**
 - **NAP**
 - **NPT**
-## NationMetBeigeAlertMode
+## Safety
 `No description provided`
 
 Options:
-- **NO_ALERTS**
-- **INACTIVE_NONES**
-- **NONES**
-- **NONES_INACTIVE_APPS**
-- **ANYONE_NOT_BLACKLISTED**
-## Set<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)>
+- **QUICK**
+- **NORMAL**
+- **COVERT**
+## NationOrAlliance
+`No description provided`
+
+`No examples provided`
+---
+## Set<[NationOrAlliance](#NationOrAlliance)>
 `No description provided`
 
 Examples:
-- borg,AA:Cataclysm,647252780817448972
+- borg,AA:Cataclysm
 ---
-## NationOrAllianceOrGuild
+## DepositTypeInfo
 `No description provided`
 
-Examples:
-- Borg
-- alliance/id=7452
-- 647252780817448972
+`No examples provided`
 ---
-## Set<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)>
-`No description provided`
-
-Examples:
-- borg,AA:Cataclysm,647252780817448972
----
-## NationOrAllianceOrGuildOrTaxid
-`No description provided`
-
-Examples:
-- Borg
-- alliance/id=7452
-- 647252780817448972
----
-## Set<[NationAttributeDouble](#NationAttributeDouble)>
-`No description provided`
-
-Examples:
-- score,soldiers
----
-## NationMetBeigeAlertRequiredStatus
-`No description provided`
-
-Options:
-- **ONLINE**
-- **ONLINE_AWAY**
-- **ONLINE_AWAY_DND**
-- **ANY**
 ## TransferSheet
 `No description provided`
 
+`No examples provided`
 ---
 ## SpreadSheet
 `No description provided`
 
----
-## ExchangeCategory
-`No description provided`
-
-Options:
-- **COMPANY**
-- **ALLIANCE**
-- **CURRENCY**
-## List<[Exchange](#Exchange)>
-`No description provided`
-
----
-## Exchange
-`No description provided`
-
----
-## NationOrExchange
-`No description provided`
-
----
-## Map<[Exchange](#Exchange), [Double](#Double)>
-`No description provided`
+`No examples provided`
