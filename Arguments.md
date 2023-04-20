@@ -1334,7 +1334,7 @@ Examples:
 - https://docs.google.com/spreadsheets/d/1X2Y3Z4/edit#gid=0
 ---
 ## TransferSheet
-A google spreadsheet id or url
+A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource
 
 Examples:
 - sheet:1X2Y3Z4
