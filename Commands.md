@@ -1158,7 +1158,7 @@ Approve a pending treaty from an alliance
 ---
 
 ## /alliance treaty cancel
-`No description provided`
+Cancel a treaty in-game
 
 ### Arguments:
 
@@ -2350,16 +2350,6 @@ List resources available and radiation level in each continent
 
 ---
 
-## /continent nap
-`This command is public`
-
-`No description provided`
-
-`This command has no arguments`
-
-
----
-
 ## /continent radiation
 `This command is public`
 
@@ -2903,11 +2893,11 @@ Calculate the costs of purchasing infra (from current to max)
 
 `[urbanization=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[cce=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+`[center_for_civil_engineering=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[aec=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+`[advanced_engineering_corps=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[gsa=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+`[government_support_agency=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-c cities=1]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -3192,7 +3182,7 @@ Unassign a mentee from all mentors
 ## /invite
 `This command is public`
 
-`No description provided`
+Return the discord invite link for Locutus
 
 `This command has no arguments`
 
@@ -3216,11 +3206,11 @@ Calculate the costs of purchasing land (from current to max)
 
 `[rapidExpansion=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[ala=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+`[arable_land_agency=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[aec=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+`[advanced_engineering_corps=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[gsa=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+`[government_support_agency=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-c cities=1]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -3562,7 +3552,7 @@ Estimate a nation's rebuy time based on unit purchase history
 ---
 
 ## /nation loot
-`No description provided`
+Get nation or bank loot history
 
 ### Arguments:
 
@@ -3572,9 +3562,14 @@ Estimate a nation's rebuy time based on unit purchase history
 
 `[nationScore]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Score of the defeated nation
+> i.e. For determining bank loot percent
+> (A decimal number)
 
 `[-p pirate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Loot with pirate war policy
+> Else: Uses your war policy
 
 #### Required Permissions: 
 
@@ -4209,7 +4204,8 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 ---
 
 ## /offshore find
-`No description provided`
+Return potential offshores for a list of enemy alliances
+If allies are specified, only offshores that are not allied with any of the allies will be returned
 
 ### Arguments:
 
@@ -6754,7 +6750,8 @@ Rank war costs between two parties
 ## /stats_war warRanking
 `This command is public`
 
-`No description provided`
+Rank the number of wars between two coalitions by nation or alliance
+Defaults to alliance ranking
 
 ### Arguments:
 
@@ -6772,21 +6769,33 @@ Rank war costs between two parties
 
 `[-o onlyOffensives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Only include offensive wars in the ranking
+
 `[-d onlyDefensives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only include defensive wars in the ranking
 
 `[-n normalizePerMember]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Rank the average wars per alliance member
+
 `[-i ignore2dInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ignore inactive nations when determining alliance member counts
 
 `[-a rankByNation]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Rank by nation instead of alliance
+
 `[-t warType]` - [WarType](https://github.com/xdnw/locutus/wiki/Arguments#WarType)
 
-> A war declaration type
+> Only rank these war types
+> (A war declaration type)
 
 `[-s statuses]` - [Set&lt;WarStatus&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
 
-> A comma separated list of war statuses
+> Only rank wars with these statuses
+> (A comma separated list of war statuses)
 
 
 ---
@@ -8177,7 +8186,7 @@ Approve a pending treaty from an alliance
 ---
 
 ## /treaty cancel
-`No description provided`
+Cancel a treaty in-game
 
 ### Arguments:
 
