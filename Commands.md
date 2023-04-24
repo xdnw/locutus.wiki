@@ -8421,15 +8421,3 @@ e.g. `$who @borg`
 
 
 ---
-
-
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 8.0.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-See https://docs.gradle.org/7.6/userguide/command_line_interface.html#sec:command_line_warnings
-
-BUILD SUCCESSFUL in 5s
-5 actionable tasks: 2 executed, 3 up-to-date
-8:46:25 PM: Execution finished ':DocPrinter2.main()'.
