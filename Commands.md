@@ -216,6 +216,8 @@ View a list of reactions on a message sent by or mentioning Locutus
 
 `[-i useIds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List the ids of users who reacted
+
 #### Required Permissions: 
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -436,9 +438,13 @@ Set a reminder for when a nation leaves beige or VM
 
 `[requiredLoot]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Require targets to have at least this much loot
+> Resources are valued at weekly market average prices
+> (A decimal number)
 
 `[-s allowOutOfScore]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Allow targets this much ns below your score range
 
 #### Required Permissions: 
 
@@ -483,7 +489,9 @@ Defaults to $15m
 
 `<requiredLoot>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> Require the target to have at least this much estimated loot
+> Resources are valued at weekly market average prices
+> (A decimal number)
 
 #### Required Permissions: 
 
@@ -583,11 +591,13 @@ Create an alert for specific differences between buy and sell prices for in-game
 
 `<ppu>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Price per unit
+> (A whole number)
 
 `<duration>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> How long to subscribe for
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 #### Required Permissions: 
 
@@ -611,11 +621,13 @@ Create an alert when an in-game trade for a resource is past the top price point
 
 `<ppu>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Price per unit
+> (A whole number)
 
 `<duration>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> How long to subscribe for
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 #### Required Permissions: 
 
@@ -635,7 +647,8 @@ Create an alert when there are no standing offers for resources in-game
 
 `<duration>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> How long to subscribe for
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 #### Required Permissions: 
 
@@ -663,11 +676,13 @@ Create an alert when an in-game trade for a resource at an absolute price point
 
 `<ppu>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Price per unit
+> (A whole number)
 
 `<duration>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> How long to subscribe for
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 #### Required Permissions: 
 
@@ -691,7 +706,8 @@ Create an alert when a top offer you have in-game is undercut by another nation
 
 `<duration>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> How long to subscribe for
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 #### Required Permissions: 
 
@@ -729,19 +745,29 @@ List the alliance rank changes of a nation or alliance members
 
 `[time]` - [Long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[filter]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Only include these nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-a ignoreInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ignore inactive nations (7 days)
+
 `[-v ignoreVM]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ignore nations in vacation mode
 
 `[-m ignoreMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ignore nations currently a member of an alliance
+
 `[-i listIds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Attach a list of all nation ids found
 
 
 ---
@@ -817,7 +843,11 @@ Get the revenue of nations or alliances
 
 `[-t includeUntaxable]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include the revenue of nations unable to be taxed
+
 `[-b excludeNationBonus]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Exclude the new nation bonus
 
 
 ---
@@ -830,11 +860,13 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to include in each alliance
+> (A comma separated list of nations, alliances and filters)
 
 `<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
-> Multiple words or text separated by spaces
+> The columns to use in the sheet
+> (Multiple words or text separated by spaces)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -854,11 +886,16 @@ List all nations in the alliance and their in-game resource stockpile
 
 `[nationFilter]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Only include stockpiles from these nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-n normalize]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Divide stockpiles by city count
+
 `[-e onlyShowExcess]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only show the resources well above warchest and city operation requirements
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -880,19 +917,29 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The required warchest per city. Else uses the guild default
+> (A comma separated list of resources and their amounts)
 
 `[-g includeGrants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Count current grants against warchest totals
+
 `[-n doNotNormalizeDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If negative deposits are NOT normalized (to ignore negatives)
 
 `[-d ignoreDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If deposits are NOT included in warchest totals
+
 `[-e ignoreStockpileInExcess]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do not count resources above the required amount toward total warchest value
 
 `[-r includeRevenueDays]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Include days of potential revenue toward warchest resources
+> (A whole number)
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -924,7 +971,8 @@ Graph an alliance metric over time for two coalitions
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -946,7 +994,8 @@ Graph an alliance metric over time for a coalition
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -964,13 +1013,16 @@ Prefix a column with `total:` to force a total
 
 `<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
-> Multiple words or text separated by spaces
+> The columns to have. See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+> (Multiple words or text separated by spaces)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
 > A google spreadsheet id or url
 
 `[-t useTotal]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Use the sum of each nation's attributes instead of the average
 
 `[-i includeInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -1014,7 +1066,8 @@ Graph an alliance metric over time for a coalition
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -1094,7 +1147,8 @@ Approve a pending treaty from an alliance
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> Alliance that sent the treaty
+> (A comma separated list of alliances)
 
 #### Required Permissions: 
 
@@ -1110,7 +1164,8 @@ Approve a pending treaty from an alliance
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The other alliance the treaty is with
+> (A comma separated list of alliances)
 
 #### Required Permissions: 
 
@@ -1141,7 +1196,8 @@ Send a treaty to an alliance
 
 `<receiver>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> Alliance to send treaty to
+> (An alliance name id or url)
 
 `<type>` - [TreatyType](https://github.com/xdnw/locutus/wiki/Arguments#TreatyType)
 
@@ -1191,31 +1247,42 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 `<subject>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The subject used for sending an in-game mail if a discord direct message fails
+> (A single line of text)
 
 `<announcement>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The message you want to send
+> (A single line of text)
 
 `<replacements>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Lines of replacement words or phrases, separated by `|` for each variation
+> Add multiple lines for each replacement you want
+> (A single line of text)
 
 `[-v requiredVariation=0]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The required number of differences between each message
+> (A whole number)
 
 `[-r requiredDepth=0]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The required depth of changes from the original message
+> (A whole number)
 
 `[-s seed]` - [Long](https://github.com/xdnw/locutus/wiki/Arguments#Long)
 
-> A whole number
+> Variation seed. The same seed will produce the same variations, otherwise results are random
+> (A whole number)
 
 `[-m sendMail]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If messages are sent in-game
+
 `[-d sendDM]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If messages are sent via discord direct message
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -1266,19 +1333,29 @@ Generate an audit report of a list of nations
 
 `<nationList>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Nations to audit
+> (A comma separated list of nations, alliances and filters)
 
 `[audits]` - [Set&lt;AuditType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAuditType)
 
-> A comma separated list of audit types
+> Only perform these audits (default: all)
+> (A comma separated list of audit types)
 
 `[-u pingUser]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ping the user on discord with their audit
+
 `[-m mailResults]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Mail the audit to each nation in-game
 
 `[-c postInInterviewChannels]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Post the audit in the interview channels (if exists)
+
 `[-s skipUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Skip updating nation info from the game
 
 #### Required Permissions: 
 
@@ -1321,13 +1398,18 @@ Queue funds to be sent (with approval) when the receiver's blockade lifts
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> Amount to send
+> (A comma separated list of resources and their amounts)
 
 `<expireAfter>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Ignore this request if the blockade is not lifted within the timeframe
+> Recommended: 5d
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-t topUp]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Send only the funds the receiver has below the amount
 
 #### Required Permissions: 
 
@@ -1348,7 +1430,8 @@ Queue funds to be disbursed when your blockade lifts
 
 `<days>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Number of days to disburse for
+> (A whole number)
 
 `<expireAfter>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
@@ -1423,11 +1506,16 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 `<cutoffMs>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-i hideInflows]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do not show inflows
+
 `[-o hideOutflows]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do not show outflows
 
 
 ---
@@ -1441,15 +1529,18 @@ Calculate weekly interest payments for a loan
 
 `<amount>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> Principle amount
+> (A decimal number)
 
 `<pct>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> Percent weekly interest
+> (A decimal number)
 
 `<weeks>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Number of weeks to loan for
+> (A whole number)
 
 
 ---
@@ -1502,6 +1593,8 @@ Rank of nations by challenge baseball game earnings
 
 `[-a byAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Group the rankings by alliance instead of nations
+
 
 ---
 
@@ -1516,6 +1609,8 @@ Rank of nations by number of challenge baseball games
 
 `[-a byAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Group the rankings by alliance instead of nations
+
 
 ---
 
@@ -1528,11 +1623,14 @@ Rank of nations by challenge baseball game earnings
 
 `<date>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-f uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-a byAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Group the rankings by alliance instead of nations
 
 
 ---
@@ -1546,7 +1644,8 @@ Rank of nations by number of challenge baseball games from a specified date
 
 `<date>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-f uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -1685,7 +1784,8 @@ Close inactive channels in a category
 
 `<age>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Close channels older than age
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -1869,9 +1969,15 @@ Modify the permissions for a list of nations in a channel.
 
 `[-n negate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Negate the permission
+
 `[-r removeOthers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Remove the permission from all other users
+
 `[-l listChanges]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Log the changes to user permissions that are made
 
 `[-p pingAddedUsers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -1931,65 +2037,85 @@ Generate an optimal build json for a city
 
 `<build>` - [CityBuild](https://github.com/xdnw/locutus/wiki/Arguments#CityBuild)
 
-> City build json or url
+> A city url or build json to optimize
+> (City build json or url)
 
 `[days]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Set the days the build is expected to last before replacement (or destruction)
+> (A whole number)
 
 `[-x buildMMR]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Set the MMR (military building counts) of the city to optimize
+> (A single line of text)
 
 `[-a age]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Set the age of the city to optimize
+> (A whole number)
 
 `[-i infra]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Set the infrastructure level of buildings in the city to optimize
+> (A whole number)
 
 `[-b baseReducedInfra]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Set the damaged infrastructure level of the city to optimize
+> (A whole number)
 
 `[-l land]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Set the land level of the city to optimize
+> (A whole number)
 
 `[-d diseaseCap]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Set the maximum disease allowed
+> (A decimal number)
 
 `[-c crimeCap]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Set the maximum crime allowed
+> (A decimal number)
 
 `[-p minPopulation]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Set the minimum population allowed
+> (A decimal number)
 
 `[-r radiation]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Set the radiation level
+> (A decimal number)
 
 `[-t taxRate]` - [TaxRate](https://github.com/xdnw/locutus/wiki/Arguments#TaxRate)
 
-> A tax rate in the form of `money/rss`
+> Maximize untaxed revenue for a tax rate
+> (A tax rate in the form of `money/rss`)
 
 `[-u useRawsForManu]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Require the city to produce all raw resources it uses for manufacturing
+
 `[-w writePlaintext]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Return a result on discord in plain text
 
 `[-n nationalProjects]` - [Set&lt;Project&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetProject)
 
-> A comma separated list of alliance projects
+> Set the projects a city has access to
+> (A comma separated list of alliance projects)
 
 `[-m moneyPositive]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Require the city build to be cash positive
+
 `[-g geographicContinent]` - [Continent](https://github.com/xdnw/locutus/wiki/Arguments#Continent)
 
-> Continent name
+> Set the continent the city is in
+> (Continent name)
 
 #### Required Permissions: 
 
@@ -2006,13 +2132,18 @@ Get the revenue of a city or build json
 
 `<city>` - [CityBuild](https://github.com/xdnw/locutus/wiki/Arguments#CityBuild)
 
-> City build json or url
+> The city url or build json
+> (City build json or url)
 
 `[nation=%user%]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation to calculate the revenue for
+> i.e. Projects, radiation, continent
+> (nation id, name or url)
 
 `[-b excludeNationBonus]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Exclude the new nation bonus
 
 
 ---
@@ -2086,7 +2217,8 @@ Generate a named coalition by the treaty web of an alliance
 
 `[topX=80]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Include only the top alliances
+> (A whole number)
 
 #### Required Permissions: 
 
@@ -2101,11 +2233,16 @@ List the locutus coalitions
 
 `[filter]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Only list alliances or guilds containing this filter
+> (A single line of text)
 
 `[-i listIds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List the alliance and guild ids instead of names
+
 `[-d ignoreDeleted]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ignore deleted alliances
 
 #### Required Permissions: 
 
@@ -2240,7 +2377,8 @@ Save or paste a stored message
 
 `[key]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> What to name the saved message
+> (A single line of text)
 
 `[message]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2248,7 +2386,8 @@ Save or paste a stored message
 
 `[requiredRolesAny]` - [Set&lt;Role&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
 
-> A comma separated list of discord role names or mentions
+> Require roles to paste the message
+> (A comma separated list of discord role names or mentions)
 
 #### Required Permissions: 
 
@@ -2284,7 +2423,8 @@ Login to allow locutus to run scripts through your account
 
 `<username>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Your username (i.e. email) for Politics And War
+> (A single line of text)
 
 `<password>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2345,11 +2485,14 @@ The google sheet must have a column for nation (name, id or url) and a column na
 
 `<note>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The transaction note to use
+> (A single line of text)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-n negative]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Subtract the amounts instead of add
 
 #### Required Permissions: 
 
@@ -2364,27 +2507,41 @@ Calculate a nations deposits/loans/taxes
 
 `<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuildOrTaxid](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAllianceOrGuildOrTaxid)
 
-> A nation or alliance name, url or id, or a guild id, or a tax id or url
+> Account to check holdings for
+> (A nation or alliance name, url or id, or a guild id, or a tax id or url)
 
 `[-o offshores]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The alliances to check transfers from
+> Otherwise the guild configured ones will be used
+> (A comma separated list of alliances)
 
 `[-c timeCutoff]` - [Long](https://github.com/xdnw/locutus/wiki/Arguments#Long)
 
-> A whole number
+> Only include transfers after this time
+> (A whole number)
 
 `[-b includeBaseTaxes]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include all taxes in account balance
+
 `[-o ignoreInternalOffsets]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT include manual offsets in account balance
+
 `[-t showTaxesSeparately]` - [Boolean](https://github.com/xdnw/locutus/wiki/Arguments#Boolean)
+
+> Show separate sections for taxes and deposits
 
 `[-d replyInDMs]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-e includeExpired]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include expired transfers
+
 `[-e includeIgnored]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include transfers marked as ignore
 
 #### Required Permissions: 
 
@@ -2413,11 +2570,14 @@ Adjust nation's holdings by converting negative resource values of a specific no
 
 `[-t depositType]` - [DepositTypeInfo](https://github.com/xdnw/locutus/wiki/Arguments#DepositTypeInfo)
 
-> A DepositType optionally with a value and a city tag
+> Convert transfers of this note category
+> (A DepositType optionally with a value and a city tag)
 
 `[-f conversionFactor]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> What factor to multiple the converted resources by
+> e.g. Use a value below 1.0 to incur a fee
+> (A decimal number)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -2425,7 +2585,8 @@ Adjust nation's holdings by converting negative resource values of a specific no
 
 `[-n note]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The transfer note to use for the adjustment
+> (A single line of text)
 
 #### Required Permissions: 
 
@@ -2444,11 +2605,13 @@ Add or subtract interest to a nation's balance based on their current balance
 
 `<interestPositivePercent>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> A percent (out of 100) to apply to POSITIVE resources counts in their account balance
+> (A decimal number)
 
 `<interestNegativePercent>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> A percent (out of 100) to apply to NEGATIVE resources counts in their account balance
+> (A decimal number)
 
 #### Required Permissions: 
 
@@ -2467,11 +2630,19 @@ Resets a nations deposits to net zero (of the specific note categories)
 
 `[-g ignoreGrants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT reset grants
+
 `[-l ignoreLoans]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do NOT reset loans
 
 `[-t ignoreTaxes]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT reset taxes
+
 `[-d ignoreBankDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do NOT reset deposits
 
 #### Required Permissions: 
 
@@ -2498,21 +2669,36 @@ Add `-f` to force an update
 
 `[offshores]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The alliances to track transfers from
+> (A comma separated list of alliances)
 
 `[-b ignoreTaxBase]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> use 0/0 as the tax base
+
 `[-o ignoreOffsets]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do NOT include any manual deposit offesets
 
 `[-t noTaxes]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT include taxes
+
 `[-l noLoans]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do NOT include loans
 
 `[-g noGrants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT include grants
+
 `[-d noDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT include deposits
+
 `[-p includePastDepositors]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include past depositors
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -2533,15 +2719,18 @@ Bulk shift resources in a nations holdings to another note category
 
 `<from>` - [DepositType](https://github.com/xdnw/locutus/wiki/Arguments#DepositType)
 
-> A note to use for a bank transfer
+> The note to change FROM
+> (A note to use for a bank transfer)
 
 `<to>` - [DepositType](https://github.com/xdnw/locutus/wiki/Arguments#DepositType)
 
-> A note to use for a bank transfer
+> The new note to use
+> (A note to use for a bank transfer)
 
 `[timediff]` - [Long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Only transfers after this timeframe
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 #### Required Permissions: 
 
@@ -2556,7 +2745,8 @@ Create an embassy channel in the embassy category
 
 `[nation=%user%]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation to create an embassy for
+> (nation id, name or url)
 
 #### Required Permissions: 
 
@@ -2779,7 +2969,8 @@ List the interview channels, by category + activity
 
 `[time=1d]` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Highlight channels inactive for longer than the time specified
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 #### Required Permissions: 
 
@@ -2839,13 +3030,20 @@ List mentors and their respective mentees
 
 `[timediff=2w]` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Activity requirements for mentors
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-a includeAudit]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include an audit summary with the list
+
 `[-u ignoreUnallocatedMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT list members without a mentor
+
 `[-i listIdleMentors]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> List mentors without any active mentees
 
 #### Required Permissions: 
 
@@ -2902,7 +3100,8 @@ List mentors and their respective mentees
 
 `[timediff=2w]` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Activity requirements for mentors
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 #### Required Permissions: 
 
@@ -2919,11 +3118,13 @@ Rank alliances by their new members over a timeframe
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[topX=80]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Top X alliances to show in the ranking
+> (A whole number)
 
 `[-u uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -2953,6 +3154,8 @@ Allowed categories: `INACTIVE,ENTRY,RAIDS,BANK,SPIES,BUILD,COUNTERS,TEST,ARCHIVE
 ### Arguments:
 
 `[sortCategorized=true]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Sort channels already in a category
 
 #### Required Permissions: 
 
@@ -3033,7 +3236,8 @@ Bulk send the result of a Locutus command to a list of nations
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Nations to mail command results to
+> (A comma separated list of nations, alliances and filters)
 
 `<subject>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -3041,11 +3245,13 @@ Bulk send the result of a Locutus command to a list of nations
 
 `<command>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The locutus command to run
+> (A single line of text)
 
 `<body>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Message to send along with the command result
+> (A single line of text)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -3075,11 +3281,13 @@ Reply to an in-game mail message
 
 `<receiver>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation you are replying to
+> (nation id, name or url)
 
 `<url>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The url of the mail
+> (A single line of text)
 
 `<message>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -3087,7 +3295,9 @@ Reply to an in-game mail message
 
 `[-s sender]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The account to reply with
+> Must be the same account that received the mail
+> (nation id, name or url)
 
 #### Required Permissions: 
 
@@ -3119,9 +3329,12 @@ Send in-game mail to a list of nations
 
 `[-l sendFromGuildAccount]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Send from the api key registered to the guild
+
 `[-a apiKey]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The api key to use to send the mail
+> (A single line of text)
 
 
 ---
@@ -3152,29 +3365,38 @@ Send spy or war blitz sheets to individual nations
 
 `[blitzSheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
-> A google spreadsheet id or url
+> Url of the war blitz sheet to send
+> (A google spreadsheet id or url)
 
 `[spySheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
-> A google spreadsheet id or url
+> Url of the spy sheet to send
+> (A google spreadsheet id or url)
 
 `[allowedNations=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> What nations to send to
+> (A comma separated list of nations, alliances and filters)
 
 `[header=]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Text to prepend to the target instructions being sent
+> (A single line of text)
 
 `[-l sendFromGuildAccount]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Send from the api key registered to the guild
+
 `[-a apiKey]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The api key to use to send the mail
+> (A single line of text)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-d dm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Send instructions as direct message on discord
 
 #### Required Permissions: 
 
@@ -3228,7 +3450,9 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 `[nation]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation which is beiging
+> Defaults to your own nation
+> (nation id, name or url)
 
 #### Required Permissions: 
 
@@ -3249,19 +3473,29 @@ List the alliance rank changes of a nation or alliance members
 
 `[time]` - [Long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[filter]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Only include these nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-a ignoreInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ignore inactive nations (7 days)
+
 `[-v ignoreVM]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ignore nations in vacation mode
 
 `[-m ignoreMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ignore nations currently a member of an alliance
+
 `[-i listIds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Attach a list of all nation ids found
 
 
 ---
@@ -3279,7 +3513,8 @@ Get the top inactive players
 
 `[days=7]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Required days inactive
+> (A whole number)
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -3361,11 +3596,14 @@ Money trades are selling resources for close to $0 or buying for very large mone
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-a addBalance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Return a deposits add command for each grouping
 
 
 ---
@@ -3381,27 +3619,33 @@ Report a nation to Locutus
 
 `<target>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> Nation to report
+> (nation id, name or url)
 
 `<message>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Description of report
+> (A single line of text)
 
 `[-i imageEvidenceUrl]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Image evidence of report
+> (A single line of text)
 
 `[-u user]` - [User](https://github.com/xdnw/locutus/wiki/Arguments#User)
 
-> A discord user mention, or if a nation name, id or url if they are registered
+> User to report
+> (A discord user mention, or if a nation name, id or url if they are registered)
 
 `[-f forumPost]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Link to relevant forum post
+> (A single line of text)
 
 `[-m newsReport]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Link to relevant news post
+> (A single line of text)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -3455,7 +3699,11 @@ Get the revenue of nations or alliances
 
 `[-t includeUntaxable]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include the revenue of nations unable to be taxed
+
 `[-b excludeNationBonus]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Exclude the new nation bonus
 
 
 ---
@@ -3582,6 +3830,8 @@ Set the in-game position of a player in the alliance.
 
 `[-d doNotUpdateDiscord]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do NOT add/remove the corresponding locutus role
+
 #### Required Permissions: 
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -3624,9 +3874,13 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to set tax brackets for
+> If not specified, all nations in the alliance will be used
+> (A comma separated list of nations, alliances and filters)
 
 `[-p ping]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ping users if their brackets are modified
 
 #### Required Permissions: 
 
@@ -3662,9 +3916,13 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to set internal taxrates for
+> If not specified, all nations in the alliance will be used
+> (A comma separated list of nations, alliances and filters)
 
 `[-p ping]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ping users if their rates are modified
 
 #### Required Permissions: 
 
@@ -3729,11 +3987,13 @@ If `spies-used` is provided, it will cap the odds at using that number of spies
 
 `[spiesUsed=60]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Show odds for this spy count
+> (A whole number)
 
 `[requiredSafety]` - [Safety](https://github.com/xdnw/locutus/wiki/Arguments#Safety)
 
-> Spy safety level
+> Show odds for at least this safety level
+> (Spy safety level)
 
 #### Required Permissions: 
 
@@ -3754,11 +4014,16 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 `<cutoffMs>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-i hideInflows]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do not show inflows
+
 `[-o hideOutflows]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do not show outflows
 
 
 ---
@@ -3784,6 +4049,8 @@ Rank nations by an attribute
 
 `[-t total]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Total value instead of average per nation
+
 
 ---
 
@@ -3804,7 +4071,8 @@ Generate ranking of war status by Nation
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -3872,23 +4140,37 @@ e.g. `$who @borg`
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to get info about
+> (A comma separated list of nations, alliances and filters)
 
 `[sortBy]` - [NationPlaceholder](https://github.com/xdnw/locutus/wiki/Arguments#NationPlaceholder)
 
-> See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+> Sort any listed nations by this attribute
+> (See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>)
 
 `[-l list]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List the nations instead of just providing a summary
+
 `[-a listAlliances]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> List the alliances of the provided nation
 
 `[-r listRawUserIds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List the discord user ids of each nation
+
 `[-m listMentions]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> List the discord user mentions of each nation
 
 `[-i listInfo]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List paginated info of each nation
+
 `[-c listChannels]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> List all interview channels of each nation
 
 `[-p page]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
@@ -4005,15 +4287,18 @@ Optionally specify warchest and offshoring account
 
 `[to]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> Offshore alliance to send funds to
+> (An alliance name id or url)
 
 `[warchest={}]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The amount of resources to keep in the bank
+> (A comma separated list of resources and their amounts)
 
 `[account]` - [NationOrAllianceOrGuild](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAllianceOrGuild)
 
-> A nation or alliance name, url or id, or a guild id
+> The account to offshore with (defaults to the sender alliance)
+> (A nation or alliance name, url or id, or a guild id)
 
 #### Required Permissions: 
 
@@ -4181,7 +4466,8 @@ Clear Locutus managed roles on discord
 
 `<type>` - [ClearRolesEnum](https://github.com/xdnw/locutus/wiki/Arguments#ClearRolesEnum)
 
-> Types of users to clear roles of
+> What role types do you want to remove
+> (Types of users to clear roles of)
 
 #### Required Permissions: 
 
@@ -4195,6 +4481,8 @@ Clear all nicknames on discord
 ### Arguments:
 
 `[undo]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Undo the last recent use of this command
 
 #### Required Permissions: 
 
@@ -4288,9 +4576,12 @@ Set the discord roles Locutus uses for command permissions
 
 `[alliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> If the role mapping is only for a specific alliance (WIP)
+> (An alliance name id or url)
 
 `[-r removeRole]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Remove the existing mapping instead of setting it
 
 #### Required Permissions: 
 
@@ -4309,7 +4600,8 @@ Remove a discord role Locutus uses for command permissions
 
 `[alliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> Only remove a role mapping for this alliance
+> (An alliance name id or url)
 
 #### Required Permissions: 
 
@@ -4324,7 +4616,8 @@ Allow a role to add/remove roles from users
 
 `<requireRole>` - [Role](https://github.com/xdnw/locutus/wiki/Arguments#Role)
 
-> A discord role name or mention
+> Require this role in order to use the specified self roles
+> (A discord role name or mention)
 
 `<assignableRoles>` - [Set&lt;Role&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
 
@@ -4374,15 +4667,21 @@ Configure alliance or guild settings
 
 `[key]` - [Key](https://github.com/xdnw/locutus/wiki/Arguments#Key)
 
-> Locutus guild settings
+> The setting to change or view
+> (Locutus guild settings)
 
 `[value]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> The value to set the setting to
+> (A single line of text)
 
 `[-s hideSheetList]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Exclude created spreadsheets from any returned setting lists
+
 `[-a showAll]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Show all settings (or sub settings)
 
 #### Required Permissions: 
 
@@ -4470,7 +4769,8 @@ Get a sheet of in-game transfers for nations
 
 `[timeframe=%epoch%]` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Only transfers after timeframe
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -4573,11 +4873,16 @@ List all nations in the alliance and their in-game resource stockpile
 
 `[nationFilter]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Only include stockpiles from these nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-n normalize]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Divide stockpiles by city count
+
 `[-e onlyShowExcess]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only show the resources well above warchest and city operation requirements
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -4649,6 +4954,9 @@ Generate a google sheet of tax revenue for a list of nations
 
 `[-u includeUntaxable]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include the potential revenue of untaxable nations
+> Assumes 100/100)
+
 #### Required Permissions: 
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -4664,17 +4972,22 @@ Filters out wars where nations did not perform actions
 
 `<allies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The alliances with nations you want to reimburse
+> (A comma separated list of alliances)
 
 `<enemies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The enemies during the conflict
+> (A comma separated list of alliances)
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Starting time of the conflict
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `<removeWarsWithNoDefenderActions>` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If wars with no actions by the defender should NOT be reimbursed
 
 #### Required Permissions: 
 
@@ -4693,19 +5006,29 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The required warchest per city. Else uses the guild default
+> (A comma separated list of resources and their amounts)
 
 `[-g includeGrants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Count current grants against warchest totals
+
 `[-n doNotNormalizeDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If negative deposits are NOT normalized (to ignore negatives)
 
 `[-d ignoreDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If deposits are NOT included in warchest totals
+
 `[-e ignoreStockpileInExcess]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do not count resources above the required amount toward total warchest value
 
 `[-r includeRevenueDays]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Include days of potential revenue toward warchest resources
+> (A whole number)
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -4729,7 +5052,8 @@ Numbers represent the % of that turn a nation logs in
 
 `[trackTime=2w]` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -4755,7 +5079,8 @@ Numbers represent the % of that turn a nation logs in
 
 `[trackTime=2w]` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -4775,11 +5100,13 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to include in each alliance
+> (A comma separated list of nations, alliances and filters)
 
 `<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
-> Multiple words or text separated by spaces
+> The columns to use in the sheet
+> (Multiple words or text separated by spaces)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -4851,17 +5178,25 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 `<cuttOff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[filter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Only check these nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-a ignoreInactive]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ignore inactive nations
+
 `[-v ignoreVM]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ignore vacation mode nations
+
 `[-n ignoreMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ignore nations that are member in an alliance
 
 #### Required Permissions: 
 
@@ -4892,11 +5227,16 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 `[dnrTopX]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Exclude nations in the top X alliances (or direct allies)
+> (A whole number)
 
 `[-l ignoreWithLootHistory]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If nations with loot history are ignored
+
 `[-d ignoreDNR]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If the alliance Do Not Raid settings are checked
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -4925,6 +5265,8 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 `[-c showCities]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List the military building count of each city instead of each nation
+
 #### Required Permissions: 
 
 <details><summary>RolePermission(value: { MILCOM,INTERNAL_AFFAIRS,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -4946,13 +5288,20 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 `[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
-> A comma separated list of spy operation types
+> Allowed spy operations
+> (A comma separated list of spy operation types)
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Force an update of all participant spy count
+
 `[-e checkEspionageSlots]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Check the defensive spy slots
+
 `[-k prioritizeKills]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Prioritize unit kills instead of damage
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -4960,11 +5309,13 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 `[-d maxDef=3]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Max Attackers to assign per defender
+> (A whole number)
 
 `[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> Prioritize defenders in these alliances
+> (A comma separated list of alliances)
 
 #### Required Permissions: 
 
@@ -5028,11 +5379,19 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 `[-g includeGray]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include nations on the gray color bloc
+
 `[-d includeDefensives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include defensive wars
 
 `[-n normalizePerCity]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Use the average cost per city
+
 `[-w normalizePerWar]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Use the average cost per war
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5071,6 +5430,8 @@ War cost (for each nation) broken down by war type
 
 `[-n normalizePerCity]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Average the cost by the nation's city count
+
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
 > A google spreadsheet id or url
@@ -5091,6 +5452,8 @@ Generate a sheet of nations and their military units relative to the nations the
 > A comma separated list of nations, alliances and filters
 
 `[-i includeInactive]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include inactive nations (2 days)
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -5115,6 +5478,8 @@ Convert hidude's sheet format to Locutus
 
 `[-a groupByAttacker]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If results (left column) are grouped by the attacker instead of the defender
+
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 #### Required Permissions: 
@@ -5138,6 +5503,8 @@ Convert TKR's sheet format to locutus
 
 `[-a groupByAttacker]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If results (left column) are grouped by the attacker instead of the defender
+
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 #### Required Permissions: 
@@ -5153,25 +5520,34 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 `<spySheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
-> A google spreadsheet id or url
+> The current spy sheet
+> (A google spreadsheet id or url)
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Which attackers to include
+> (A comma separated list of nations, alliances and filters)
 
 `[defenders=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Which defenders to include
+> Default: All
+> (A comma separated list of nations, alliances and filters)
 
 `[-h headerRow]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The row the header is on
+> Default: 1st row
+> (A whole number)
 
 `[-s output]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
-> A google spreadsheet id or url
+> Sheet to put the subset in
+> (A google spreadsheet id or url)
 
 `[-a groupByAttacker]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Group the spy operations (left column) by attacker
 
 #### Required Permissions: 
 
@@ -5212,9 +5588,12 @@ Add `true` for the day-change argument to double the offensive op limit
 
 `[dayChange=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If the sheet is for attacks at day change
+
 `[filter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Only allow attacking these nations
+> (A comma separated list of nations, alliances and filters)
 
 #### Required Permissions: 
 
@@ -5238,7 +5617,8 @@ Add `-i` to list concluded wars
 
 `[cutoff=5d]` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Cutoff date for wars (default 5 days ago)
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-i includeConcludedWars]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -5263,19 +5643,29 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The required warchest per city. Else uses the guild default
+> (A comma separated list of resources and their amounts)
 
 `[-g includeGrants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Count current grants against warchest totals
+
 `[-n doNotNormalizeDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If negative deposits are NOT normalized (to ignore negatives)
 
 `[-d ignoreDeposits]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If deposits are NOT included in warchest totals
+
 `[-e ignoreStockpileInExcess]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do not count resources above the required amount toward total warchest value
 
 `[-r includeRevenueDays]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Include days of potential revenue toward warchest resources
+> (A whole number)
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -5317,13 +5707,23 @@ Return quickest attacks to beige an enemy at a resistance level
 
 `[-g noGround]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Don't allow ground attacks
+
 `[-s noShip]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Don't allow naval attacks
 
 `[-a noAir]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Don't allow aircraft attacks
+
 `[-m noMissile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Don't allow missile attacks
+
 `[-n noNuke]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Don't allow nuclear attacks
 
 
 ---
@@ -5392,19 +5792,24 @@ Use `success>80` to specify a cutoff for spyop success
 
 `<enemy>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The enemy to spy
+> (nation id, name or url)
 
 `<operations>` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
-> A comma separated list of spy operation types
+> The allowed spy operations
+> (A comma separated list of spy operation types)
 
 `[counterWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations doing the spy ops on the enemy
+> Defaults to nations in the alliance
+> (A comma separated list of nations, alliances and filters)
 
 `[-s minSuccess]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Required success rate for the spy op
+> (A whole number)
 
 #### Required Permissions: 
 
@@ -5443,17 +5848,22 @@ Find nations to gather intel on (sorted by infra * days since last intel)
 
 `[dnrTopX]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Exclude nations in the top X alliances (or direct allies)
+> (A whole number)
 
 `[-d ignoreDNR]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If the alliance Do Not Raid settings are ignore
+
 `[-n attacker]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation gathering intel
+> (nation id, name or url)
 
 `[-s score]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> The score range of the nation gathering intel
+> (A decimal number)
 
 #### Required Permissions: 
 
@@ -5473,23 +5883,32 @@ e.g. `$spy find target targets:enemies operations:spies`
 
 `<targets>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The allowed targets
+> (A comma separated list of nations, alliances and filters)
 
 `<operations>` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
-> A comma separated list of spy operation types
+> The allowed operations
+> (A comma separated list of spy operation types)
 
 `[requiredSuccess=40]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> The required chance of success for an operation
+> (A whole number)
 
 `[-d directMesssage]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Return results as a discord direct message
+
 `[-k prioritizeKills]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Sort by unit kills instead of damage
 
 `[-n attacker]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation doing the spy operation
+> Defaults to your nation
+> (nation id, name or url)
 
 #### Required Permissions: 
 
@@ -5511,6 +5930,8 @@ Convert hidude's sheet format to Locutus
 > A google spreadsheet id or url
 
 `[-a groupByAttacker]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If results (left column) are grouped by the attacker instead of the defender
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -5535,6 +5956,8 @@ Convert TKR's sheet format to locutus
 
 `[-a groupByAttacker]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If results (left column) are grouped by the attacker instead of the defender
+
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 #### Required Permissions: 
@@ -5550,25 +5973,34 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 `<spySheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
-> A google spreadsheet id or url
+> The current spy sheet
+> (A google spreadsheet id or url)
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Which attackers to include
+> (A comma separated list of nations, alliances and filters)
 
 `[defenders=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Which defenders to include
+> Default: All
+> (A comma separated list of nations, alliances and filters)
 
 `[-h headerRow]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The row the header is on
+> Default: 1st row
+> (A whole number)
 
 `[-s output]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
-> A google spreadsheet id or url
+> Sheet to put the subset in
+> (A google spreadsheet id or url)
 
 `[-a groupByAttacker]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Group the spy operations (left column) by attacker
 
 #### Required Permissions: 
 
@@ -5591,13 +6023,20 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 `[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
-> A comma separated list of spy operation types
+> Allowed spy operations
+> (A comma separated list of spy operation types)
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Force an update of all participant spy count
+
 `[-e checkEspionageSlots]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Check the defensive spy slots
+
 `[-k prioritizeKills]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Prioritize unit kills instead of damage
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5605,11 +6044,13 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 `[-d maxDef=3]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Max Attackers to assign per defender
+> (A whole number)
 
 `[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> Prioritize defenders in these alliances
+> (A comma separated list of alliances)
 
 #### Required Permissions: 
 
@@ -5640,11 +6081,16 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 `[dnrTopX]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Exclude nations in the top X alliances (or direct allies)
+> (A whole number)
 
 `[-l ignoreWithLootHistory]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If nations with loot history are ignored
+
 `[-d ignoreDNR]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If the alliance Do Not Raid settings are checked
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5669,9 +6115,12 @@ Add `true` for the day-change argument to double the offensive op limit
 
 `[dayChange=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> If the sheet is for attacks at day change
+
 `[filter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Only allow attacking these nations
+> (A comma separated list of nations, alliances and filters)
 
 #### Required Permissions: 
 
@@ -5701,6 +6150,8 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 `[-t total]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Graph the total spies instead of average per nation
+
 
 ---
 
@@ -5725,7 +6176,8 @@ Graph an alliance metric over time for two coalitions
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -5747,7 +6199,8 @@ Graph an alliance metric over time for a coalition
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -5765,13 +6218,16 @@ Prefix a column with `total:` to force a total
 
 `<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
-> Multiple words or text separated by spaces
+> The columns to have. See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+> (Multiple words or text separated by spaces)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
 > A google spreadsheet id or url
 
 `[-t useTotal]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Use the sum of each nation's attributes instead of the average
 
 `[-i includeInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -5792,27 +6248,41 @@ Get a ranking of alliances or nations by their resource production
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
-> A comma separated list of resource types
+> The resources to rank production of
+> (A comma separated list of resource types)
 
 `[nationList]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Nations to include in the ranking
+> (A comma separated list of nations, alliances and filters)
 
 `[-m ignoreMilitaryUpkeep]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-t ignoreTradeBonus]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Exclude color trade bloc bonus
+
 `[-b ignoreNationBonus]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Exclude the new nation bonus
 
 `[-n includeNegative]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include negative resource revenue
+
 `[-a listByNation]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Rank by nation instead of alliances
+
 `[-s listAverage]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Rank by average per nation instead of total per alliance
 
 `[-u uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-i includeInactive]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include inactive nations (2 days)
 
 
 ---
@@ -5830,11 +6300,16 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 `<cutoffMs>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-i hideInflows]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do not show inflows
+
 `[-o hideOutflows]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do not show outflows
 
 
 ---
@@ -5860,6 +6335,8 @@ Rank nations by an attribute
 
 `[-t total]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Total value instead of average per nation
+
 
 ---
 
@@ -5876,7 +6353,8 @@ Create a graph of the radiation by turn
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -5890,11 +6368,13 @@ Rank alliances by their new members over a timeframe
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[topX=80]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Top X alliances to show in the ranking
+> (A whole number)
 
 `[-u uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -5946,6 +6426,8 @@ e.g. How many nations, soldiers etc. are at each city
 
 `[-t total]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Compare the sum of each nation's attribute in the coalition instead of average
+
 
 ---
 
@@ -5996,6 +6478,8 @@ Generate a graph of nation military levels by city count between two coalitions
 
 `[-b buildings]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Graph the average military buildings instead of units
+
 
 ---
 
@@ -6043,6 +6527,8 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 `[-t total]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Graph the total spies instead of average per nation
+
 
 ---
 
@@ -6067,19 +6553,23 @@ Generate a graph of nation military strength by score between two coalitions
 
 `[-a col1MMR]` - [MMRDouble](https://github.com/xdnw/locutus/wiki/Arguments#MMRDouble)
 
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+> Use the score/strength of coalition 1 nations at specific military unit levels
+> (4 decimal numbers representing barracks, factory, hangar, drydock)
 
 `[-b col2MMR]` - [MMRDouble](https://github.com/xdnw/locutus/wiki/Arguments#MMRDouble)
 
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+> Use the score/strength of coalition 2 nations at specific military unit levels
+> (4 decimal numbers representing barracks, factory, hangar, drydock)
 
 `[-c col1Infra]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Use the score of coalition 1 nations at specific average infrastructure levels
+> (A decimal number)
 
 `[-d col2Infra]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Use the score of coalition 2 nations at specific average infrastructure levels
+> (A decimal number)
 
 
 ---
@@ -6128,7 +6618,11 @@ War costs stats between two coalitions
 
 `[-l listWarIds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Return a list of war ids
+
 `[-t showWarTypes]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Return a tally of war types
 
 `[-w allowedWarTypes]` - [Set&lt;WarType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarType)
 
@@ -6201,15 +6695,27 @@ Rank war costs between two parties
 
 `[-t total]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Return total war costs instead of average per war
+
 `[-p netProfit]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Rank by net profit
 
 `[-d damage]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Rank by damage
+
 `[-n netTotal]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Rank by net
 
 `[-g groupByAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Rank alliances
+
 `[-s scalePerCity]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Scale rankings by city count
 
 `[-kills unitKill]` - [MilitaryUnit](https://github.com/xdnw/locutus/wiki/Arguments#MilitaryUnit)
 
@@ -6237,7 +6743,8 @@ Rank war costs between two parties
 
 `[-r resource]` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
-> The name of a resource
+> Rank the specific resource costs
+> (The name of a resource)
 
 `[-f uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -6301,7 +6808,8 @@ Generate ranking of war status by Alliance
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -6323,7 +6831,8 @@ Generate ranking of war status by Nation
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -6341,11 +6850,13 @@ Display a graph of the number of attacks by the specified nations per day over a
 
 `[cutoff]` - [Long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Period of time to graph
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[allowedTypes]` - [Set&lt;AttackType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
 
-> A comma separated list of attack types
+> Restrict to a list of attack types
+> (A comma separated list of attack types)
 
 
 ---
@@ -6428,7 +6939,8 @@ If a tax base is set for the nation or alliance then only the portion within mem
 
 `[baseTaxRate]` - [TaxRate](https://github.com/xdnw/locutus/wiki/Arguments#TaxRate)
 
-> A tax rate in the form of `money/rss`
+> Set to 0/0 to include all taxes
+> (A tax rate in the form of `money/rss`)
 
 `[startDate]` - [Long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimestamp)
 
@@ -6516,9 +7028,13 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to set tax brackets for
+> If not specified, all nations in the alliance will be used
+> (A comma separated list of nations, alliances and filters)
 
 `[-p ping]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ping users if their brackets are modified
 
 #### Required Permissions: 
 
@@ -6579,7 +7095,8 @@ Get the average trade price of resources over a period of time
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Time to average over (from today)
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -6616,27 +7133,41 @@ Get a ranking of alliances or nations by their resource production
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
-> A comma separated list of resource types
+> The resources to rank production of
+> (A comma separated list of resource types)
 
 `[nationList]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Nations to include in the ranking
+> (A comma separated list of nations, alliances and filters)
 
 `[-m ignoreMilitaryUpkeep]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-t ignoreTradeBonus]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Exclude color trade bloc bonus
+
 `[-b ignoreNationBonus]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Exclude the new nation bonus
 
 `[-n includeNegative]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include negative resource revenue
+
 `[-a listByNation]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Rank by nation instead of alliances
+
 `[-s listAverage]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Rank by average per nation instead of total per alliance
 
 `[-u uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-i includeInactive]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include inactive nations (2 days)
 
 
 ---
@@ -6656,11 +7187,16 @@ List nations who have bought and sold the most of a resource over a period
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-a groupByAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Group rankings by each nation's current alliance
+
 `[-p includeMoneyTrades]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include trades done outside of standard market prices
 
 #### Required Permissions: 
 
@@ -6677,6 +7213,8 @@ Get the margin between buy and sell for each resource
 
 `[-p usePercent]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Display the margin percent instead of absolute difference
+
 
 ---
 
@@ -6690,6 +7228,8 @@ Generate a graph of average trade buy and sell margin by day
 > A whole number
 
 `[percent=true]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Use the margin percent instead of absolute difference
 
 #### Required Permissions: 
 
@@ -6711,11 +7251,14 @@ Money trades are selling resources for close to $0 or buying for very large mone
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-a addBalance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Return a deposits add command for each grouping
 
 
 ---
@@ -6731,29 +7274,37 @@ Create a Locutus trade offer on discord for buying a resource
 
 `<quantity>` - [Long](https://github.com/xdnw/locutus/wiki/Arguments#Long)
 
-> A whole number
+> The quantity of the resource you are receiving
+> (A whole number)
 
 `[-minPPU minPPU]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The minimum price per unit you are exchanging for
+> (A whole number)
 
 `[-maxPPU maxPPU]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The maximum price per unit you are exchanging for
+> (A whole number)
 
 `[-n negotiable]` - [Boolean](https://github.com/xdnw/locutus/wiki/Arguments#Boolean)
 
+> If prices are negotiable
+
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> When the offer is no longer available
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
-> A comma separated list of resource types
+> The resources you will exchange for
+> (A comma separated list of resource types)
 
 `[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The equivalent price per unit you will accept for each resource
+> (A comma separated list of resources and their amounts)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -6782,7 +7333,13 @@ List the Locutus offers nations have on discord for you buying a given resource
 
 `[-l sortByLowestMinPrice]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Sort the offers by the lowest minimum offer price
+> Comparison prices for resources are converted to weekly average cash equivalent
+
 `[-h sortByLowestMaxPrice]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Sort the offers by the lowest maximum offer price
+> Comparison prices for resources are converted to weekly average cash equivalent
 
 #### Required Permissions: 
 
@@ -6797,15 +7354,18 @@ Delete one of your Locutus trade offers on discord
 
 `[deleteResource]` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
-> The name of a resource
+> The resource you want to remove all your offers of
+> (The name of a resource)
 
 `[buyOrSell]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
-> A single line of text
+> Remove BUYING or SELLING of that resource
+> (A single line of text)
 
 `[-i deleteId]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The offer id you want to delete
+> (A whole number)
 
 #### Required Permissions: 
 
@@ -6820,7 +7380,8 @@ View the details of a Locutus trade offer on discord
 
 `<offerId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> The id of a trade offer
+> (A whole number)
 
 #### Required Permissions: 
 
@@ -6850,29 +7411,37 @@ Create a Locutus trade offer on discord for selling a resource
 
 `<quantity>` - [Long](https://github.com/xdnw/locutus/wiki/Arguments#Long)
 
-> A whole number
+> The quantity of the resource you are sending
+> (A whole number)
 
 `[-minPPU minPPU]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The minimum price per unit you are exchanging for
+> (A whole number)
 
 `[-maxPPU maxPPU]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The maximum price per unit you are exchanging for
+> (A whole number)
 
 `[-n negotiable]` - [Boolean](https://github.com/xdnw/locutus/wiki/Arguments#Boolean)
 
+> If prices are negotiable
+
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> When the offer is no longer available
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
-> A comma separated list of resource types
+> The resources you will exchange for
+> (A comma separated list of resource types)
 
 `[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The equivalent price per unit you will accept for each resource
+> (A comma separated list of resources and their amounts)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -6901,7 +7470,13 @@ List the Locutus offers nations have on discord for you selling a given resource
 
 `[-l sortByLowestMinPrice]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Sort the offers by the lowest minimum offer price
+> Comparison prices for resources are converted to weekly average cash equivalent
+
 `[-h sortByLowestMaxPrice]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Sort the offers by the lowest maximum offer price
+> Comparison prices for resources are converted to weekly average cash equivalent
 
 #### Required Permissions: 
 
@@ -6916,33 +7491,42 @@ Update one of your Locutus trade offers on discord
 
 `<offerId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> The id of your trade offer
+> (A whole number)
 
 `<quantity>` - [Long](https://github.com/xdnw/locutus/wiki/Arguments#Long)
 
-> A whole number
+> The quantity of the resource you are exchanging
+> (A whole number)
 
 `[-minPPU minPPU]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The minimum price per unit you are exchanging for
+> (A whole number)
 
 `[-maxPPU maxPPU]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The maximum price per unit you are exchanging for
+> (A whole number)
 
 `[-n negotiable]` - [Boolean](https://github.com/xdnw/locutus/wiki/Arguments#Boolean)
 
+> If prices are negotiable
+
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> When the offer is no longer available
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
-> A comma separated list of resource types
+> The resources you will accept in return
+> (A comma separated list of resource types)
 
 `[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The equivalent price per unit you will accept for each resource
+> (A comma separated list of resources and their amounts)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -6994,7 +7578,8 @@ View an accumulation of all the net trades nations have made over a time period
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 
 ---
@@ -7012,9 +7597,12 @@ View an accumulation of all the net trades a nation made, grouped by nation.
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-a groupByAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Group by alliance instead of nation
 
 `[-u uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7044,7 +7632,8 @@ Credits are grouped by 10,000, food by 10, everything else is actual price
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Date to start from
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 #### Required Permissions: 
 
@@ -7065,13 +7654,20 @@ Show the total market value of resource amounts
 
 `[-n normalize]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Remove negative amounts and return the scaled resource amounts of equivalent value
+
 `[-b useBuyPrice]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Use the average buying price
 
 `[-s useSellPrice]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Use the average selling price
+
 `[-t convertType]` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
-> The name of a resource
+> Show total value in a resource instead of money
+> (The name of a resource)
 
 
 ---
@@ -7117,25 +7713,35 @@ The transfer sheet columns must be `nations` (which has the nations or alliance 
 
 `[-n depositsAccount]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation account to deduct from
+> (nation id, name or url)
 
 `[-a useAllianceBank]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
 
 `[-o useOffshoreAccount]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
 
 `[-t taxAccount]` - [TaxBracket](https://github.com/xdnw/locutus/wiki/Arguments#TaxBracket)
 
-> A tax id or url
+> The tax account to deduct from
+> (A tax id or url)
 
 `[-ta existingTaxAccount]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Deduct from the receiver's tax bracket account
+
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-m convertToMoney]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7168,19 +7774,27 @@ Send from your alliance offshore account to another account (internal transfer)
 
 `[receiverGuild]` - [Guild](https://github.com/xdnw/locutus/wiki/Arguments#Guild)
 
-> A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
+> The guild to send to
+> Else it will use the guild of the receiver
+> (A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>)
 
 `[receiverAlliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance to send to
+> Else it will use the alliance of the receiver
+> (An alliance name id or url)
 
 `[senderAlliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance to send from
+> Else it will use the alliance of the sender
+> (An alliance name id or url)
 
 `[senderNation]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation to send from
+> Else it will use the nation of the sender
+> (nation id, name or url)
 
 `[-f confirm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7205,15 +7819,21 @@ Send from your nation's deposits) to another account (internal transfer
 
 `[receiverGuild]` - [Guild](https://github.com/xdnw/locutus/wiki/Arguments#Guild)
 
-> A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
+> The guild to send to
+> Else it will use the guild of the receiver
+> (A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>)
 
 `[receiverAlliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance to send to
+> Else it will use the alliance of the receiver
+> (An alliance name id or url)
 
 `[senderAlliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance to send from
+> Else it will use the alliance of the sender
+> (An alliance name id or url)
 
 `[-f confirm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7231,15 +7851,18 @@ Optionally specify warchest and offshoring account
 
 `[to]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> Offshore alliance to send funds to
+> (An alliance name id or url)
 
 `[warchest={}]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The amount of resources to keep in the bank
+> (A comma separated list of resources and their amounts)
 
 `[account]` - [NationOrAllianceOrGuild](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAllianceOrGuild)
 
-> A nation or alliance name, url or id, or a guild id
+> The account to offshore with (defaults to the sender alliance)
+> (A nation or alliance name, url or id, or a guild id)
 
 #### Required Permissions: 
 
@@ -7260,39 +7883,58 @@ Disburse raw resources needed to operate cities
 
 `<daysDefault>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> Days of operation to send
+> (A decimal number)
 
 `[depositType=#tax]` - [DepositTypeInfo](https://github.com/xdnw/locutus/wiki/Arguments#DepositTypeInfo)
 
-> A DepositType optionally with a value and a city tag
+> The transfer note
+> Use `#IGNORE` to not deduct from deposits
+> (A DepositType optionally with a value and a city tag)
 
 `[-d noDailyCash]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do not send money below the daily login bonus
+
 `[-c noCash]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Do not send ANY money
 
 `[-n depositsAccount]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation account to deduct from
+> (nation id, name or url)
 
 `[-a useAllianceBank]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
 
 `[-o useOffshoreAccount]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
 
 `[-t taxAccount]` - [TaxBracket](https://github.com/xdnw/locutus/wiki/Arguments#TaxBracket)
 
-> A tax id or url
+> The tax account to deduct from
+> (A tax id or url)
 
 `[-ta existingTaxAccount]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Deduct from the receiver's tax bracket account
+
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-m convertToMoney]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Have the transfer valued as cash in nation holdings
 
 `[-b bypassChecks]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7324,33 +7966,47 @@ Transfer from the alliance bank (alliance deposits)
 
 `[-n nationAccount]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation account to deduct from
+> (nation id, name or url)
 
 `[-a senderAlliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
 
 `[-o allianceAccount]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
 
 `[-t taxAccount]` - [TaxBracket](https://github.com/xdnw/locutus/wiki/Arguments#TaxBracket)
 
-> A tax id or url
+> The tax account to deduct from
+> (A tax id or url)
 
 `[-ta existingTaxAccount]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Deduct from the receiver's tax bracket account
+
 `[-m onlyMissingFunds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only send funds the receiver is lacking from the amount
 
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-g token]` - [UUID](https://github.com/xdnw/locutus/wiki/Arguments#UUID)
 
 > Universally Unique IDentifier
 
 `[-c convertCash]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Transfer valued at cash equivalent in nation holdings
 
 `[-b bypassChecks]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7377,33 +8033,47 @@ Withdraw from the alliance bank (your deposits)
 
 `[-n depositsAccount]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation account to deduct from
+> (nation id, name or url)
 
 `[-a useAllianceBank]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
 
 `[-o useOffshoreAccount]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
 
 `[-t taxAccount]` - [TaxBracket](https://github.com/xdnw/locutus/wiki/Arguments#TaxBracket)
 
-> A tax id or url
+> The tax account to deduct from
+> (A tax id or url)
 
 `[-ta existingTaxAccount]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Deduct from the receiver's tax bracket account
+
 `[-m onlyMissingFunds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only send funds the receiver is lacking from the amount
 
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-g token]` - [UUID](https://github.com/xdnw/locutus/wiki/Arguments#UUID)
 
 > Universally Unique IDentifier
 
 `[-c convertCash]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Transfer valued at cash equivalent in nation holdings
 
 `[-b bypassChecks]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7426,37 +8096,56 @@ Transfer the missing resource amounts per city to a list of nations
 
 `<resourcesPerCity>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
-> A comma separated list of resources and their amounts
+> The resources each nation needs for each city
+> Only resources they are missing is sent
+> (A comma separated list of resources and their amounts)
 
 `[note]` - [DepositTypeInfo](https://github.com/xdnw/locutus/wiki/Arguments#DepositTypeInfo)
 
-> A DepositType optionally with a value and a city tag
+> The transfer note to use
+> Defaults to `#WARCHEST`
+> (A DepositType optionally with a value and a city tag)
 
 `[-s skipStockpile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do not check nation stockpile
+> Sends the full amount of resources to each nation
+
 `[-n depositsAccount]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation account to deduct from
+> (nation id, name or url)
 
 `[-a useAllianceBank]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
 
 `[-o useOffshoreAccount]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
 
 `[-t taxAccount]` - [TaxBracket](https://github.com/xdnw/locutus/wiki/Arguments#TaxBracket)
 
-> A tax id or url
+> The tax account to deduct from
+> (A tax id or url)
 
 `[-ta existingTaxAccount]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Deduct from the receiver's tax bracket account
+
 `[-e expire]` - [Long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#LongTimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-m convertToMoney]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Have the transfer valued as cash in nation holdings
 
 `[-b bypassChecks]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7477,7 +8166,8 @@ Approve a pending treaty from an alliance
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> Alliance that sent the treaty
+> (A comma separated list of alliances)
 
 #### Required Permissions: 
 
@@ -7493,7 +8183,8 @@ Approve a pending treaty from an alliance
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The other alliance the treaty is with
+> (A comma separated list of alliances)
 
 #### Required Permissions: 
 
@@ -7524,7 +8215,8 @@ Send a treaty to an alliance
 
 `<receiver>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
-> An alliance name id or url
+> Alliance to send treaty to
+> (An alliance name id or url)
 
 `<type>` - [TreatyType](https://github.com/xdnw/locutus/wiki/Arguments#TreatyType)
 
@@ -7557,6 +8249,8 @@ Get the cost of military units and their upkeep
 > A comma separated list of units and their amounts
 
 `[wartime]` - [Boolean](https://github.com/xdnw/locutus/wiki/Arguments#Boolean)
+
+> Show the upkeep during war time
 
 
 ---
@@ -7618,15 +8312,20 @@ Allies with requests to have their blockade lifted are prioritized
 
 `[allies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to check for blockades
+> (A comma separated list of nations, alliances and filters)
 
 `[targets=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The list of enemies to check blockading
+> Defaults to all nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-s myShips]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The number of ships used to break the blockade
+> Defaults to your current number of ships
+> (A whole number)
 
 `[-r numResults=5]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
@@ -7668,7 +8367,9 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 `[nation]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
-> nation id, name or url
+> The nation which is beiging
+> Defaults to your own nation
+> (nation id, name or url)
 
 #### Required Permissions: 
 
@@ -7704,17 +8405,26 @@ Add `-m` to send standard counter messages
 
 `[attackers]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Nations to counter with
+> Default: This guild's alliance nations
+> (A comma separated list of nations, alliances and filters)
 
 `[max=3]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Max number of nations to counter with
+> (A whole number)
 
 `[-p pingMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ping the countering nations on discord
+
 `[-a skipAddMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do not add countering nations to a war room for the enemy
+
 `[-m sendMail]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Send counter message ingame to the nations countering
 
 #### Required Permissions: 
 
@@ -7736,19 +8446,34 @@ Add `-a` to only list active nations (past hour)
 
 `[counterWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Nations to counter with
+> Default: This guild's alliance nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-o allowAttackersWithMaxOffensives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Show counters from nations at max offensive wars
+> i.e. They can counter when they finish a war
+
 `[-w filterWeak]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Remove countering nations weaker than the enemy
 
 `[-a onlyActive]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Remove countering nations that are inactive (2 days)
+
 `[-d requireDiscord]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Remove countering nations NOT registered with Locutus
 
 `[-p ping]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include the discord mention of countering nations
+
 `[-s allowSameAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include counters from the same alliance as the defender
 
 #### Required Permissions: 
 
@@ -7768,17 +8493,25 @@ Add `-e` to include enemies not attacking
 
 `[enemyFilter]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Only include these attackers
+> (A comma separated list of nations, alliances and filters)
 
 `[allies]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> Show attackers against these alliances
+> (A comma separated list of alliances)
 
 `[-a excludeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Exclude applicants
+
 `[-i excludeInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Exclude inactive nations (3.4 days)
+
 `[-e includeAllEnemies]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include enemies not attacking
 
 `[-s sheetUrl]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -7819,19 +8552,34 @@ Add `-a` to only list active nations (past hour)
 
 `[counterWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Nations to counter with
+> Default: This guild's alliance nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-o allowAttackersWithMaxOffensives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Show counters from nations at max offensive wars
+> i.e. They can counter when they finish a war
+
 `[-w filterWeak]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Remove countering nations weaker than the enemy
 
 `[-a onlyActive]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Remove countering nations that are inactive (2 days)
+
 `[-d requireDiscord]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Remove countering nations NOT registered with Locutus
 
 `[-p ping]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include the discord mention of countering nations
+
 `[-s allowSameAlliance]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include counters from the same alliance as the defender
 
 #### Required Permissions: 
 
@@ -7861,7 +8609,8 @@ Target alliances are sorted by free war slots
 
 `<topX>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Exclude the top X alliances (by active nation score)
+> (A whole number)
 
 `[-p page]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
@@ -7887,27 +8636,45 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 
 `[-a includeApps]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include targets which are applicants
+
 `[-i includeInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include targets which are inactive
 
 `[-w filterWeak]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Remove nations with stronger ground than you
+
 `[-n noNavy]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only include enemies with no navy
 
 `[-m targetMeanInfra]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Sort results by average infrastructure instead of damage estimate
+
 `[-c targetCityMax]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Sort results by top city infrastructure instead of damage estimate
+
 `[-b includeBeige]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include targets currently on beige
 
 `[-d resultsInDm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-s warRange]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Score to search for targets within war range of
+> Defaults to your score
+> (A decimal number)
 
 `[-n relativeNavalStrength]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Exclude targets with ships equal to this multiple relative to yours
+> i.e. `1.0` would be nations with ships equal or less than yours
+> (A decimal number)
 
 #### Required Permissions: 
 
@@ -7931,21 +8698,40 @@ Defaults to `enemies` coalition
 
 `[-r attackerScore]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Score to search for targets within war range of
+> Defaults to your score
+> (A decimal number)
 
 `[-i includeInactives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include inactive nations in the search
+> Defaults to false
+
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include applicants in the search
+> Defaults to false
 
 `[-p onlyPriority]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Only list targets with offensive wars they are winning
+
 `[-w onlyWeak]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only list targets weaker than you
 
 `[-c onlyLessCities]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Only list targets with less cities than you
+
 `[-d resultsInDm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Return results in direct message
+
 `[-s includeStrong]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include nations much stronger than you in the search
+> Defaults to false
 
 #### Required Permissions: 
 
@@ -7968,7 +8754,8 @@ Get a raw list of alliance-less nations in war range. This is NOT sorted by loot
 
 `[-s score]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> The score to use for war range. Defaults to your score
+> (A decimal number)
 
 #### Required Permissions: 
 
@@ -7984,15 +8771,20 @@ Allies with requests to have their blockade lifted are prioritized
 
 `[allies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to check for blockades
+> (A comma separated list of nations, alliances and filters)
 
 `[targets=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The list of enemies to check blockading
+> Defaults to all nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-s myShips]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> The number of ships used to break the blockade
+> Defaults to your current number of ships
+> (A whole number)
 
 `[-r numResults=5]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
@@ -8020,21 +8812,31 @@ Not suitable if you have no military
 
 `[-d ignoreDNR]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Ignore the configured Do Not Raid list
+
 `[-a includeAllies]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include allies for finding suitable counters
 
 `[-n nationsToBlitzWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations attacking
+> Defaults to your nation
+> (A comma separated list of nations, alliances and filters)
 
 `[-s maxRelativeTargetStrength=1.2]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> The maximum allowed military strength of the target nation relative to you
+> (A decimal number)
 
 `[-c maxRelativeCounterStrength=1.2]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> The maximum allowed military strength of counters relative to you
+> (A decimal number)
 
 `[-w withinAllAttackersRange]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only list targets within range of ALL attackers
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -8073,25 +8875,41 @@ Add `-m` to send standard counter messages
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Nations to counter with
+> Default: This guild's alliance nations
+> (A comma separated list of nations, alliances and filters)
 
 `[max=3]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Max number of nations to counter with
+> (A whole number)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-w excludeWeakAttackers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Remove countering nations weaker than the enemy
+
 `[-d requireDiscord]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Remove countering nations NOT registered with Locutus
 
 `[-o allowAttackersWithMaxOffensives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Show counters from nations at max offensive wars
+> i.e. They can counter when they finish a war
+
 `[-p pingMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Ping the countering nations on discord
 
 `[-a skipAddMembers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Do not add countering nations to a war room for the enemy
+
 `[-m sendMail]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Send counter message ingame to the nations countering
 
 #### Required Permissions: 
 
@@ -8118,7 +8936,8 @@ Run this command in a war room to assign it to a category
 
 `<category>` - [Category](https://github.com/xdnw/locutus/wiki/Arguments#Category)
 
-> A discord category name or mention
+> The category to move this channel to
+> (A discord category name or mention)
 
 #### Required Permissions: 
 
@@ -8146,17 +8965,22 @@ Filters out wars where nations did not perform actions
 
 `<allies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The alliances with nations you want to reimburse
+> (A comma separated list of alliances)
 
 `<enemies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
-> A comma separated list of alliances
+> The enemies during the conflict
+> (A comma separated list of alliances)
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Starting time of the conflict
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `<removeWarsWithNoDefenderActions>` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> If wars with no actions by the defender should NOT be reimbursed
 
 #### Required Permissions: 
 
@@ -8175,51 +8999,76 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
 
 `<attNations>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Nations that should be used for the attackers
+> It is recommended to use a google sheet of the attackers available
+> (A comma separated list of nations, alliances and filters)
 
 `<defNations>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
-> A comma separated list of nations, alliances and filters
+> Nations that should be used for the defenders
+> It is recommended to use a google sheet of the priority defenders (unless you are sure you can hit every nation)
+> (A comma separated list of nations, alliances and filters)
 
 `[maxOff=3]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> How many offensive slots a nation can have (defaults to 3)
+> (A whole number)
 
 `[sameAAPriority=0]` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> Value between 0 and 1 to prioritize assigning a target to nations in the same alliance
+> Default: 0
+> (A decimal number)
 
 `[sameActivityPriority=0]` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> Value between 0 and 1 to prioritize assigning targets to nations with similar activity patterns
+> Recommended not to use if you know who is attacking
+> (A decimal number)
 
 `[turn=-1]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> The turn in the day (between 0 and 11) when you expect the blitz to happen
+> (A whole number)
 
 `[attActivity=0]` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> A value between 0 and 1 to filter out attackers below this level of daily activity (default: 0, which is 0%)
+> Recommend using if you did not provide a sheet of attackers
+> (A decimal number)
 
 `[defActivity=0]` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
-> A decimal number
+> A value between 0 and 1 to filter out defenders below this level of activity (default: 0)
+> Recommend using if you did not provide a sheet of defenders
+> (A decimal number)
 
 `[-w processActiveWars]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Factor in existing wars of attackers and defenders
+> i.e. To determine slots available and nation strength
+
 `[-e onlyEasyTargets]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Only assign down declares
 
 `[-c maxCityRatio]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Maximum ratio of defender cities to attacker
+> e.g. A value of 1.5 means defenders can have 1.5x more cities than the attacker
+> (A decimal number)
 
 `[-g maxGroundRatio]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Maximum ratio of defender ground strength to attacker
+> e.g. A value of 1.5 means defenders can have 1.5x more ground strength than the attacker
+> (A decimal number)
 
 `[-a maxAirRatio]` - [Double](https://github.com/xdnw/locutus/wiki/Arguments#Double)
 
-> A decimal number
+> Maximum ratio of defender aircraft to attacker
+> e.g. A value of 1.5 means defenders can have 1.5x more aircraft than the attacker
+> (A decimal number)
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -8259,11 +9108,19 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 `[-g includeGray]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Include nations on the gray color bloc
+
 `[-d includeDefensives]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Include defensive wars
 
 `[-n normalizePerCity]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Use the average cost per city
+
 `[-w normalizePerWar]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> Use the average cost per war
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -8302,6 +9159,8 @@ War cost (for each nation) broken down by war type
 
 `[-n normalizePerCity]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> Average the cost by the nation's city count
+
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
 > A google spreadsheet id or url
@@ -8324,15 +9183,19 @@ Check that all nations are in range of their blitz targets, are still in the all
 
 `[maxWars=3]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
-> A whole number
+> Max wars per attacker
+> (A whole number)
 
 `[nationsFilter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> Only allow attacking these nations
+> (A comma separated list of nations, alliances and filters)
 
 `[-h headerRow]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
-> A whole number
+> Which row of the sheet has the header
+> Default: 1st row
+> (A whole number)
 
 #### Required Permissions: 
 
@@ -8356,7 +9219,8 @@ Add `-i` to list concluded wars
 
 `[cutoff=5d]` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+> Cutoff date for wars (default 5 days ago)
+> (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-i includeConcludedWars]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -8397,23 +9261,37 @@ e.g. `$who @borg`
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to get info about
+> (A comma separated list of nations, alliances and filters)
 
 `[sortBy]` - [NationPlaceholder](https://github.com/xdnw/locutus/wiki/Arguments#NationPlaceholder)
 
-> See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+> Sort any listed nations by this attribute
+> (See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>)
 
 `[-l list]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List the nations instead of just providing a summary
+
 `[-a listAlliances]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> List the alliances of the provided nation
 
 `[-r listRawUserIds]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List the discord user ids of each nation
+
 `[-m listMentions]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> List the discord user mentions of each nation
 
 `[-i listInfo]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
+> List paginated info of each nation
+
 `[-c listChannels]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
+
+> List all interview channels of each nation
 
 `[-p page]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
@@ -8421,3 +9299,4 @@ e.g. `$who @borg`
 
 
 ---
+
