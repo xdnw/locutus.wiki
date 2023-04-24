@@ -5,13 +5,15 @@ Examples:
 - 5d
 - 1w10h3m25s
 - dd/MM/yyyy
-- timestamp:1682013943
+- timestamp:1682013943000
 ---
 ## long
-A whole number between -9223372036854775808 and 9223372036854775807
+A whole number
 
 Examples:
-- 3k
+- 3
+- 3*4-6/2
+- 50.3k
 ---
 ## long\[Timediff\]
 A time difference or unix timestamp which will resolve as a difference relative to the current date
@@ -19,7 +21,7 @@ A time difference or unix timestamp which will resolve as a difference relative 
 Examples:
 - 5d
 - 1w10h3m25s
-- timestamp:1682013943
+- timestamp:1682013943000
 ---
 ## Long\[Timestamp\]
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
@@ -28,13 +30,15 @@ Examples:
 - 5d
 - 1w10h3m25s
 - dd/MM/yyyy
-- timestamp:1682013943
+- timestamp:1682013943000
 ---
 ## Long
-A whole number between -9223372036854775808 and 9223372036854775807
+A whole number
 
 Examples:
-- 3k
+- 3
+- 3*4-6/2
+- 50.3k
 ---
 ## Long\[Timediff\]
 A time difference or unix timestamp which will resolve as a difference relative to the current date
@@ -42,7 +46,7 @@ A time difference or unix timestamp which will resolve as a difference relative 
 Examples:
 - 5d
 - 1w10h3m25s
-- timestamp:1682013943
+- timestamp:1682013943000
 ---
 ## Color
 A color name or hex code
@@ -65,28 +69,36 @@ Examples:
 - false
 ---
 ## int
-A whole number between -2147483648 and 2147483647
+A whole number
 
 Examples:
 - 3
+- 3*4-6/2
+- 50.3m
 ---
 ## Integer
-A whole number between -2147483648 and 2147483647
+A whole number
 
 Examples:
 - 3
+- 3*4-6/2
+- 50.3m
 ---
 ## double
-A decimal number between 4.9E-324 and 1.7976931348623157E308
+A decimal number
 
 Examples:
 - 3.0
+- 3*4.5-6/2
+- 50.3m
 ---
 ## Double
-A decimal number between 4.9E-324 and 1.7976931348623157E308
+A decimal number
 
 Examples:
 - 3.0
+- 3*4.5-6/2
+- 50.3m
 ---
 ## List<[String](#String)>
 Multiple words or text separated by spaces
@@ -94,17 +106,19 @@ Multiple words or text separated by spaces
 Examples:
 - a b c
 ---
-## UUID
-Universally Unique IDentifier
-
-Examples:
-- 8-4-4-4-12
----
 ## Number
 A decimal number
 
 Examples:
 - 3.0
+- 3.2*4-6/2
+- 50.3k
+---
+## UUID
+Universally Unique IDentifier
+
+Examples:
+- 8-4-4-4-12
 ---
 ## String
 A single line of text
@@ -204,17 +218,18 @@ A discord category name or mention
 Examples:
 - category-name
 ---
-## TextChannel
-A discord guild channel name or mention
-
-Examples:
-- #channel
----
 ## Guild
 A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
 Examples:
 - 647252780817448972
+---
+## Role
+A discord role name or mention
+
+Examples:
+- @role
+- role
 ---
 ## OnlineStatus
 A discord user online status
@@ -227,18 +242,17 @@ Options:
 - **OFFLINE**
 - **UNKNOWN**
 ---
-## Role
-A discord role name or mention
-
-Examples:
-- @role
-- role
----
 ## Set<[Role](#Role)>
 A comma separated list of discord role names or mentions
 
 Examples:
 - @role1,@role2
+---
+## TextChannel
+A discord guild channel name or mention
+
+Examples:
+- #channel
 ---
 ## ICategorizableChannel
 A categorized discord guild channel name or mention
@@ -368,129 +382,6 @@ Options:
 - **DELETION_ALERT_CHANNEL**
 > The channel to receive alerts when a nation deletes (in all of orbis)
 
-- **FA_CONTACT_SHEET**
-> 
-
-- **TRANSFER_SHEET**
-> 
-
-- **BANK_TRANSACTION_SHEET**
-> 
-
-- **NOTE_SHEET**
-> 
-
-- **IA_SHEET**
-> 
-
-- **WAR_BUILDUP_SHEET**
-> 
-
-- **GRANT_SHEET**
-> 
-
-- **COALITION_SHEET**
-> 
-
-- **NATION_SHEET**
-> 
-
-- **DESERTER_SHEET**
-> 
-
-- **MAIL_RESPONSES_SHEET**
-> 
-
-- **ALLIANCES_SHEET**
-> 
-
-- **ROI_SHEET**
-> 
-
-- **TAX_SHEET**
-> 
-
-- **TAX_RECORD_SHEET**
-> 
-
-- **TAX_GRAPH_SHEET**
-> 
-
-- **WAR_SHEET**
-> 
-
-- **ACTIVE_COMBATANT_SHEET**
-> 
-
-- **COUNTER_SHEET**
-> 
-
-- **MMR_SHEET**
-> 
-
-- **SPYOP_SHEET**
-> 
-
-- **DEPOSITS_SHEET**
-> 
-
-- **TAX_BRACKET_SHEET**
-> 
-
-- **STOCKPILE_SHEET**
-> 
-
-- **WAR_COST_SHEET**
-> 
-
-- **CURRENT_LOOT_SHEET**
-> 
-
-- **WAR_COST_BY_ALLIANCE_SHEET**
-> 
-
-- **WAR_COST_BY_RESOURCE_SHEET**
-> 
-
-- **ACTIVITY_SHEET**
-> 
-
-- **CITY_GRAPH_SHEET**
-> 
-
-- **WAR_COST_BY_CITY_SHEET**
-> 
-
-- **MILITARY_GRAPH_SHEET**
-> 
-
-- **REVENUE_SHEET**
-> 
-
-- **REVENUE_BY_ALLIANCE**
-> 
-
-- **PROJECT_SHEET**
-> 
-
-- **INTERVIEW_SHEET**
-> 
-
-- **NATION_META_SHEET**
-> 
-
-- **TRADE_PROFIT_SHEET**
-> 
-
-- **TRADE_VOLUME_SHEET**
-> 
-
-- **MMR_BY_SCORE_SHEET**
-> 
-
-- **WARCHEST_SHEET**
-> 
-
 - **AUTONICK**
 > Options: { FALSE,LEADER,NATION,DISCORD }
 See also: `/role clearNicks`
@@ -504,7 +395,7 @@ See also:
  - `/settings key: AUTOROLE_TOP_X`
 
 - **AUTOROLE_ALLIANCE_RANK**
-> The ingame rank required to get an alliance role. (default: member) Options: { leader,heir,officer,member,applicant,remove,ban,unban,invite,uninvite }
+> The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
 
 - **AUTOROLE_TOP_X**
 > The number of top alliances to provide roles for, defaults to `0`
@@ -637,6 +528,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
  - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
  - NO_REASON: 
 
+Also set: `/coalition create` with ENEMIES: `Enemies`
 
 - **ENEMY_ALERT_CHANNEL**
 > The #channel to receive alerts when an enemy nation leaves beige
@@ -747,6 +639,129 @@ Setting is retroactive. See also: `/nation set taxinternal`
 ```
 
 
+- **FA_CONTACT_SHEET**
+> 
+
+- **TRANSFER_SHEET**
+> 
+
+- **BANK_TRANSACTION_SHEET**
+> 
+
+- **NOTE_SHEET**
+> 
+
+- **IA_SHEET**
+> 
+
+- **WAR_BUILDUP_SHEET**
+> 
+
+- **GRANT_SHEET**
+> 
+
+- **COALITION_SHEET**
+> 
+
+- **NATION_SHEET**
+> 
+
+- **DESERTER_SHEET**
+> 
+
+- **MAIL_RESPONSES_SHEET**
+> 
+
+- **ALLIANCES_SHEET**
+> 
+
+- **ROI_SHEET**
+> 
+
+- **TAX_SHEET**
+> 
+
+- **TAX_RECORD_SHEET**
+> 
+
+- **TAX_GRAPH_SHEET**
+> 
+
+- **WAR_SHEET**
+> 
+
+- **ACTIVE_COMBATANT_SHEET**
+> 
+
+- **COUNTER_SHEET**
+> 
+
+- **MMR_SHEET**
+> 
+
+- **SPYOP_SHEET**
+> 
+
+- **DEPOSITS_SHEET**
+> 
+
+- **TAX_BRACKET_SHEET**
+> 
+
+- **STOCKPILE_SHEET**
+> 
+
+- **WAR_COST_SHEET**
+> 
+
+- **CURRENT_LOOT_SHEET**
+> 
+
+- **WAR_COST_BY_ALLIANCE_SHEET**
+> 
+
+- **WAR_COST_BY_RESOURCE_SHEET**
+> 
+
+- **ACTIVITY_SHEET**
+> 
+
+- **CITY_GRAPH_SHEET**
+> 
+
+- **WAR_COST_BY_CITY_SHEET**
+> 
+
+- **MILITARY_GRAPH_SHEET**
+> 
+
+- **REVENUE_SHEET**
+> 
+
+- **REVENUE_BY_ALLIANCE**
+> 
+
+- **PROJECT_SHEET**
+> 
+
+- **INTERVIEW_SHEET**
+> 
+
+- **NATION_META_SHEET**
+> 
+
+- **TRADE_PROFIT_SHEET**
+> 
+
+- **TRADE_VOLUME_SHEET**
+> 
+
+- **MMR_BY_SCORE_SHEET**
+> 
+
+- **WARCHEST_SHEET**
+> 
+
 ---
 ## WarStatus
 A war status
@@ -814,28 +829,6 @@ Options:
 - **STEEL**
 - **ALUMINUM**
 ---
-## Rank
-One of the default in-game position levels
-
-Options:
-- **leader**
-- **heir**
-- **officer**
-- **member**
-- **applicant**
-- **remove**
-- **ban**
-- **unban**
-- **invite**
-- **uninvite**
----
-## TaxBracket
-A tax id or url
-
-Examples:
-- tax_id=1234
-- https://politicsandwar.com/index.php?id=15&tax_id=1234
----
 ## DBNation
 nation id, name or url
 
@@ -846,98 +839,12 @@ Examples:
 - 189573
 - https://politicsandwar.com/nation/id=189573
 ---
-## Safety
-Spy safety level
-
-Options:
-- **QUICK**
-- **NORMAL**
-- **COVERT**
----
-## Coalition
-One of the default Locutus coalition names
-
-Options:
-- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
-- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
-- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
-- **FA_FIRST: `Alliances to e.g. request peace before countering`**
-- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
-- **COUNTER: `Alliances to always counter`**
-- **IGNORE_FA: `Alliances to not ping fa for`**
-- **ENEMIES: `Enemies`**
-- **ALLIES: `Allies`**
-- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
-- **TRADE: ``**
-- **OFFSHORE: `Alliances that this guild offshores to`**
-- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
-- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
-- **UNTRACKED: `Dont track war alerts from these alliances`**
-- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
-- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
-- **RAIDPERMS: `Root coalition - for allowing access to raid tools`**
-- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
----
-## NationList
-A comma separated list of nations, alliances and filters
+## TaxBracket
+A tax id or url
 
 Examples:
-- borg,AA:Cataclysm,#position>1
----
-## NationPlaceholder
-See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
-
-Examples:
-- {nation}
----
-## Set<[Operation](#Operation)>
-A comma separated list of spy operation types
-
-`No examples provided`
-
----
-## Set<[Project](#Project)>
-A comma separated list of alliance metrics
-
-`No examples provided`
-
----
-## DBAlliance
-An alliance name id or url
-
-Examples:
-- 'Error 404'
-- 7413
-- https://politicsandwar.com/alliance/id=7413
----
-## DBWar
-A war id or url
-
-Examples:
-- https://politicsandwar.com/nation/war/timeline/war=1234
----
-## WarType
-A war declaration type
-
-Options:
-- **raid**
-- **ordinary**
-- **attrition**
-- **nuclear**
----
-## CityBuild
-City build json or url
-
-Examples:
-- city/id=371923
-- {city-json}
-- city/id=1{json-modifiers}
----
-## Set<[DBAlliance](#DBAlliance)>
-A comma separated list of alliances
-
-Examples:
-- Cataclysm,790
+- tax_id=1234
+- https://politicsandwar.com/index.php?id=15&tax_id=1234
 ---
 ## Roles
 A discord role name, mention or id
@@ -987,71 +894,38 @@ A comma separated list of nations, alliances and filters
 Examples:
 - borg,AA:Cataclysm,#position>1
 ---
-## List<[ResourceType](#ResourceType)>
-A comma separated list of resource types
-
-Examples:
-- aluminum
-- money
-- `*`
-- manu
-- raws
-- !food
----
-## Project
-A project name
-
-`No examples provided`
-
----
-## Set<[NationOrAlliance](#NationOrAlliance)>
-A comma separated list of nations and alliances
-
-Examples:
-- borg,AA:Cataclysm
----
-## NationOrAlliance
-A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
-
-Examples:
-- Borg
-- https://politicsandwar.com/alliance/id=1234
-- aa:1234
----
 ## DepositTypeInfo
 A DepositType optionally with a value and a city tag
 
 Examples:
 - #grant #city=1
 ---
-## NationAttributeDouble
-A numeric nation attribute. See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+## DBWar
+A war id or url
 
 Examples:
-- score
-- ships
-- land
+- https://politicsandwar.com/nation/war/timeline/war=1234
 ---
-## NationAttribute
-A nation attribute. See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+## CityBuild
+City build json or url
 
 Examples:
-- color
-- war_policy
-- continent
----
-## CityRanges
-City ranges
-
-Examples:
-- c1-10
-- c11+
+- city/id=371923
+- {city-json}
+- city/id=1{json-modifiers}
 ---
 ## DBCity
 City url
 
 Examples:
 - city/id=371923
+---
+## CityRanges
+A range of city counts (inclusive)
+
+Examples:
+- c1-10
+- c11+
 ---
 ## MMRInt
 4 whole numbers representing barracks,factory,hangar,drydock
@@ -1067,8 +941,38 @@ Examples:
 - 0.0/2.0/5.0/0.0
 - 5553
 ---
+## TaxRate
+A tax rate in the form of `money/rss`
+
+Examples:
+- 25/25
+---
+## NationPlaceholder
+See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+
+Examples:
+- {nation}
+---
+## Set<[Operation](#Operation)>
+A comma separated list of spy operation types
+
+`No examples provided`
+
+---
+## NationList
+A comma separated list of nations, alliances and filters
+
+Examples:
+- borg,AA:Cataclysm,#position>1
+---
 ## Set<[Continent](#Continent)>
 A comma separated list of continents, or `*`
+
+`No examples provided`
+
+---
+## Set<[Project](#Project)>
+A comma separated list of alliance projects
 
 `No examples provided`
 
@@ -1079,11 +983,11 @@ A comma separated list of audit types
 `No examples provided`
 
 ---
-## TaxRate
-A tax rate in the form of `money/rss`
+## Project
+A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
 
 Examples:
-- 25/25
+- ACTIVITY_CENTER
 ---
 ## Set<[NationAttribute](#NationAttribute)>
 A comma separated list of nation attributes
@@ -1091,11 +995,41 @@ A comma separated list of nation attributes
 Examples:
 - warpolicy,color
 ---
-## Set<[WarStatus](#WarStatus)>
-A comma separated list of war statuses
+## Coalition
+One of the default Locutus coalition names
+
+Options:
+- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
+- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
+- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
+- **FA_FIRST: `Alliances to e.g. request peace before countering`**
+- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
+- **COUNTER: `Alliances to always counter`**
+- **IGNORE_FA: `Alliances to not ping fa for`**
+- **ENEMIES: `Enemies`**
+- **ALLIES: `Allies`**
+- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
+- **TRADE: ``**
+- **OFFSHORE: `Alliances that this guild offshores to`**
+- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
+- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
+- **UNTRACKED: `Dont track war alerts from these alliances`**
+- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
+- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
+- **RAIDPERMS: `Root coalition - for allowing access to raid tools`**
+- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
+---
+## Set<[DBAlliance](#DBAlliance)>
+A comma separated list of alliances
 
 Examples:
-- ACTIVE,EXPIRED
+- Cataclysm,790
+---
+## Set<[WarType](#WarType)>
+A comma separated list of war declaration types
+
+Examples:
+- ATTRITION,RAID
 ---
 ## Set<[AttackType](#AttackType)>
 A comma separated list of attack types
@@ -1103,11 +1037,64 @@ A comma separated list of attack types
 Examples:
 - GROUND,VICTORY
 ---
-## Set<[WarType](#WarType)>
-A comma separated list of war declaration types
+## List<[ResourceType](#ResourceType)>
+A comma separated list of resource types
 
 Examples:
-- ATTRITION,RAID
+- aluminum
+- money
+- `*`
+- manu
+- raws
+- !food
+---
+## Set<[WarStatus](#WarStatus)>
+A comma separated list of war statuses
+
+Examples:
+- ACTIVE,EXPIRED
+---
+## NationLootType
+The reason for a nation's loot being known
+
+Options:
+- **ESPIONAGE**
+- **WAR_LOSS**
+- **ESTIMATE**
+---
+## AttackType
+An attack type
+
+Options:
+- **GROUND**
+- **VICTORY**
+- **FORTIFY**
+- **Alliance Loot**
+- **Airstrike Infrastructure**
+- **Airstrike Soldiers**
+- **Airstrike Tanks**
+- **Airstrike Money**
+- **Airstrike Ships**
+- **Dogfight**
+- **NAVAL**
+- **PEACE**
+- **MISSILE**
+- **NUKE**
+---
+## Rank
+One of the default in-game position levels
+
+Options:
+- **leader**
+- **heir**
+- **officer**
+- **member**
+- **applicant**
+- **remove**
+- **ban**
+- **unban**
+- **invite**
+- **uninvite**
 ---
 ## DepositType
 A note to use for a bank transfer
@@ -1126,13 +1113,54 @@ Options:
 - **WARCHEST**
 - **EXPIRE**
 ---
-## NationLootType
-The reason for a nation's loot being known
+## WarType
+A war declaration type
 
 Options:
-- **ESPIONAGE**
-- **WAR_LOSS**
-- **ESTIMATE**
+- **raid**
+- **ordinary**
+- **attrition**
+- **nuclear**
+---
+## ReportType
+`No description provided`
+
+Options:
+- **MULTI**
+- **REROLL**
+- **STEALING**
+- **DEFAULT**
+- **LEAKING**
+- **BEHAVIOR**
+- **FA_BLUNDER**
+---
+## ClearRolesEnum
+Types of users to clear roles of
+
+Options:
+- **UNUSED**
+- **ALLIANCE**
+- **UNREGISTERED**
+---
+## Safety
+Spy safety level
+
+Options:
+- **QUICK**
+- **NORMAL**
+- **COVERT**
+---
+## Continent
+Continent name
+
+Options:
+- **NORTH_AMERICA**
+- **SOUTH_AMERICA**
+- **EUROPE**
+- **AFRICA**
+- **ASIA**
+- **AUSTRALIA**
+- **ANTARCTICA**
 ---
 ## AlliancePermission
 In-game permission in an alliance
@@ -1154,36 +1182,15 @@ Options:
 - **MANAGE_EMBARGOES**
 - **PROMOTE_SELF_TO_LEADER**
 ---
-## ReportType
-`No description provided`
+## BeigeAlertMode
+A mode for receiving alerts when a nation leaves beige
 
 Options:
-- **MULTI**
-- **REROLL**
-- **STEALING**
-- **DEFAULT**
-- **LEAKING**
-- **BEHAVIOR**
-- **FA_BLUNDER**
----
-## AttackType
-An attack type
-
-Options:
-- **GROUND**
-- **VICTORY**
-- **FORTIFY**
-- **Alliance Loot**
-- **Airstrike Infrastructure**
-- **Airstrike Soldiers**
-- **Airstrike Tanks**
-- **Airstrike Money**
-- **Airstrike Ships**
-- **Dogfight**
-- **NAVAL**
-- **PEACE**
-- **MISSILE**
-- **NUKE**
+- **NO_ALERTS**
+- **INACTIVE_NONES**
+- **NONES**
+- **NONES_INACTIVE_APPS**
+- **ANYONE_NOT_BLACKLISTED**
 ---
 ## TreatyType
 An in-game treaty type
@@ -1198,18 +1205,6 @@ Options:
 - **PIAT**
 - **NAP**
 - **NPT**
----
-## Continent
-Continent name
-
-Options:
-- **NORTH_AMERICA**
-- **SOUTH_AMERICA**
-- **EUROPE**
-- **AFRICA**
-- **ASIA**
-- **AUSTRALIA**
-- **ANTARCTICA**
 ---
 ## AllianceMetric
 A locutus metric for alliances
@@ -1264,23 +1259,20 @@ Options:
 - **PROJECT_VALUE**
 - **CITY_VALUE**
 ---
-## ClearRolesEnum
-Types of users to clear roles of
+## Set<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)>
+A comma separated list of nations, alliances, guild ids and tax ids or urls
 
-Options:
-- **UNUSED**
-- **ALLIANCE**
-- **UNREGISTERED**
+Examples:
+- borg,AA:Cataclysm,647252780817448972
 ---
-## BeigeAlertMode
-A mode for receiving alerts when a nation leaves beige
+## NationOrAllianceOrGuildOrTaxid
+A nation or alliance name, url or id, or a guild id, or a tax id or url
 
-Options:
-- **NO_ALERTS**
-- **INACTIVE_NONES**
-- **NONES**
-- **NONES_INACTIVE_APPS**
-- **ANYONE_NOT_BLACKLISTED**
+Examples:
+- Borg
+- alliance/id=7452
+- 647252780817448972
+- tax_id=1234
 ---
 ## Set<[NationAttributeDouble](#NationAttributeDouble)>
 A comma separated list of numeric nation attributes
@@ -1297,17 +1289,8 @@ Options:
 - **ONLINE_AWAY_DND**
 - **ANY**
 ---
-## NationOrAllianceOrGuildOrTaxid
-A nation or alliance name, url or id, or a guild id, or a tax id or url
-
-Examples:
-- Borg
-- alliance/id=7452
-- 647252780817448972
-- tax_id=1234
----
-## Set<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)>
-A comma separated list of nations, alliances, guild ids and tax ids or urls
+## Set<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)>
+A comma separated list of nations, alliances and guild ids
 
 Examples:
 - borg,AA:Cataclysm,647252780817448972
@@ -1320,11 +1303,50 @@ Examples:
 - alliance/id=7452
 - 647252780817448972
 ---
-## Set<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)>
-A comma separated list of nations, alliances and guild ids
+## DBAlliance
+An alliance name id or url
 
 Examples:
-- borg,AA:Cataclysm,647252780817448972
+- 'Error 404'
+- 7413
+- https://politicsandwar.com/alliance/id=7413
+---
+## NationOrAlliance
+A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
+
+Examples:
+- Borg
+- https://politicsandwar.com/alliance/id=1234
+- aa:1234
+---
+## Set<[NationOrAlliance](#NationOrAlliance)>
+A comma separated list of nations and alliances
+
+Examples:
+- borg,AA:Cataclysm
+---
+## NationAttributeDouble
+A numeric nation attribute. See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+
+Examples:
+- score
+- ships
+- land
+---
+## NationAttribute
+A nation attribute. See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
+
+Examples:
+- color
+- war_policy
+- continent
+---
+## TransferSheet
+A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource
+
+Examples:
+- sheet:1X2Y3Z4
+- https://docs.google.com/spreadsheets/d/1X2Y3Z4/edit#gid=0
 ---
 ## SpreadSheet
 A google spreadsheet id or url
@@ -1333,9 +1355,3 @@ Examples:
 - sheet:1X2Y3Z4
 - https://docs.google.com/spreadsheets/d/1X2Y3Z4/edit#gid=0
 ---
-## TransferSheet
-A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource
-
-Examples:
-- sheet:1X2Y3Z4
-- https://docs.google.com/spreadsheets/d/1X2Y3Z4/edit#gid=0
