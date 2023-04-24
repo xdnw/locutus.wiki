@@ -29,11 +29,11 @@ Message: `$who Rose -l`
 ## /admin apiUsageStats
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<cached>` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -43,13 +43,13 @@ Message: `$who Rose -l`
 Remove deleted alliances or guilds from a coalition
 Note: Do not remove deleted offshores or banks if you want to use their previous transactions in deposit calculations
 
-### Arguments:
+**Arguments:**
 
 `<coalition>` - [Coalition](https://github.com/xdnw/locutus/wiki/Arguments#Coalition)
 
 > One of the default Locutus coalition names
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -60,7 +60,7 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -69,7 +69,7 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 ## /admin dm
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -79,7 +79,7 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -88,13 +88,13 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 ## /admin importEmoji
 Import all emojis from another guild
 
-### Arguments:
+**Arguments:**
 
 `<guild>` - [Guild](https://github.com/xdnw/locutus/wiki/Arguments#Guild)
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -105,7 +105,7 @@ Check if current api keys are valid
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -114,13 +114,13 @@ Check if current api keys are valid
 ## /admin leaveServer
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<guildId>` - [long](https://github.com/xdnw/locutus/wiki/Arguments#long)
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -131,7 +131,7 @@ List users in the guild that have provided login credentials to locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -140,11 +140,11 @@ List users in the guild that have provided login credentials to locutus
 ## /admin listExpiredGuilds
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<checkMessages>` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -155,7 +155,7 @@ List users in the guild that have provided login credentials to locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -166,7 +166,7 @@ List users in the guild that have provided login credentials to locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -177,7 +177,7 @@ List users in the guild that have provided login credentials to locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -188,7 +188,7 @@ List users in the guild that have provided login credentials to locutus
 
 Generate a sheet of recorded login times for a set of nations within a time range
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -208,7 +208,7 @@ Generate a sheet of recorded login times for a set of nations within a time rang
 ## /admin msgInfo
 View a list of reactions on a message sent by or mentioning Locutus
 
-### Arguments:
+**Arguments:**
 
 `<message>` - [Message](https://github.com/xdnw/locutus/wiki/Arguments#Message)
 
@@ -218,7 +218,7 @@ View a list of reactions on a message sent by or mentioning Locutus
 
 > List the ids of users who reacted
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -229,7 +229,7 @@ View a list of reactions on a message sent by or mentioning Locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -238,11 +238,11 @@ View a list of reactions on a message sent by or mentioning Locutus
 ## /admin stop
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<save>` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -252,13 +252,13 @@ View a list of reactions on a message sent by or mentioning Locutus
 Pull registered nations from locutus
 (or a provided url)
 
-### Arguments:
+**Arguments:**
 
 `[url]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -267,7 +267,7 @@ Pull registered nations from locutus
 ## /admin sync syncBanks
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `[alliance]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -277,7 +277,7 @@ Pull registered nations from locutus
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -288,7 +288,7 @@ Pull registered nations from locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -299,7 +299,7 @@ Pull registered nations from locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -310,7 +310,7 @@ Pull registered nations from locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -321,7 +321,7 @@ Pull registered nations from locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -330,13 +330,13 @@ Pull registered nations from locutus
 ## /admin sync syncMetrics
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `[topX=80]` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -345,13 +345,13 @@ Pull registered nations from locutus
 ## /admin sync syncNations
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -362,7 +362,7 @@ Pull registered nations from locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -373,7 +373,7 @@ Pull registered nations from locutus
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -384,7 +384,7 @@ Force an update of all interview channels and print the results
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -395,7 +395,7 @@ Force an update of all interview channels and print the results
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -404,13 +404,13 @@ Force an update of all interview channels and print the results
 ## /admin testAlert
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<channel>` - [MessageChannel](https://github.com/xdnw/locutus/wiki/Arguments#MessageChannel)
 
 > A discord channel name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -421,7 +421,7 @@ Check if current api keys are valid
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -430,7 +430,7 @@ Check if current api keys are valid
 ## /alerts beige beigeAlert
 Set a reminder for when a nation leaves beige or VM
 
-### Arguments:
+**Arguments:**
 
 `<targets>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -446,7 +446,7 @@ Set a reminder for when a nation leaves beige or VM
 
 > Allow targets this much ns below your score range
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>CoalitionPermission(value: RAIDPERMS)</summary><p>Must be run in a guild added to a coalition by the bot developer</p></details>
@@ -457,13 +457,13 @@ Set a reminder for when a nation leaves beige or VM
 ## /alerts beige beigeAlertMode
 Set the types of nations to receive automatic beige alerts for
 
-### Arguments:
+**Arguments:**
 
 `<mode>` - [BeigeAlertMode](https://github.com/xdnw/locutus/wiki/Arguments#BeigeAlertMode)
 
 > A mode for receiving alerts when a nation leaves beige
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>CoalitionPermission(value: RAIDPERMS)</summary><p>Must be run in a guild added to a coalition by the bot developer</p></details>
@@ -475,7 +475,7 @@ Opt out of beige alerts
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -485,7 +485,7 @@ Opt out of beige alerts
 Set the required amount of loot for automatic beige alerts
 Defaults to $15m
 
-### Arguments:
+**Arguments:**
 
 `<requiredLoot>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
@@ -493,7 +493,7 @@ Defaults to $15m
 > Resources are valued at weekly market average prices
 > (A decimal number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>CoalitionPermission(value: RAIDPERMS)</summary><p>Must be run in a guild added to a coalition by the bot developer</p></details>
@@ -504,13 +504,13 @@ Defaults to $15m
 Only get the automatic beige alerts if you have the online status on discord
 Note: You will still receive alerts for targets you have subscribed to via `$alerts beige beigereminders`
 
-### Arguments:
+**Arguments:**
 
 `<status>` - [BeigeAlertRequiredStatus](https://github.com/xdnw/locutus/wiki/Arguments#BeigeAlertRequiredStatus)
 
 > A discord status for receiving alerts when a nation leaves beige
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>CoalitionPermission(value: RAIDPERMS)</summary><p>Must be run in a guild added to a coalition by the bot developer</p></details>
@@ -522,7 +522,7 @@ List your current beige reminders
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>CoalitionPermission(value: RAIDPERMS)</summary><p>Must be run in a guild added to a coalition by the bot developer</p></details>
@@ -534,7 +534,7 @@ List your current beige reminders
 
 Remove your beige reminders
 
-### Arguments:
+**Arguments:**
 
 `<nationsToRemove>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -546,13 +546,13 @@ Remove your beige reminders
 ## /alerts beige setBeigeAlertScoreLeeway
 Allow receiving automatic beige alerts a certain nation score below your current war range
 
-### Arguments:
+**Arguments:**
 
 `<scoreLeeway>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
 > A decimal number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>CoalitionPermission(value: RAIDPERMS)</summary><p>Must be run in a guild added to a coalition by the bot developer</p></details>
@@ -565,7 +565,7 @@ Allow receiving automatic beige alerts a certain nation score below your current
 Get an alert on discord when a target logs in within the next 5 days
 Useful if you want to know when they might defeat you in war or perform an attack
 
-### Arguments:
+**Arguments:**
 
 `<target>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -579,7 +579,7 @@ Useful if you want to know when they might defeat you in war or perform an attac
 ## /alerts trade margin
 Create an alert for specific differences between buy and sell prices for in-game resource trades
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -599,7 +599,7 @@ Create an alert for specific differences between buy and sell prices for in-game
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -609,7 +609,7 @@ Create an alert for specific differences between buy and sell prices for in-game
 ## /alerts trade mistrade
 Create an alert when an in-game trade for a resource is past the top price point of the opposite buy or sell offer
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -629,7 +629,7 @@ Create an alert when an in-game trade for a resource is past the top price point
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -639,7 +639,7 @@ Create an alert when an in-game trade for a resource is past the top price point
 ## /alerts trade no_offers
 Create an alert when there are no standing offers for resources in-game
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -650,7 +650,7 @@ Create an alert when there are no standing offers for resources in-game
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -660,7 +660,7 @@ Create an alert when there are no standing offers for resources in-game
 ## /alerts trade price
 Create an alert when an in-game trade for a resource at an absolute price point
 
-### Arguments:
+**Arguments:**
 
 `<resource>` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
@@ -684,7 +684,7 @@ Create an alert when an in-game trade for a resource at an absolute price point
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { TRADE_ALERT })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -694,7 +694,7 @@ Create an alert when an in-game trade for a resource at an absolute price point
 ## /alerts trade undercut
 Create an alert when a top offer you have in-game is undercut by another nation
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -709,7 +709,7 @@ Create an alert when a top offer you have in-game is undercut by another nation
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -721,7 +721,7 @@ Create an alert when a top offer you have in-game is undercut by another nation
 
 Get the value of nations including their cities, projects and units
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -737,7 +737,7 @@ Get the value of nations including their cities, projects and units
 
 List the alliance rank changes of a nation or alliance members
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliance>` - [NationOrAlliance](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAlliance)
 
@@ -777,7 +777,7 @@ Edit an attribute of your in-game alliance
 Attributes match the in-game fields and are case sensitive
 Run the command without arguments to get a list of attributes
 
-### Arguments:
+**Arguments:**
 
 `<alliance>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -791,7 +791,7 @@ Run the command without arguments to get a list of attributes
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -800,13 +800,13 @@ Run the command without arguments to get a list of attributes
 ## /alliance listAllianceMembers
 List all in-game alliance members
 
-### Arguments:
+**Arguments:**
 
 `<page>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 
@@ -817,7 +817,7 @@ List all in-game alliance members
 
 Mark an alliance as the offshore of another
 
-### Arguments:
+**Arguments:**
 
 `<offshore>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -835,7 +835,7 @@ Mark an alliance as the offshore of another
 
 Get the revenue of nations or alliances
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -856,7 +856,7 @@ Get the revenue of nations or alliances
 Create a sheet of alliances with customized columns
 See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placeholders
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -872,7 +872,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM,INTERNAL_AFFAIRS,ECON,FOREIGN_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -882,7 +882,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 ## /alliance sheets stockpileSheet
 List all nations in the alliance and their in-game resource stockpile
 
-### Arguments:
+**Arguments:**
 
 `[nationFilter]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -899,7 +899,7 @@ List all nations in the alliance and their in-game resource stockpile
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_STAFF,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -909,7 +909,7 @@ List all nations in the alliance and their in-game resource stockpile
 ## /alliance sheets warchestSheet
 Get a sheet of members and their saved up warchest (can include deposits and potential revenue)
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -943,7 +943,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -955,7 +955,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 Graph an alliance metric over time for two coalitions
 
-### Arguments:
+**Arguments:**
 
 `<metric>` - [AllianceMetric](https://github.com/xdnw/locutus/wiki/Arguments#AllianceMetric)
 
@@ -982,7 +982,7 @@ Graph an alliance metric over time for two coalitions
 
 Graph an alliance metric over time for a coalition
 
-### Arguments:
+**Arguments:**
 
 `<metric>` - [AllianceMetric](https://github.com/xdnw/locutus/wiki/Arguments#AllianceMetric)
 
@@ -1005,7 +1005,7 @@ Create a google sheet of nations, grouped by alliance, with the specified column
 Prefix a column with `avg:` to force an average
 Prefix a column with `total:` to force a total
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -1028,7 +1028,7 @@ Prefix a column with `total:` to force a total
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,MILCOM,FOREIGN_AFFAIRS,INTERNAL_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1037,13 +1037,13 @@ Prefix a column with `total:` to force a total
 ## /alliance stats counterStats
 View the percent times an alliance counters in-game wars
 
-### Arguments:
+**Arguments:**
 
 `<alliance>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
 > An alliance name id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1054,7 +1054,7 @@ View the percent times an alliance counters in-game wars
 
 Graph an alliance metric over time for a coalition
 
-### Arguments:
+**Arguments:**
 
 `<metric>` - [AllianceMetric](https://github.com/xdnw/locutus/wiki/Arguments#AllianceMetric)
 
@@ -1077,7 +1077,7 @@ Graph an alliance metric over time for a coalition
 
 Rank alliances by a metric
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
@@ -1099,7 +1099,7 @@ Rank alliances by a metric
 
 Rank alliances by a metric over a specified time period
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
@@ -1127,13 +1127,13 @@ Rank alliances by a metric over a specified time period
 ## /alliance stockpile
 View the resources in a nation or alliance
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliance>` - [NationOrAlliance](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAlliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -1143,14 +1143,14 @@ View the resources in a nation or alliance
 ## /alliance treaty approve
 Approve a pending treaty from an alliance
 
-### Arguments:
+**Arguments:**
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > Alliance that sent the treaty
 > (A comma separated list of alliances)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS }, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -1160,14 +1160,14 @@ Approve a pending treaty from an alliance
 ## /alliance treaty cancel
 Cancel a treaty in-game
 
-### Arguments:
+**Arguments:**
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > The other alliance the treaty is with
 > (A comma separated list of alliances)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -1180,7 +1180,7 @@ Cancel a treaty in-game
 List the treaties of the provided alliances
 Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of your own alliance from its guild
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
@@ -1192,7 +1192,7 @@ Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of 
 ## /alliance treaty send
 Send a treaty to an alliance
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -1211,7 +1211,7 @@ Send a treaty to an alliance
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS }, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -1221,7 +1221,7 @@ Send a treaty to an alliance
 ## /announcement archive
 Set the archive status of a Locutus announcement
 
-### Arguments:
+**Arguments:**
 
 `<announcementId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -1229,7 +1229,7 @@ Set the archive status of a Locutus announcement
 
 `[archive]` - [Boolean](https://github.com/xdnw/locutus/wiki/Arguments#Boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,MILCOM,ADMIN,FOREIGN_AFFAIRS,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1239,7 +1239,7 @@ Set the archive status of a Locutus announcement
 Send an announcement to multiple nations, with random variations for each receiver
 
 
-### Arguments:
+**Arguments:**
 
 `<sendTo>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -1286,7 +1286,7 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>HasApi()</summary><p>Must be used in a guild with a valid API_KEY configured</p></details>
@@ -1296,7 +1296,7 @@ Send an announcement to multiple nations, with random variations for each receiv
 ## /announcement read
 Mark an announcement by Locutus as read/unread
 
-### Arguments:
+**Arguments:**
 
 `<ann_id>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -1304,7 +1304,7 @@ Mark an announcement by Locutus as read/unread
 
 `[markRead]` - [Boolean](https://github.com/xdnw/locutus/wiki/Arguments#Boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1313,13 +1313,13 @@ Mark an announcement by Locutus as read/unread
 ## /audit hasNotBoughtSpies
 Returns the audit excerpt and lists nations who have not bought spies
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -1329,7 +1329,7 @@ Returns the audit excerpt and lists nations who have not bought spies
 ## /audit run
 Generate an audit report of a list of nations
 
-### Arguments:
+**Arguments:**
 
 `<nationList>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -1357,7 +1357,7 @@ Generate an audit report of a list of nations
 
 > Skip updating nation info from the game
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1366,7 +1366,7 @@ Generate an audit report of a list of nations
 ## /bank escrow approve
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -1380,7 +1380,7 @@ Generate an audit report of a list of nations
 
 > A comma separated list of resources and their amounts
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>RolePermission(value: { ECON_STAFF,ECON,ECON_GRANT_SELF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -1390,7 +1390,7 @@ Generate an audit report of a list of nations
 ## /bank escrow create
 Queue funds to be sent (with approval) when the receiver's blockade lifts
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -1411,7 +1411,7 @@ Queue funds to be sent (with approval) when the receiver's blockade lifts
 
 > Send only the funds the receiver has below the amount
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -1422,7 +1422,7 @@ Queue funds to be sent (with approval) when the receiver's blockade lifts
 ## /bank escrow disburse
 Queue funds to be disbursed when your blockade lifts
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -1437,7 +1437,7 @@ Queue funds to be disbursed when your blockade lifts
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -1448,7 +1448,7 @@ Queue funds to be disbursed when your blockade lifts
 ## /bank limits setTransferLimit
 Set the withdrawal limit (per interval) of a banker
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -1458,7 +1458,7 @@ Set the withdrawal limit (per interval) of a banker
 
 > A decimal number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1467,7 +1467,7 @@ Set the withdrawal limit (per interval) of a banker
 ## /bank records
 Get a sheet of a nation or alliances transactions (excluding taxes)
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAllianceOrGuild)
 
@@ -1487,7 +1487,7 @@ Get a sheet of a nation or alliances transactions (excluding taxes)
 
 `[-o onlyOffshoreTransfers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1498,7 +1498,7 @@ Get a sheet of a nation or alliances transactions (excluding taxes)
 
 List the public resource imports or exports of a nation or alliance to other nations or alliances over a period of time
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -1525,7 +1525,7 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 Calculate weekly interest payments for a loan
 
-### Arguments:
+**Arguments:**
 
 `<amount>` - [double](https://github.com/xdnw/locutus/wiki/Arguments#double)
 
@@ -1550,13 +1550,13 @@ Unlock transfers for an alliance or guild using this guild as an offshore
 Accounts are automatically locked if there is an error accessing the api, a game captcha, or if an admin of the account is banned in-game
 Only locks from game bans persist across restarts
 
-### Arguments:
+**Arguments:**
 
 `<alliance>` - [NationOrAllianceOrGuild](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAllianceOrGuild)
 
 > A nation or alliance name, url or id, or a guild id
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1567,7 +1567,7 @@ Only locks from game bans persist across restarts
 
 List the baseball wager inflows for a nation id
 
-### Arguments:
+**Arguments:**
 
 `<nationId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -1587,7 +1587,7 @@ List the baseball wager inflows for a nation id
 
 Rank of nations by challenge baseball game earnings
 
-### Arguments:
+**Arguments:**
 
 `[-f uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -1603,7 +1603,7 @@ Rank of nations by challenge baseball game earnings
 
 Rank of nations by number of challenge baseball games
 
-### Arguments:
+**Arguments:**
 
 `[-f uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -1619,7 +1619,7 @@ Rank of nations by number of challenge baseball games
 
 Rank of nations by challenge baseball game earnings
 
-### Arguments:
+**Arguments:**
 
 `<date>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -1640,7 +1640,7 @@ Rank of nations by challenge baseball game earnings
 
 Rank of nations by number of challenge baseball games from a specified date
 
-### Arguments:
+**Arguments:**
 
 `<date>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -1657,7 +1657,7 @@ Rank of nations by number of challenge baseball games from a specified date
 ## /build add
 Add a build to a category with the specified city ranges
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -1671,7 +1671,7 @@ Add a build to a category with the specified city ranges
 
 > City build json or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1680,7 +1680,7 @@ Add a build to a category with the specified city ranges
 ## /build assign
 Have the bot provide a pre set build based on city count
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -1694,7 +1694,7 @@ Have the bot provide a pre set build based on city count
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1703,7 +1703,7 @@ Have the bot provide a pre set build based on city count
 ## /build delete
 Delete a build registered in a specific category with the provided min-cities
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -1713,7 +1713,7 @@ Delete a build registered in a specific category with the provided min-cities
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1722,13 +1722,13 @@ Delete a build registered in a specific category with the provided min-cities
 ## /build get
 Print the current city builds being used by a nation
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
 > nation id, name or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1739,7 +1739,7 @@ List the currently set build categories
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1748,13 +1748,13 @@ List the currently set build categories
 ## /channel channelMembers
 List members who can see a discord channel
 
-### Arguments:
+**Arguments:**
 
 `<channel>` - [MessageChannel](https://github.com/xdnw/locutus/wiki/Arguments#MessageChannel)
 
 > A discord channel name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,ADMIN }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1763,11 +1763,11 @@ List members who can see a discord channel
 ## /channel close current
 Close a war room, interview or embassy discord channel
 
-### Arguments:
+**Arguments:**
 
 `[-f forceDelete]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,MILCOM,ECON,ECON_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1776,7 +1776,7 @@ Close a war room, interview or embassy discord channel
 ## /channel close inactive
 Close inactive channels in a category
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [Category](https://github.com/xdnw/locutus/wiki/Arguments#Category)
 
@@ -1789,7 +1789,7 @@ Close inactive channels in a category
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1800,7 +1800,7 @@ list channels
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1811,7 +1811,7 @@ list channels
 
 Create a channel with name in a specified category and ping the specified roles upon creation.
 
-### Arguments:
+**Arguments:**
 
 `<channelName>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -1843,13 +1843,13 @@ Create a channel with name in a specified category and ping the specified roles 
 ## /channel delete current
 Delete a discord channel
 
-### Arguments:
+**Arguments:**
 
 `<channel>` - [MessageChannel](https://github.com/xdnw/locutus/wiki/Arguments#MessageChannel)
 
 > A discord channel name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1858,11 +1858,11 @@ Delete a discord channel
 ## /channel delete inaccessible
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1871,7 +1871,7 @@ Delete a discord channel
 ## /channel delete inactive
 Purge a category's channels older than the time specified
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [Category](https://github.com/xdnw/locutus/wiki/Arguments#Category)
 
@@ -1881,7 +1881,7 @@ Purge a category's channels older than the time specified
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1890,13 +1890,13 @@ Purge a category's channels older than the time specified
 ## /channel memberChannels
 List discord channels a member has access to
 
-### Arguments:
+**Arguments:**
 
 `<member>` - [Member](https://github.com/xdnw/locutus/wiki/Arguments#Member)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,ADMIN }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1907,7 +1907,7 @@ List all guild channels and what members have access to each
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1918,7 +1918,7 @@ Move a discord channel down 1 position
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1929,7 +1929,7 @@ Move a discord channel up 1 position
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1938,13 +1938,13 @@ Move a discord channel up 1 position
 ## /channel open
 Move an interview channel from the `interview-archive` category
 
-### Arguments:
+**Arguments:**
 
 `[category]` - [Category](https://github.com/xdnw/locutus/wiki/Arguments#Category)
 
 > A discord category name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1953,7 +1953,7 @@ Move an interview channel from the `interview-archive` category
 ## /channel permissions
 Modify the permissions for a list of nations in a channel.
 
-### Arguments:
+**Arguments:**
 
 `<channel>` - [TextChannel](https://github.com/xdnw/locutus/wiki/Arguments#TextChannel)
 
@@ -1981,7 +1981,7 @@ Modify the permissions for a list of nations in a channel.
 
 `[-p pingAddedUsers]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -1990,13 +1990,13 @@ Modify the permissions for a list of nations in a channel.
 ## /channel setCategory
 Set the category for a discord channel
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [Category](https://github.com/xdnw/locutus/wiki/Arguments#Category)
 
 > A discord category name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2007,7 +2007,7 @@ Set the category for a discord channel
 
 Calculate the costs of purchasing cities (from current to max)
 
-### Arguments:
+**Arguments:**
 
 `<currentCity>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -2033,7 +2033,7 @@ Calculate the costs of purchasing cities (from current to max)
 ## /city optimalBuild
 Generate an optimal build json for a city
 
-### Arguments:
+**Arguments:**
 
 `<build>` - [CityBuild](https://github.com/xdnw/locutus/wiki/Arguments#CityBuild)
 
@@ -2117,7 +2117,7 @@ Generate an optimal build json for a city
 > Set the continent the city is in
 > (Continent name)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2128,7 +2128,7 @@ Generate an optimal build json for a city
 
 Get the revenue of a city or build json
 
-### Arguments:
+**Arguments:**
 
 `<city>` - [CityBuild](https://github.com/xdnw/locutus/wiki/Arguments#CityBuild)
 
@@ -2152,7 +2152,7 @@ Get the revenue of a city or build json
 Add alliances to an existing coalition
 Note: Use `$coalition create` to use a nonstandard coalition
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
 
@@ -2162,7 +2162,7 @@ Note: Use `$coalition create` to use a nonstandard coalition
 
 > A name for a default or custom Locutus coalition
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2171,7 +2171,7 @@ Note: Use `$coalition create` to use a nonstandard coalition
 ## /coalition create
 Create a new coalition with the provided alliances
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
 
@@ -2181,7 +2181,7 @@ Create a new coalition with the provided alliances
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2190,13 +2190,13 @@ Create a new coalition with the provided alliances
 ## /coalition delete
 Delete an entire coalition
 
-### Arguments:
+**Arguments:**
 
 `<coalitionName>` - [String\[GuildCoalition\]](https://github.com/xdnw/locutus/wiki/Arguments#StringGuildCoalition)
 
 > A name for a default or custom Locutus coalition
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2205,7 +2205,7 @@ Delete an entire coalition
 ## /coalition generate
 Generate a named coalition by the treaty web of an alliance
 
-### Arguments:
+**Arguments:**
 
 `<coalition>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2220,7 +2220,7 @@ Generate a named coalition by the treaty web of an alliance
 > Include only the top alliances
 > (A whole number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2229,7 +2229,7 @@ Generate a named coalition by the treaty web of an alliance
 ## /coalition list
 List the locutus coalitions
 
-### Arguments:
+**Arguments:**
 
 `[filter]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2244,7 +2244,7 @@ List the locutus coalitions
 
 > Ignore deleted alliances
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2254,7 +2254,7 @@ List the locutus coalitions
 Remove alliances to a coalition
 Note: Use `$coalition delete` to delete an entire coalition
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
 
@@ -2264,7 +2264,7 @@ Note: Use `$coalition delete` to delete an entire coalition
 
 > A name for a default or custom Locutus coalition
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2275,7 +2275,7 @@ Note: Use `$coalition delete` to delete an entire coalition
 
 List the color blocs
 
-### Arguments:
+**Arguments:**
 
 `[forceAqua]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -2363,7 +2363,7 @@ List the radiation in each continent
 ## /copyPasta
 Save or paste a stored message
 
-### Arguments:
+**Arguments:**
 
 `[key]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2379,7 +2379,7 @@ Save or paste a stored message
 > Require roles to paste the message
 > (A comma separated list of discord role names or mentions)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2392,7 +2392,7 @@ Set your api and bot key for Locutus
 Your API key can be found on the account page: <https://politicsandwar.com/account/>
 See: <https://forms.gle/KbszjAfPVVz3DX9A7> and DM <@258298021266063360> to get a bot key
 
-### Arguments:
+**Arguments:**
 
 `<apiKey>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2409,7 +2409,7 @@ See: <https://forms.gle/KbszjAfPVVz3DX9A7> and DM <@258298021266063360> to get a
 Login to allow locutus to run scripts through your account
 (Avoid using this if possible)
 
-### Arguments:
+**Arguments:**
 
 `<username>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2420,7 +2420,7 @@ Login to allow locutus to run scripts through your account
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RankPermission(value: OFFICER)</summary><p>Must be registered to a nation with an in-game rank equal to or above the provided rank<br>Default: MEMBER</p></details>
 
@@ -2441,7 +2441,7 @@ Add or subtract from a nation, alliance, guild or tax bracket's account balance
 note: Mutated alliance deposits are only valid if your server is a bank/offshore
 Use `#expire=30d` to have the amount expire after X days
 
-### Arguments:
+**Arguments:**
 
 `<accounts>` - [Set&lt;NationOrAllianceOrGuildOrTaxid&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuildOrTaxid)
 
@@ -2457,7 +2457,7 @@ Use `#expire=30d` to have the amount expire after X days
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2467,7 +2467,7 @@ Use `#expire=30d` to have the amount expire after X days
 Add account balance using a google sheet of nation's and resource amounts
 The google sheet must have a column for nation (name, id or url) and a column named for each in-game resource
 
-### Arguments:
+**Arguments:**
 
 `<sheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -2484,7 +2484,7 @@ The google sheet must have a column for nation (name, id or url) and a column na
 
 > Subtract the amounts instead of add
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2493,7 +2493,7 @@ The google sheet must have a column for nation (name, id or url) and a column na
 ## /deposits check
 Calculate a nations deposits/loans/taxes
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuildOrTaxid](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAllianceOrGuildOrTaxid)
 
@@ -2533,7 +2533,7 @@ Calculate a nations deposits/loans/taxes
 
 > Include transfers marked as ignore
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2542,7 +2542,7 @@ Calculate a nations deposits/loans/taxes
 ## /deposits convertNegative
 Adjust nation's holdings by converting negative resource values of a specific note to a different resource or money
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -2578,7 +2578,7 @@ Adjust nation's holdings by converting negative resource values of a specific no
 > The transfer note to use for the adjustment
 > (A single line of text)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2587,7 +2587,7 @@ Adjust nation's holdings by converting negative resource values of a specific no
 ## /deposits interest
 Add or subtract interest to a nation's balance based on their current balance
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -2603,7 +2603,7 @@ Add or subtract interest to a nation's balance based on their current balance
 > A percent (out of 100) to apply to NEGATIVE resources counts in their account balance
 > (A decimal number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2612,7 +2612,7 @@ Add or subtract interest to a nation's balance based on their current balance
 ## /deposits reset
 Resets a nations deposits to net zero (of the specific note categories)
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -2634,7 +2634,7 @@ Resets a nations deposits to net zero (of the specific note categories)
 
 > Do NOT reset deposits
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2651,7 +2651,7 @@ Add `-g` to not include grants`
 Add `-p` to include past depositors
 Add `-f` to force an update
 
-### Arguments:
+**Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -2692,7 +2692,7 @@ Add `-f` to force an update
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2701,7 +2701,7 @@ Add `-f` to force an update
 ## /deposits shift
 Bulk shift resources in a nations holdings to another note category
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -2722,7 +2722,7 @@ Bulk shift resources in a nations holdings to another note category
 > Only transfers after this timeframe
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2731,14 +2731,14 @@ Bulk shift resources in a nations holdings to another note category
 ## /embassy
 Create an embassy channel in the embassy category
 
-### Arguments:
+**Arguments:**
 
 `[nation=%user%]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
 > The nation to create an embassy for
 > (nation id, name or url)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { REGISTERED })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2756,7 +2756,7 @@ Prefix the command with:`~$command` to remove the user's reaction upon use and k
 Example:
 `$embed 'Some Title' 'My First Embed' '~$fun say Hello {nation}' '$fun say "Goodbye {nation}"'`
 
-### Arguments:
+**Arguments:**
 
 `<title>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2770,7 +2770,7 @@ Example:
 
 > Multiple words or text separated by spaces
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2779,13 +2779,13 @@ Example:
 ## /embed info
 Get info about a locutus embed
 
-### Arguments:
+**Arguments:**
 
 `<message>` - [Message](https://github.com/xdnw/locutus/wiki/Arguments#Message)
 
 > A discord message url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2794,7 +2794,7 @@ Get info about a locutus embed
 ## /embed update
 Update a locutus embed
 
-### Arguments:
+**Arguments:**
 
 `[-r requiredRole]` - [Roles](https://github.com/xdnw/locutus/wiki/Arguments#Roles)
 
@@ -2812,7 +2812,7 @@ Update a locutus embed
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2823,7 +2823,7 @@ Update a locutus embed
 
 We are the borg
 
-### Arguments:
+**Arguments:**
 
 `[msg]` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2857,7 +2857,7 @@ Get a random joke from the joke file
 
 Have locutus say the provided message, with placeholders replaced.
 
-### Arguments:
+**Arguments:**
 
 `<msg>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2881,7 +2881,7 @@ Steal one of borgs cities
 
 Calculate the costs of purchasing infra (from current to max)
 
-### Arguments:
+**Arguments:**
 
 `<currentInfra>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -2909,11 +2909,11 @@ Calculate the costs of purchasing infra (from current to max)
 ## /interview adRanking
 Ranking of nations by how many advertisements they have registered (WIP)
 
-### Arguments:
+**Arguments:**
 
 `[-u uploadFile]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2924,7 +2924,7 @@ Ranking of nations by how many advertisements they have registered (WIP)
 
 Create an interview channel
 
-### Arguments:
+**Arguments:**
 
 `[user=%user%]` - [User](https://github.com/xdnw/locutus/wiki/Arguments#User)
 
@@ -2936,13 +2936,13 @@ Create an interview channel
 ## /interview iacat
 Set the discord category for an interview channel
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [Category](https://github.com/xdnw/locutus/wiki/Arguments#Category)
 
 > A discord category name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2951,7 +2951,7 @@ Set the discord category for an interview channel
 ## /interview iachannels
 List the interview channels, by category + activity
 
-### Arguments:
+**Arguments:**
 
 `<filter>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -2962,7 +2962,7 @@ List the interview channels, by category + activity
 > Highlight channels inactive for longer than the time specified
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2972,13 +2972,13 @@ List the interview channels, by category + activity
 Ranking of nations by how many incentives they have received
 Settings: `REWARD_MENTOR` and `REWARD_REFERRAL`
 
-### Arguments:
+**Arguments:**
 
 `<timestamp>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -2987,7 +2987,7 @@ Settings: `REWARD_MENTOR` and `REWARD_REFERRAL`
 ## /interview interviewMessage
 Send a message to the interview channels of the nations specified
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -2999,7 +2999,7 @@ Send a message to the interview channels of the nations specified
 
 `[-p pingMentee]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3008,7 +3008,7 @@ Send a message to the interview channels of the nations specified
 ## /interview listMentors
 List mentors and their respective mentees
 
-### Arguments:
+**Arguments:**
 
 `[mentors=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3035,7 +3035,7 @@ List mentors and their respective mentees
 
 > List mentors without any active mentees
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3044,7 +3044,7 @@ List mentors and their respective mentees
 ## /interview mentee
 Assign yourself as someone's mentor
 
-### Arguments:
+**Arguments:**
 
 `<mentee>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3052,7 +3052,7 @@ Assign yourself as someone's mentor
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS_STAFF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3061,7 +3061,7 @@ Assign yourself as someone's mentor
 ## /interview mentor
 Assign a mentor to a mentee
 
-### Arguments:
+**Arguments:**
 
 `<mentor>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3073,7 +3073,7 @@ Assign a mentor to a mentee
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3082,7 +3082,7 @@ Assign a mentor to a mentee
 ## /interview mymentees
 List mentors and their respective mentees
 
-### Arguments:
+**Arguments:**
 
 `[mentees=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3093,7 +3093,7 @@ List mentors and their respective mentees
 > Activity requirements for mentors
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3104,7 +3104,7 @@ List mentors and their respective mentees
 
 Rank alliances by their new members over a timeframe
 
-### Arguments:
+**Arguments:**
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -3124,13 +3124,13 @@ Rank alliances by their new members over a timeframe
 ## /interview setReferrer
 Set yourself as the referrer for a user
 
-### Arguments:
+**Arguments:**
 
 `<user>` - [User](https://github.com/xdnw/locutus/wiki/Arguments#User)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,INTERVIEWER,MENTOR,RECRUITER }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3141,13 +3141,13 @@ Sort the interview channels to an audit category
 An appropriate discord category must exist in the form: `interview-CATEGORY`
 Allowed categories: `INACTIVE,ENTRY,RAIDS,BANK,SPIES,BUILD,COUNTERS,TEST,ARCHIVE`
 
-### Arguments:
+**Arguments:**
 
 `[sortCategorized=true]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 > Sort channels already in a category
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3158,7 +3158,7 @@ Force an update of all interview channels and print the results
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3167,13 +3167,13 @@ Force an update of all interview channels and print the results
 ## /interview unassignMentee
 Unassign a mentee from all mentors
 
-### Arguments:
+**Arguments:**
 
 `<mentee>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
 > nation id, name or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS_STAFF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3194,7 +3194,7 @@ Return the discord invite link for Locutus
 
 Calculate the costs of purchasing land (from current to max)
 
-### Arguments:
+**Arguments:**
 
 `<currentLand>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -3222,7 +3222,7 @@ Calculate the costs of purchasing land (from current to max)
 ## /mail command
 Bulk send the result of a Locutus command to a list of nations
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3247,7 +3247,7 @@ Bulk send the result of a Locutus command to a list of nations
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3258,7 +3258,7 @@ Test your alliance recruitment message by sending it to the bot creator's nation
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3267,7 +3267,7 @@ Test your alliance recruitment message by sending it to the bot creator's nation
 ## /mail reply
 Reply to an in-game mail message
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3289,7 +3289,7 @@ Reply to an in-game mail message
 > Must be the same account that received the mail
 > (nation id, name or url)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MAIL })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -3301,7 +3301,7 @@ Reply to an in-game mail message
 
 Send in-game mail to a list of nations
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3333,7 +3333,7 @@ Send in-game mail to a list of nations
 Bulk send in-game mail from a google sheet
 Columns: nation, subject, body
 
-### Arguments:
+**Arguments:**
 
 `<sheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -3341,7 +3341,7 @@ Columns: nation, subject, body
 
 `[-f confirm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>HasApi()</summary><p>Must be used in a guild with a valid API_KEY configured</p></details>
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -3351,7 +3351,7 @@ Columns: nation, subject, body
 ## /mail targets
 Send spy or war blitz sheets to individual nations
 
-### Arguments:
+**Arguments:**
 
 `[blitzSheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -3388,7 +3388,7 @@ Send spy or war blitz sheets to individual nations
 
 > Send instructions as direct message on discord
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3409,7 +3409,7 @@ Get info about your own nation
 
 Check how many turns are left in the city/project timer
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3423,7 +3423,7 @@ Check how many turns are left in the city/project timer
 
 Return number of turns a nation has left of beige color bloc
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3436,7 +3436,7 @@ Return number of turns a nation has left of beige color bloc
 List your wars you are allowed to beige
 As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
-### Arguments:
+**Arguments:**
 
 `[nation]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3444,7 +3444,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 > Defaults to your own nation
 > (nation id, name or url)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3455,7 +3455,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 List the alliance rank changes of a nation or alliance members
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliance>` - [NationOrAlliance](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAlliance)
 
@@ -3495,7 +3495,7 @@ List the alliance rank changes of a nation or alliance members
 
 Get the top inactive players
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3528,7 +3528,7 @@ Notes:
  - It is against game rules to use evidence to threaten or coerce others
 See: https://politicsandwar.com/rules/
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3542,7 +3542,7 @@ See: https://politicsandwar.com/rules/
 
 Estimate a nation's rebuy time based on unit purchase history
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3554,7 +3554,7 @@ Estimate a nation's rebuy time based on unit purchase history
 ## /nation loot
 Get nation or bank loot history
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliance>` - [NationOrAlliance](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAlliance)
 
@@ -3571,7 +3571,7 @@ Get nation or bank loot history
 > Loot with pirate war policy
 > Else: Uses your war policy
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3583,7 +3583,7 @@ Get nation or bank loot history
 View an accumulation of all the net money trades a nation made, grouped by nation
 Money trades are selling resources for close to $0 or buying for very large money amounts
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3608,7 +3608,7 @@ Money trades are selling resources for close to $0 or buying for very large mone
 
 Report a nation to Locutus
 
-### Arguments:
+**Arguments:**
 
 `<type>` - [ReportType](https://github.com/xdnw/locutus/wiki/Arguments#ReportType)
 
@@ -3654,7 +3654,7 @@ Report a nation to Locutus
 
 List the user reports made to Locutus for a nation or user
 
-### Arguments:
+**Arguments:**
 
 `[-n nation]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3672,7 +3672,7 @@ List the user reports made to Locutus for a nation or user
 
 Check if a nation is a reroll and print their reroll date
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3686,7 +3686,7 @@ Check if a nation is a reroll and print their reroll date
 
 Get the revenue of nations or alliances
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -3706,7 +3706,7 @@ Get the revenue of nations or alliances
 ## /nation revenueSheet
 Get a sheet of members and their revenue (compared to optimal city builds)
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3716,7 +3716,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_STAFF,ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -3728,7 +3728,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 Calculate the score of various things. Each argument is option, and can go in any order
 
-### Arguments:
+**Arguments:**
 
 `[nation]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3784,7 +3784,7 @@ Calculate the score of various things. Each argument is option, and can go in an
 ## /nation set loot
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3802,7 +3802,7 @@ Calculate the score of various things. Each argument is option, and can go in an
 
 > A decimal number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3811,7 +3811,7 @@ Calculate the score of various things. Each argument is option, and can go in an
 ## /nation set rank
 Set the in-game position of a player in the alliance.
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3827,7 +3827,7 @@ Set the in-game position of a player in the alliance.
 
 > Do NOT add/remove the corresponding locutus role
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -3841,7 +3841,7 @@ Notes:
  - Set the alliance internal tax rate with: `$settings key:TAX_BASE` (retroactive)
  - This command is not retroactive and overrides the alliance internal taxrate
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3855,7 +3855,7 @@ Notes:
 
 > A tax rate in the form of `money/rss`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -3865,7 +3865,7 @@ Notes:
 ## /nation set taxbracketAuto
 Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_BRACKET`
 
-### Arguments:
+**Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3877,7 +3877,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 > Ping users if their brackets are modified
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { ECON_STAFF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -3888,7 +3888,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 Set nation's internal taxrate
 See also: `$nation set taxbracket` and `$settings key:TAX_BASE`
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3898,7 +3898,7 @@ See also: `$nation set taxbracket` and `$settings key:TAX_BASE`
 
 > A tax rate in the form of `money/rss`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3907,7 +3907,7 @@ See also: `$nation set taxbracket` and `$settings key:TAX_BASE`
 ## /nation set taxinternalAuto
 Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_INTERNAL_TAXRATE`
 
-### Arguments:
+**Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3919,7 +3919,7 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 
 > Ping users if their rates are modified
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { ECON_STAFF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -3930,7 +3930,7 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 A sheet of nations with customizable columns
 See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placeholders
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -3948,7 +3948,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 `[-t updateTimer]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM,ECON,INTERNAL_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -3959,7 +3959,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 Check how many projects slots a nation has
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3974,7 +3974,7 @@ Nation argument can be nation name, id, link, or discord tag
 If `spies-used` is provided, it will cap the odds at using that number of spies
 `safety` defaults to what has the best net. Options: quick, normal, covert
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -3990,7 +3990,7 @@ If `spies-used` is provided, it will cap the odds at using that number of spies
 > Show odds for at least this safety level
 > (Spy safety level)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4001,7 +4001,7 @@ If `spies-used` is provided, it will cap the odds at using that number of spies
 
 List the public resource imports or exports of a nation or alliance to other nations or alliances over a period of time
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -4028,7 +4028,7 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 Rank nations by an attribute
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4054,7 +4054,7 @@ Rank nations by an attribute
 
 Generate ranking of war status by Nation
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4075,13 +4075,13 @@ Generate ranking of war status by Nation
 ## /nation stockpile
 View the resources in a nation or alliance
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliance>` - [NationOrAlliance](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAlliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -4093,7 +4093,7 @@ View the resources in a nation or alliance
 
 Get the military unit count history (dates/times) for a nation
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -4115,7 +4115,7 @@ Get the military unit count history (dates/times) for a nation
 
 Show war info for a nation
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -4131,7 +4131,7 @@ Get detailed information about a nation
 Nation argument can be nation name, id, link, or discord tag
 e.g. `$who @borg`
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4178,7 +4178,7 @@ e.g. `$who @borg`
 Set the Locutus managed offshore for this guild
 The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` set, and the coalitions `offshore` and `offshoring` set to include the offshore alliance
 
-### Arguments:
+**Arguments:**
 
 `<offshoreAlliance>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -4186,7 +4186,7 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4197,7 +4197,7 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4207,7 +4207,7 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 Return potential offshores for a list of enemy alliances
 If allies are specified, only offshores that are not allied with any of the allies will be returned
 
-### Arguments:
+**Arguments:**
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -4221,7 +4221,7 @@ If allies are specified, only offshores that are not allied with any of the alli
 
 > A comma separated list of alliances
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,MILCOM }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4230,7 +4230,7 @@ If allies are specified, only offshores that are not allied with any of the alli
 ## /offshore findForCoalition
 Find potential offshores used by an alliance
 
-### Arguments:
+**Arguments:**
 
 `<alliance>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -4240,7 +4240,7 @@ Find potential offshores used by an alliance
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4251,7 +4251,7 @@ Find potential offshores used by an alliance
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4262,7 +4262,7 @@ Find potential offshores used by an alliance
 
 Mark an alliance as the offshore of another
 
-### Arguments:
+**Arguments:**
 
 `<offshore>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -4279,7 +4279,7 @@ Mark an alliance as the offshore of another
 Send the funds in the alliance bank to an alliance added to the `offshore` coalition in Locutus
 Optionally specify warchest and offshoring account
 
-### Arguments:
+**Arguments:**
 
 `[to]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -4296,7 +4296,7 @@ Optionally specify warchest and offshoring account
 > The account to offshore with (defaults to the sender alliance)
 > (A nation or alliance name, url or id, or a guild id)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER,ECON,ECON_STAFF }, any: true, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>HasOffshore(value: {  })</summary><p>Must be used in a Guild with a valid Locutus managed offshore setup</p></details>
@@ -4309,13 +4309,13 @@ Unlock transfers for an alliance or guild using this guild as an offshore
 Accounts are automatically locked if there is an error accessing the api, a game captcha, or if an admin of the account is banned in-game
 Only locks from game bans persist across restarts
 
-### Arguments:
+**Arguments:**
 
 `<alliance>` - [NationOrAllianceOrGuild](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAllianceOrGuild)
 
 > A nation or alliance name, url or id, or a guild id
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4326,7 +4326,7 @@ Only locks from game bans persist across restarts
 
 Shows the cost of a project
 
-### Arguments:
+**Arguments:**
 
 `<project>` - [Project](https://github.com/xdnw/locutus/wiki/Arguments#Project)
 
@@ -4352,7 +4352,7 @@ Generate csv file of project costs
 ## /project sheet
 Sheet of projects each nation has
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4362,7 +4362,7 @@ Sheet of projects each nation has
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,INTERNAL_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4373,7 +4373,7 @@ Sheet of projects each nation has
 
 Check how many projects slots a nation has
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -4387,7 +4387,7 @@ Check how many projects slots a nation has
 
 Register your discord user with your Politics And War nation.
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -4402,7 +4402,7 @@ Register your discord user with your Politics And War nation.
 Add discord role to a user
 See: `$self list`
 
-### Arguments:
+**Arguments:**
 
 `<member>` - [Member](https://github.com/xdnw/locutus/wiki/Arguments#Member)
 
@@ -4418,13 +4418,13 @@ See: `$self list`
 ## /role addRoleToAllMembers
 Add a discord role to all users in a server
 
-### Arguments:
+**Arguments:**
 
 `<role>` - [Role](https://github.com/xdnw/locutus/wiki/Arguments#Role)
 
 > A discord role name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4435,7 +4435,7 @@ Auto rank users on discord
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4446,7 +4446,7 @@ Auto rank users on discord
 
 Auto rank users on discord
 
-### Arguments:
+**Arguments:**
 
 `<member>` - [Member](https://github.com/xdnw/locutus/wiki/Arguments#Member)
 
@@ -4458,14 +4458,14 @@ Auto rank users on discord
 ## /role clearAllianceRoles
 Clear Locutus managed roles on discord
 
-### Arguments:
+**Arguments:**
 
 `<type>` - [ClearRolesEnum](https://github.com/xdnw/locutus/wiki/Arguments#ClearRolesEnum)
 
 > What role types do you want to remove
 > (Types of users to clear roles of)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4474,13 +4474,13 @@ Clear Locutus managed roles on discord
 ## /role clearNicks
 Clear all nicknames on discord
 
-### Arguments:
+**Arguments:**
 
 `[undo]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 > Undo the last recent use of this command
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4489,7 +4489,7 @@ Clear all nicknames on discord
 ## /role hasRole
 Lists the shared servers where a user has a role.
 
-### Arguments:
+**Arguments:**
 
 `<user>` - [User](https://github.com/xdnw/locutus/wiki/Arguments#User)
 
@@ -4499,7 +4499,7 @@ Lists the shared servers where a user has a role.
 
 > A discord role name, mention or id
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4510,7 +4510,7 @@ Lists the shared servers where a user has a role.
 
 Opt out of war room relays and ia channel logging
 
-### Arguments:
+**Arguments:**
 
 `[optOut=true]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -4521,7 +4521,7 @@ Opt out of war room relays and ia channel logging
 Remove a role to a user
 See: `$self list`
 
-### Arguments:
+**Arguments:**
 
 `<member>` - [Member](https://github.com/xdnw/locutus/wiki/Arguments#Member)
 
@@ -4531,7 +4531,7 @@ See: `$self list`
 
 > A discord role name or mention
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4541,7 +4541,7 @@ See: `$self list`
 Remove a role from adding/removing specified roles
 (having manage roles perm on discord overrides this)
 
-### Arguments:
+**Arguments:**
 
 `<requireRole>` - [Role](https://github.com/xdnw/locutus/wiki/Arguments#Role)
 
@@ -4551,7 +4551,7 @@ Remove a role from adding/removing specified roles
 
 > A comma separated list of discord role names or mentions
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4560,7 +4560,7 @@ Remove a role from adding/removing specified roles
 ## /role setAlias
 Set the discord roles Locutus uses for command permissions
 
-### Arguments:
+**Arguments:**
 
 `[locutusRole]` - [Roles](https://github.com/xdnw/locutus/wiki/Arguments#Roles)
 
@@ -4579,7 +4579,7 @@ Set the discord roles Locutus uses for command permissions
 
 > Remove the existing mapping instead of setting it
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4588,7 +4588,7 @@ Set the discord roles Locutus uses for command permissions
 ## /role unregister
 Remove a discord role Locutus uses for command permissions
 
-### Arguments:
+**Arguments:**
 
 `<locutusRole>` - [Roles](https://github.com/xdnw/locutus/wiki/Arguments#Roles)
 
@@ -4599,7 +4599,7 @@ Remove a discord role Locutus uses for command permissions
 > Only remove a role mapping for this alliance
 > (An alliance name id or url)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4608,7 +4608,7 @@ Remove a discord role Locutus uses for command permissions
 ## /self create
 Allow a role to add/remove roles from users
 
-### Arguments:
+**Arguments:**
 
 `<requireRole>` - [Role](https://github.com/xdnw/locutus/wiki/Arguments#Role)
 
@@ -4619,7 +4619,7 @@ Allow a role to add/remove roles from users
 
 > A comma separated list of discord role names or mentions
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4638,7 +4638,7 @@ List the self roles that you can assign yourself via Locutus
 ## /self mask
 Add or remove a role from a set of members on discord
 
-### Arguments:
+**Arguments:**
 
 `<members>` - [Set&lt;Member&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetMember)
 
@@ -4650,7 +4650,7 @@ Add or remove a role from a set of members on discord
 
 `<value>` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4659,7 +4659,7 @@ Add or remove a role from a set of members on discord
 ## /settings
 Configure alliance or guild settings
 
-### Arguments:
+**Arguments:**
 
 `[key]` - [Key](https://github.com/xdnw/locutus/wiki/Arguments#Key)
 
@@ -4679,7 +4679,7 @@ Configure alliance or guild settings
 
 > Show all settings (or sub settings)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN,INTERNAL_AFFAIRS,ECON,MILCOM,FOREIGN_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4688,7 +4688,7 @@ Configure alliance or guild settings
 ## /sheets_econ IngameNationTransfersByReceiver
 Get a sheet of ingame transfers for nations
 
-### Arguments:
+**Arguments:**
 
 `<receivers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -4702,7 +4702,7 @@ Get a sheet of ingame transfers for nations
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4711,7 +4711,7 @@ Get a sheet of ingame transfers for nations
 ## /sheets_econ IngameNationTransfersBySender
 Get a sheet of ingame transfers for nations
 
-### Arguments:
+**Arguments:**
 
 `<senders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -4725,7 +4725,7 @@ Get a sheet of ingame transfers for nations
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4734,7 +4734,7 @@ Get a sheet of ingame transfers for nations
 ## /sheets_econ ProjectSheet
 Sheet of projects each nation has
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4744,7 +4744,7 @@ Sheet of projects each nation has
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,INTERNAL_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4753,7 +4753,7 @@ Sheet of projects each nation has
 ## /sheets_econ getIngameNationTransfers
 Get a sheet of in-game transfers for nations
 
-### Arguments:
+**Arguments:**
 
 `<senders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -4772,7 +4772,7 @@ Get a sheet of in-game transfers for nations
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4781,7 +4781,7 @@ Get a sheet of in-game transfers for nations
 ## /sheets_econ getIngameTransactions
 Get a sheet of transfers
 
-### Arguments:
+**Arguments:**
 
 `[sender]` - [NationOrAlliance](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAlliance)
 
@@ -4803,7 +4803,7 @@ Get a sheet of transfers
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON }, root: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4812,7 +4812,7 @@ Get a sheet of transfers
 ## /sheets_econ getNationsInternalTransfers
 Get a sheet of internal transfers for nations
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4826,7 +4826,7 @@ Get a sheet of internal transfers for nations
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4845,7 +4845,7 @@ Generate csv file of project costs
 ## /sheets_econ revenueSheet
 Get a sheet of members and their revenue (compared to optimal city builds)
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4855,7 +4855,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_STAFF,ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -4865,7 +4865,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 ## /sheets_econ stockpileSheet
 List all nations in the alliance and their in-game resource stockpile
 
-### Arguments:
+**Arguments:**
 
 `[nationFilter]` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -4882,7 +4882,7 @@ List all nations in the alliance and their in-game resource stockpile
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_STAFF,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -4893,13 +4893,13 @@ List all nations in the alliance and their in-game resource stockpile
 Generate a sheet of member tax brackets and internal tax rates
 `note: internal tax rate is the TAX_BASE and determines what % of their taxes is excluded from deposits`
 
-### Arguments:
+**Arguments:**
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,ECON_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4908,7 +4908,7 @@ Generate a sheet of member tax brackets and internal tax rates
 ## /sheets_econ taxRecords
 Get a sheet of a nation tax deposits over a period
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -4926,7 +4926,7 @@ Get a sheet of a nation tax deposits over a period
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -4936,7 +4936,7 @@ Get a sheet of a nation tax deposits over a period
 ## /sheets_econ taxRevenue
 Generate a google sheet of tax revenue for a list of nations
 
-### Arguments:
+**Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -4953,7 +4953,7 @@ Generate a google sheet of tax revenue for a list of nations
 > Include the potential revenue of untaxable nations
 > Assumes 100/100)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -4964,7 +4964,7 @@ Generate a google sheet of tax revenue for a list of nations
 Generate csv of war cost by nation between alliances (for reimbursement)
 Filters out wars where nations did not perform actions
 
-### Arguments:
+**Arguments:**
 
 `<allies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
@@ -4985,7 +4985,7 @@ Filters out wars where nations did not perform actions
 
 > If wars with no actions by the defender should NOT be reimbursed
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -4994,7 +4994,7 @@ Filters out wars where nations did not perform actions
 ## /sheets_econ warchestSheet
 Get a sheet of members and their saved up warchest (can include deposits and potential revenue)
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5028,7 +5028,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -5040,7 +5040,7 @@ Generate a sheet of nation login activity from a nation id over a timeframe
 Days represent the % of that day a nation logs in (UTC)
 Numbers represent the % of that turn a nation logs in
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5055,7 +5055,7 @@ Numbers represent the % of that turn a nation logs in
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM,INTERNAL_AFFAIRS,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5067,7 +5067,7 @@ Note: use the other activity sheet need info of a deleted nation
 Days represent the % of that day a nation logs in (UTC)
 Numbers represent the % of that turn a nation logs in
 
-### Arguments:
+**Arguments:**
 
 `<nationId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -5082,7 +5082,7 @@ Numbers represent the % of that turn a nation logs in
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM,INTERNAL_AFFAIRS,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5092,7 +5092,7 @@ Numbers represent the % of that turn a nation logs in
 Create a sheet of alliances with customized columns
 See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placeholders
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5108,7 +5108,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM,INTERNAL_AFFAIRS,ECON,FOREIGN_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -5119,7 +5119,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 A sheet of nations with customizable columns
 See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placeholders
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5137,7 +5137,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 `[-t updateTimer]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM,ECON,INTERNAL_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5147,7 +5147,7 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 Generate a sheet of nations and their day change
 Nations not in an alliance registered to this guild can only show the public day change estimate based on unit purchases
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -5157,7 +5157,7 @@ Nations not in an alliance registered to this guild can only show the public day
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { INTERNAL_AFFAIRS_STAFF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5166,7 +5166,7 @@ Nations not in an alliance registered to this guild can only show the public day
 ## /sheets_milcom DeserterSheet
 Generate a sheet of nations who have left the provided alliances over a timeframe
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
@@ -5194,7 +5194,7 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 > Ignore nations that are member in an alliance
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5211,7 +5211,7 @@ Add `-d` to list targets currently on the dnr
 
 e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
-### Arguments:
+**Arguments:**
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -5238,7 +5238,7 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5247,7 +5247,7 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 ## /sheets_milcom MMRSheet
 Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5263,7 +5263,7 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 > List the military building count of each city instead of each nation
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM,INTERNAL_AFFAIRS,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5272,7 +5272,7 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 ## /sheets_milcom SpySheet
 Generate a spy blitz sheet with the defender on the left and attackers on the right
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5313,7 +5313,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 > Prioritize defenders in these alliances
 > (A comma separated list of alliances)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5327,7 +5327,7 @@ Damage columns:
  - damage inflicted (unit, infrastructure, consumption, total)
  - net resources (money, gasoline, munitions, aluminum, steel)
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5341,7 +5341,7 @@ Damage columns:
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5351,7 +5351,7 @@ Damage columns:
 Transfer sheet of war cost (for each nation) broken down by resource type
 Useful to see costs incurred by fighting for each nation, to plan for future wars, or to help with reimbursement
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -5393,7 +5393,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5402,7 +5402,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 ## /sheets_milcom WarCostSheet
 War cost (for each nation) broken down by war type
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -5432,7 +5432,7 @@ War cost (for each nation) broken down by war type
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5441,7 +5441,7 @@ War cost (for each nation) broken down by war type
 ## /sheets_milcom combatantSheet
 Generate a sheet of nations and their military units relative to the nations they are fighting
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5453,7 +5453,7 @@ Generate a sheet of nations and their military units relative to the nations the
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5462,7 +5462,7 @@ Generate a sheet of nations and their military units relative to the nations the
 ## /sheets_milcom convertHidudeSpySheet
 Convert hidude's sheet format to Locutus
 
-### Arguments:
+**Arguments:**
 
 `<input>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5478,7 +5478,7 @@ Convert hidude's sheet format to Locutus
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5487,7 +5487,7 @@ Convert hidude's sheet format to Locutus
 ## /sheets_milcom convertTKRSpySheet
 Convert TKR's sheet format to locutus
 
-### Arguments:
+**Arguments:**
 
 `<input>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5503,7 +5503,7 @@ Convert TKR's sheet format to locutus
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5512,7 +5512,7 @@ Convert TKR's sheet format to locutus
 ## /sheets_milcom listSpyTargets
 Generate a subset of a spy sheet for only certain attackers or defenders
 
-### Arguments:
+**Arguments:**
 
 `<spySheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5545,7 +5545,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 > Group the spy operations (left column) by attacker
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5555,7 +5555,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 Generate a list of nations and their expected raid loot
 e.g. `$sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAlliance`
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5565,7 +5565,7 @@ e.g. `$sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAl
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5576,7 +5576,7 @@ Run checks on a spy blitz sheet.
 Checks that all nations are in range of their spy blitz targets and that they have no more than the provided number of offensive operations.
 Add `true` for the day-change argument to double the offensive op limit
 
-### Arguments:
+**Arguments:**
 
 `<sheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5591,7 +5591,7 @@ Add `true` for the day-change argument to double the offensive op limit
 > Only allow attacking these nations
 > (A comma separated list of nations, alliances and filters)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5601,7 +5601,7 @@ Add `true` for the day-change argument to double the offensive op limit
 Generate a sheet of active wars between two coalitions (allies, enemies)
 Add `-i` to list concluded wars
 
-### Arguments:
+**Arguments:**
 
 `<allies>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5622,7 +5622,7 @@ Add `-i` to list concluded wars
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5631,7 +5631,7 @@ Add `-i` to list concluded wars
 ## /sheets_milcom warchestSheet
 Get a sheet of members and their saved up warchest (can include deposits and potential revenue)
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5665,7 +5665,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -5677,7 +5677,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 Simulate an airstrike with the given attacker and defender aircraft
 
-### Arguments:
+**Arguments:**
 
 `<attAircraft>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -5695,7 +5695,7 @@ Simulate an airstrike with the given attacker and defender aircraft
 
 Return quickest attacks to beige an enemy at a resistance level
 
-### Arguments:
+**Arguments:**
 
 `<resistance>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -5731,7 +5731,7 @@ Simulate a ground attack with the given attacker and defender troops
 Halve the tank number if the opponent has air control
 Note: Use math via: `50/2`
 
-### Arguments:
+**Arguments:**
 
 `<attSoldiersUnarmed>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -5765,7 +5765,7 @@ Note: Use math via: `50/2`
 
 Simulate a naval battle with the given attacker and defender ships
 
-### Arguments:
+**Arguments:**
 
 `<attShips>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -5784,7 +5784,7 @@ Op types: (INTEL,NUKE,MISSILE,SHIPS,AIRCRAFT,TANKS,SPIES,SOLDIER) or `*` (for al
 The alliance argument is optional
 Use `success>80` to specify a cutoff for spyop success
 
-### Arguments:
+**Arguments:**
 
 `<enemy>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -5807,7 +5807,7 @@ Use `success>80` to specify a cutoff for spyop success
 > Required success rate for the spy op
 > (A whole number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5816,7 +5816,7 @@ Use `success>80` to specify a cutoff for spyop success
 ## /spy find fromNotification
 See who was online at the time of a spy op (UTC)
 
-### Arguments:
+**Arguments:**
 
 `<times>` - [String](https://github.com/xdnw/locutus/wiki/Arguments#String)
 
@@ -5830,7 +5830,7 @@ See who was online at the time of a spy op (UTC)
 
 > nation id, name or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
@@ -5840,7 +5840,7 @@ See who was online at the time of a spy op (UTC)
 ## /spy find intel
 Find nations to gather intel on (sorted by infra * days since last intel)
 
-### Arguments:
+**Arguments:**
 
 `[dnrTopX]` - [Integer](https://github.com/xdnw/locutus/wiki/Arguments#Integer)
 
@@ -5861,7 +5861,7 @@ Find nations to gather intel on (sorted by infra * days since last intel)
 > The score range of the nation gathering intel
 > (A decimal number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5875,7 +5875,7 @@ Use e.g. `80` as the `requiredSuccess` to only list operations above 80% success
 
 e.g. `$spy find target targets:enemies operations:spies`
 
-### Arguments:
+**Arguments:**
 
 `<targets>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -5906,7 +5906,7 @@ e.g. `$spy find target targets:enemies operations:spies`
 > Defaults to your nation
 > (nation id, name or url)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5915,7 +5915,7 @@ e.g. `$spy find target targets:enemies operations:spies`
 ## /spy sheet convertHidude
 Convert hidude's sheet format to Locutus
 
-### Arguments:
+**Arguments:**
 
 `<input>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5931,7 +5931,7 @@ Convert hidude's sheet format to Locutus
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5940,7 +5940,7 @@ Convert hidude's sheet format to Locutus
 ## /spy sheet convertTKR
 Convert TKR's sheet format to locutus
 
-### Arguments:
+**Arguments:**
 
 `<input>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5956,7 +5956,7 @@ Convert TKR's sheet format to locutus
 
 `[-f forceUpdate]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -5965,7 +5965,7 @@ Convert TKR's sheet format to locutus
 ## /spy sheet copyForAlliance
 Generate a subset of a spy sheet for only certain attackers or defenders
 
-### Arguments:
+**Arguments:**
 
 `<spySheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -5998,7 +5998,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 > Group the spy operations (left column) by attacker
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6007,7 +6007,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 ## /spy sheet generate
 Generate a spy blitz sheet with the defender on the left and attackers on the right
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6048,7 +6048,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 > Prioritize defenders in these alliances
 > (A comma separated list of alliances)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6065,7 +6065,7 @@ Add `-d` to list targets currently on the dnr
 
 e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
-### Arguments:
+**Arguments:**
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -6092,7 +6092,7 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6103,7 +6103,7 @@ Run checks on a spy blitz sheet.
 Checks that all nations are in range of their spy blitz targets and that they have no more than the provided number of offensive operations.
 Add `true` for the day-change argument to double the offensive op limit
 
-### Arguments:
+**Arguments:**
 
 `<sheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -6118,7 +6118,7 @@ Add `true` for the day-change argument to double the offensive op limit
 > Only allow attacking these nations
 > (A comma separated list of nations, alliances and filters)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6130,7 +6130,7 @@ Add `true` for the day-change argument to double the offensive op limit
 Generate a graph of spy counts by city count between two coalitions
 Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
-### Arguments:
+**Arguments:**
 
 `<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6156,7 +6156,7 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 Graph an alliance metric over time for two coalitions
 
-### Arguments:
+**Arguments:**
 
 `<metric>` - [AllianceMetric](https://github.com/xdnw/locutus/wiki/Arguments#AllianceMetric)
 
@@ -6183,7 +6183,7 @@ Graph an alliance metric over time for two coalitions
 
 Graph an alliance metric over time for a coalition
 
-### Arguments:
+**Arguments:**
 
 `<metric>` - [AllianceMetric](https://github.com/xdnw/locutus/wiki/Arguments#AllianceMetric)
 
@@ -6206,7 +6206,7 @@ Create a google sheet of nations, grouped by alliance, with the specified column
 Prefix a column with `avg:` to force an average
 Prefix a column with `total:` to force a total
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6229,7 +6229,7 @@ Prefix a column with `total:` to force a total
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,MILCOM,FOREIGN_AFFAIRS,INTERNAL_AFFAIRS }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6240,7 +6240,7 @@ Prefix a column with `total:` to force a total
 
 Get a ranking of alliances or nations by their resource production
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -6288,7 +6288,7 @@ Get a ranking of alliances or nations by their resource production
 
 List the public resource imports or exports of a nation or alliance to other nations or alliances over a period of time
 
-### Arguments:
+**Arguments:**
 
 `<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -6315,7 +6315,7 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 Rank nations by an attribute
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6341,7 +6341,7 @@ Rank nations by an attribute
 
 Create a graph of the radiation by turn
 
-### Arguments:
+**Arguments:**
 
 `<continents>` - [Set&lt;Continent&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetContinent)
 
@@ -6360,7 +6360,7 @@ Create a graph of the radiation by turn
 
 Rank alliances by their new members over a timeframe
 
-### Arguments:
+**Arguments:**
 
 `<cutoff>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -6380,7 +6380,7 @@ Rank alliances by their new members over a timeframe
 ## /stats_other tradepricebyday
 Generate a graph of average buy and sell trade price by day
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -6390,7 +6390,7 @@ Generate a graph of average buy and sell trade price by day
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6402,7 +6402,7 @@ Generate a graph of average buy and sell trade price by day
 Graph the attributes of the nations of two coalitions by city count
 e.g. How many nations, soldiers etc. are at each city
 
-### Arguments:
+**Arguments:**
 
 `<metric>` - [NationAttributeDouble](https://github.com/xdnw/locutus/wiki/Arguments#NationAttributeDouble)
 
@@ -6432,7 +6432,7 @@ e.g. How many nations, soldiers etc. are at each city
 
 Generate a graph of num nation by city count
 
-### Arguments:
+**Arguments:**
 
 `<coalition1>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -6454,7 +6454,7 @@ Generate a graph of num nation by city count
 
 Generate a graph of nation military levels by city count between two coalitions
 
-### Arguments:
+**Arguments:**
 
 `<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6484,7 +6484,7 @@ Generate a graph of nation military levels by city count between two coalitions
 
 Generate a graph of nation counts by score between two coalitions
 
-### Arguments:
+**Arguments:**
 
 `<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6507,7 +6507,7 @@ Generate a graph of nation counts by score between two coalitions
 Generate a graph of spy counts by city count between two coalitions
 Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
-### Arguments:
+**Arguments:**
 
 `<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6533,7 +6533,7 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 Generate a graph of nation military strength by score between two coalitions
 
-### Arguments:
+**Arguments:**
 
 `<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6573,13 +6573,13 @@ Generate a graph of nation military strength by score between two coalitions
 ## /stats_war counterStats
 View the percent times an alliance counters in-game wars
 
-### Arguments:
+**Arguments:**
 
 `<alliance>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
 > An alliance name id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6590,7 +6590,7 @@ View the percent times an alliance counters in-game wars
 
 War costs stats between two coalitions
 
-### Arguments:
+**Arguments:**
 
 `<coalition2>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -6641,7 +6641,7 @@ War costs stats between two coalitions
 War costs of a single war
 (use warsCost for multiple wars)
 
-### Arguments:
+**Arguments:**
 
 `<war>` - [DBWar](https://github.com/xdnw/locutus/wiki/Arguments#DBWar)
 
@@ -6663,7 +6663,7 @@ War costs of a single war
 
 Rank war costs between two parties
 
-### Arguments:
+**Arguments:**
 
 `<timeStart>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -6753,7 +6753,7 @@ Rank war costs between two parties
 Rank the number of wars between two coalitions by nation or alliance
 Defaults to alliance ranking
 
-### Arguments:
+**Arguments:**
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -6805,7 +6805,7 @@ Defaults to alliance ranking
 
 Generate ranking of war status by Alliance
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6828,7 +6828,7 @@ Generate ranking of war status by Alliance
 
 Generate ranking of war status by Nation
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6851,7 +6851,7 @@ Generate ranking of war status by Nation
 
 Display a graph of the number of attacks by the specified nations per day over a time period
 
-### Arguments:
+**Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6875,7 +6875,7 @@ Display a graph of the number of attacks by the specified nations per day over a
 
 War costs between two coalitions over a time period
 
-### Arguments:
+**Arguments:**
 
 `<coalition1>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -6924,13 +6924,13 @@ War costs between two coalitions over a time period
 Generate a sheet of member tax brackets and internal tax rates
 `note: internal tax rate is the TAX_BASE and determines what % of their taxes is excluded from deposits`
 
-### Arguments:
+**Arguments:**
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
 `[-a includeApplicants]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,ECON_STAFF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -6940,7 +6940,7 @@ Generate a sheet of member tax brackets and internal tax rates
 Get a sheet of a nation tax deposits over a period
 If a tax base is set for the nation or alliance then only the portion within member holdings are included by default
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -6963,7 +6963,7 @@ If a tax base is set for the nation or alliance then only the portion within mem
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -6973,13 +6973,13 @@ If a tax base is set for the nation or alliance then only the portion within mem
 ## /tax info
 View a nation's taxability, in-game tax rate, and internal tax-rate
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
 > nation id, name or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 
@@ -6989,13 +6989,13 @@ View a nation's taxability, in-game tax rate, and internal tax-rate
 List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set
 Note: this command does set nations brackets. See: `$tax setNationBracketAuto` and `$nation set taxinternalAuto` 
 
-### Arguments:
+**Arguments:**
 
 `[-s sheet]` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { ECON_STAFF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -7005,7 +7005,7 @@ Note: this command does set nations brackets. See: `$tax setNationBracketAuto` a
 ## /tax records
 Get a sheet of a nation tax deposits over a period
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -7023,7 +7023,7 @@ Get a sheet of a nation tax deposits over a period
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -7033,7 +7033,7 @@ Get a sheet of a nation tax deposits over a period
 ## /tax setNationBracketAuto
 Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_BRACKET`
 
-### Arguments:
+**Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -7045,7 +7045,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 > Ping users if their brackets are modified
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { ECON_STAFF })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -7067,7 +7067,7 @@ Dummy command. No output
 
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<myInput>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -7081,7 +7081,7 @@ Deposit your pending trades into your nation's holdings for this guild
 The receiver must be authenticated with locutus and have bank access in an alliance
 Only resources sold for $0 or food bought for cash are accepted
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -7089,7 +7089,7 @@ Only resources sold for $0 or food bought for cash are accepted
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7100,7 +7100,7 @@ Only resources sold for $0 or food bought for cash are accepted
 
 Get the average trade price of resources over a period of time
 
-### Arguments:
+**Arguments:**
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
@@ -7113,7 +7113,7 @@ Get the average trade price of resources over a period of time
 ## /trade compareStockpileValueByDay
 Generate a graph comparing market values of two resource amounts by day
 
-### Arguments:
+**Arguments:**
 
 `<stockpile1>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
@@ -7127,7 +7127,7 @@ Generate a graph comparing market values of two resource amounts by day
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7138,7 +7138,7 @@ Generate a graph comparing market values of two resource amounts by day
 
 Get a ranking of alliances or nations by their resource production
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -7184,7 +7184,7 @@ Get a ranking of alliances or nations by their resource production
 ## /trade findTrader
 List nations who have bought and sold the most of a resource over a period
 
-### Arguments:
+**Arguments:**
 
 `<type>` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
@@ -7207,7 +7207,7 @@ List nations who have bought and sold the most of a resource over a period
 
 > Include trades done outside of standard market prices
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7218,7 +7218,7 @@ List nations who have bought and sold the most of a resource over a period
 
 Get the margin between buy and sell for each resource
 
-### Arguments:
+**Arguments:**
 
 `[-p usePercent]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
@@ -7230,7 +7230,7 @@ Get the margin between buy and sell for each resource
 ## /trade marginByDay
 Generate a graph of average trade buy and sell margin by day
 
-### Arguments:
+**Arguments:**
 
 `<numDays>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -7240,7 +7240,7 @@ Generate a graph of average trade buy and sell margin by day
 
 > Use the margin percent instead of absolute difference
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7252,7 +7252,7 @@ Generate a graph of average trade buy and sell margin by day
 View an accumulation of all the net money trades a nation made, grouped by nation
 Money trades are selling resources for close to $0 or buying for very large money amounts
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -7275,7 +7275,7 @@ Money trades are selling resources for close to $0 or buying for very large mone
 ## /trade offer buy
 Create a Locutus trade offer on discord for buying a resource
 
-### Arguments:
+**Arguments:**
 
 `<resource>` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
@@ -7317,7 +7317,7 @@ Create a Locutus trade offer on discord for buying a resource
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7326,7 +7326,7 @@ Create a Locutus trade offer on discord for buying a resource
 ## /trade offer buy_list
 List the Locutus offers nations have on discord for you buying a given resource
 
-### Arguments:
+**Arguments:**
 
 `<youBuy>` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
@@ -7350,7 +7350,7 @@ List the Locutus offers nations have on discord for you buying a given resource
 > Sort the offers by the lowest maximum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7359,7 +7359,7 @@ List the Locutus offers nations have on discord for you buying a given resource
 ## /trade offer delete
 Delete one of your Locutus trade offers on discord
 
-### Arguments:
+**Arguments:**
 
 `[deleteResource]` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
@@ -7376,7 +7376,7 @@ Delete one of your Locutus trade offers on discord
 > The offer id you want to delete
 > (A whole number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7385,14 +7385,14 @@ Delete one of your Locutus trade offers on discord
 ## /trade offer info
 View the details of a Locutus trade offer on discord
 
-### Arguments:
+**Arguments:**
 
 `<offerId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
 > The id of a trade offer
 > (A whole number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7403,7 +7403,7 @@ List the Locutus trade offers you have on discord
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7412,7 +7412,7 @@ List the Locutus trade offers you have on discord
 ## /trade offer sell
 Create a Locutus trade offer on discord for selling a resource
 
-### Arguments:
+**Arguments:**
 
 `<resource>` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
@@ -7454,7 +7454,7 @@ Create a Locutus trade offer on discord for selling a resource
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7463,7 +7463,7 @@ Create a Locutus trade offer on discord for selling a resource
 ## /trade offer sell_list
 List the Locutus offers nations have on discord for you selling a given resource
 
-### Arguments:
+**Arguments:**
 
 `<youSell>` - [ResourceType](https://github.com/xdnw/locutus/wiki/Arguments#ResourceType)
 
@@ -7487,7 +7487,7 @@ List the Locutus offers nations have on discord for you selling a given resource
 > Sort the offers by the lowest maximum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7496,7 +7496,7 @@ List the Locutus offers nations have on discord for you selling a given resource
 ## /trade offer update
 Update one of your Locutus trade offers on discord
 
-### Arguments:
+**Arguments:**
 
 `<offerId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -7539,7 +7539,7 @@ Update one of your Locutus trade offers on discord
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER }, guild: 672217848311054346)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7558,7 +7558,7 @@ Get the current top buy and sell price of each resource
 ## /trade priceByDay
 Generate a graph of average buy and sell trade price by day
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
@@ -7568,7 +7568,7 @@ Generate a graph of average buy and sell trade price by day
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7579,7 +7579,7 @@ Generate a graph of average buy and sell trade price by day
 
 View an accumulation of all the net trades nations have made over a time period
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -7598,7 +7598,7 @@ View an accumulation of all the net trades nations have made over a time period
 
 View an accumulation of all the net trades a nation made, grouped by nation.
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -7621,13 +7621,13 @@ View an accumulation of all the net trades a nation made, grouped by nation.
 ## /trade totalByDay
 Generate a graph of average trade buy and sell total by day
 
-### Arguments:
+**Arguments:**
 
 `<numDays>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7637,14 +7637,14 @@ Generate a graph of average trade buy and sell total by day
 Generate a google sheet of the amount traded of each resource at each price point over a period of time
 Credits are grouped by 10,000, food by 10, everything else is actual price
 
-### Arguments:
+**Arguments:**
 
 `<time>` - [long\[Timestamp\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7655,7 +7655,7 @@ Credits are grouped by 10,000, food by 10, everything else is actual price
 
 Show the total market value of resource amounts
 
-### Arguments:
+**Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
@@ -7694,13 +7694,13 @@ Get the change in trade volume of each resource over a period of time
 ## /trade volumebyday
 Generate a graph of average trade buy and sell volume by day
 
-### Arguments:
+**Arguments:**
 
 `<numDays>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7710,7 +7710,7 @@ Generate a graph of average trade buy and sell volume by day
 Send multiple transfers to nations/alliances according to a sheet
 The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url), and then there must be a column named for each resource type you wish to transfer
 
-### Arguments:
+**Arguments:**
 
 `<sheet>` - [TransferSheet](https://github.com/xdnw/locutus/wiki/Arguments#TransferSheet)
 
@@ -7762,7 +7762,7 @@ The transfer sheet columns must be `nations` (which has the nations or alliance 
 
 > Universally Unique IDentifier
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_WITHDRAW_SELF,ECON }, any: true, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7771,7 +7771,7 @@ The transfer sheet columns must be `nations` (which has the nations or alliance 
 ## /transfer internal alliance
 Send from your alliance offshore account to another account (internal transfer)
 
-### Arguments:
+**Arguments:**
 
 `<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
 
@@ -7807,7 +7807,7 @@ Send from your alliance offshore account to another account (internal transfer)
 
 `[-f confirm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7816,7 +7816,7 @@ Send from your alliance offshore account to another account (internal transfer)
 ## /transfer internal nation
 Send from your nation's deposits) to another account (internal transfer
 
-### Arguments:
+**Arguments:**
 
 `<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
 
@@ -7846,7 +7846,7 @@ Send from your nation's deposits) to another account (internal transfer
 
 `[-f confirm]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -7856,7 +7856,7 @@ Send from your nation's deposits) to another account (internal transfer
 Send the funds in the alliance bank to an alliance added to the `offshore` coalition in Locutus
 Optionally specify warchest and offshoring account
 
-### Arguments:
+**Arguments:**
 
 `[to]` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -7873,7 +7873,7 @@ Optionally specify warchest and offshoring account
 > The account to offshore with (defaults to the sender alliance)
 > (A nation or alliance name, url or id, or a guild id)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER,ECON,ECON_STAFF }, any: true, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>HasOffshore(value: {  })</summary><p>Must be used in a Guild with a valid Locutus managed offshore setup</p></details>
@@ -7884,7 +7884,7 @@ Optionally specify warchest and offshoring account
 ## /transfer raws
 Disburse raw resources needed to operate cities
 
-### Arguments:
+**Arguments:**
 
 `<nationList>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -7949,7 +7949,7 @@ Disburse raw resources needed to operate cities
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_WITHDRAW_SELF,ECON }, any: true, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
@@ -7959,7 +7959,7 @@ Disburse raw resources needed to operate cities
 ## /transfer resources
 Transfer from the alliance bank (alliance deposits)
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [NationOrAlliance](https://github.com/xdnw/locutus/wiki/Arguments#NationOrAlliance)
 
@@ -8021,7 +8021,7 @@ Transfer from the alliance bank (alliance deposits)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,ECON_WITHDRAW_SELF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8030,7 +8030,7 @@ Transfer from the alliance bank (alliance deposits)
 ## /transfer self
 Withdraw from the alliance bank (your deposits)
 
-### Arguments:
+**Arguments:**
 
 `<transfer>` - [Map&lt;ResourceType, Double&gt;\[NationDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleNationDepositLimit)
 
@@ -8088,7 +8088,7 @@ Withdraw from the alliance bank (your deposits)
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON_WITHDRAW_SELF,ECON }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8097,7 +8097,7 @@ Withdraw from the alliance bank (your deposits)
 ## /transfer warchest
 Transfer the missing resource amounts per city to a list of nations
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -8160,7 +8160,7 @@ Transfer the missing resource amounts per city to a list of nations
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ECON,ECON_WITHDRAW_SELF }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 <details><summary>HasOffshore(value: {  })</summary><p>Must be used in a Guild with a valid Locutus managed offshore setup</p></details>
@@ -8171,14 +8171,14 @@ Transfer the missing resource amounts per city to a list of nations
 ## /treaty approve
 Approve a pending treaty from an alliance
 
-### Arguments:
+**Arguments:**
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > Alliance that sent the treaty
 > (A comma separated list of alliances)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS }, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -8188,14 +8188,14 @@ Approve a pending treaty from an alliance
 ## /treaty cancel
 Cancel a treaty in-game
 
-### Arguments:
+**Arguments:**
 
 `<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > The other alliance the treaty is with
 > (A comma separated list of alliances)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -8208,7 +8208,7 @@ Cancel a treaty in-game
 List the treaties of the provided alliances
 Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of your own alliance from its guild
 
-### Arguments:
+**Arguments:**
 
 `<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
@@ -8220,7 +8220,7 @@ Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of 
 ## /treaty send
 Send a treaty to an alliance
 
-### Arguments:
+**Arguments:**
 
 `<receiver>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
@@ -8239,7 +8239,7 @@ Send a treaty to an alliance
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>IsAlliance()</summary><p>Must be used in a guild registered to a valid in-game alliance</p></details>
 <details><summary>RolePermission(value: { FOREIGN_AFFAIRS }, alliance: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -8251,7 +8251,7 @@ Send a treaty to an alliance
 
 Get the cost of military units and their upkeep
 
-### Arguments:
+**Arguments:**
 
 `<units>` - [Map&lt;MilitaryUnit, Long&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapMilitaryUnit-Long)
 
@@ -8269,7 +8269,7 @@ Get the cost of military units and their upkeep
 
 Get the military unit count history (dates/times) for a nation
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8291,7 +8291,7 @@ Get the military unit count history (dates/times) for a nation
 
 Unregister a nation to a discord user
 
-### Arguments:
+**Arguments:**
 
 `[nation=%user%]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8307,7 +8307,7 @@ Cancel your requests to have your blockades broken
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8317,7 +8317,7 @@ Cancel your requests to have your blockades broken
 Find nations blockading your allies
 Allies with requests to have their blockade lifted are prioritized
 
-### Arguments:
+**Arguments:**
 
 `[allies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -8340,7 +8340,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8350,7 +8350,7 @@ Allies with requests to have their blockade lifted are prioritized
 Request your blockade be broken within a specific timeframe
 e.g. `$war blockade request diff:4day note:i am low on warchest`
 
-### Arguments:
+**Arguments:**
 
 `<diff>` - [long\[Timediff\]](https://github.com/xdnw/locutus/wiki/Arguments#longTimediff)
 
@@ -8362,7 +8362,7 @@ e.g. `$war blockade request diff:4day note:i am low on warchest`
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8372,7 +8372,7 @@ e.g. `$war blockade request diff:4day note:i am low on warchest`
 List your wars you are allowed to beige
 As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
-### Arguments:
+**Arguments:**
 
 `[nation]` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8380,7 +8380,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 > Defaults to your own nation
 > (nation id, name or url)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8391,7 +8391,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 Show a war card embed on discord for a war by id
 
-### Arguments:
+**Arguments:**
 
 `<warId>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -8406,7 +8406,7 @@ Add `-p` to ping users that are added
 Add `-a` to skip adding users
 Add `-m` to send standard counter messages
 
-### Arguments:
+**Arguments:**
 
 `<enemy>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8435,7 +8435,7 @@ Add `-m` to send standard counter messages
 
 > Send counter message ingame to the nations countering
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8447,7 +8447,7 @@ Add `-o` to ignore nations with 5 offensive slots
 Add `-w` to filter out weak attackers
 Add `-a` to only list active nations (past hour)
 
-### Arguments:
+**Arguments:**
 
 `<target>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8484,7 +8484,7 @@ Add `-a` to only list active nations (past hour)
 
 > Include counters from the same alliance as the defender
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8498,7 +8498,7 @@ Add `-a` to filter out applicants
 Add `-i` to filter out inactive members
 Add `-e` to include enemies not attacking
 
-### Arguments:
+**Arguments:**
 
 `[enemyFilter]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -8526,7 +8526,7 @@ Add `-e` to include enemies not attacking
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8535,13 +8535,13 @@ Add `-e` to include enemies not attacking
 ## /war counter stats
 View the percent times an alliance counters in-game wars
 
-### Arguments:
+**Arguments:**
 
 `<alliance>` - [DBAlliance](https://github.com/xdnw/locutus/wiki/Arguments#DBAlliance)
 
 > An alliance name id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8553,7 +8553,7 @@ Add `-o` to ignore nations with 5 offensive slots
 Add `-w` to filter out weak attackers
 Add `-a` to only list active nations (past hour)
 
-### Arguments:
+**Arguments:**
 
 `<war>` - [DBWar](https://github.com/xdnw/locutus/wiki/Arguments#DBWar)
 
@@ -8590,7 +8590,7 @@ Add `-a` to only list active nations (past hour)
 
 > Include counters from the same alliance as the defender
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8601,7 +8601,7 @@ Add `-a` to only list active nations (past hour)
 
 Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) settings
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8614,7 +8614,7 @@ Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) s
 Generate a list of possible alliance blitz targets (for practice)
 Target alliances are sorted by free war slots
 
-### Arguments:
+**Arguments:**
 
 `<topX>` - [int](https://github.com/xdnw/locutus/wiki/Arguments#int)
 
@@ -8625,7 +8625,7 @@ Target alliances are sorted by free war slots
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8637,7 +8637,7 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 	To see a list of coalitions, use `$coalition list`.
 	Damage estimate is based on attacks you can perform (i.e. if you are stronger or have the project for missiles/nukes), and chance of success
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -8685,7 +8685,7 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 > i.e. `1.0` would be nations with ships equal or less than yours
 > (A decimal number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8695,7 +8695,7 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 Find a war target that you can hit, who is in a specified alliance/coalition/none/*
 Defaults to `enemies` coalition
 
-### Arguments:
+**Arguments:**
 
 `[targets=~enemies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -8742,7 +8742,7 @@ Defaults to `enemies` coalition
 > Include nations much stronger than you in the search
 > Defaults to false
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8751,7 +8751,7 @@ Defaults to `enemies` coalition
 ## /war find none
 Get a raw list of alliance-less nations in war range. This is NOT sorted by loot
 
-### Arguments:
+**Arguments:**
 
 `[nations=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -8766,7 +8766,7 @@ Get a raw list of alliance-less nations in war range. This is NOT sorted by loot
 > The score to use for war range. Defaults to your score
 > (A decimal number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER,APPLICANT }, any: true)</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8776,7 +8776,7 @@ Get a raw list of alliance-less nations in war range. This is NOT sorted by loot
 Find nations blockading your allies
 Allies with requests to have their blockade lifted are prioritized
 
-### Arguments:
+**Arguments:**
 
 `[allies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -8799,7 +8799,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 > A whole number
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8809,7 +8809,7 @@ Allies with requests to have their blockade lifted are prioritized
 Find nations who aren't protected, or are in an alliance unable to provide suitable counters
 Not suitable if you have no military
 
-### Arguments:
+**Arguments:**
 
 `<targets>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -8849,7 +8849,7 @@ Not suitable if you have no military
 
 `[-f force]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8860,7 +8860,7 @@ Not suitable if you have no military
 
 Show war info for a nation
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8876,7 +8876,7 @@ Add `-a` to skip adding users
 Add `-f` to force create channels (if checks fail)
 Add `-m` to send standard counter messages
 
-### Arguments:
+**Arguments:**
 
 `<enemy>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
@@ -8920,7 +8920,7 @@ Add `-m` to send standard counter messages
 
 > Send counter message ingame to the nations countering
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8931,7 +8931,7 @@ Update the pin in the current war room channel
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8941,14 +8941,14 @@ Update the pin in the current war room channel
 Run this command in a war room to assign it to a category
 `$war room setcategory category:raid`
 
-### Arguments:
+**Arguments:**
 
 `<category>` - [Category](https://github.com/xdnw/locutus/wiki/Arguments#Category)
 
 > The category to move this channel to
 > (A discord category name or mention)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8960,7 +8960,7 @@ e.g. `warcat-c1-10`
 
 `This command has no arguments`
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -8970,7 +8970,7 @@ e.g. `warcat-c1-10`
 Generate csv of war cost by nation between alliances (for reimbursement)
 Filters out wars where nations did not perform actions
 
-### Arguments:
+**Arguments:**
 
 `<allies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
@@ -8991,7 +8991,7 @@ Filters out wars where nations did not perform actions
 
 > If wars with no actions by the defender should NOT be reimbursed
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { ADMIN })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -9004,7 +9004,7 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
  - Low priority could be enemies without a recent offensive war, inactive, low military, or poor activity
  - Example defNations: `~enemies,#position>1,#active_m<4880,#dayssincelastoffensive>200,#dayssince3consecutivelogins>120,#aircraftpct<0.8,#tankpct<=0.6`Note: To avoid updeclares enable `onlyEasyTargets`
 
-### Arguments:
+**Arguments:**
 
 `<attNations>` - [NationList](https://github.com/xdnw/locutus/wiki/Arguments#NationList)
 
@@ -9083,7 +9083,7 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -9093,7 +9093,7 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
 Transfer sheet of war cost (for each nation) broken down by resource type
 Useful to see costs incurred by fighting for each nation, to plan for future wars, or to help with reimbursement
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -9135,7 +9135,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -9144,7 +9144,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 ## /war sheet costSheet
 War cost (for each nation) broken down by war type
 
-### Arguments:
+**Arguments:**
 
 `<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
@@ -9174,7 +9174,7 @@ War cost (for each nation) broken down by war type
 
 > A google spreadsheet id or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -9184,7 +9184,7 @@ War cost (for each nation) broken down by war type
 Run checks on a blitz sheet
 Check that all nations are in range of their blitz targets, are still in the alliance and have no more than the provided number of offensive wars
 
-### Arguments:
+**Arguments:**
 
 `<sheet>` - [SpreadSheet](https://github.com/xdnw/locutus/wiki/Arguments#SpreadSheet)
 
@@ -9206,7 +9206,7 @@ Check that all nations are in range of their blitz targets, are still in the all
 > Default: 1st row
 > (A whole number)
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -9216,7 +9216,7 @@ Check that all nations are in range of their blitz targets, are still in the all
 Generate a sheet of active wars between two coalitions (allies, enemies)
 Add `-i` to list concluded wars
 
-### Arguments:
+**Arguments:**
 
 `<allies>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
@@ -9237,7 +9237,7 @@ Add `-i` to list concluded wars
 
 > A single line of text
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
 
@@ -9246,13 +9246,13 @@ Add `-i` to list concluded wars
 ## /web grants
 `No description provided`
 
-### Arguments:
+**Arguments:**
 
 `<nation>` - [DBNation](https://github.com/xdnw/locutus/wiki/Arguments#DBNation)
 
 > nation id, name or url
 
-#### Required Permissions: 
+**Required Permissions:**
 
 <details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
 <details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> is set then you only need one of the roles instead of all<br>If <code>root</code> is set you need the role on the Locutus server<br>If <code>guild</code> is set you need the role in the guild matching that id<br>If <code>alliance</code> is set you need the role in the guild for that alliance</p></details>
@@ -9266,7 +9266,7 @@ Get detailed information about a nation
 Nation argument can be nation name, id, link, or discord tag
 e.g. `$who @borg`
 
-### Arguments:
+**Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
