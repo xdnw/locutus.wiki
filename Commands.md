@@ -1,3 +1,31 @@
+## Command Syntax
+
+ - `<arg>` - A required parameter
+
+ - `[arg]` - An optional parameter
+
+ - `<arg1|arg2>` - Multiple parameters options
+
+ - `<arg=value>` - Default or suggested value
+
+ - `[-f flag]` - A optional command argument flag
+
+
+## Example discord usage
+
+For `who <nations> [-l list]`
+
+Slash: `/who nations:Rose list:True`
+
+Message: `$who Rose -l`
+
+---
+
+# Commands
+
+---
+
+
 ## /admin apiUsageStats
 `No description provided`
 
@@ -162,7 +190,7 @@ Generate a sheet of recorded login times for a set of nations within a time rang
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -317,7 +345,7 @@ Pull registered nations from locutus
 
 ### Arguments:
 
-`[nations]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -402,7 +430,7 @@ Set a reminder for when a nation leaves beige or VM
 
 ### Arguments:
 
-`<targets>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<targets>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -500,7 +528,7 @@ Remove your beige reminders
 
 ### Arguments:
 
-`<nationsToRemove>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nationsToRemove>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -545,7 +573,7 @@ Create an alert for specific differences between buy and sell prices for in-game
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -573,7 +601,7 @@ Create an alert when an in-game trade for a resource is past the top price point
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -601,7 +629,7 @@ Create an alert when there are no standing offers for resources in-game
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -653,7 +681,7 @@ Create an alert when a top offer you have in-game is undercut by another nation
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -679,7 +707,7 @@ Get the value of nations including their cities, projects and units
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -800,11 +828,11 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;[String](#String)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
+`<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
 > Multiple words or text separated by spaces
 
@@ -846,11 +874,11 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-c perCityWarchest]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -886,11 +914,11 @@ Graph an alliance metric over time for two coalitions
 
 > A locutus metric for alliances
 
-`<coalition1>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<coalition1>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
-`<coalition2>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<coalition2>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -912,7 +940,7 @@ Graph an alliance metric over time for a coalition
 
 > A locutus metric for alliances
 
-`<alliances>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -930,11 +958,11 @@ Prefix a column with `total:` to force a total
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;[String](#String)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
+`<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
 > Multiple words or text separated by spaces
 
@@ -980,7 +1008,7 @@ Graph an alliance metric over time for a coalition
 
 > A locutus metric for alliances
 
-`<coalition>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<coalition>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -998,7 +1026,7 @@ Rank alliances by a metric
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -1020,7 +1048,7 @@ Rank alliances by a metric over a specified time period
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -1064,7 +1092,7 @@ Approve a pending treaty from an alliance
 
 ### Arguments:
 
-`<senders>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -1080,7 +1108,7 @@ Approve a pending treaty from an alliance
 
 ### Arguments:
 
-`<senders>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -1099,7 +1127,7 @@ Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of 
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -1220,7 +1248,7 @@ Returns the audit excerpt and lists nations who have not bought spies
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -1240,7 +1268,7 @@ Generate an audit report of a list of nations
 
 > A comma separated list of nations, alliances and filters
 
-`[audits]` - [Set&lt;[AuditType](#AuditType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAuditType)
+`[audits]` - [Set&lt;AuditType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAuditType)
 
 > A comma separated list of audit types
 
@@ -1267,11 +1295,11 @@ Generate an audit report of a list of nations
 
 > nation id, name or url
 
-`<deposits>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<deposits>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
-`<escrowed>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<escrowed>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -1291,7 +1319,7 @@ Queue funds to be sent (with approval) when the receiver's blockade lifts
 
 > nation id, name or url
 
-`<resources>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -1339,7 +1367,7 @@ Set the withdrawal limit (per interval) of a banker
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -1389,7 +1417,7 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 ### Arguments:
 
-`<nationOrAlliances>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -1831,7 +1859,7 @@ Modify the permissions for a list of nations in a channel.
 
 > A discord guild channel name or mention
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -1953,7 +1981,7 @@ Generate an optimal build json for a city
 
 `[-w writePlaintext]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[-n nationalProjects]` - [Set&lt;[Project](#Project)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetProject)
+`[-n nationalProjects]` - [Set&lt;Project&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetProject)
 
 > A comma separated list of alliance projects
 
@@ -1995,7 +2023,7 @@ Note: Use `$coalition create` to use a nonstandard coalition
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
+`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
 
 > A comma separated list of nations, alliances and guild ids
 
@@ -2014,7 +2042,7 @@ Create a new coalition with the provided alliances
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
+`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
 
 > A comma separated list of nations, alliances and guild ids
 
@@ -2091,7 +2119,7 @@ Note: Use `$coalition delete` to delete an entire coalition
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
+`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuild)
 
 > A comma separated list of nations, alliances and guild ids
 
@@ -2112,63 +2140,63 @@ List the color blocs
 
 ### Arguments:
 
-`[forceAqua]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceAqua]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceBlack]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceBlack]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceBlue]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceBlue]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceBrown]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceBrown]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceGreen]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceGreen]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceLime]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceLime]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceMaroon]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceMaroon]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceOlive]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceOlive]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceOrange]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceOrange]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forcePink]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forcePink]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forcePurple]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forcePurple]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceRed]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceRed]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceWhite]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceWhite]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceYellow]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceYellow]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceGrayOrBeige]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[forceGrayOrBeige]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -2218,7 +2246,7 @@ Save or paste a stored message
 
 > A single line of text
 
-`[requiredRolesAny]` - [Set&lt;[Role](#Role)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
+`[requiredRolesAny]` - [Set&lt;Role&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
 
 > A comma separated list of discord role names or mentions
 
@@ -2285,11 +2313,11 @@ Use `#expire=30d` to have the amount expire after X days
 
 ### Arguments:
 
-`<accounts>` - [Set&lt;[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuildOrTaxid)
+`<accounts>` - [Set&lt;NationOrAllianceOrGuildOrTaxid&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAllianceOrGuildOrTaxid)
 
 > A comma separated list of nations, alliances, guild ids and tax ids or urls
 
-`<amount>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<amount>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -2338,7 +2366,7 @@ Calculate a nations deposits/loans/taxes
 
 > A nation or alliance name, url or id, or a guild id, or a tax id or url
 
-`[-o offshores]` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`[-o offshores]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -2369,11 +2397,11 @@ Adjust nation's holdings by converting negative resource values of a specific no
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[negativeResources=manu,raws,food]` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`[negativeResources=manu,raws,food]` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -2410,7 +2438,7 @@ Add or subtract interest to a nation's balance based on their current balance
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -2464,11 +2492,11 @@ Add `-f` to force an update
 
 ### Arguments:
 
-`[nations]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[offshores]` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`[offshores]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -2558,7 +2586,7 @@ Example:
 
 > A single line of text
 
-`<commands>` - [List&lt;[String](#String)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
+`<commands>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
 > Multiple words or text separated by spaces
 
@@ -2780,7 +2808,7 @@ Send a message to the interview channels of the nations specified
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -2801,11 +2829,11 @@ List mentors and their respective mentees
 
 ### Arguments:
 
-`[mentors=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[mentors=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[mentees=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[mentees=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -2868,7 +2896,7 @@ List mentors and their respective mentees
 
 ### Arguments:
 
-`[mentees=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[mentees=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3003,7 +3031,7 @@ Bulk send the result of a Locutus command to a list of nations
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3075,7 +3103,7 @@ Send in-game mail to a list of nations
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3130,7 +3158,7 @@ Send spy or war blitz sheets to individual nations
 
 > A google spreadsheet id or url
 
-`[allowedNations=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[allowedNations=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3245,7 +3273,7 @@ Get the top inactive players
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3437,7 +3465,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3519,7 +3547,7 @@ Calculate the score of various things. Each argument is option, and can go in an
 
 > nation id, name or url
 
-`<resources>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -3570,7 +3598,7 @@ Notes:
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3594,7 +3622,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 ### Arguments:
 
-`[nations]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3613,7 +3641,7 @@ See also: `$nation set taxbracket` and `$settings key:TAX_BASE`
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3632,7 +3660,7 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 
 ### Arguments:
 
-`[nations]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3651,11 +3679,11 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;[String](#String)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
+`<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
 > Multiple words or text separated by spaces
 
@@ -3720,7 +3748,7 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 ### Arguments:
 
-`<nationOrAlliances>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -3742,7 +3770,7 @@ Rank nations by an attribute
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3766,11 +3794,11 @@ Generate ranking of war status by Nation
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<defenders>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3842,7 +3870,7 @@ e.g. `$who @borg`
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -3907,11 +3935,11 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<enemiesList>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<enemiesList>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
-`[alliesList]` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`[alliesList]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -3979,7 +4007,7 @@ Optionally specify warchest and offshoring account
 
 > An alliance name id or url
 
-`[warchest={}]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[warchest={}]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -4045,7 +4073,7 @@ Sheet of projects each nation has
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4235,7 +4263,7 @@ Remove a role from adding/removing specified roles
 
 > A discord role name or mention
 
-`<assignableRoles>` - [Set&lt;[Role](#Role)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
+`<assignableRoles>` - [Set&lt;Role&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
 
 > A comma separated list of discord role names or mentions
 
@@ -4298,7 +4326,7 @@ Allow a role to add/remove roles from users
 
 > A discord role name or mention
 
-`<assignableRoles>` - [Set&lt;[Role](#Role)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
+`<assignableRoles>` - [Set&lt;Role&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetRole)
 
 > A comma separated list of discord role names or mentions
 
@@ -4323,7 +4351,7 @@ Add or remove a role from a set of members on discord
 
 ### Arguments:
 
-`<members>` - [Set&lt;[Member](#Member)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetMember)
+`<members>` - [Set&lt;Member&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetMember)
 
 > A comma separated list of discord user mentions, or if a nation name, id or url if they are registered
 
@@ -4367,7 +4395,7 @@ Get a sheet of ingame transfers for nations
 
 ### Arguments:
 
-`<receivers>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<receivers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -4390,7 +4418,7 @@ Get a sheet of ingame transfers for nations
 
 ### Arguments:
 
-`<senders>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<senders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -4413,7 +4441,7 @@ Sheet of projects each nation has
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4432,11 +4460,11 @@ Get a sheet of in-game transfers for nations
 
 ### Arguments:
 
-`<senders>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<senders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`<receivers>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<receivers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -4490,7 +4518,7 @@ Get a sheet of internal transfers for nations
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4523,7 +4551,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4609,7 +4637,7 @@ Generate a google sheet of tax revenue for a list of nations
 
 ### Arguments:
 
-`[nations]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4634,11 +4662,11 @@ Filters out wars where nations did not perform actions
 
 ### Arguments:
 
-`<allies>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<allies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
-`<enemies>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<enemies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -4659,11 +4687,11 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-c perCityWarchest]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -4695,7 +4723,7 @@ Numbers represent the % of that turn a nation logs in
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4745,11 +4773,11 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;[String](#String)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
+`<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
 > Multiple words or text separated by spaces
 
@@ -4770,11 +4798,11 @@ See <https://github.com/xdnw/locutus/wiki/Nation-Filters> for a list of placehol
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;[String](#String)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
+`<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
 > Multiple words or text separated by spaces
 
@@ -4817,7 +4845,7 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -4825,7 +4853,7 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[filter=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[filter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4858,7 +4886,7 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4885,7 +4913,7 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4908,15 +4936,15 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<defenders>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;[Operation](#Operation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
+`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
 > A comma separated list of spy operation types
 
@@ -4934,7 +4962,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 > A whole number
 
-`[-p prioritizeAlliances]` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -4954,7 +4982,7 @@ Damage columns:
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -4978,11 +5006,11 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -5021,11 +5049,11 @@ War cost (for each nation) broken down by war type
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -5058,7 +5086,7 @@ Generate a sheet of nations and their military units relative to the nations the
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5127,11 +5155,11 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 > A google spreadsheet id or url
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[defenders=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[defenders=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5157,7 +5185,7 @@ e.g. `$sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAl
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5184,7 +5212,7 @@ Add `true` for the day-change argument to double the offensive op limit
 
 `[dayChange=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[filter=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[filter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5200,11 +5228,11 @@ Add `-i` to list concluded wars
 
 ### Arguments:
 
-`<allies>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<allies>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<enemies>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<enemies>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5229,11 +5257,11 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-c perCityWarchest]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -5366,11 +5394,11 @@ Use `success>80` to specify a cutoff for spyop success
 
 > nation id, name or url
 
-`<operations>` - [Set&lt;[Operation](#Operation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
+`<operations>` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
 > A comma separated list of spy operation types
 
-`[counterWith]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[counterWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5443,11 +5471,11 @@ e.g. `$spy find target targets:enemies operations:spies`
 
 ### Arguments:
 
-`<targets>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<targets>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<operations>` - [Set&lt;[Operation](#Operation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
+`<operations>` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
 > A comma separated list of spy operation types
 
@@ -5524,11 +5552,11 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 > A google spreadsheet id or url
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[defenders=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[defenders=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5553,15 +5581,15 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<defenders>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;[Operation](#Operation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
+`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetOperation)
 
 > A comma separated list of spy operation types
 
@@ -5579,7 +5607,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 > A whole number
 
-`[-p prioritizeAlliances]` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -5606,7 +5634,7 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5641,7 +5669,7 @@ Add `true` for the day-change argument to double the offensive op limit
 
 `[dayChange=false]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[filter=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[filter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5659,11 +5687,11 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 ### Arguments:
 
-`<coalition1>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition2>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5687,11 +5715,11 @@ Graph an alliance metric over time for two coalitions
 
 > A locutus metric for alliances
 
-`<coalition1>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<coalition1>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
-`<coalition2>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<coalition2>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -5713,7 +5741,7 @@ Graph an alliance metric over time for a coalition
 
 > A locutus metric for alliances
 
-`<alliances>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -5731,11 +5759,11 @@ Prefix a column with `total:` to force a total
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;[String](#String)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
+`<columns>` - [List&lt;String&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListString)
 
 > Multiple words or text separated by spaces
 
@@ -5762,7 +5790,7 @@ Get a ranking of alliances or nations by their resource production
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -5796,7 +5824,7 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 ### Arguments:
 
-`<nationOrAlliances>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -5818,7 +5846,7 @@ Rank nations by an attribute
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5842,7 +5870,7 @@ Create a graph of the radiation by turn
 
 ### Arguments:
 
-`<continents>` - [Set&lt;[Continent](#Continent)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetContinent)
+`<continents>` - [Set&lt;Continent&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetContinent)
 
 > A comma separated list of continents, or `*`
 
@@ -5878,7 +5906,7 @@ Generate a graph of average buy and sell trade price by day
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -5904,11 +5932,11 @@ e.g. How many nations, soldiers etc. are at each city
 
 > A numeric nation attribute. See: <https://github.com/xdnw/locutus/wiki/Nation-Filters>
 
-`<coalition1>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition2>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5950,11 +5978,11 @@ Generate a graph of nation military levels by city count between two coalitions
 
 ### Arguments:
 
-`<coalition1>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition2>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -5978,11 +6006,11 @@ Generate a graph of nation counts by score between two coalitions
 
 ### Arguments:
 
-`<coalition1>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition2>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6001,11 +6029,11 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 ### Arguments:
 
-`<coalition1>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition2>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6025,11 +6053,11 @@ Generate a graph of nation military strength by score between two coalitions
 
 ### Arguments:
 
-`<coalition1>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition1>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<coalition2>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6078,7 +6106,7 @@ War costs stats between two coalitions
 
 ### Arguments:
 
-`<coalition2>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<coalition2>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -6102,15 +6130,15 @@ War costs stats between two coalitions
 
 `[-t showWarTypes]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[-w allowedWarTypes]` - [Set&lt;[WarType](#WarType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarType)
+`[-w allowedWarTypes]` - [Set&lt;WarType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarType)
 
 > A comma separated list of war declaration types
 
-`[-s allowedWarStatus]` - [Set&lt;[WarStatus](#WarStatus)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
+`[-s allowedWarStatus]` - [Set&lt;WarStatus&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
 
 > A comma separated list of war statuses
 
-`[-a allowedAttackTypes]` - [Set&lt;[AttackType](#AttackType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
+`[-a allowedAttackTypes]` - [Set&lt;AttackType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
 
 > A comma separated list of attack types
 
@@ -6155,11 +6183,11 @@ Rank war costs between two parties
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[coalition1=*]` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`[coalition1=*]` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`[coalition2=*]` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`[coalition2=*]` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -6195,15 +6223,15 @@ Rank war costs between two parties
 
 > An attack type
 
-`[-wartype allowedWarTypes]` - [Set&lt;[WarType](#WarType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarType)
+`[-wartype allowedWarTypes]` - [Set&lt;WarType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarType)
 
 > A comma separated list of war declaration types
 
-`[-status allowedWarStatuses]` - [Set&lt;[WarStatus](#WarStatus)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
+`[-status allowedWarStatuses]` - [Set&lt;WarStatus&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
 
 > A comma separated list of war statuses
 
-`[-attacks allowedAttacks]` - [Set&lt;[AttackType](#AttackType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
+`[-attacks allowedAttacks]` - [Set&lt;AttackType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
 
 > A comma separated list of attack types
 
@@ -6227,11 +6255,11 @@ Rank war costs between two parties
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<attackers>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -6249,7 +6277,7 @@ Rank war costs between two parties
 
 > A war declaration type
 
-`[-s statuses]` - [Set&lt;[WarStatus](#WarStatus)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
+`[-s statuses]` - [Set&lt;WarStatus&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
 
 > A comma separated list of war statuses
 
@@ -6263,11 +6291,11 @@ Generate ranking of war status by Alliance
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<defenders>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6285,11 +6313,11 @@ Generate ranking of war status by Nation
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<defenders>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6307,7 +6335,7 @@ Display a graph of the number of attacks by the specified nations per day over a
 
 ### Arguments:
 
-`[nations]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6315,7 +6343,7 @@ Display a graph of the number of attacks by the specified nations per day over a
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[allowedTypes]` - [Set&lt;[AttackType](#AttackType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
+`[allowedTypes]` - [Set&lt;AttackType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
 
 > A comma separated list of attack types
 
@@ -6329,11 +6357,11 @@ War costs between two coalitions over a time period
 
 ### Arguments:
 
-`<coalition1>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<coalition1>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`<coalition2>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<coalition2>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -6357,15 +6385,15 @@ War costs between two coalitions over a time period
 
 `[-t showWarTypes]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[-w allowedWarTypes]` - [Set&lt;[WarType](#WarType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarType)
+`[-w allowedWarTypes]` - [Set&lt;WarType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarType)
 
 > A comma separated list of war declaration types
 
-`[-s allowedWarStatus]` - [Set&lt;[WarStatus](#WarStatus)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
+`[-s allowedWarStatus]` - [Set&lt;WarStatus&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetWarStatus)
 
 > A comma separated list of war statuses
 
-`[-a allowedAttackTypes]` - [Set&lt;[AttackType](#AttackType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
+`[-a allowedAttackTypes]` - [Set&lt;AttackType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetAttackType)
 
 > A comma separated list of attack types
 
@@ -6394,7 +6422,7 @@ If a tax base is set for the nation or alliance then only the portion within mem
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6486,7 +6514,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 ### Arguments:
 
-`[nations]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6561,11 +6589,11 @@ Generate a graph comparing market values of two resource amounts by day
 
 ### Arguments:
 
-`<stockpile1>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<stockpile1>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
-`<stockpile2>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<stockpile2>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -6586,7 +6614,7 @@ Get a ranking of alliances or nations by their resource production
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -6719,11 +6747,11 @@ Create a Locutus trade offer on discord for buying a resource
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-x exchangeFor]` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
-`[-p exchangePPU]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -6748,7 +6776,7 @@ List the Locutus offers nations have on discord for you buying a given resource
 
 > The name of a resource
 
-`[allowedTraders]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[allowedTraders]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6838,11 +6866,11 @@ Create a Locutus trade offer on discord for selling a resource
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-x exchangeFor]` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
-`[-p exchangePPU]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -6867,7 +6895,7 @@ List the Locutus offers nations have on discord for you selling a given resource
 
 > The name of a resource
 
-`[allowedTraders]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[allowedTraders]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6908,11 +6936,11 @@ Update one of your Locutus trade offers on discord
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-x exchangeFor]` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
-`[-p exchangePPU]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -6939,7 +6967,7 @@ Generate a graph of average buy and sell trade price by day
 
 ### Arguments:
 
-`<resources>` - [List&lt;[ResourceType](#ResourceType)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
+`<resources>` - [List&lt;ResourceType&gt;](https://github.com/xdnw/locutus/wiki/Arguments#ListResourceType)
 
 > A comma separated list of resource types
 
@@ -6960,7 +6988,7 @@ View an accumulation of all the net trades nations have made over a time period
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6978,7 +7006,7 @@ View an accumulation of all the net trades a nation made, grouped by nation.
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7031,7 +7059,7 @@ Show the total market value of resource amounts
 
 ### Arguments:
 
-`<resources>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -7130,7 +7158,7 @@ Send from your alliance offshore account to another account (internal transfer)
 
 ### Arguments:
 
-`<amount>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
+`<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
@@ -7167,7 +7195,7 @@ Send from your nation's deposits) to another account (internal transfer
 
 ### Arguments:
 
-`<amount>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
+`<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
@@ -7205,7 +7233,7 @@ Optionally specify warchest and offshoring account
 
 > An alliance name id or url
 
-`[warchest={}]` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`[warchest={}]` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -7286,7 +7314,7 @@ Transfer from the alliance bank (alliance deposits)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-`<transfer>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
+`<transfer>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleAllianceDepositLimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
@@ -7339,7 +7367,7 @@ Withdraw from the alliance bank (your deposits)
 
 ### Arguments:
 
-`<transfer>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;\[NationDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleNationDepositLimit)
+`<transfer>` - [Map&lt;ResourceType, Double&gt;\[NationDepositLimit\]](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-DoubleNationDepositLimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
 
@@ -7396,7 +7424,7 @@ Transfer the missing resource amounts per city to a list of nations
 
 > A comma separated list of nations, alliances and filters
 
-`<resourcesPerCity>` - [Map&lt;[ResourceType](#ResourceType), [Double](#Double)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
+`<resourcesPerCity>` - [Map&lt;ResourceType, Double&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapResourceType-Double)
 
 > A comma separated list of resources and their amounts
 
@@ -7447,7 +7475,7 @@ Approve a pending treaty from an alliance
 
 ### Arguments:
 
-`<senders>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -7463,7 +7491,7 @@ Approve a pending treaty from an alliance
 
 ### Arguments:
 
-`<senders>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<senders>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -7482,7 +7510,7 @@ Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of 
 
 ### Arguments:
 
-`<alliances>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -7524,7 +7552,7 @@ Get the cost of military units and their upkeep
 
 ### Arguments:
 
-`<units>` - [Map&lt;[MilitaryUnit](#MilitaryUnit), [Long](#Long)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapMilitaryUnit-Long)
+`<units>` - [Map&lt;MilitaryUnit, Long&gt;](https://github.com/xdnw/locutus/wiki/Arguments#MapMilitaryUnit-Long)
 
 > A comma separated list of units and their amounts
 
@@ -7588,11 +7616,11 @@ Allies with requests to have their blockade lifted are prioritized
 
 ### Arguments:
 
-`[allies]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[allies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[targets=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[targets=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7674,7 +7702,7 @@ Add `-m` to send standard counter messages
 
 > nation id, name or url
 
-`[attackers]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[attackers]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7706,7 +7734,7 @@ Add `-a` to only list active nations (past hour)
 
 > nation id, name or url
 
-`[counterWith]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[counterWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7738,11 +7766,11 @@ Add `-e` to include enemies not attacking
 
 ### Arguments:
 
-`[enemyFilter]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[enemyFilter]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[allies]` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`[allies]` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -7789,7 +7817,7 @@ Add `-a` to only list active nations (past hour)
 
 > A war id or url
 
-`[counterWith]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[counterWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7853,7 +7881,7 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7893,7 +7921,7 @@ Defaults to `enemies` coalition
 
 ### Arguments:
 
-`[targets=~enemies]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[targets=~enemies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7930,7 +7958,7 @@ Get a raw list of alliance-less nations in war range. This is NOT sorted by loot
 
 ### Arguments:
 
-`[nations=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nations=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7954,11 +7982,11 @@ Allies with requests to have their blockade lifted are prioritized
 
 ### Arguments:
 
-`[allies]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[allies]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`[targets=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[targets=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7982,7 +8010,7 @@ Not suitable if you have no military
 
 ### Arguments:
 
-`<targets>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<targets>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7994,7 +8022,7 @@ Not suitable if you have no military
 
 `[-a includeAllies]` - [boolean](https://github.com/xdnw/locutus/wiki/Arguments#boolean)
 
-`[-n nationsToBlitzWith]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[-n nationsToBlitzWith]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -8043,7 +8071,7 @@ Add `-m` to send standard counter messages
 
 > nation id, name or url
 
-`<attackers>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<attackers>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -8116,11 +8144,11 @@ Filters out wars where nations did not perform actions
 
 ### Arguments:
 
-`<allies>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<allies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
-`<enemies>` - [Set&lt;[DBAlliance](#DBAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
+`<enemies>` - [Set&lt;DBAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBAlliance)
 
 > A comma separated list of alliances
 
@@ -8209,11 +8237,11 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -8252,11 +8280,11 @@ War cost (for each nation) broken down by war type
 
 ### Arguments:
 
-`<attackers>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;[NationOrAlliance](#NationOrAlliance)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetNationOrAlliance)
 
 > A comma separated list of nations and alliances
 
@@ -8298,7 +8326,7 @@ Check that all nations are in range of their blitz targets, are still in the all
 
 > A whole number
 
-`[nationsFilter=*]` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`[nationsFilter=*]` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -8318,11 +8346,11 @@ Add `-i` to list concluded wars
 
 ### Arguments:
 
-`<allies>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<allies>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
-`<enemies>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<enemies>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -8367,7 +8395,7 @@ e.g. `$who @borg`
 
 ### Arguments:
 
-`<nations>` - [Set&lt;[DBNation](#DBNation)&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
+`<nations>` - [Set&lt;DBNation&gt;](https://github.com/xdnw/locutus/wiki/Arguments#SetDBNation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -8402,6 +8430,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 See https://docs.gradle.org/7.6/userguide/command_line_interface.html#sec:command_line_warnings
 
-BUILD SUCCESSFUL in 4s
+BUILD SUCCESSFUL in 5s
 5 actionable tasks: 2 executed, 3 up-to-date
-8:37:02 PM: Execution finished ':DocPrinter2.main()'.
+8:46:25 PM: Execution finished ':DocPrinter2.main()'.
