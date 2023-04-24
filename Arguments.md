@@ -789,7 +789,7 @@ Options:
 - **SPIES**
 ---
 ## Operation
-Spy operation type
+Math comparison operation
 
 Options:
 - **LESSER_EQUAL**
