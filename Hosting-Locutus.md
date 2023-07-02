@@ -54,7 +54,8 @@ To run the Locutus `.jar` file, you need to have Java installed on your system. 
  set as the default version on your system. You can refer to this guide on [how to set the default Java version in Windows](https://superuser.com/a/1057552).
 2. Open a command prompt or terminal.
 3. Navigate to the directory where you downloaded the Locutus `.jar` file.
-4. Run the following command: `java -jar shadowJar-Locutus-1.0-SNAPSHOT.jar`.
+4. Copy the jar to the directory where you want to host the bot from. `Note: Building the jar again may delete the build folder`
+5. Run the following command: `java -jar shadowJar-Locutus-1.0-SNAPSHOT.jar`.
    - This command executes the Locutus bot. If it's your first run, the application will generate a `config/config.yaml` file and then exit. You will need to configure this file before running the bot again.
 
 ## 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
