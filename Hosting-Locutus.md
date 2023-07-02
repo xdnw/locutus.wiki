@@ -1,5 +1,3 @@
-# Markdown Guide: Setting up Locutus Bot
-
 This guide will walk you through the process of setting up the Locutus bot. The Locutus bot is a Java-based bot designed to work with Discord and Google Sheets. Follow the steps below to obtain the Locutus `.jar` file, run the bot, configure the `config.yaml` file, and set up the credentials for Google Sheets.
 
 ## Table of Contents
