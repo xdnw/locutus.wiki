@@ -12,7 +12,7 @@ This guide will walk you through the process of setting up the Locutus bot. The 
 
 ## 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
 
-### 1.1. Option 1: Download a precompiled `.jar` (option 2)
+### 1.1. Option 1: Download a precompiled `.jar`
 If you prefer to skip the compilation process, you can download a precompiled Locutus `.jar` file from the following location:
 - [Locutus Precompiled Jar](https://locutus.link:8443/job/locutus/) (look for the file named `shadowJar-Locutus-1.0-SNAPSHOT.jar`)
 
@@ -22,14 +22,30 @@ If you want to build the Locutus bot from the source code, follow these steps:
 #### 1.2.1. Download the source code
 1. The Locutus source code is hosted on GitHub at [xdnw/locutus](https://github.com/xdnw/locutus).
 2. On the GitHub page, you can select the branch you want to access. The main branch is called `master`, but there may be development branches with additional features.
+`Note: Development branches may not compile or run.`
+Selecting a branch: 
+
+![Example 1](https://cdn.discordapp.com/attachments/1054912868706955305/1054913309620580433/image.png)
+
+3. (option 1) Downloading the code as a zip:
+Extract the code from the zip file into the directory you want
+![Example 1](https://cdn.discordapp.com/attachments/1054912868706955305/1054913432740188211/image.png)  
+
+3. (option 2) Clone the repository with git. 
+Install git: https://git-scm.com/downloads
+Use the provided clone url from command line.
 
 #### 1.2.2. Compiling the source code
 1. After downloading the source code, navigate to the directory that contains all the Locutus source files.
-2. Open a command prompt or terminal in that directory.
-3. Run the following command: `./gradlew build shadowJar`. If you are using Windows, you can open the terminal in the desired directory and execute the command.
+2. Open a command prompt or terminal in that directory. (see: <https://www.lifewire.com/open-command-prompt-in-a-folder-5185505>)
    - Example for Windows: ![Example 1](https://cdn.discordapp.com/attachments/1054912868706955305/1054946012504010762/image.png)
    - Example for Windows: ![Example 2](https://cdn.discordapp.com/attachments/1054912868706955305/1054946335591252049/image.png)
+
+3. Run the following command: `./gradlew build shadowJar`.
+
 4. After the compilation finishes, you can find the compiled `.jar` file in the `locutus/build/libs` folder.
+Copy the `shadowJar-Locutus-1.0-SNAPSHOT.jar` to the directory you want to host Locutus in. 
+(The build folder may be deleted when compiling a new jar)
 
 ## 2. Running the jar file <a name="running-the-jar-file"></a>
 
@@ -52,6 +68,9 @@ The Locutus bot requires a configuration file (`config.yaml`) to be set up with 
 3. Provide your P&W and Discord details in the `config.yaml` file.
    - To register a bot with Discord, go to the [Discord Developer Portal](https://discord.com/developers/applications) and create a new application. Make sure to enable the guild and message intents for your bot user.
    - To obtain server IDs, you can refer to this guide on [how to find your User, Server, and Message ID](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
+   - To create an invite for your bot
+        - example 1: <https://cdn.discordapp.com/attachments/1054912868706955305/1054950323782950943/image.png>)
+        - example 2: <https://cdn.discordapp.com/attachments/1054912868706955305/1054950520223182938/image.png>)
 4. Save the `config.yaml` file after updating it with your details.
 5. Restart the Locutus bot by running the same command as before: `java -jar shadowJar-Locutus-1.0-SNAPSHOT.jar`.
 
@@ -101,6 +120,6 @@ If you want to enable credentials for Google Sheets, follow these steps:
      }
      ```
 
-Once you have set up the credentials, you can restart the Locutus bot using the same command: `java -jar shadowJar-Locutus-1.0-SNAPSHOT.jar`.
+Use one of the sheet commands to test your credentials.
 
 Congratulations! You have successfully set up the Locutus bot and configured the necessary files. The bot should now be running and ready to use with your Discord server and Google Sheets integration.
