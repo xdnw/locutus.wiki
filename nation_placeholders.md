@@ -17,8 +17,7 @@ For placeholders `{getLand}`
 
 For filters `#getLand>30`
 
-Use round brackets for arguments `myFunction(123)`
-
+Use round brackets for arguments `#myFunction(123)`
 ---
 
 # Placeholders
@@ -33,7 +32,11 @@ Days since joining the alliance
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -44,14 +47,18 @@ Milliseconds since joining the alliance
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
 ## \#attritionBountyValue
 `This command is public`
 
-Sum of all nuke bounties placed on them
+Sum of all attrition bounties placed on them
 
 `This command has no arguments`
 
@@ -93,21 +100,25 @@ Sheet lookup
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#SpreadSheet)
+`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
 
-`<columnSearch>` - [String](https://t.ly/maKT#String)
+`<columnSearch>` - [String](https://t.ly/maKT#string)
 
 > A single line of text
 
-`<columnOutput>` - [String](https://t.ly/maKT#String)
+`<columnOutput>` - [String](https://t.ly/maKT#string)
 
-`<search>` - [String](https://t.ly/maKT#String)
+`<search>` - [String](https://t.ly/maKT#string)
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { INTERNAL_AFFAIRS })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { INTERNAL_AFFAIRS })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -146,7 +157,11 @@ If on the correct MMR for their alliance (if one is set)
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -303,7 +318,11 @@ The alliance tax rate necessary to break even when distributing raw resources
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { ECON })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -364,7 +383,11 @@ All time defensive wars involved in
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -375,7 +398,11 @@ All time defensive wars involved in
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -386,7 +413,11 @@ All time offensive wars involved in
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -397,7 +428,11 @@ All time wars involved in
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -408,7 +443,11 @@ Net nation deposits with their alliance guild
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { ECON })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -419,7 +458,11 @@ Net nation deposits with their alliance guild divided by their city count
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { ECON })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { ECON })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -459,6 +502,18 @@ Game url for alliance
 Alliance ID
 
 `This command has no arguments`
+
+
+---
+
+## \#getAvgBuilding
+`This command is public`
+
+Get number of buildings
+
+**Arguments:**
+
+`<building>` - [Building](https://t.ly/maKT#building)
 
 
 ---
@@ -510,7 +565,7 @@ Total stockpile value based on last war loss or espionage
 
 **Required Permissions:**
 
-<details><summary>WhitelistPermission()</summary><p>Must be run in a guild whitelisted by the bot developer</p></details>
+- `WhitelistPermission()`: Must be run in a guild whitelisted by the bot developer
 
 ---
 
@@ -571,7 +626,7 @@ Number of cities at a date
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longTimestamp)
+`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -585,7 +640,7 @@ Number of cities built since date
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longTimestamp)
+`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -599,7 +654,7 @@ Cost of cities built since a date divided by the current city count
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longTimestamp)
+`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -615,7 +670,7 @@ Cost of cities built since a date
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longTimestamp)
+`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -632,7 +687,7 @@ c1-10, c11-15
 
 **Arguments:**
 
-`<ranges>` - [CityRanges](https://t.ly/maKT#CityRanges)
+`<ranges>` - [CityRanges](https://t.ly/maKT#cityranges)
 
 > A range of city counts (inclusive)
 
@@ -882,13 +937,17 @@ Get unix timestamp of when a unit was purchased last
 
 **Arguments:**
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#MilitaryUnit)
+`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
 
 > Military unit name
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -985,7 +1044,11 @@ Total money looted
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -1215,7 +1278,11 @@ Set of projects this nation has
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MEMBER })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -1306,7 +1373,11 @@ Most recent spy count
 
 **Required Permissions:**
 
-<details><summary>RolePermission(value: { MILCOM })</summary><p>Must have the provided Locutus roles on discord<br>If <code>any</code> requires ony of the roles instead of all<br>If <code>root</code> requires the role on the Locutus server<br>If <code>guild</code> requires the role in the guild matching that id<br>If <code>alliance</code> requires the role in the guild for that alliance</p></details>
+- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -1337,7 +1408,7 @@ Military strength (1 plane = 1)
 
 **Arguments:**
 
-`<mmr>` - [MMRDouble](https://t.ly/maKT#MMRDouble)
+`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
 
 > 4 decimal numbers representing barracks, factory, hangar, drydock
 
@@ -1421,7 +1492,7 @@ Get number of a specific military unit
 
 **Arguments:**
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#MilitaryUnit)
+`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
 
 > Military unit name
 
@@ -1525,7 +1596,7 @@ Check if the nation has all permissions
 
 **Arguments:**
 
-`<permissions>` - [Set&lt;AlliancePermission&gt;](https://t.ly/maKT#SetAlliancePermission)
+`<permissions>` - [Set&lt;AlliancePermission&gt;](https://t.ly/maKT#setalliancepermission)
 
 > A comma separated list of In-game permission in an alliance
 
@@ -1539,7 +1610,7 @@ Check if the nation has any permissions
 
 **Arguments:**
 
-`<permissions>` - [Set&lt;AlliancePermission&gt;](https://t.ly/maKT#SetAlliancePermission)
+`<permissions>` - [Set&lt;AlliancePermission&gt;](https://t.ly/maKT#setalliancepermission)
 
 > A comma separated list of In-game permission in an alliance
 
@@ -1633,7 +1704,7 @@ If the nation has a project
 
 **Arguments:**
 
-`<project>` - [Project](https://t.ly/maKT#Project)
+`<project>` - [Project](https://t.ly/maKT#project)
 
 > A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
 
@@ -1657,7 +1728,7 @@ If there is remaining purchase for a unit today
 
 **Arguments:**
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#MilitaryUnit)
+`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
 
 > Military unit name
 
@@ -1691,7 +1762,7 @@ The modifier for infra damage
 
 **Arguments:**
 
-`<type>` - [AttackType](https://t.ly/maKT#AttackType)
+`<type>` - [AttackType](https://t.ly/maKT#attacktype)
 
 > An attack type
 
@@ -1705,7 +1776,7 @@ The modifier for infra damage
 
 **Arguments:**
 
-`<type>` - [AttackType](https://t.ly/maKT#AttackType)
+`<type>` - [AttackType](https://t.ly/maKT#attacktype)
 
 > An attack type
 
@@ -1829,7 +1900,7 @@ If a specified nation is within espionage range
 
 **Arguments:**
 
-`<other>` - [DBNation](https://t.ly/maKT#DBNation)
+`<other>` - [DBNation](https://t.ly/maKT#dbnation)
 
 > nation id, name or url
 
@@ -1899,7 +1970,7 @@ Unix timestamp when last deposited in a bank
 ## \#login_daychange
 `This command is public`
 
-Decimal pct of turns they login
+Decimal pct of times they login during UTC daychange
 
 `This command has no arguments`
 
@@ -1931,7 +2002,9 @@ Estimated loot value including aliance bank loot when defeated in a raid war bas
 
 The modifier for loot given when they defeat an enemy in war
 
-`This command has no arguments`
+**Arguments:**
+
+`<isGround>` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -2019,7 +2092,7 @@ Sum of all nuke bounties placed on them
 ## \#ordinaryBountyValue
 `This command is public`
 
-Sum of all nuke bounties placed on them
+Sum of all ordinary bounties placed on them
 
 `This command has no arguments`
 
@@ -2039,7 +2112,7 @@ Total project slots (used + unused)
 ## \#raidBountyValue
 `This command is public`
 
-Sum of all nuke bounties placed on them
+Sum of all raid bounties placed on them
 
 `This command has no arguments`
 
