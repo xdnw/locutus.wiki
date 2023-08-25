@@ -88,6 +88,14 @@ Use keywords for relevant results, or ask a question.
 
 # Overview of this Wiki
 
+### [initial setup](../wiki/initial_setup)
+> - Introduction
+> - Inviting the bot to your discord server
+> - Registering your nation
+> - Registering your alliance
+> - Creating and registering roles
+> - Remove a role alias
+> - Setting your API Key
 ### [hosting locutus](../wiki/hosting_locutus)
 > - Table of Contents
 > - 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
@@ -101,14 +109,6 @@ Use keywords for relevant results, or ask a question.
 > List and description of all nation placeholders and filters.
 ### [alliance_placeholders](../wiki/alliance_placeholders)
 > List and description of all alliance placeholders.
-### [initial setup](../wiki/initial_setup)
-> - Introduction
-> - Inviting the bot to your discord server
-> - Registering your nation
-> - Registering your alliance
-> - Creating and registering roles
-> - Remove a role alias
-> - Setting your API Key
 ### [embassies](../wiki/embassies)
 > - Creating embassy category
 > - Set the rank required for opening embassies:

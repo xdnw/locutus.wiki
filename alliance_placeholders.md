@@ -1407,11 +1407,7 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-**Arguments:**
-
-`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
-
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+`This command has no arguments`
 
 
 ---
@@ -1487,7 +1483,9 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1495,17 +1493,6 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](https://t.ly/maKT#long)
-
-> A whole number
-
-**Required Permissions:**
-
-- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
 
 ---
 
