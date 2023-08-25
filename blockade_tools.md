@@ -14,6 +14,7 @@ Link the blockade alert roles to a discord role (e.g. your member role)
 
 ## Set the blockade alert channels
 
+### `/settings_war_alerts blockaded_alerts`
 The #channel to receive alerts for blockades
 
 **Arguments:**
@@ -28,6 +29,7 @@ The #channel to receive alerts for blockades
 
 
 
+### `/settings_war_alerts unblockaded_alerts`
 The #channel to receive alerts for unblockades
 
 **Arguments:**
@@ -44,6 +46,7 @@ The #channel to receive alerts for unblockades
 
 # Member unblockade requests
 
+### `/settings_war_alerts unblockade_requests`
 The #channel to receive alerts for unblockade requests
 
 **Arguments:**
@@ -58,6 +61,7 @@ The #channel to receive alerts for unblockade requests
 
 
 
+### `/war blockade request`
 Request your blockade be broken within a specific timeframe
 e.g. `$war blockade request diff:4day note:i am low on warchest`
 
@@ -79,6 +83,7 @@ e.g. `$war blockade request diff:4day note:i am low on warchest`
 
 
 
+### `/war blockade cancelrequest`
 Cancel your requests to have your blockades broken
 
 `This command has no arguments`
@@ -89,6 +94,7 @@ Cancel your requests to have your blockades broken
 
 
 
+### `/embed template unblockade_requests`
 Blockader Target & Requests discord embed template
 
 **Arguments:**
@@ -105,6 +111,7 @@ Blockader Target & Requests discord embed template
 
 # Target finder enemies blockading allies
 
+### `/war find unblockade`
 Find nations blockading your allies
 Allies with requests to have their blockade lifted are prioritized
 

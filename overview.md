@@ -88,6 +88,8 @@ Use keywords for relevant results, or ask a question.
 
 # Overview of this Wiki
 
+- [hosting locutus](../hosting locutus)
+> 
 - [commands](../commands)
 > List and description of all commands.
 - [arguments](../arguments)

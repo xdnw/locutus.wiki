@@ -13,6 +13,7 @@ Alliances with 9 or less members (non inactive) will also require an online nati
 
 First ensure you have your alliance and api key set
 
+### `/settings_default registeralliance`
 Your alliance id
 
 **Arguments:**
@@ -27,6 +28,7 @@ Your alliance id
 
 
 
+### `/settings_default registerapikey`
 API key found at the bottom of: <https://politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
@@ -46,6 +48,7 @@ Needed for alliance functions and information access, such as calculating resour
 
 Then set the message subject, content, and output channel
 
+### `/settings_recruit recruit_message_subject`
 The recruit message subject
 Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
@@ -61,6 +64,7 @@ Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 
 
+### `/settings_recruit recruit_message_content`
 The recruit message body
 Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
@@ -76,6 +80,7 @@ Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 
 
+### `/settings_recruit recruit_message_output`
 The #channel to receive recruitment message output
 
 **Arguments:**
@@ -92,6 +97,7 @@ The #channel to receive recruitment message output
 
 Optional:
 
+### `/settings_recruit recruit_message_delay`
 The amount of time to delay recruitment messages by
 
 **Arguments:**
@@ -108,6 +114,7 @@ The amount of time to delay recruitment messages by
 
 # Send a test message
 
+### `/mail recruit`
 Test your alliance recruitment message by sending it to the bot creator's nation
 
 `This command has no arguments`

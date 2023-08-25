@@ -898,17 +898,13 @@ Their gross income (GNI)
 ## \#getGroundStrength
 `This command is public`
 
-Effective ground strength with munitions, enemy air control, and daily rebuy
+Effective ground strength with munitions and enemy air control
 
 **Arguments:**
 
 `<munitions>` - [boolean](https://t.ly/maKT#boolean)
 
 `<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
-
-`<includeRebuy>` - [double](https://t.ly/maKT#double)
-
-> A decimal number
 
 
 ---
@@ -1487,7 +1483,9 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1495,17 +1493,6 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](https://t.ly/maKT#long)
-
-> A whole number
-
-**Required Permissions:**
-
-- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
 
 ---
 

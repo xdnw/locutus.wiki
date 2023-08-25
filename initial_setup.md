@@ -21,7 +21,8 @@ This allows you to use nation related commands.
 
 `/register`
 
-<details><summary>### `/register`</summary>Register your discord user with your Politics And War nation.
+<details><summary>### `/register`</summary>### `/register`
+Register your discord user with your Politics And War nation.
 
 **Arguments:**
 
@@ -54,7 +55,8 @@ Your alliance id
 The bot uses discord roles to manage notifications and access to commands
 You must register these discord roles using
 
-<details><summary>### `/role setalias`</summary>Set the discord roles the bot uses for command permissions
+<details><summary>### `/role setalias`</summary>### `/role setalias`
+Set the discord roles the bot uses for command permissions
 
 **Arguments:**
 

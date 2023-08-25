@@ -10,6 +10,7 @@ This bot has tools for bulk communication, and for tracking leaks.
 
 Set your alliance and api key
 
+### `/settings_default registeralliance`
 Your alliance id
 
 **Arguments:**
@@ -24,6 +25,7 @@ Your alliance id
 
 
 
+### `/settings_default registerapikey`
 API key found at the bottom of: <https://politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
@@ -47,6 +49,7 @@ Set a role for who can use the mail commands
 
 # Bulk mail
 
+### `/mail send`
 Send in-game mail to a list of nations
 Supports subject and body nation placeholders
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
@@ -85,6 +88,7 @@ Append the channel id to the subject to direct responses there:
 
 # Reply to messages
 
+### `/mail reply`
 Reply to an in-game mail message
 Supports subject and body nation placeholders
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
@@ -119,6 +123,7 @@ See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
 # Mail command results
 
+### `/mail command`
 Bulk send the result of a bot command to a list of nations in your alliance
 The command will run as each user
 Nations which are not registered or lack permission to use a command will result in an error
@@ -157,6 +162,7 @@ It is recommended to review the output sheet before confirming and sending the r
 
 # Mail a google spreadsheet
 
+### `/mail sheet`
 Bulk send in-game mail from a google sheet
 Columns: `nation`, `subject`, `body`
 Other bulk mail commands forward to this command
@@ -179,6 +185,7 @@ Other bulk mail commands forward to this command
 
 Supports sending dms, mail and clickable discord embeds
 
+### `/announcement create`
 Send an announcement to multiple nations, with random variations for each receiver
 
 
@@ -247,6 +254,7 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 # Sending unique invites
 
+### `/announcement invite`
 Get the invite for the linked milcom server
 
 **Arguments:**
@@ -287,6 +295,7 @@ Get the invite for the linked milcom server
 
 # Converting a screenshot to text
 
+### `/announcement ocr`
 Get the text from a discord image
 It is recommended to crop the image first
 
@@ -304,6 +313,7 @@ It is recommended to crop the image first
 
 # Finding a nation from a message or invite
 
+### `/announcement find`
 Find the announcement closest matching a message
 
 **Arguments:**
@@ -322,6 +332,7 @@ Find the announcement closest matching a message
 
 
 
+### `/announcement find_invite`
 Find the announcement for the closest matching invite
 
 **Arguments:**
@@ -338,6 +349,7 @@ Find the announcement for the closest matching invite
 
 # Other announcement commands
 
+### `/announcement archive`
 Set the archive status of the bot's announcement
 
 **Arguments:**
@@ -354,6 +366,7 @@ Set the archive status of the bot's announcement
 
 
 
+### `/announcement read`
 Mark an announcement by the bot as read/unread
 
 **Arguments:**
@@ -370,6 +383,7 @@ Mark an announcement by the bot as read/unread
 
 
 
+### `/announcement view`
 View an announcement you have access to
 
 **Arguments:**

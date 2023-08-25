@@ -32,6 +32,7 @@ The following are reportable offenses:
 
 # Creating and editing a report
 
+### `/report add`
 Report a nation or user's game behavior to the bot for things such as fraud
 Note: Submitting spam or maliciously false reports may result in being locked out of reporting commands
 
@@ -79,6 +80,7 @@ Note: Submitting spam or maliciously false reports may result in being locked ou
 
 
 
+### `/report remove`
 Remove a report of a nation or user
 
 **Arguments:**
@@ -93,6 +95,7 @@ Remove a report of a nation or user
 
 
 
+### `/report comment add`
 Add a short comment to a report
 
 **Arguments:**
@@ -111,6 +114,7 @@ Add a short comment to a report
 
 
 
+### `/report comment delete`
 Remove a comment on a report
 
 **Arguments:**
@@ -133,6 +137,7 @@ Remove a comment on a report
 
 # Viewing reports
 
+### `/report analyze`
 Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors
 
 **Arguments:**
@@ -147,6 +152,7 @@ Show an analysis of a nation's risk factors including: Reports, loans, discord &
 
 
 
+### `/report search`
 List all reports about or submitted by a nation or user
 
 **Arguments:**
@@ -169,6 +175,7 @@ List all reports about or submitted by a nation or user
 
 
 
+### `/report show`
 View a report and its comments
 
 **Arguments:**
@@ -181,6 +188,7 @@ View a report and its comments
 
 
 
+### `/nation list bans`
 View the list of bans for a nation id
 
 **Arguments:**
@@ -195,6 +203,7 @@ View the list of bans for a nation id
 
 
 
+### `/report sheet generate`
 Generate a sheet of all the community reports for players
 
 **Arguments:**
@@ -209,6 +218,7 @@ Generate a sheet of all the community reports for players
 
 
 
+### `/settings_orbis_alerts report_alert_channel`
 The channel to receive alerts when any nation or user is reported to the bot
 See </report add:1141362798606176256>
 
@@ -228,6 +238,7 @@ See </report add:1141362798606176256>
 
 You can add a comment to your report, which may result in a review
 
+### `/report comment add`
 Add a short comment to a report
 
 **Arguments:**
@@ -264,6 +275,7 @@ Join the Locutus server and create a ticket to request the IA role
 
 # Administrating reports (Locutus server only)
 
+### `/report approve`
 Approv a report for a nation or user
 
 **Arguments:**
@@ -278,6 +290,7 @@ Approv a report for a nation or user
 
 
 
+### `/report purge`
 Mass delete reports about or submitted by a user or nation
 
 **Arguments:**
@@ -300,6 +313,7 @@ Mass delete reports about or submitted by a user or nation
 
 
 
+### `/report ban`
 Ban a nation from submitting new reports
 Reports they have already submitted will remain
 Use the purge command to delete existing reports
@@ -326,6 +340,7 @@ Use the purge command to delete existing reports
 
 
 
+### `/report unban`
 Remove a ban on a nation submitting new reports
 
 **Arguments:**
@@ -342,6 +357,7 @@ Remove a ban on a nation submitting new reports
 
 
 
+### `/report upload legacy_reports`
 Import the legacy sheet of reports from a google sheet
 Expects the columns: `Discord ID`, `Nation ID`, `Reason`, `Reporting Entity`
 
@@ -357,6 +373,7 @@ Expects the columns: `Discord ID`, `Nation ID`, `Reason`, `Reporting Entity`
 
 
 
+### `/report sheet generate`
 Generate a sheet of all the community reports for players
 
 **Arguments:**

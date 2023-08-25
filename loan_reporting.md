@@ -13,6 +13,7 @@ Loan information can be useful to avoid loaning to over burdened players with ac
 
 # Adding, updating and removing a single loan
 
+### `/report loan add`
 Add a loan for a nation or alliance
 
 **Arguments:**
@@ -51,6 +52,7 @@ Add a loan for a nation or alliance
 
 
 
+### `/report loan update`
 Update a loan for a nation or alliance
 If no other arguments are provided, only the last updated date will be set
 
@@ -78,6 +80,7 @@ If no other arguments are provided, only the last updated date will be set
 
 
 
+### `/report loan remove`
 Delete a loan for a nation or alliance
 Note: To delete all loans use the loan purge command
 
@@ -95,6 +98,7 @@ Note: To delete all loans use the loan purge command
 
 # Viewing loans
 
+### `/report loan sheet`
 Generate a google sheet of all loan information banks and alliances have submitted
 If no nations are provided, only the loans for this server are returned
 If no loan status is provided, all loans are returned
@@ -121,6 +125,7 @@ If no loan status is provided, all loans are returned
 
 # Using Sheets to bulk add, update or replace loans
 
+### `/report loan upload`
 Import loan report data from a google sheet
 Expects the columns: Receiver, Principal, Remaining, Status, Due Date, Loan Date, Paid, Interest
 This is not affect member balances and is solely for sharing information with the public
@@ -149,6 +154,7 @@ This is not affect member balances and is solely for sharing information with th
 
 # Bulk deleting loans
 
+### `/report loan purge`
 Delete all loan information
 
 **Arguments:**
@@ -172,6 +178,7 @@ Active loans which have been reported will be flagged as outdated if they have n
 
 To mark all loans as updated, use the following command
 
+### `/report loan update_all`
 Mark all active loans by this guild as up to date
 It is useful for loan reporting to remain accurate
 
@@ -191,6 +198,7 @@ It is useful for loan reporting to remain accurate
 
 # Global Loan and Report alert channel
 
+### `/settings_orbis_alerts report_alert_channel`
 The channel to receive alerts when any nation or user is reported to the bot
 See </report add:1141362798606176256>
 

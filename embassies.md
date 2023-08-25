@@ -2,6 +2,7 @@
 
 The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1015170851873763338>)
 
+### `/embassy`
 Create an embassy channel in the embassy category
 
 **Arguments:**
@@ -21,6 +22,7 @@ Create an embassy channel in the embassy category
 
 The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
 
+### `/settings_role autorole_alliance_rank`
 The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
 
 **Arguments:**
@@ -39,7 +41,8 @@ The ingame rank required to get an alliance role. (default: member) Options: { L
 
 Ensure you are registered to the bot:
 
-<details><summary>### `/register`</summary>Register your discord user with your Politics And War nation.
+<details><summary>### `/register`</summary>### `/register`
+Register your discord user with your Politics And War nation.
 
 **Arguments:**
 

@@ -63,6 +63,7 @@ You can set a role to be pinged
 
 `/nation canibeige`
 
+### `/nation canibeige`
 List your wars you are allowed to beige
 As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
