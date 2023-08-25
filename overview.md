@@ -89,7 +89,10 @@ Use keywords for relevant results, or ask a question.
 # Overview of this Wiki
 
 - [hosting locutus](../wiki/hosting_locutus)
-> 
+> Table of Contents
+> 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
+> 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
+> 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
 - [commands](../wiki/commands)
 > List and description of all commands.
 - [arguments](../wiki/arguments)

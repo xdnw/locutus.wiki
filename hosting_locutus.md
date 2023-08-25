@@ -1,6 +1,6 @@
 This guide will walk you through the process of setting up the Locutus bot. Follow the steps below to obtain the Locutus `.jar` file, run the bot, configure the `config.yaml` file, and set up the credentials for Google Sheets.
 
-## Table of Contents
+# Table of Contents
 1. [Obtaining a Locutus `.jar` file](#obtaining-a-locutus-jar-file)
    - [Option 1: Download a precompiled `.jar`](#option-1-download-a-precompiled-jar-option-2)
    - [Option 2: Building from the source](#option-2-building-from-the-source)
@@ -8,7 +8,7 @@ This guide will walk you through the process of setting up the Locutus bot. Foll
 3. [Setting up the config yaml](#setting-up-the-config-yaml)
 4. [Credentials for Google Sheets](#credentials-for-google-sheets)
 
-## 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
+# 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
 
 ### 1.1. Option 1: Download a precompiled `.jar`
 If you prefer to skip the compilation process, you can download a precompiled Locutus `.jar` file from the following location:
@@ -58,7 +58,7 @@ To run the Locutus `.jar` file, you need to have Java installed on your system. 
 5. Run the following command: `java -jar shadowJar-Locutus-1.0-SNAPSHOT.jar`.
    - This command executes the Locutus bot. If it's your first run, the application will generate a `config/config.yaml` file and then exit. You will need to configure this file before running the bot again.
 
-## 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
+# 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
 
 The Locutus bot requires a configuration file (`config.yaml`) to be set up with your P&W (Politics & War) and Discord details. Follow these steps to set up the `config.yaml` file:
 
@@ -75,7 +75,7 @@ The Locutus bot requires a configuration file (`config.yaml`) to be set up with 
 
 If the Locutus bot fails to load, check the error message. You may need to configure missing values in the `config.yaml` file.
 
-## 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
+# 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
 
 If you want to enable credentials for Google Sheets, follow these steps:
 
