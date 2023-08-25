@@ -20,8 +20,6 @@ Create an embassy channel in the embassy category
 
 # Set the rank required for opening embassies:
 
-The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
-
 ### `/settings_role autorole_alliance_rank`
 The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
 
@@ -41,20 +39,7 @@ The ingame rank required to get an alliance role. (default: member) Options: { L
 
 Ensure you are registered to the bot:
 
-<details><summary>### `/register`</summary>### `/register`
-Register your discord user with your Politics And War nation.
-
-**Arguments:**
-
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-
-
----
-
-</details>
+`/register`
 
 To open an embassy for yourself:
 

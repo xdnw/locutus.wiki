@@ -88,7 +88,7 @@ Use keywords for relevant results, or ask a question.
 
 # Overview of this Wiki
 
-- [hosting locutus](../hosting locutus)
+- [hosting locutus](../hosting_locutus)
 > 
 - [commands](../commands)
 > List and description of all commands.
@@ -98,7 +98,7 @@ Use keywords for relevant results, or ask a question.
 > List and description of all nation placeholders and filters.
 - [alliance_placeholders](../alliance_placeholders)
 > List and description of all alliance placeholders.
-- [initial setup](../initial setup)
+- [initial setup](../initial_setup)
 > Introduction
 > Inviting the bot to your discord server
 > Registering your nation
@@ -116,13 +116,13 @@ Use keywords for relevant results, or ask a question.
 > Setup a recruitment message
 > Send a test message
 > Other recruitment strategies
-- [blockade tools](../blockade tools)
+- [blockade tools](../blockade_tools)
 > Overview
 > Blockade Roles
 > Member unblockade requests
 > Target finder enemies blockading allies
 > See also
-- [beige cycling](../beige cycling)
+- [beige cycling](../beige_cycling)
 > Alerts When Enemies Are Beiged
 > Set member beige cycling requirements
 > Alerts when beige cycling violations occur
@@ -131,7 +131,7 @@ Use keywords for relevant results, or ask a question.
 > How to maximize your attacks during a war
 > What is beige cycling?
 > Example Beige cycling checklist:
-- [loan reporting](../loan reporting)
+- [loan reporting](../loan_reporting)
 > Loan Reporting Overview
 > Valid loan status
 > Adding, updating and removing a single loan
@@ -150,7 +150,7 @@ Use keywords for relevant results, or ask a question.
 > I've been banned from creating reports
 > I would like to help verify reports
 > Administrating reports (Locutus server only)
-- [announcements and opsec](../announcements and opsec)
+- [announcements and opsec](../announcements_and_opsec)
 > Overview
 > Prerequisite settings
 > Bulk mail
