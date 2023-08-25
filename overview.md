@@ -88,17 +88,17 @@ Use keywords for relevant results, or ask a question.
 
 # Overview of this Wiki
 
-- [hosting locutus](../hosting_locutus)
+- [hosting locutus](../wiki/hosting_locutus)
 > 
-- [commands](../commands)
+- [commands](../wiki/commands)
 > List and description of all commands.
-- [arguments](../arguments)
+- [arguments](../wiki/arguments)
 > List and description of all command arguments.
-- [nation_placeholders](../nation_placeholders)
+- [nation_placeholders](../wiki/nation_placeholders)
 > List and description of all nation placeholders and filters.
-- [alliance_placeholders](../alliance_placeholders)
+- [alliance_placeholders](../wiki/alliance_placeholders)
 > List and description of all alliance placeholders.
-- [initial setup](../initial_setup)
+- [initial setup](../wiki/initial_setup)
 > Introduction
 > Inviting the bot to your discord server
 > Registering your nation
@@ -106,23 +106,23 @@ Use keywords for relevant results, or ask a question.
 > Creating and registering roles
 > Remove a role alias
 > Setting your API Key
-- [embassies](../embassies)
+- [embassies](../wiki/embassies)
 > Creating embassy category
 > Set the rank required for opening embassies:
 > Open an embassy
-- [recruitment](../recruitment)
+- [recruitment](../wiki/recruitment)
 > Overview
 > Set an `INTERNAL_AFFAIRS` role
 > Setup a recruitment message
 > Send a test message
 > Other recruitment strategies
-- [blockade tools](../blockade_tools)
+- [blockade tools](../wiki/blockade_tools)
 > Overview
 > Blockade Roles
 > Member unblockade requests
 > Target finder enemies blockading allies
 > See also
-- [beige cycling](../beige_cycling)
+- [beige cycling](../wiki/beige_cycling)
 > Alerts When Enemies Are Beiged
 > Set member beige cycling requirements
 > Alerts when beige cycling violations occur
@@ -131,7 +131,7 @@ Use keywords for relevant results, or ask a question.
 > How to maximize your attacks during a war
 > What is beige cycling?
 > Example Beige cycling checklist:
-- [loan reporting](../loan_reporting)
+- [loan reporting](../wiki/loan_reporting)
 > Loan Reporting Overview
 > Valid loan status
 > Adding, updating and removing a single loan
@@ -141,7 +141,7 @@ Use keywords for relevant results, or ask a question.
 > Marking loan information as updated
 > Global Loan and Report alert channel
 > Player bank discord server
-- [reporting](../reporting)
+- [reporting](../wiki/reporting)
 > Reporting overview
 > What can be reported
 > Creating and editing a report
@@ -150,7 +150,7 @@ Use keywords for relevant results, or ask a question.
 > I've been banned from creating reports
 > I would like to help verify reports
 > Administrating reports (Locutus server only)
-- [announcements and opsec](../announcements_and_opsec)
+- [announcements and opsec](../wiki/announcements_and_opsec)
 > Overview
 > Prerequisite settings
 > Bulk mail

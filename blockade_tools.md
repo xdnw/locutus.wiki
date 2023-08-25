@@ -146,4 +146,4 @@ Allies with requests to have their blockade lifted are prioritized
 
 # See also
 
-[Locutus/Wiki/Escrow](../escrow)
+[Locutus/Wiki/Escrow](../wiki/escrow)
