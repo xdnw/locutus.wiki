@@ -65,6 +65,29 @@ If `alliance` requires the role in the guild for that alliance
 
 ---
 
+## /admin list multis
+`No description provided`
+
+**Arguments:**
+
+`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+`[-e listExpired]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
 ## /admin list_login_times
 `This command is public`
 
@@ -1506,7 +1529,7 @@ Only locks from game bans persist across restarts
 
 **Arguments:**
 
-`<alliance>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
 
 > A nation or alliance name, url or id, or a guild id
 
@@ -1720,6 +1743,20 @@ If `any` requires ony of the roles instead of all
 If `root` requires the role on the Locutus server
 If `guild` requires the role in the guild matching that id
 If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /building cost
+`This command is public`
+
+Get the cost a specific amount of buildings
+
+**Arguments:**
+
+`<build>` - [CityBuild](https://t.ly/maKT#citybuild)
+
+> City build json or url
+
 
 ---
 
@@ -3110,6 +3147,8 @@ Econ panel for members
 
 > A discord channel name or mention
 
+`[-d showDepositsInDms]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -3482,7 +3521,7 @@ If `alliance` requires the role in the guild for that alliance
 
 - `WhitelistPermission()`: Must be run in a guild whitelisted by the bot developer
 - `HasOffshore(value: {  })`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `RolePermission(value: { ECON_STAFF,ECON,ECON_GRANT_SELF })`: Must have the provided Locutus roles on discord
+- `RolePermission(value: { ECON_STAFF,ECON,ECON_WITHDRAW_SELF }, any: true)`: Must have the provided Locutus roles on discord
 If `any` requires ony of the roles instead of all
 If `root` requires the role on the Locutus server
 If `guild` requires the role in the guild matching that id
@@ -4075,6 +4114,20 @@ If `alliance` requires the role in the guild for that alliance
 
 ---
 
+## /help argument
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<argument>` - [Parser](https://t.ly/maKT#parser)
+
+`[-s skipOptionalArgs]` - [boolean](https://t.ly/maKT#boolean)
+
+
+---
+
 ## /help command
 `This command is public`
 
@@ -4086,6 +4139,34 @@ If `alliance` requires the role in the guild for that alliance
 
 > A discord slash command reference for the bot
 
+
+---
+
+## /help find_argument
+Locate a nation placeholder you are looking for.
+Use keywords for relevant results, or ask a question.
+
+**Arguments:**
+
+`<search>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`[instructions]` - [String](https://t.ly/maKT#string)
+
+`[-g useGPT]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-n numResults]` - [Integer](https://t.ly/maKT#integer)
+
+> A whole number
+
+**Required Permissions:**
+
+- `RolePermission(value: { AI_COMMAND_ACCESS })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -4590,7 +4671,10 @@ Calculate the costs of purchasing land (from current to max)
 ---
 
 ## /mail command
-Bulk send the result of a bot command to a list of nations
+Bulk send the result of a bot command to a list of nations in your alliance
+The command will run as each user
+Nations which are not registered or lack permission to use a command will result in an error
+It is recommended to review the output sheet before confirming and sending the results
 
 **Arguments:**
 
@@ -4624,6 +4708,7 @@ If `any` requires ony of the roles instead of all
 If `root` requires the role on the Locutus server
 If `guild` requires the role in the guild matching that id
 If `alliance` requires the role in the guild for that alliance
+- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
 
 ---
 
@@ -4644,6 +4729,8 @@ If `alliance` requires the role in the guild for that alliance
 
 ## /mail reply
 Reply to an in-game mail message
+Supports subject and body nation placeholders
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
 **Arguments:**
 
@@ -4682,6 +4769,11 @@ If `alliance` requires the role in the guild for that alliance
 `This command is public`
 
 Send in-game mail to a list of nations
+Supports subject and body nation placeholders
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+Append the channel id to the subject to direct responses there:
+`Hello Nation/12345678910`
+(Note: DM Borg to setup mail responses)
 
 **Arguments:**
 
@@ -4711,7 +4803,8 @@ Send in-game mail to a list of nations
 
 ## /mail sheet
 Bulk send in-game mail from a google sheet
-Columns: nation, subject, body
+Columns: `nation`, `subject`, `body`
+Other bulk mail commands forward to this command
 
 **Arguments:**
 
@@ -4908,6 +5001,20 @@ List the alliance rank changes of a nation or alliance members
 
 ---
 
+## /nation list bans
+`This command is public`
+
+View the list of bans for a nation id
+
+**Arguments:**
+
+`<nationId>` - [int](https://t.ly/maKT#int)
+
+> A whole number
+
+
+---
+
 ## /nation list inactive
 `This command is public`
 
@@ -5022,70 +5129,6 @@ Money trades are selling resources for close to $0 or buying for very large mone
 `[-a addBalance]` - [boolean](https://t.ly/maKT#boolean)
 
 > Return a deposits add command for each grouping
-
-
----
-
-## /nation report create
-`This command is public`
-
-Report a nation to the bot
-
-**Arguments:**
-
-`<type>` - [ReportType](https://t.ly/maKT#reporttype)
-
-`<target>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> Nation to report
-> (nation id, name or url)
-
-`<message>` - [String](https://t.ly/maKT#string)
-
-> Description of report
-> (A single line of text)
-
-`[-i imageEvidenceUrl]` - [String](https://t.ly/maKT#string)
-
-> Image evidence of report
-> (A single line of text)
-
-`[-u user]` - [User](https://t.ly/maKT#user)
-
-> User to report
-> (A discord user mention, or if a nation name, id or url if they are registered)
-
-`[-f forumPost]` - [String](https://t.ly/maKT#string)
-
-> Link to relevant forum post
-> (A single line of text)
-
-`[-m newsReport]` - [String](https://t.ly/maKT#string)
-
-> Link to relevant news post
-> (A single line of text)
-
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
-
-> A google spreadsheet id or url
-
-
----
-
-## /nation report list
-`This command is public`
-
-List the user reports made to the bot for a nation or user
-
-**Arguments:**
-
-`[-n nation]` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-`[-u user]` - [User](https://t.ly/maKT#user)
-
-> A discord user mention, or if a nation name, id or url if they are registered
 
 
 ---
@@ -5733,7 +5776,7 @@ Only locks from game bans persist across restarts
 
 **Arguments:**
 
-`<alliance>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
 
 > A nation or alliance name, url or id, or a guild id
 
@@ -5826,21 +5869,365 @@ Register your discord user with your Politics And War nation.
 
 ---
 
-## /role add
+## /report add
 `This command is public`
 
-Add discord role to a user
-See: `$self list`
+Report a nation or user's game behavior to the bot for things such as fraud
+Note: Submitting spam or maliciously false reports may result in being locked out of reporting commands
 
 **Arguments:**
 
-`<member>` - [Member](https://t.ly/maKT#member)
+`<type>` - [ReportType](https://t.ly/maKT#reporttype)
 
-> A discord user mention, or if a nation name, id or url if they are registered
+`<message>` - [String](https://t.ly/maKT#string)
 
-`<addRole>` - [Role](https://t.ly/maKT#role)
+> Description of report
+> (A single line of text)
 
-> A discord role name or mention
+`[nation]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> Nation to report
+> (nation id, name or url)
+
+`[discord_user_id]` - [Long](https://t.ly/maKT#long)
+
+> Discord user to report
+> (A whole number)
+
+`[-i imageEvidenceUrl]` - [String](https://t.ly/maKT#string)
+
+> Image evidence of report
+> (A single line of text)
+
+`[-p forum_post]` - [String](https://t.ly/maKT#string)
+
+> Link to relevant forum post
+> (A single line of text)
+
+`[-m news_post]` - [String](https://t.ly/maKT#string)
+
+> Link to relevant news post
+> (A single line of text)
+
+`[-u updateReport]` - [Report](https://t.ly/maKT#report)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+---
+
+## /report analyze
+`This command is public`
+
+Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors
+
+**Arguments:**
+
+`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+
+> nation id, name or url
+
+
+---
+
+## /report comment add
+`This command is public`
+
+Add a short comment to a report
+
+**Arguments:**
+
+`<report>` - [Report](https://t.ly/maKT#report)
+
+`<comment>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+---
+
+## /report comment delete
+`This command is public`
+
+Remove a comment on a report
+
+**Arguments:**
+
+`<report>` - [Report\[ReportPerms\]](https://t.ly/maKT#reportreportperms)
+
+`[nationCommenting]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> nation id, name or url
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+---
+
+## /report loan add
+Add a loan for a nation or alliance
+
+**Arguments:**
+
+`<receiver>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+
+> A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
+
+`[status]` - [Status](https://t.ly/maKT#status)
+
+> The status of a nation's loan
+
+`[-o overwriteLoan]` - [DBLoan\[GuildLoan\]](https://t.ly/maKT#dbloanguildloan)
+
+`[-p principal]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+`[-d dueDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+
+> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+`[-a allianceLending]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> An alliance name id or url
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report loan purge
+Delete all loan information
+
+**Arguments:**
+
+`[guildOrAllianceId]` - [Long](https://t.ly/maKT#long)
+
+> Purge all loans created by this guild or alliance id
+> (A whole number)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report loan remove
+Delete a loan for a nation or alliance
+Note: To delete all loans use the loan purge command
+
+**Arguments:**
+
+`<loan>` - [DBLoan\[GuildLoan\]](https://t.ly/maKT#dbloanguildloan)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report loan sheet
+Generate a google sheet of all loan information banks and alliances have submitted
+If no nations are provided, only the loans for this server are returned
+If no loan status is provided, all loans are returned
+
+**Arguments:**
+
+`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+`[-l loanStatus]` - [Set&lt;Status&gt;](https://t.ly/maKT#setstatus)
+
+> A comma separated list of the status of a nation's loan
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,ECON_STAFF }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report loan update
+Update a loan for a nation or alliance
+If no other arguments are provided, only the last updated date will be set
+
+**Arguments:**
+
+`<loan>` - [DBLoan\[GuildLoan\]](https://t.ly/maKT#dbloanguildloan)
+
+`[-p principal]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+`[-d dueDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+
+> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report loan update_all
+Mark all active loans by this guild as up to date
+It is useful for loan reporting to remain accurate
+
+**Arguments:**
+
+`[loanStatus]` - [Set&lt;Status&gt;](https://t.ly/maKT#setstatus)
+
+> A comma separated list of the status of a nation's loan
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report loan upload
+Import loan report data from a google sheet
+Expects the columns: Receiver, Principal, Remaining, Status, Due Date, Loan Date, Paid, Interest
+This is not affect member balances and is solely for sharing information with the public
+
+**Arguments:**
+
+`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+`[defaultStatus]` - [Status](https://t.ly/maKT#status)
+
+> The status of a nation's loan
+
+`[-o overwriteLoans]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-m overwriteSameNation]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-a addLoans]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,ECON }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report remove
+`This command is public`
+
+Remove a report of a nation or user
+
+**Arguments:**
+
+`<report>` - [Report\[ReportPerms\]](https://t.ly/maKT#reportreportperms)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+---
+
+## /report search
+`This command is public`
+
+List all reports about or submitted by a nation or user
+
+**Arguments:**
+
+`[-n nationIdReported]` - [Integer](https://t.ly/maKT#integer)
+
+> A whole number
+
+`[-d userIdReported]` - [Long](https://t.ly/maKT#long)
+
+`[-i reportingNation]` - [Integer](https://t.ly/maKT#integer)
+
+`[-u reportingUser]` - [Long](https://t.ly/maKT#long)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+---
+
+## /report sheet generate
+Generate a sheet of all the community reports for players
+
+**Arguments:**
+
+`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+**Required Permissions:**
+
+- `RolePermission(value: { INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,ECON_STAFF }, any: true)`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /report show
+`This command is public`
+
+View a report and its comments
+
+**Arguments:**
+
+`<report>` - [Report](https://t.ly/maKT#report)
 
 
 ---
@@ -5959,6 +6346,36 @@ If `alliance` requires the role in the guild for that alliance
 
 ---
 
+## /role mask
+Add or remove a role from a set of members on discord
+
+**Arguments:**
+
+`<members>` - [Set&lt;Member&gt;](https://t.ly/maKT#setmember)
+
+> A comma separated list of discord user mentions, or if a nation name, id or url if they are registered
+
+`<role>` - [Role](https://t.ly/maKT#role)
+
+> A discord role name or mention
+
+`<value>` - [boolean](https://t.ly/maKT#boolean)
+
+`[-r toggleMaskFromOthers]` - [boolean](https://t.ly/maKT#boolean)
+
+> If the role should be added or removed from all other members
+> If `value` is true, the role will be removed, else added
+
+**Required Permissions:**
+
+- `RolePermission(value: { ADMIN })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
 ## /role optOut
 `This command is public`
 
@@ -5968,30 +6385,6 @@ Opt out of war room relays and ia channel logging
 
 `[optOut=true]` - [boolean](https://t.ly/maKT#boolean)
 
-
----
-
-## /role remove
-Remove a role to a user
-See: `$self list`
-
-**Arguments:**
-
-`<member>` - [Member](https://t.ly/maKT#member)
-
-> A discord user mention, or if a nation name, id or url if they are registered
-
-`<addRole>` - [Role](https://t.ly/maKT#role)
-
-> A discord role name or mention
-
-**Required Permissions:**
-
-- `RolePermission(value: { INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF }, any: true)`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -6075,6 +6468,25 @@ If `alliance` requires the role in the guild for that alliance
 
 ---
 
+## /self add
+`This command is public`
+
+Add discord role to a user
+See: `$self list`
+
+**Arguments:**
+
+`<member>` - [Member](https://t.ly/maKT#member)
+
+> A discord user mention, or if a nation name, id or url if they are registered
+
+`<addRole>` - [Role](https://t.ly/maKT#role)
+
+> A discord role name or mention
+
+
+---
+
 ## /self create
 Allow a role to add/remove roles from users
 
@@ -6109,29 +6521,23 @@ List the self roles that you can assign yourself via the bot
 
 ---
 
-## /self mask
-Add or remove a role from a set of members on discord
+## /self remove
+Remove a role to a user
+See: `$self list`
 
 **Arguments:**
 
-`<members>` - [Set&lt;Member&gt;](https://t.ly/maKT#setmember)
+`<member>` - [Member](https://t.ly/maKT#member)
 
-> A comma separated list of discord user mentions, or if a nation name, id or url if they are registered
+> A discord user mention, or if a nation name, id or url if they are registered
 
-`<role>` - [Role](https://t.ly/maKT#role)
+`<addRole>` - [Role](https://t.ly/maKT#role)
 
 > A discord role name or mention
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
-
-`[-r toggleMaskFromOthers]` - [boolean](https://t.ly/maKT#boolean)
-
-> If the role should be added or removed from all other members
-> If `value` is true, the role will be removed, else added
-
 **Required Permissions:**
 
-- `RolePermission(value: { ADMIN })`: Must have the provided Locutus roles on discord
+- `RolePermission(value: { INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF }, any: true)`: Must have the provided Locutus roles on discord
 If `any` requires ony of the roles instead of all
 If `root` requires the role on the Locutus server
 If `guild` requires the role in the guild matching that id
@@ -6440,6 +6846,25 @@ If `alliance` requires the role in the guild for that alliance
 
 ## /settings_bank_access BANKER_WITHDRAW_LIMIT_INTERVAL
 The time period the withdraw limit applies to (defaults to 1 day)
+
+**Arguments:**
+
+`<timediff>` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+**Required Permissions:**
+
+- `RolePermission(value: { ADMIN })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /settings_bank_access GRANT_LIMIT_DELAY
+The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a user can grant using templates over this timeframe.
 
 **Arguments:**
 
@@ -7127,8 +7552,10 @@ If `alliance` requires the role in the guild for that alliance
 ---
 
 ## /settings_default registerApiKey
-API key found on: <https://politicsandwar.com/account/>
-Needed for alliance functions and information
+API key found at the bottom of: <https://politicsandwar.com/account/>
+Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
+Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
+![Api Key Example](https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png)
 
 **Arguments:**
 
@@ -7322,7 +7749,7 @@ If `alliance` requires the role in the guild for that alliance
 
 ## /settings_orbis_alerts AA_GROUND_UNIT_ALERTS
 The channel to send alerts when alliance ground units increase by 10% or more.
-See also: `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS`
+See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias: `GROUND_MILITARIZE_ALERT`
 
 **Arguments:**
 
@@ -7359,8 +7786,27 @@ If `alliance` requires the role in the guild for that alliance
 
 ---
 
+## /settings_orbis_alerts BAN_ALERT_CHANNEL
+The channel to receive alerts when any nation in the game is banned)
+
+**Arguments:**
+
+`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+**Required Permissions:**
+
+- `RolePermission(value: { ADMIN })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
 ## /settings_orbis_alerts DELETION_ALERT_CHANNEL
-The channel to receive alerts when a nation deletes (in all of orbis)
+The channel to receive alerts when any nation in the game deletes
 
 **Arguments:**
 
@@ -7456,6 +7902,26 @@ If `alliance` requires the role in the guild for that alliance
 
 ## /settings_orbis_alerts ORBIS_OFFICER_MMR_CHANGE_ALERTS
 The #channel to receive alerts when gov members increase MMR (top 80)
+
+**Arguments:**
+
+`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+**Required Permissions:**
+
+- `RolePermission(value: { ADMIN })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /settings_orbis_alerts REPORT_ALERT_CHANNEL
+The channel to receive alerts when any nation or user is reported to the bot
+See </report add:1141362798606176256>
 
 **Arguments:**
 
@@ -7654,7 +8120,7 @@ If `alliance` requires the role in the guild for that alliance
 ---
 
 ## /settings_role ASSIGNABLE_ROLES
-Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </role add:1015168434847363134> </role remove:1015168434847363134>
+Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </self add:1015168434847363135> </self remove:1015168434847363135>
 
 **Arguments:**
 
@@ -7792,7 +8258,7 @@ If `alliance` requires the role in the guild for that alliance
 ---
 
 ## /settings_role addAssignableRole
-Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </role add:1015168434847363134> </role remove:1015168434847363134>
+Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </self add:1015168434847363135> </self remove:1015168434847363135>
 
 **Arguments:**
 
@@ -8018,6 +8484,8 @@ If `alliance` requires the role in the guild for that alliance
 
 ## /settings_war_alerts DEFENSE_WAR_CHANNEL
 The #channel to receive alerts for defensive wars
+Members and `MILCOM are pinged for defensive wars
+To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: `
 
 **Arguments:**
 
@@ -8036,7 +8504,7 @@ If `alliance` requires the role in the guild for that alliance
 ---
 
 ## /settings_war_alerts ESPIONAGE_ALERT_CHANNEL
-The channel to get alerts when a member is spied
+The channel to get alerts when a member has their units spied successfully
 
 **Arguments:**
 
@@ -8111,6 +8579,9 @@ If `alliance` requires the role in the guild for that alliance
 
 ## /settings_war_alerts OFFENSIVE_WAR_CHANNEL
 The #channel to receive alerts for offensive wars
+Members and `FOREIGN_AFFAIRS` role are pinged for Do Not Raid (DNR) violations
+To set the `FOREIGN_AFFAIRS` role, see: `/role setalias locutusrole: FOREIGN_AFFAIRS discordrole: `
+Wars against inactive nones do not create alerts
 
 **Arguments:**
 
@@ -11190,6 +11661,7 @@ If `any` requires ony of the roles instead of all
 If `root` requires the role on the Locutus server
 If `guild` requires the role in the guild matching that id
 If `alliance` requires the role in the guild for that alliance
+- `HasOffshore(value: {  })`: Must be used in a Guild with a valid Locutus managed offshore setup
 
 ---
 
@@ -11345,6 +11817,7 @@ If `any` requires ony of the roles instead of all
 If `root` requires the role on the Locutus server
 If `guild` requires the role in the guild matching that id
 If `alliance` requires the role in the guild for that alliance
+- `HasOffshore(value: {  })`: Must be used in a Guild with a valid Locutus managed offshore setup
 
 ---
 
@@ -11436,6 +11909,7 @@ If `any` requires ony of the roles instead of all
 If `root` requires the role on the Locutus server
 If `guild` requires the role in the guild matching that id
 If `alliance` requires the role in the guild for that alliance
+- `HasOffshore(value: {  })`: Must be used in a Guild with a valid Locutus managed offshore setup
 
 ---
 
@@ -12660,9 +13134,9 @@ Find nations with high bounties
 
 **Arguments:**
 
-`[-r StrongerThan]` - [boolean](https://t.ly/maKT#boolean)
+`[-r onlyWeaker]` - [boolean](https://t.ly/maKT#boolean)
 
-`[-d FollowDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-n numResults=5]` - [Integer](https://t.ly/maKT#integer)
 
@@ -12855,13 +13329,13 @@ If `alliance` requires the role in the guild for that alliance
 ---
 
 ## /war find treasure
-Find nations that have a treasure
+Find nations in war range that have a treasure
 
 **Arguments:**
 
-`[-r StrongerThan]` - [boolean](https://t.ly/maKT#boolean)
+`[-r onlyWeaker]` - [boolean](https://t.ly/maKT#boolean)
 
-`[-d FollowDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-n numResults=5]` - [Integer](https://t.ly/maKT#integer)
 
@@ -13509,4 +13983,3 @@ e.g. `$who @borg`
 
 
 ---
-

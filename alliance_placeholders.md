@@ -18,6 +18,7 @@ For placeholders `{getLand}`
 For filters `#getLand>30`
 
 Use round brackets for arguments `#myFunction(123)`
+
 ---
 
 # Placeholders
@@ -1486,9 +1487,7 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-`This command is public`
-
-Get number of a specific military unit
+Get units at a specific date
 
 **Arguments:**
 
@@ -1496,6 +1495,17 @@ Get number of a specific military unit
 
 > Military unit name
 
+`<date>` - [long](https://t.ly/maKT#long)
+
+> A whole number
+
+**Required Permissions:**
+
+- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
 
 ---
 
@@ -1697,6 +1707,16 @@ Has any bounties placed on them to detonate a nuke
 
 ---
 
+## \#hasPriorBan
+`This command is public`
+
+If this nation has a previous ban attached to their nation or discord id
+
+`This command has no arguments`
+
+
+---
+
 ## \#hasProject
 `This command is public`
 
@@ -1787,6 +1807,16 @@ The modifier for infra damage
 `This command is public`
 
 If nation color matches the alliance color
+
+`This command has no arguments`
+
+
+---
+
+## \#isBanEvading
+`This command is public`
+
+If this nation has a ban attached to their nation or discord id that has not expired
 
 `This command has no arguments`
 
@@ -2128,4 +2158,3 @@ How many days the treasure is in said nation
 
 
 ---
-
