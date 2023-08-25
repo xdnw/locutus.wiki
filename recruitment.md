@@ -1,5 +1,3 @@
-# Overview
-
 Locutus can send recruitment messages. This does NOT require login/username/password. 
 Messages will only be sent if you have an active nation in a leadership position.
 Alliances with 9 or less members (non inactive) will also require an online nation on discord with the INTERNAL_AFFAIRS role

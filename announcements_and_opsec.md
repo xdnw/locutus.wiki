@@ -1,5 +1,3 @@
-# Overview
-
 This bot has tools for bulk communication, and for tracking leaks.
 - Bulk mail players using placeholders for names and other nation attributes
 - Create announcements, in-game mail, discord embeds, direct messages and invites that are unique to each user

@@ -88,80 +88,77 @@ Use keywords for relevant results, or ask a question.
 
 # Overview of this Wiki
 
-- [hosting locutus](../wiki/hosting_locutus)
-> Table of Contents
-> 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
-> 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
-> 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
-- [commands](../wiki/commands)
+### [hosting locutus](../wiki/hosting_locutus)
+> - Table of Contents
+> - 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
+> - 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
+> - 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
+### [commands](../wiki/commands)
 > List and description of all commands.
-- [arguments](../wiki/arguments)
+### [arguments](../wiki/arguments)
 > List and description of all command arguments.
-- [nation_placeholders](../wiki/nation_placeholders)
+### [nation_placeholders](../wiki/nation_placeholders)
 > List and description of all nation placeholders and filters.
-- [alliance_placeholders](../wiki/alliance_placeholders)
+### [alliance_placeholders](../wiki/alliance_placeholders)
 > List and description of all alliance placeholders.
-- [initial setup](../wiki/initial_setup)
-> Introduction
-> Inviting the bot to your discord server
-> Registering your nation
-> Registering your alliance
-> Creating and registering roles
-> Remove a role alias
-> Setting your API Key
-- [embassies](../wiki/embassies)
-> Creating embassy category
-> Set the rank required for opening embassies:
-> Open an embassy
-- [recruitment](../wiki/recruitment)
-> Overview
-> Set an `INTERNAL_AFFAIRS` role
-> Setup a recruitment message
-> Send a test message
-> Other recruitment strategies
-- [blockade tools](../wiki/blockade_tools)
-> Overview
-> Blockade Roles
-> Member unblockade requests
-> Target finder enemies blockading allies
-> See also
-- [beige cycling](../wiki/beige_cycling)
-> Alerts When Enemies Are Beiged
-> Set member beige cycling requirements
-> Alerts when beige cycling violations occur
-> Using Locutus to check if an enemy can be beiged
-> What is Beige
-> How to maximize your attacks during a war
-> What is beige cycling?
-> Example Beige cycling checklist:
-- [loan reporting](../wiki/loan_reporting)
-> Loan Reporting Overview
-> Valid loan status
-> Adding, updating and removing a single loan
-> Viewing loans
-> Using Sheets to bulk add, update or replace loans
-> Bulk deleting loans
-> Marking loan information as updated
-> Global Loan and Report alert channel
-> Player bank discord server
-- [reporting](../wiki/reporting)
-> Reporting overview
-> What can be reported
-> Creating and editing a report
-> Viewing reports
-> A report of me is false or no longer valid
-> I've been banned from creating reports
-> I would like to help verify reports
-> Administrating reports (Locutus server only)
-- [announcements and opsec](../wiki/announcements_and_opsec)
-> Overview
-> Prerequisite settings
-> Bulk mail
-> Reply to messages
-> Mail command results
-> Mail a google spreadsheet
-> Creating an announcement
-> Sending unique invites
-> Converting a screenshot to text
-> Finding a nation from a message or invite
-> Other announcement commands
+### [initial setup](../wiki/initial_setup)
+> - Introduction
+> - Inviting the bot to your discord server
+> - Registering your nation
+> - Registering your alliance
+> - Creating and registering roles
+> - Remove a role alias
+> - Setting your API Key
+### [embassies](../wiki/embassies)
+> - Creating embassy category
+> - Set the rank required for opening embassies:
+> - Open an embassy
+### [recruitment](../wiki/recruitment)
+> - Set an `INTERNAL_AFFAIRS` role
+> - Setup a recruitment message
+> - Send a test message
+> - Other recruitment strategies
+### [blockade tools](../wiki/blockade_tools)
+> - Blockade Roles
+> - Member unblockade requests
+> - Target finder enemies blockading allies
+> - See also
+### [beige cycling](../wiki/beige_cycling)
+> - Alerts When Enemies Are Beiged
+> - Set member beige cycling requirements
+> - Alerts when beige cycling violations occur
+> - Using Locutus to check if an enemy can be beiged
+> - What is Beige
+> - How to maximize your attacks during a war
+> - What is beige cycling?
+> - Example Beige cycling checklist:
+### [loan reporting](../wiki/loan_reporting)
+> - Loan Reporting Overview
+> - Valid loan status
+> - Adding, updating and removing a single loan
+> - Viewing loans
+> - Using Sheets to bulk add, update or replace loans
+> - Bulk deleting loans
+> - Marking loan information as updated
+> - Global Loan and Report alert channel
+> - Player bank discord server
+### [reporting](../wiki/reporting)
+> - Reporting overview
+> - What can be reported
+> - Creating and editing a report
+> - Viewing reports
+> - A report of me is false or no longer valid
+> - I've been banned from creating reports
+> - I would like to help verify reports
+> - Administrating reports (Locutus server only)
+### [announcements and opsec](../wiki/announcements_and_opsec)
+> - Prerequisite settings
+> - Bulk mail
+> - Reply to messages
+> - Mail command results
+> - Mail a google spreadsheet
+> - Creating an announcement
+> - Sending unique invites
+> - Converting a screenshot to text
+> - Finding a nation from a message or invite
+> - Other announcement commands

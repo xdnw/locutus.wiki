@@ -1,5 +1,3 @@
-# Overview
-
 Post a card to a channel, and optionally ping members or gov when a member is blockaded or unblockaded
 
 # Blockade Roles
