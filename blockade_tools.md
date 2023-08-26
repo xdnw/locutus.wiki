@@ -1,16 +1,6 @@
 Post a card to a channel, and optionally ping members or gov when a member is blockaded or unblockaded
 
-# Blockade Roles
-
-Link the blockade alert roles to a discord role (e.g. your member role)
-
-`/role setalias locutusrole: UNBLOCKADED_ALERT discordrole: `
-
-`/role setalias locutusrole: BLOCKADED_ALERT discordrole: `
-
-`/role setalias locutusrole: UNBLOCKADED_GOV_ROLE_ALERT discordrole: `
-
-## Set the blockade alert channels
+# Set the blockade alert channels
 
 ### `/settings_war_alerts blockaded_alerts`
 The #channel to receive alerts for blockades
@@ -41,6 +31,16 @@ The #channel to receive alerts for unblockades
 ---
 
 
+
+# Blockade Roles
+
+Link the blockade alert roles to a discord role (e.g. your member role)
+
+`/role setalias locutusrole: UNBLOCKADED_ALERT discordrole: `
+
+`/role setalias locutusrole: BLOCKADED_ALERT discordrole: `
+
+`/role setalias locutusrole: UNBLOCKADED_GOV_ROLE_ALERT discordrole: `
 
 # Member unblockade requests
 

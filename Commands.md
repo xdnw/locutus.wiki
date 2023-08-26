@@ -4131,7 +4131,7 @@ If `alliance` requires the role in the guild for that alliance
 ## /help command
 `This command is public`
 
-`No description provided`
+Show the description, usage information and permissions for a command
 
 **Arguments:**
 
@@ -4229,7 +4229,8 @@ If `alliance` requires the role in the guild for that alliance
 ## /help find_setting
 `This command is public`
 
-`No description provided`
+Locate a setting you are looking for.
+Use keywords for relevant results, or ask a question.
 
 **Arguments:**
 
@@ -4261,7 +4262,7 @@ If `alliance` requires the role in the guild for that alliance
 ## /help nation_placeholder
 `This command is public`
 
-`No description provided`
+Show the description, usage information and permissions for a nation placeholder
 
 **Arguments:**
 
@@ -5592,10 +5593,10 @@ e.g. `$who @borg`
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
 
 > The nations to get info about
-> (A comma separated list of nations, alliances and filters)
+> (A comma separated list of nations and alliances)
 
 `[sortBy]` - [NationPlaceholder](https://t.ly/maKT#nationplaceholder)
 
@@ -6987,13 +6988,8 @@ If `alliance` requires the role in the guild for that alliance
 ---
 
 ## /settings_bank_access addResourceChannel
-The #channel for users to request resources in.
-For multiple alliances, use the form:
-```
-#defaultChannel
-alliance1:#channel
-```
-
+Set the resource withdrawal channel to the current channel
+Do not specify an alliance to set the default withdraw channel
 
 **Arguments:**
 
@@ -12092,7 +12088,9 @@ If `alliance` requires the role in the guild for that alliance
 
 ## /transfer bulk
 Send multiple transfers to nations/alliances according to a sheet
-The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url), and then there must be a column named for each resource type you wish to transfer
+The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
+and then there must be a column named for each resource type you wish to transfer
+OR use a column called `resources` which has a resource list (e.g. a json object of the resources)
 
 **Arguments:**
 
@@ -13943,10 +13941,10 @@ e.g. `$who @borg`
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
 
 > The nations to get info about
-> (A comma separated list of nations, alliances and filters)
+> (A comma separated list of nations and alliances)
 
 `[sortBy]` - [NationPlaceholder](https://t.ly/maKT#nationplaceholder)
 

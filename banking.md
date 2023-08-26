@@ -1,0 +1,820 @@
+The bot can enable withdrawals from the local alliance bank, or a bot managed offshore.
+It is recommended to use an offshore as an alliance bank will be looted from wars.
+Enable banking on discord servers (such as for a player corporation) without an alliance by using an offshore.
+
+You can use the public offshore or setup your own.
+Automatic withdrawals for member deposits can be enabled.
+
+See also: [Deposits](../wiki/deposits)
+
+# Prerequisites
+
+Setting up member roles: [Registering Roles](../wiki/initial_setup#creating-and-registering-roles)
+
+If you are an alliance:
+
+### `/settings_default registeralliance`
+Your alliance id
+
+**Arguments:**
+
+`<alliances>` - [Set<DBAlliance>](https://t.ly/maKT#setdballiance)
+
+> A comma separated list of alliances
+
+
+
+---
+
+
+
+If you want to run your own offshore, or use the local bank:
+
+### `/settings_default registerapikey`
+API key found at the bottom of: <https://politicsandwar.com/account/>
+Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
+Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
+![Api Key Example](https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png)
+
+**Arguments:**
+
+`<apiKeys>` - [List<String>](https://t.ly/maKT#liststring)
+
+> Multiple words or text separated by spaces
+
+
+
+---
+
+
+
+# Using the public offshore
+
+Alliance or corporate accounts will hold the funds that you send to the offshore alliance in-game.
+
+Withdrawals will send from the offshore alliance to the receiver and deduct from your offshore account.
+
+This bot can track nation deposits with your alliance or corporation, but you are responsible for managing their balances in your guild.
+If member withdrawals are enabled, they will only be able to withdraw if you have sufficient funds in your offshore account.
+
+The bot owner runs the public offshore. For Locutus that is `Borg`.
+Use the who command to see the current offshore alliance
+
+`/who nationoralliances: Borg`
+
+Set that alliance as your offshore:
+
+### `/offshore add`
+Set the bot managed offshore for this guild
+The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` set, and the coalitions `offshore` and `offshoring` set to include the offshore alliance
+
+**Arguments:**
+
+`<offshoreAlliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> An alliance name id or url
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+
+
+<details><summary>Legal/Disclaimer</summary>Offshoring and bot services are non political, and should be assumed to continue operating regardless of any attacks on Borg.
+
+Borg is not an arbitration body. In-game drama or actions are not a concern if they do not break any game rules.
+
+If there is evidence of breaking game rules, relevant funds will be frozen until it can be resolved by game moderators.
+
+It is assumed whoever owns the discord has full authority to withdraw funds.
+
+Anyone given econ roles on discord can withdraw to whatever limits have been set via the bot.
+
+If the owner has been inactive without notice for over one month (both on discord and in-game), no one can access funds, nor is there a succession plan - funds can be transferred to stakeholders if there is reasonable claim. Reasonable claim can be considered:
+- Alliance leadership (in-game)
+- Discord admin perms
+- Deposits (sheet, bank log, Locutus etc.) (Alliance leader / admin takes precedence over deposits)
+
+If there is a dispute with the above process, it must be resolved by the people disputing it (not Borg).</details>
+
+# Offshoring funds
+
+## For my alliance
+
+**Option 1:** Send Via Same Alliance
+- Send from your alliance to the offshore alliance. No note is required
+
+**Option 2:** Send Via Other Alliance
+- Send from any alliance to the offshore alliance with the note `#alliance=1234`
+(where `1234` is your alliance id)
+
+**Option 3:** Via Trade
+(See below. Same instructions as corporate account)
+
+
+## For my corporation
+
+**Option 1:** Via Alliance Bank
+- Send the funds to the offshore alliance with the note `#guild=1234`
+(where `1234` is your guild id)
+[How-To: Obtaining Guild Id](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
+
+**Option 2:** Via Trade
+- Create a __private__ trade of either a `$0` ppu sell offer, or a food buy offer __over__ `$100,000` ppu.
+- Send the trade with a nation with bank access to an alliance using the offshore, who has provided credentials to the bot.
+  (i.e. the bot owner `Borg`)
+- Use the command `/trade accept` in your discord server for the account you wish to deposit into.
+
+<details><summary>### `/trade accept`</summary>### `/trade accept`
+Deposit your pending trades into your nation's holdings for this guild
+The receiver must be authenticated with the bot and have bank access in an alliance
+Only resources sold for $0 or food bought for cash are accepted
+
+**Arguments:**
+
+`<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
+
+> nation id, name or url
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+# For my nation
+
+You can deposit with an alliance or corporation that has enabled withdrawals.
+Alternatively join the Locutus Corporation server and open a ticket to deposit there:
+- <https://discord.gg/cUuskPDrB7>
+
+# Checking alliance/guild balance
+
+Use the command with either your alliance or guild id.
+The command must be run in the guild for that account.
+- [How-To: Obtaining Guild Id](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
+
+`/deposits check nationorallianceorguild: `
+
+# Using the local alliance
+
+It is recommended to use an offshore instead, to avoid loot losses.
+To enable offshoring using the local alliance, use your alliance url in:
+
+`/offshore add offshorealliance: `
+
+# Running your own offshore
+
+Go to the discord guild for your offshore, or create a new one if it does not exist.
+Ensure no other alliance is registered for that guild:
+
+`/settings delete key: ALLIANCE_ID`
+
+### Register the alliance and api key
+
+Set the alliance to the alliance for your offshore.
+
+`/settings_default registeralliance alliances: `
+
+Set the api key to someone with bank access in the offshore alliance.
+- For the api key, enable whitelisted access from the account page: <https://politicsandwar.com/account/>
+
+`/settings_default registerapikey apikeys: `
+
+### Set it as an offshore
+
+In the guild for your offshore, use the alliance id of the offshore:
+
+`/offshore add offshorealliance: `
+
+### Set the offshore in your alliance or corporation
+
+The same steps as using the public offshore, but use your offshore alliance id for:
+
+`/offshore add offshorealliance: `
+
+### Check deposits of alliances or guilds
+
+In the offshore server, as above, use the deposits command with the alliance or guild id you wish to check
+
+`/deposits check nationorallianceorguild: `
+
+### Adjust the balance of any alliance or corporation
+
+Deposits are automatically tracked, but you may need to adjust balances if funds are sent from another source, using the wrong note, or to set initial amounts.
+Use the alliance or guild id as the account, and then the amounts you wish to add.
+
+
+`/deposits add accounts:  amount:  note: #deposit`
+
+### Creating a new offshore (e.g. during war)
+
+In the offshore server, add the new offshore using the alliance id of the new offshore:
+
+`/offshore add offshorealliance: `
+
+Guilds using the previous offshore should be updated.
+You can manually add an offshore by going to the alliance or corporation discord which has an account and adding the alliance id of the offshore to the `offshore` coalition.
+
+`/coalition add alliances: id of offshore coalitionname: OFFSHORE`
+
+# Removing an offshore
+
+If you wish to stop using an offshore. In the alliance or corporation discord:
+
+`/coalition remove coalitionname: OFFSHORE`
+
+`/coalition remove coalitionname: OFFSHORING`
+
+Note: If a new offshore is created, use offshore add to add it. You should keep deleted alliances for deposit tracking purposes
+
+# Enabling member withdrawals
+
+### Set your member role:
+
+`/role setalias locutusrole: MEMBER discordrole: @someRole`
+
+### To allow members to use the offshore command or embed (if enabled)
+
+`/settings_bank_access member_can_withdraw enabled: true`
+
+### To enable a role to withdraw their own funds.
+(where someRole is the role needed to withdraw your own funds - you can set this to the member role if you’d like)
+
+`/role setalias locutusrole: ECON_WITHDRAW_SELF discordrole: @someRole`
+
+### To enable that role to withdraw:
+
+### `/settings_bank_access member_can_withdraw`
+Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false)
+
+**Arguments:**
+
+`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+
+
+### `/settings_bank_access addresourcechannel`
+Set the resource withdrawal channel to the current channel
+Do not specify an alliance to set the default withdraw channel
+
+**Arguments:**
+
+`[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> An alliance name id or url
+
+
+
+---
+
+
+
+### Allow members to offshore
+
+### `/settings_bank_access member_can_offshore`
+Whether members can use </offshore send:1015168434847363132> (true/false)
+
+**Arguments:**
+
+`<value>` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+
+
+### `/transfer offshore`
+Send the funds in the alliance bank to an alliance added to the `offshore` coalition in the bot
+Optionally specify warchest and offshoring account
+
+**Arguments:**
+
+`[to]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> Offshore alliance to send funds to
+> (An alliance name id or url)
+
+`[warchest={}]` - [Map<ResourceType, Double>](https://t.ly/maKT#mapresourcetype-double)
+
+> The amount of resources to keep in the bank
+> (A comma separated list of resources and their amounts)
+
+`[account]` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+
+> The account to offshore with (defaults to the sender alliance)
+> (A nation or alliance name, url or id, or a guild id)
+
+
+
+---
+
+
+
+### Optional Settings:
+
+### `/settings_bank_access member_can_withdraw_wartime`
+Whether members can withdraw during wartime (true/false)
+
+**Arguments:**
+
+`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+
+
+- last one, if their withdrawal limit ignores their grants when calculating total deposits
+
+
+### `/settings_bank_access withdraw_ignores_grants`
+Whether members's withdraw limit ignores their grants (true/false)
+
+**Arguments:**
+
+`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+
+
+# Transfer commands
+
+<details><summary>### `/transfer self`</summary>### `/transfer self`
+Withdraw from the alliance bank (your deposits)
+
+**Arguments:**
+
+`<transfer>` - [Map<ResourceType, Double>[NationDepositLimit]](https://t.ly/maKT#mapresourcetype-doublenationdepositlimit)
+
+> A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
+
+`[depositType=#deposit]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+
+> A DepositType optionally with a value and a city tag
+
+`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> The nation account to deduct from
+> (nation id, name or url)
+
+`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
+
+`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
+
+`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+
+> The tax account to deduct from
+> (A tax id or url)
+
+`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+
+> Deduct from the receiver's tax bracket account
+
+`[-m onlyMissingFunds]` - [boolean](https://t.ly/maKT#boolean)
+
+> Only send funds the receiver is lacking from the amount
+
+`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
+
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+
+`[-g token]` - [UUID](https://t.ly/maKT#uuid)
+
+> Universally Unique IDentifier
+
+`[-c convertCash]` - [boolean](https://t.ly/maKT#boolean)
+
+> Transfer valued at cash equivalent in nation holdings
+
+`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+
+> The mode for escrowing funds (e.g. if the receiver is blockaded)
+> Defaults to never
+> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
+
+`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+<details><summary>### `/transfer resources`</summary>### `/transfer resources`
+Transfer from the alliance bank (alliance deposits)
+
+**Arguments:**
+
+`<receiver>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+
+> A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
+
+`<transfer>` - [Map<ResourceType, Double>[AllianceDepositLimit]](https://t.ly/maKT#mapresourcetype-doublealliancedepositlimit)
+
+> A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
+
+`<depositType>` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+
+> A DepositType optionally with a value and a city tag
+
+`[-n nationAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> The nation account to deduct from
+> (nation id, name or url)
+
+`[-a senderAlliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
+
+`[-o allianceAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
+
+`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+
+> The tax account to deduct from
+> (A tax id or url)
+
+`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+
+> Deduct from the receiver's tax bracket account
+
+`[-m onlyMissingFunds]` - [boolean](https://t.ly/maKT#boolean)
+
+> Only send funds the receiver is lacking from the amount
+
+`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
+
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+
+`[-g token]` - [UUID](https://t.ly/maKT#uuid)
+
+> Universally Unique IDentifier
+
+`[-c convertCash]` - [boolean](https://t.ly/maKT#boolean)
+
+> Transfer valued at cash equivalent in nation holdings
+
+`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+
+> The mode for escrowing funds (e.g. if the receiver is blockaded)
+> Defaults to never
+> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
+
+`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+<details><summary>### `/transfer bulk`</summary>### `/transfer bulk`
+Send multiple transfers to nations/alliances according to a sheet
+The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
+and then there must be a column named for each resource type you wish to transfer
+OR use a column called `resources` which has a resource list (e.g. a json object of the resources)
+
+**Arguments:**
+
+`<sheet>` - [TransferSheet](https://t.ly/maKT#transfersheet)
+
+> A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource
+
+`<depositType>` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+
+> A DepositType optionally with a value and a city tag
+
+`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> The nation account to deduct from
+> (nation id, name or url)
+
+`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
+
+`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
+
+`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+
+> The tax account to deduct from
+> (A tax id or url)
+
+`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+
+> Deduct from the receiver's tax bracket account
+
+`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
+
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+
+`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+
+> The mode for escrowing funds (e.g. if the receiver is blockaded)
+> Defaults to never
+> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
+
+`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-k key]` - [UUID](https://t.ly/maKT#uuid)
+
+> Universally Unique IDentifier
+
+
+
+---
+
+</details>
+
+<details><summary>### `/transfer raws`</summary>### `/transfer raws`
+Disburse raw resources needed to operate cities
+
+**Arguments:**
+
+`<nationList>` - [NationList](https://t.ly/maKT#nationlist)
+
+> A comma separated list of nations, alliances and filters
+
+`<daysDefault>` - [double](https://t.ly/maKT#double)
+
+> Days of operation to send
+> (A decimal number)
+
+`[depositType=#tax]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+
+> The transfer note
+> Use `#IGNORE` to not deduct from deposits
+> (A DepositType optionally with a value and a city tag)
+
+`[-d noDailyCash]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not send money below the daily login bonus
+
+`[-c noCash]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not send ANY money
+
+`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> The nation account to deduct from
+> (nation id, name or url)
+
+`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
+
+`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
+
+`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+
+> The tax account to deduct from
+> (A tax id or url)
+
+`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+
+> Deduct from the receiver's tax bracket account
+
+`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
+
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+
+`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
+
+> Have the transfer valued as cash in nation holdings
+
+`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+
+> The mode for escrowing funds (e.g. if the receiver is blockaded)
+> Defaults to never
+> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
+
+`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+<details><summary>### `/transfer warchest`</summary>### `/transfer warchest`
+Transfer the missing resource amounts per city to a list of nations
+
+**Arguments:**
+
+`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+
+> A comma separated list of nations, alliances and filters
+
+`<resourcesPerCity>` - [Map<ResourceType, Double>](https://t.ly/maKT#mapresourcetype-double)
+
+> The resources each nation needs for each city
+> Only resources they are missing is sent
+> (A comma separated list of resources and their amounts)
+
+`[note]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+
+> The transfer note to use
+> Defaults to `#WARCHEST`
+> (A DepositType optionally with a value and a city tag)
+
+`[-s skipStockpile]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not check nation stockpile
+> Sends the full amount of resources to each nation
+
+`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> The nation account to deduct from
+> (nation id, name or url)
+
+`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
+
+`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
+
+`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+
+> The tax account to deduct from
+> (A tax id or url)
+
+`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+
+> Deduct from the receiver's tax bracket account
+
+`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
+
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+
+`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
+
+> Have the transfer valued as cash in nation holdings
+
+`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+
+> The mode for escrowing funds (e.g. if the receiver is blockaded)
+> Defaults to never
+> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
+
+`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+# Transfer limits
+
+Set how much a banker can withdraw by default each interval (default 1 day)
+
+### `/settings_bank_access banker_withdraw_limit`
+The daily withdraw limit (from the offshore) of non admins
+
+**Arguments:**
+
+`<amount>` - [long](https://t.ly/maKT#long)
+
+> A whole number
+
+
+
+---
+
+
+
+Override the default and set how much a nation can withdraw each interval
+
+### `/bank limits settransferlimit`
+Set the withdrawal limit (per interval) of a banker
+
+**Arguments:**
+
+`<nations>` - [Set<DBNation>](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+`<limit>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+
+
+---
+
+
+
+Note: It is recommended to set the global `BANKER_WITHDRAW_LIMIT` to a low value so that users who have no individual limit set do not have unwarranted access to funds
+Set the interval the limit applies to (e.g. 1h)
+
+### `/settings_bank_access banker_withdraw_limit_interval`
+The time period the withdraw limit applies to (defaults to 1 day)
+
+**Arguments:**
+
+`<timediff>` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+
+
+---
+
+
+
+# Offshore browser addon
+
+Userscript browser addon to more easily select / offshore the funds that you need.
+
+1\. Install TamperMonkey/GreaseMonkey add-in into your browser <https://www.tampermonkey.net/>
+
+2\. Click on the addon in your toolbar and select "Create new script"
+
+![](https://github.com/xdnw/locutus/blob/master/src/main/resources/img/create_script.png?raw=true)
+
+More info: <https://hibbard.eu/tampermonkey-tutorial/>
+
+3\. Copy the script from <https://gist.github.com/xdnw/59dfa64f2b7c22340647485d384a992b>
+
+and paste it in the Tampermonkey website and click File and Save.
+
+How to use the extension
+
+1.  Click the "Set Warchest" button to set the alliance warchest (i.e. funds that you don't want to offshore)
+
+![](https://github.com/xdnw/locutus/blob/master/src/main/resources/img/aawarchest.png?raw=true)
+
+1.  Enter the alliance to offshore to (and change Nation to Alliance)
+
+2.  Click the select all button
+
+3.  Click withdraw
+
+![](https://github.com/xdnw/locutus/blob/master/src/main/resources/img/selectall.png?raw=true)

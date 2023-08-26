@@ -898,17 +898,13 @@ Their gross income (GNI)
 ## \#getGroundStrength
 `This command is public`
 
-Effective ground strength with munitions, enemy air control, and daily rebuy
+Effective ground strength with munitions and enemy air control
 
 **Arguments:**
 
 `<munitions>` - [boolean](https://t.ly/maKT#boolean)
 
 `<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
-
-`<includeRebuy>` - [double](https://t.ly/maKT#double)
-
-> A decimal number
 
 
 ---
@@ -1407,7 +1403,11 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-`This command has no arguments`
+**Arguments:**
+
+`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
+
+> 4 decimal numbers representing barracks, factory, hangar, drydock
 
 
 ---

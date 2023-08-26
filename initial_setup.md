@@ -1,5 +1,3 @@
-# Introduction
-
 Locutus is a bot on the discord server which assists with war calculations and alliance affairs for the game Politics and War. To get started, add the bot to your server.""",
 
 Support Server: [<kbd> <br> Discord Support Server <br> </kbd>][Link]
@@ -148,7 +146,7 @@ Here is a list of all the roles:
 - `TREASURE_ALERT_OPT_OUT`  | requires setting `TREASURE_ALERT_CHANNEL` - Does not receive treasure alerts (even with the treasure alert role)
 - `ENEMY_BEIGE_ALERT_AUDITOR`  | requires setting `ENEMY_BEIGED_ALERT_VIOLATIONS` - Role to receive pings when an enemy gets beiged
 - `GROUND_MILITARIZE_ALERT`  | requires setting `AA_GROUND_UNIT_ALERTS` - Role to receive pings when alliances militarize
-- `AI_COMMAND_ACCESS`  | requires setting `AA_GROUND_UNIT_ALERTS` - Access to AI commands on the discord server
+- `AI_COMMAND_ACCESS`  - Access to AI commands on the discord server
 
 
 # Remove a role alias

@@ -5,7 +5,7 @@ Alliances with 9 or less members (non inactive) will also require an online nati
 
 # Set an `INTERNAL_AFFAIRS` role
 
-`/role setalias locutusrole: INTERNAL_AFFAIRS discordrole: `
+`/role setalias locutusrole: INTERNAL_AFFAIRS discordrole: @discordRole`
 
 # Setup a recruitment message
 

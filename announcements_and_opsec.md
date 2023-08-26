@@ -179,7 +179,7 @@ Other bulk mail commands forward to this command
 
 
 
-# Creating an announcement
+# Sending unique announcements
 
 Supports sending dms, mail and clickable discord embeds
 
