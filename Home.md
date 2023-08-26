@@ -75,13 +75,21 @@ Use keywords for relevant results, or ask a question.
 Locate a setting you are looking for.
 Use keywords for relevant results, or ask a question.
 
+`/help find_setting`
+
+
 
 ---
 
 
 
 Show the description, usage information and permissions for a nation placeholder
-> - Introduction
+
+`/help nation_placeholder`
+
+# Overview of this Wiki
+
+### [initial setup](../wiki/initial_setup)
 > - Inviting the bot to your discord server
 > - Registering your nation
 > - Registering your alliance
