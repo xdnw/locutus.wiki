@@ -82,6 +82,12 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 
 
+**Alternatively** you can use the coalition command in your  to set `OFFSHORE` to the desired offshore alliance, and ensure `OFFSHORING` is empty
+
+`/coalition create alliances:  coalitionname: OFFSHORE`
+
+`/coalition delete coalitionname: OFFSHORING`
+
 <details><summary>Legal/Disclaimer</summary>Offshoring and bot services are non political, and should be assumed to continue operating regardless of any attacks on Borg.
 
 Borg is not an arbitration body. In-game drama or actions are not a concern if they do not break any game rules.
@@ -167,6 +173,16 @@ To enable offshoring using the local alliance, use your alliance url in:
 
 `/offshore add offshorealliance: `
 
+**Alternatively** you can use the coalition command to set both `OFFSHORE` and `OFFSHORING` to your alliance
+
+`/coalition add alliances:  coalitionname: OFFSHORE`
+
+`/coalition add alliances:  coalitionname: OFFSHORING`
+
+And no other values are set:
+
+`/coalition list`
+
 # Running your own offshore
 
 Go to the discord guild for your offshore, or create a new one if it does not exist.
@@ -191,11 +207,31 @@ In the guild for your offshore, use the alliance id of the offshore:
 
 `/offshore add offshorealliance: `
 
+**Alternatively**, you can use the coalition command to set both `OFFSHORE` and `OFFSHORING` to your offshore alliance
+
+`/coalition add alliances:  coalitionname: OFFSHORE`
+
+`/coalition add alliances:  coalitionname: OFFSHORING`
+
+And ensure ONLY past offshores (not connected to any other guild) are set as those coalitions
+
+`/coalition list`
+
 ### Set the offshore in your alliance or corporation
 
-The same steps as using the public offshore, but use your offshore alliance id for:
+Go to the guild you have setup for your alliance or corporation, and use the offshore add command with the alliance id of your offshore:
 
 `/offshore add offshorealliance: `
+
+**Alternatively**:
+1. In your alliance/corporation server, use the coalition command to set `OFFSHORE` and ensure `OFFSHORING` is not set
+
+`/coalition add alliances:  coalitionname: OFFSHORE`
+`/coalition delete coalitionname: OFFSHORING`
+
+2. In your offshore server, add your alliance id (if an alliance) or guild id (if corporation) to the `OFFSHORING` coalition
+
+`/coalition add alliances:  coalitionname: OFFSHORING`
 
 ### Check deposits of alliances or guilds
 

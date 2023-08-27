@@ -3642,6 +3642,12 @@ Create a new build grant template
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
@@ -3692,6 +3698,12 @@ Create a new city grant template
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+
+`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -3748,6 +3760,12 @@ Create a new infra grant template
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
@@ -3798,6 +3816,12 @@ Create a new land grant template
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+
+`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -3850,6 +3874,12 @@ Create a new project grant template
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
@@ -3900,6 +3930,12 @@ Create a new raws grant template
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+
+`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -3957,6 +3993,12 @@ Create a new warchest grant template
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+
+`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -4093,6 +4135,12 @@ If `alliance` requires the role in the guild for that alliance
 `<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
 
 > nation id, name or url
+
+`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-i ignore]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-p customValue]` - [String](https://t.ly/maKT#string)
 
@@ -4893,7 +4941,9 @@ Get info about your own nation
 ## /modal create
 `This command is public`
 
-`No description provided`
+Create a discord modal for a bot command
+This will make a popup prompting for the command arguments you specify and submit any defaults you provide
+Note: This is intended to be used in conjuction with the card command
 
 **Arguments:**
 
@@ -4903,11 +4953,13 @@ Get info about your own nation
 
 `<arguments>` - [List&lt;String&gt;](https://t.ly/maKT#liststring)
 
-> Multiple words or text separated by spaces
+> A comma separated list of the command arguments to prompt for
+> (Multiple words or text separated by spaces)
 
 `[defaults]` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The json string of the default arguments and values you want to submit to the command
+> (A single line of text)
 
 
 ---
@@ -6756,7 +6808,7 @@ In the form:
 #cities<10:505X
 #cities>=10:0250
 ```
-All nation filters are supported
+All nation filters are supported. Use `*` as the city filter to match all nations.
 
 **Arguments:**
 
@@ -6803,7 +6855,7 @@ In the form:
 #cities<10:505X
 #cities>=10:0250
 ```
-All nation filters are supported
+All nation filters are supported. Use `*` as the city filter to match all nations.
 
 **Arguments:**
 
@@ -8160,6 +8212,7 @@ See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
 - </role clearallianceroles:1015168434847363134>
 - </settings_role autorole_alliance_rank:1104571317719670888>
+- </settings_role autorole_member_apps:1104571317719670888>
 - </settings_role autorole_top_x:1104571317719670888>
 
 **Arguments:**
@@ -8223,6 +8276,25 @@ List of roles to autorole from ally servers
 `<roles>` - [Set&lt;Roles&gt;](https://t.ly/maKT#setroles)
 
 > A comma separated list of bot Roles
+
+**Required Permissions:**
+
+- `RolePermission(value: { ADMIN })`: Must have the provided Locutus roles on discord
+If `any` requires ony of the roles instead of all
+If `root` requires the role on the Locutus server
+If `guild` requires the role in the guild matching that id
+If `alliance` requires the role in the guild for that alliance
+
+---
+
+## /settings_role AUTOROLE_MEMBER_APPS
+Whether member and applicant roles are automatically added or removed.
+Note: Set `WAR_ALERT_FOR_OFFSHORES` to false to not give member roles to offshore nations
+Cannot be used in conjuction with `AUTOROLE_ALLY_GOV`
+
+**Arguments:**
+
+`<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
