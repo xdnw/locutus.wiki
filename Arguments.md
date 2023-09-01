@@ -139,43 +139,13 @@ Examples:
 `No examples provided`
 
 ---
+## `List<[String](#String)>\[GuildCoalition,Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `List<[String](#String)>\[NationAttributeCallable,Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `List<[String](#String)>\[Autocomplete,GuildCoalition\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `String`
-A single line of text
-
-Examples:
-- hello
----
-## `String\[TextArea\]`
-A single line of text
-
-Examples:
-- hello
----
-## `String\[GuildCoalition\]`
-A name for a default or custom Locutus coalition
-
-`No examples provided`
-
----
-## `String\[Autoparse\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `String\[Autocomplete,GuildCoalition\]`
 `No description provided`
 
 `No examples provided`
@@ -206,6 +176,36 @@ Examples:
 
 Examples:
 - 1,2,5
+---
+## `String\[TextArea\]`
+A single line of text
+
+Examples:
+- hello
+---
+## `String`
+A single line of text
+
+Examples:
+- hello
+---
+## `String\[GuildCoalition\]`
+A name for a default or custom Locutus coalition
+
+`No examples provided`
+
+---
+## `String\[Autoparse\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `String\[GuildCoalition,Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
 ---
 ## `Set<[Member](#Member)>`
 A comma separated list of discord user mentions, or if a nation name, id or url if they are registered
@@ -370,6 +370,28 @@ Examples:
 `No examples provided`
 
 ---
+## `CommandBehavior`
+The behavior for a command button
+
+Options:
+- **DELETE_MESSAGE**
+- **UNDO_REACTION**
+- **DELETE_REACTIONS**
+- **DELETE_REACTION**
+- **EPHEMERAL**
+---
+## `Guild`
+A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
+
+Examples:
+- 647252780817448972
+---
+## `Guild\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `Set<[Role](#Role)>`
 A comma separated list of discord role names or mentions
 
@@ -388,28 +410,6 @@ Examples:
 
 `No examples provided`
 
----
-## `Guild`
-A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
-
-Examples:
-- 647252780817448972
----
-## `Guild\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `CommandBehavior`
-The behavior for a command button
-
-Options:
-- **DELETE_MESSAGE**
-- **UNDO_REACTION**
-- **DELETE_REACTIONS**
-- **DELETE_REACTION**
-- **EPHEMERAL**
 ---
 ## `TextChannel`
 A discord guild channel name or mention
@@ -495,8 +495,8 @@ Examples:
 - $53
 - {food=1}*1.5
 ---
-## `Map<[ResourceType](#ResourceType), [Double](#Double)>\[NationDepositLimit\]`
-A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
+## `Map<[ResourceType](#ResourceType), [Double](#Double)>\[AllianceDepositLimit\]`
+A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
 Examples:
 - {money=1.2,food=6}
@@ -504,8 +504,8 @@ Examples:
 - 5f 3$ 10.5c
 - $53
 ---
-## `Map<[ResourceType](#ResourceType), [Double](#Double)>\[AllianceDepositLimit\]`
-A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
+## `Map<[ResourceType](#ResourceType), [Double](#Double)>\[NationDepositLimit\]`
+A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
 
 Examples:
 - {money=1.2,food=6}
@@ -592,56 +592,138 @@ Options:
 - **STEEL**
 - **ALUMINUM**
 ---
-## `WarType`
-A war declaration type
+## `Rank`
+One of the default in-game position levels
 
 Options:
-- **raid**
-- **ordinary**
-- **attrition**
-- **nuclear**
+- **leader**
+- **heir**
+- **officer**
+- **member**
+- **applicant**
+- **remove**
+- **ban**
+- **unban**
+- **invite**
+- **uninvite**
 ---
-## `Report\[ReportPerms\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `Report`
-`No description provided`
-
-`No examples provided`
-
----
-## `Report\[ReportPerms,Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `Report\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `DBLoan\[GuildLoan\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `DBLoan\[Autocomplete,GuildLoan\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `DBWar`
-A war id or url
+## `Set<[DBNation](#DBNation)>`
+A comma separated list of nations, alliances and filters
 
 Examples:
-- https://politicsandwar.com/nation/war/timeline/war=1234
+- borg,AA:Cataclysm,#position>1
+---
+## `Set<[Project](#Project)>`
+A comma separated list of alliance projects
+
+`No examples provided`
+
+---
+## `DBAlliance`
+An alliance name id or url
+
+Examples:
+- 'Error 404'
+- 7413
+- https://politicsandwar.com/alliance/id=7413
+---
+## `DBAlliance\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `DBNation`
+nation id, name or url
+
+Examples:
+- Borg
+- <@664156861033086987>
+- Danzek
+- 189573
+- https://politicsandwar.com/nation/id=189573
+---
+## `DBNation\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `GuildDB`
+A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
+
+Examples:
+- 647252780817448972
+---
+## `CityBuild`
+City build json or url
+
+Examples:
+- city/id=371923
+- {city-json}
+- city/id=1{json-modifiers}
+---
+## `Set<[DBAlliance](#DBAlliance)>`
+A comma separated list of alliances
+
+Examples:
+- Cataclysm,790
+---
+## `Building`
+`No description provided`
+
+`No examples provided`
+
+---
+## `Coalition`
+One of the default Locutus coalition names
+
+Options:
+- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
+- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
+- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
+- **FA_FIRST: `Alliances to e.g. request peace before countering`**
+- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
+- **COUNTER: `Alliances to always counter`**
+- **IGNORE_FA: `Alliances to not ping fa for`**
+- **ENEMIES: `Enemies`**
+- **ALLIES: `Allies`**
+- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
+- **TRADE: ``**
+- **OFFSHORE: `Alliances that this guild offshores to`**
+- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
+- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
+- **UNTRACKED: `Dont track war alerts from these alliances`**
+- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
+- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
+- **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
+- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
+- **GROUND_ALERTS: `The coalition to use for alliance ground alerts. See setting: `AA_GROUND_UNIT_ALERTS``**
+---
+## `Coalition\[Autocomplete\]`
+`No description provided`
+
+Options:
+- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
+- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
+- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
+- **FA_FIRST: `Alliances to e.g. request peace before countering`**
+- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
+- **COUNTER: `Alliances to always counter`**
+- **IGNORE_FA: `Alliances to not ping fa for`**
+- **ENEMIES: `Enemies`**
+- **ALLIES: `Allies`**
+- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
+- **TRADE: ``**
+- **OFFSHORE: `Alliances that this guild offshores to`**
+- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
+- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
+- **UNTRACKED: `Dont track war alerts from these alliances`**
+- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
+- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
+- **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
+- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
+- **GROUND_ALERTS: `The coalition to use for alliance ground alerts. See setting: `AA_GROUND_UNIT_ALERTS``**
 ---
 ## `Roles`
 A discord role name, mention or id
@@ -731,252 +813,84 @@ Options:
 - **GROUND_MILITARIZE_ALERT: `Role to receive pings when alliances militarize`**
 - **AI_COMMAND_ACCESS: `Access to AI commands on the discord server`**
 ---
-## `GuildDB`
-A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
-
-Examples:
-- 647252780817448972
----
-## `DBNation`
-nation id, name or url
-
-Examples:
-- Borg
-- <@664156861033086987>
-- Danzek
-- 189573
-- https://politicsandwar.com/nation/id=189573
----
-## `DBNation\[Autocomplete\]`
+## `Report\[ReportPerms\]`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `TaxBracket`
-A tax id or url
-
-Examples:
-- tax_id=1234
-- https://politicsandwar.com/index.php?id=15&tax_id=1234
----
-## `TaxBracket\[Autocomplete\]`
+## `Report`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `Set<[DBNation](#DBNation)>`
-A comma separated list of nations, alliances and filters
-
-Examples:
-- borg,AA:Cataclysm,#position>1
----
-## `Set<[Project](#Project)>`
-A comma separated list of alliance projects
-
-`No examples provided`
-
----
-## `DBAlliance`
-An alliance name id or url
-
-Examples:
-- 'Error 404'
-- 7413
-- https://politicsandwar.com/alliance/id=7413
----
-## `DBAlliance\[Autocomplete\]`
+## `Report\[Autocomplete\]`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `Building`
+## `Report\[ReportPerms,Autocomplete\]`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `Safety`
-Spy safety level
+## `DBLoan\[GuildLoan\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `DBLoan\[GuildLoan,Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `DBWar`
+A war id or url
+
+Examples:
+- https://politicsandwar.com/nation/war/timeline/war=1234
+---
+## `WarType`
+A war declaration type
 
 Options:
-- **QUICK**
-- **NORMAL**
-- **COVERT**
+- **raid**
+- **ordinary**
+- **attrition**
+- **nuclear**
 ---
-## `NationList`
-A comma separated list of nations, alliances and filters
-
-Examples:
-- borg,AA:Cataclysm,#position>1
----
-## `EscrowMode`
-The mode for escrowing funds for a transfer, such as when a receiver is blockaded
-
-Options:
-- **NEVER**
-- **WHEN_BLOCKADED**
-- **ALWAYS**
----
-## `DepositTypeInfo`
-A DepositType optionally with a value and a city tag
-
-Examples:
-- #grant #city=1
----
-## `DepositTypeInfo\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `List<[ResourceType](#ResourceType)>`
-A comma separated list of resource types
-
-Examples:
-- aluminum
-- money
-- `*`
-- manu
-- raws
-- !food
----
-## `Set<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)>`
-A comma separated list of nations, alliances and guild ids
-
-Examples:
-- borg,AA:Cataclysm,647252780817448972
----
-## `NationOrAllianceOrGuild`
-A nation or alliance name, url or id, or a guild id
-
-Examples:
-- Borg
-- alliance/id=7452
-- 647252780817448972
----
-## `NationOrAllianceOrGuild\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `Set<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)>`
-A comma separated list of nations, alliances, guild ids and tax ids or urls
-
-Examples:
-- borg,AA:Cataclysm,647252780817448972
----
-## `NationOrAllianceOrGuildOrTaxid`
-A nation or alliance name, url or id, or a guild id, or a tax id or url
-
-Examples:
-- Borg
-- alliance/id=7452
-- 647252780817448972
-- tax_id=1234
----
-## `NationOrAllianceOrGuildOrTaxid\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `NationPlaceholder`
+## `NationAttributeDouble`
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
 Examples:
-- {nation}
+- score
+- ships
+- land
+- getCitiesSince(5d)
 ---
-## `NationPlaceholder\[Autocomplete\]`
+## `NationAttributeDouble\[Autocomplete\]`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `Set<[Operation](#Operation)>`
-A comma separated list of spy operation types
-
-`No examples provided`
-
----
-## `NationOrAlliance`
-A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
+## `NationAttribute`
+A completed nation attribute that accepts no arguments, returns an object, typically a string, number, boolean or enum
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
 Examples:
-- Borg
-- https://politicsandwar.com/alliance/id=1234
-- aa:1234
----
-## `NationOrAlliance\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `Set<[NationOrAlliance](#NationOrAlliance)>`
-A comma separated list of nations and alliances
-
-Examples:
-- borg,AA:Cataclysm
----
-## `Coalition`
-One of the default Locutus coalition names
-
-Options:
-- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
-- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
-- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
-- **FA_FIRST: `Alliances to e.g. request peace before countering`**
-- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
-- **COUNTER: `Alliances to always counter`**
-- **IGNORE_FA: `Alliances to not ping fa for`**
-- **ENEMIES: `Enemies`**
-- **ALLIES: `Allies`**
-- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
-- **TRADE: ``**
-- **OFFSHORE: `Alliances that this guild offshores to`**
-- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
-- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
-- **UNTRACKED: `Dont track war alerts from these alliances`**
-- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
-- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
-- **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
-- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
-- **GROUND_ALERTS: `The coalition to use for alliance ground alerts. See setting: `AA_GROUND_UNIT_ALERTS``**
----
-## `Coalition\[Autocomplete\]`
-`No description provided`
-
-Options:
-- **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
-- **DNR_MEMBER: `Alliances to include members of in the Do Not Raid list`**
-- **CAN_RAID: `Alliances to not include in the Do Not Raid list`**
-- **FA_FIRST: `Alliances to e.g. request peace before countering`**
-- **CAN_RAID_INACTIVE: `Alliances to not include inactives in the Do Not Raid list`**
-- **COUNTER: `Alliances to always counter`**
-- **IGNORE_FA: `Alliances to not ping fa for`**
-- **ENEMIES: `Enemies`**
-- **ALLIES: `Allies`**
-- **MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`**
-- **TRADE: ``**
-- **OFFSHORE: `Alliances that this guild offshores to`**
-- **OFFSHORING: `Alliances that offshore to this alliance's bank`**
-- **TRACK_DEPOSITS: `Alliances to track the deposits of`**
-- **UNTRACKED: `Dont track war alerts from these alliances`**
-- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
-- **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
-- **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
-- **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
-- **GROUND_ALERTS: `The coalition to use for alliance ground alerts. See setting: `AA_GROUND_UNIT_ALERTS``**
----
-## `Set<[BeigeReason](#BeigeReason)>`
-A comma separated list of beige reasons for defeating an enemy in war
-
-`No examples provided`
-
+- color
+- war_policy
+- continent
+- city(1)
 ---
 ## `ICommand`
 A discord slash command reference for the bot
@@ -996,21 +910,6 @@ A comma separated list of the status of a nation's loan
 `No examples provided`
 
 ---
-## `ParametricCallable\[NationAttributeCallable\]`
-The name of a nation attribute
-See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
-Examples:
-- color
-- war_policy
-- continent
----
-## `ParametricCallable\[NationAttributeCallable,Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
 ## `Map<[CityRanges](#CityRanges), Set<[BeigeReason](#BeigeReason)>>`
 A map of city ranges to a list of beige reasons for defeating an enemy in war
 Priority is first to last (so put defaults at the bottom)
@@ -1018,82 +917,6 @@ Priority is first to last (so put defaults at the bottom)
 Examples:
 - c1-9:*
 c10+:INACTIVE,VACATION_MODE,APPLICANT
----
-## `Status`
-The status of a nation's loan
-
-Options:
-- **OPEN**
-- **CLOSED**
-- **EXTENDED**
-- **MISSED_PAYMENT**
-- **DEFAULTED**
----
-## `Status\[Autocomplete\]`
-`No description provided`
-
-Options:
-- **OPEN**
-- **CLOSED**
-- **EXTENDED**
-- **MISSED_PAYMENT**
-- **DEFAULTED**
----
-## `Map<[NationFilter](#NationFilter), [Integer](#Integer)>`
-A map of nation filters to tax ids
-All nation filters are supported (e.g. roles)
-Priority is first to last (so put defaults at the bottom)
-
-Examples:
-- #cities<10:1
-#cities>=10:2
----
-## `MMRMatcher`
-An string matching for a nation's military buildings (MMR)
-In the form `505X` where `X` is any military building
-
-`No examples provided`
-
----
-## `MMRMatcher\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `TemplateTypes`
-A category for a grant template
-
-Options:
-- **CITY**
-- **PROJECT**
-- **INFRA**
-- **LAND**
-- **BUILD**
-- **WARCHEST**
-- **RAWS**
----
-## `AGrantTemplate`
-The name of a created grant template
-
-`No examples provided`
-
----
-## `AGrantTemplate\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `Map<[NationFilter](#NationFilter), [MMRMatcher](#MMRMatcher)>`
-A map of nation filters to MMR
-Use X for any military building
-All nation filters are supported (e.g. roles)
-Priority is first to last (so put defaults at the bottom)
-
-Examples:
-- #cities<10:505X
-#cities>=10:0250
 ---
 ## `BeigeReason`
 A reason beiging and defeating an enemy in war
@@ -1123,6 +946,71 @@ Options:
 - **DO_NOT_RAID**
 - **NO_REASON**
 ---
+## `AGrantTemplate`
+The name of a created grant template
+
+`No examples provided`
+
+---
+## `AGrantTemplate\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `TemplateTypes`
+A category for a grant template
+
+Options:
+- **CITY**
+- **PROJECT**
+- **INFRA**
+- **LAND**
+- **BUILD**
+- **WARCHEST**
+- **RAWS**
+---
+## `ParametricCallable\[NationAttributeCallable\]`
+The name of a nation attribute
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+
+Examples:
+- color
+- war_policy
+- continent
+---
+## `ParametricCallable\[NationAttributeCallable,Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `Status`
+The status of a nation's loan
+
+Options:
+- **OPEN**
+- **CLOSED**
+- **EXTENDED**
+- **MISSED_PAYMENT**
+- **DEFAULTED**
+---
+## `Status\[Autocomplete\]`
+`No description provided`
+
+Options:
+- **OPEN**
+- **CLOSED**
+- **EXTENDED**
+- **MISSED_PAYMENT**
+- **DEFAULTED**
+---
+## `Set<[BeigeReason](#BeigeReason)>`
+A comma separated list of beige reasons for defeating an enemy in war
+
+`No examples provided`
+
+---
 ## `Map<[NationFilter](#NationFilter), [TaxRate](#TaxRate)>`
 A map of nation filters to tax rates
 All nation filters are supported (e.g. roles)
@@ -1131,6 +1019,34 @@ Priority is first to last (so put defaults at the bottom)
 Examples:
 - #cities<10:100/100
 #cities>=10:25/25
+---
+## `Map<[NationFilter](#NationFilter), [Integer](#Integer)>`
+A map of nation filters to tax ids
+All nation filters are supported (e.g. roles)
+Priority is first to last (so put defaults at the bottom)
+
+Examples:
+- #cities<10:1
+#cities>=10:2
+---
+## `DBCity`
+City url
+
+Examples:
+- city/id=371923
+---
+## `MMRMatcher`
+An string matching for a nation's military buildings (MMR)
+In the form `505X` where `X` is any military building
+
+`No examples provided`
+
+---
+## `MMRMatcher\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
 ---
 ## `CityRanges`
 A range of city counts (inclusive)
@@ -1141,6 +1057,22 @@ Examples:
 ---
 ## `CityRanges\[Autocomplete\]`
 `No description provided`
+
+`No examples provided`
+
+---
+## `Map<[NationFilter](#NationFilter), [MMRMatcher](#MMRMatcher)>`
+A map of nation filters to MMR
+Use X for any military building
+All nation filters are supported (e.g. roles)
+Priority is first to last (so put defaults at the bottom)
+
+Examples:
+- #cities<10:505X
+#cities>=10:0250
+---
+## `Set<[AuditType](#AuditType)>`
+A comma separated list of audit types
 
 `No examples provided`
 
@@ -1157,11 +1089,18 @@ Examples:
 `No examples provided`
 
 ---
-## `DBCity`
-City url
+## `Set<[AutoAuditType](#AutoAuditType)>`
+A comma separated list of auto audit types
+
+`No examples provided`
+
+---
+## `MMRInt`
+4 whole numbers representing barracks,factory,hangar,drydock
 
 Examples:
-- city/id=371923
+- 5553
+- 0/2/5/0
 ---
 ## `MMRDouble`
 4 decimal numbers representing barracks, factory, hangar, drydock
@@ -1176,36 +1115,23 @@ Examples:
 `No examples provided`
 
 ---
-## `MMRInt`
-4 whole numbers representing barracks,factory,hangar,drydock
-
-Examples:
-- 5553
-- 0/2/5/0
----
-## `Set<[NationAttribute](#NationAttribute)>`
-A comma separated list of nation attributes
-
-Examples:
-- warpolicy,color
----
 ## `Set<[Continent](#Continent)>`
 A comma separated list of continents, or `*`
 
 `No examples provided`
 
 ---
-## `Set<[AuditType](#AuditType)>`
-A comma separated list of audit types
+## `Set<[WarStatus](#WarStatus)>`
+A comma separated list of war statuses
 
-`No examples provided`
-
+Examples:
+- ACTIVE,EXPIRED
 ---
-## `Set<[AutoAuditType](#AutoAuditType)>`
-A comma separated list of auto audit types
+## `Set<[WarType](#WarType)>`
+A comma separated list of war declaration types
 
-`No examples provided`
-
+Examples:
+- ATTRITION,RAID
 ---
 ## `NationFilter`
 A comma separated list of filters (can include nations and alliances)
@@ -1213,11 +1139,59 @@ A comma separated list of filters (can include nations and alliances)
 Examples:
 - #position>1,#cities<=5
 ---
-## `Set<[WarStatus](#WarStatus)>`
-A comma separated list of war statuses
+## `Set<[NationAttribute](#NationAttribute)>`
+A comma separated list of nation attributes
 
 Examples:
-- ACTIVE,EXPIRED
+- warpolicy,color
+---
+## `AttackType`
+An attack type
+
+Options:
+- **GROUND**
+- **VICTORY**
+- **FORTIFY**
+- **Alliance Loot**
+- **Airstrike Infrastructure**
+- **Airstrike Soldiers**
+- **Airstrike Tanks**
+- **Airstrike Money**
+- **Airstrike Ships**
+- **Dogfight**
+- **NAVAL**
+- **PEACE**
+- **MISSILE**
+- **NUKE**
+---
+## `AutoRoleOption`
+Mode for automatically giving discord roles
+
+Options:
+- **FALSE: `No roles given`**
+- **ALL: `Alliance roles created for all (see: `AUTOROLE_TOP_X`)`**
+- **ALLIES: `Alliance roles created for allies (see: `allies` coalition)`**
+---
+## `AutoNickOption`
+Mode for automatically giving discord nicknames
+
+Options:
+- **FALSE: `No nickname given`**
+- **LEADER: `Set to leader name`**
+- **NATION: `Set to nation name`**
+- **DISCORD: `Set to discord name`**
+---
+## `Set<[AttackType](#AttackType)>`
+A comma separated list of attack types
+
+Examples:
+- GROUND,VICTORY
+---
+## `Set<[MilitaryUnit](#MilitaryUnit)>`
+A comma separated list of military units
+
+Examples:
+- SOLDIER,TANK,AIRCRAFT,SHIP,MISSILE,NUKE
 ---
 ## `DepositType`
 A note to use for a bank transfer
@@ -1236,77 +1210,6 @@ Options:
 - **WARCHEST**
 - **RAWS**
 - **EXPIRE**
----
-## `Set<[WarType](#WarType)>`
-A comma separated list of war declaration types
-
-Examples:
-- ATTRITION,RAID
----
-## `Set<[MilitaryUnit](#MilitaryUnit)>`
-A comma separated list of military units
-
-Examples:
-- SOLDIER,TANK,AIRCRAFT,SHIP,MISSILE,NUKE
----
-## `Set<[AttackType](#AttackType)>`
-A comma separated list of attack types
-
-Examples:
-- GROUND,VICTORY
----
-## `AutoNickOption`
-Mode for automatically giving discord nicknames
-
-Options:
-- **FALSE: `No nickname given`**
-- **LEADER: `Set to leader name`**
-- **NATION: `Set to nation name`**
-- **DISCORD: `Set to discord name`**
----
-## `ClearRolesEnum`
-Types of users to clear roles of
-
-Options:
-- **UNUSED**
-- **ALLIANCE**
-- **UNREGISTERED**
----
-## `ClearRolesEnum\[Autocomplete\]`
-`No description provided`
-
-Options:
-- **UNUSED**
-- **ALLIANCE**
-- **UNREGISTERED**
----
-## `Continent`
-Continent name
-
-Options:
-- **NORTH_AMERICA**
-- **SOUTH_AMERICA**
-- **EUROPE**
-- **AFRICA**
-- **ASIA**
-- **AUSTRALIA**
-- **ANTARCTICA**
----
-## `AutoRoleOption`
-Mode for automatically giving discord roles
-
-Options:
-- **FALSE: `No roles given`**
-- **ALL: `Alliance roles created for all (see: `AUTOROLE_TOP_X`)`**
-- **ALLIES: `Alliance roles created for allies (see: `allies` coalition)`**
----
-## `NationLootType`
-The reason for a nation's loot being known
-
-Options:
-- **ESPIONAGE**
-- **WAR_LOSS**
-- **ESTIMATE**
 ---
 ## `AlliancePermission`
 In-game permission in an alliance
@@ -1348,24 +1251,29 @@ Options:
 - **MANAGE_EMBARGOES**
 - **PROMOTE_SELF_TO_LEADER**
 ---
-## `AttackType`
-An attack type
+## `ClearRolesEnum`
+Types of users to clear roles of
 
 Options:
-- **GROUND**
-- **VICTORY**
-- **FORTIFY**
-- **Alliance Loot**
-- **Airstrike Infrastructure**
-- **Airstrike Soldiers**
-- **Airstrike Tanks**
-- **Airstrike Money**
-- **Airstrike Ships**
-- **Dogfight**
-- **NAVAL**
-- **PEACE**
-- **MISSILE**
-- **NUKE**
+- **UNUSED**
+- **ALLIANCE**
+- **UNREGISTERED**
+---
+## `ClearRolesEnum\[Autocomplete\]`
+`No description provided`
+
+Options:
+- **UNUSED**
+- **ALLIANCE**
+- **UNREGISTERED**
+---
+## `NationLootType`
+The reason for a nation's loot being known
+
+Options:
+- **ESPIONAGE**
+- **WAR_LOSS**
+- **ESTIMATE**
 ---
 ## `ReportType`
 `No description provided`
@@ -1384,19 +1292,17 @@ Options:
 - **PHISHING**
 - **BEHAVIOR_OOC**
 ---
-## `TreatyType`
-An in-game treaty type
+## `Continent`
+Continent name
 
 Options:
-- **NONE**
-- **MDP**
-- **MDOAP**
-- **ODP**
-- **ODOAP**
-- **PROTECTORATE**
-- **PIAT**
-- **NAP**
-- **NPT**
+- **NORTH_AMERICA**
+- **SOUTH_AMERICA**
+- **EUROPE**
+- **AFRICA**
+- **ASIA**
+- **AUSTRALIA**
+- **ANTARCTICA**
 ---
 ## `AllianceMetric`
 A locutus metric for alliances
@@ -1514,6 +1420,20 @@ Options:
 - **MISSILE_AVG**
 - **GROUND_PCT**
 ---
+## `TreatyType`
+An in-game treaty type
+
+Options:
+- **NONE**
+- **MDP**
+- **MDOAP**
+- **ODP**
+- **ODOAP**
+- **PROTECTORATE**
+- **PIAT**
+- **NAP**
+- **NPT**
+---
 ## `BeigeAlertMode`
 A mode for receiving alerts when a nation leaves beige
 
@@ -1523,35 +1443,6 @@ Options:
 - **NONES**
 - **NONES_INACTIVE_APPS**
 - **ANYONE_NOT_BLACKLISTED**
----
-## `Rank`
-One of the default in-game position levels
-
-Options:
-- **leader**
-- **heir**
-- **officer**
-- **member**
-- **applicant**
-- **remove**
-- **ban**
-- **unban**
-- **invite**
-- **uninvite**
----
-## `CityBuild`
-City build json or url
-
-Examples:
-- city/id=371923
-- {city-json}
-- city/id=1{json-modifiers}
----
-## `Set<[DBAlliance](#DBAlliance)>`
-A comma separated list of alliances
-
-Examples:
-- Cataclysm,790
 ---
 ## `Project`
 A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
@@ -1580,33 +1471,20 @@ Options:
 - **COVERT**
 - **ARCANE**
 ---
-## `NationAttribute`
-A completed nation attribute that accepts no arguments, returns an object, typically a string, number, boolean or enum
-To get the attribute for an attribute with arguments, you must provide a value in brackets
-See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+## `BeigeAlertRequiredStatus`
+A discord status for receiving alerts when a nation leaves beige
+
+Options:
+- **ONLINE**
+- **ONLINE_AWAY**
+- **ONLINE_AWAY_DND**
+- **ANY**
+---
+## `Set<[NationAttributeDouble](#NationAttributeDouble)>`
+A comma separated list of numeric nation attributes
 
 Examples:
-- color
-- war_policy
-- continent
-- city(1)
----
-## `NationAttributeDouble`
-A completed nation attribute that accepts no arguments and returns a number
-To get the attribute for an attribute with arguments, you must provide a value in brackets
-See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
-Examples:
-- score
-- ships
-- land
-- getCitiesSince(5d)
----
-## `NationAttributeDouble\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
+- score,soldiers
 ---
 ## `EnemyAlertChannelMode`
 An alert mode for the ENEMY_ALERT_CHANNEL when enemies leave beige
@@ -1616,26 +1494,148 @@ Options:
 - **PING_ROLE_IN_RANGE**
 - **PING_ROLE_ALL**
 ---
-## `Set<[NationAttributeDouble](#NationAttributeDouble)>`
-A comma separated list of numeric nation attributes
-
-Examples:
-- score,soldiers
----
 ## `Set<[AlliancePermission](#AlliancePermission)>`
 A comma separated list of In-game permission in an alliance
 
 `No examples provided`
 
 ---
-## `BeigeAlertRequiredStatus`
-A discord status for receiving alerts when a nation leaves beige
+## `List<[ResourceType](#ResourceType)>`
+A comma separated list of resource types
+
+Examples:
+- aluminum
+- money
+- `*`
+- manu
+- raws
+- !food
+---
+## `TaxBracket`
+A tax id or url
+
+Examples:
+- tax_id=1234
+- https://politicsandwar.com/index.php?id=15&tax_id=1234
+---
+## `TaxBracket\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `NationOrAllianceOrGuild`
+A nation or alliance name, url or id, or a guild id
+
+Examples:
+- Borg
+- alliance/id=7452
+- 647252780817448972
+---
+## `NationOrAllianceOrGuild\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `Set<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)>`
+A comma separated list of nations, alliances and guild ids
+
+Examples:
+- borg,AA:Cataclysm,647252780817448972
+---
+## `Set<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)>`
+A comma separated list of nations, alliances, guild ids and tax ids or urls
+
+Examples:
+- borg,AA:Cataclysm,647252780817448972
+---
+## `NationOrAllianceOrGuildOrTaxid`
+A nation or alliance name, url or id, or a guild id, or a tax id or url
+
+Examples:
+- Borg
+- alliance/id=7452
+- 647252780817448972
+- tax_id=1234
+---
+## `NationOrAllianceOrGuildOrTaxid\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `Safety`
+Spy safety level
 
 Options:
-- **ONLINE**
-- **ONLINE_AWAY**
-- **ONLINE_AWAY_DND**
-- **ANY**
+- **QUICK**
+- **NORMAL**
+- **COVERT**
+---
+## `NationList`
+A comma separated list of nations, alliances and filters
+
+Examples:
+- borg,AA:Cataclysm,#position>1
+---
+## `NationPlaceholder`
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+
+Examples:
+- {nation}
+---
+## `NationPlaceholder\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `Set<[Operation](#Operation)>`
+A comma separated list of spy operation types
+
+`No examples provided`
+
+---
+## `Set<[NationOrAlliance](#NationOrAlliance)>`
+A comma separated list of nations and alliances
+
+Examples:
+- borg,AA:Cataclysm
+---
+## `NationOrAlliance`
+A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
+
+Examples:
+- Borg
+- https://politicsandwar.com/alliance/id=1234
+- aa:1234
+---
+## `NationOrAlliance\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `EscrowMode`
+The mode for escrowing funds for a transfer, such as when a receiver is blockaded
+
+Options:
+- **NEVER**
+- **WHEN_BLOCKADED**
+- **ALWAYS**
+---
+## `DepositTypeInfo`
+A DepositType optionally with a value and a city tag
+
+Examples:
+- #grant #city=1
+---
+## `DepositTypeInfo\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
 ---
 ## `Map<[String](#String), [String](#String)>`
 `No description provided`
@@ -1651,6 +1651,12 @@ Options:
 ---
 ## `GPTProvider\[Autocomplete\]`
 `No description provided`
+
+`No examples provided`
+
+---
+## `Set<[ProviderType](#ProviderType)>`
+A comma separated list of provider types
 
 `No examples provided`
 
@@ -1743,12 +1749,6 @@ Options:
 - **CODE_SEARCH_BABBAGE_CODE_001**
 - **CODE_SEARCH_ADA_CODE_001**
 ---
-## `Set<[ProviderType](#ProviderType)>`
-A comma separated list of provider types
-
-`No examples provided`
-
----
 ## `SpreadSheet`
 A google spreadsheet id or url
 
@@ -1781,7 +1781,7 @@ Examples:
 `No examples provided`
 
 ---
-## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete,GuildLoan\]`
+## `List<Entry<[String](#String), [String](#String)>>\[GuildLoan,Autocomplete\]`
 `No description provided`
 
 `No examples provided`

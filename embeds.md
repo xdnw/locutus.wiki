@@ -247,6 +247,10 @@ Copy the message url for an embed
 
 # Remove a button from a template
 
+Copy the message url for an embed, and use the name of the button
+
+`/embed remove button message:  labels: button name`
+
 # Add a button to an embed
 
 ### `/embed add command`
@@ -286,10 +290,6 @@ Add a button to a discord embed from this bot which runs a command
 ---
 
 
-
-Copy the message url for an embed, and use the name of the button
-
-`/embed remove button message:  labels: button name`
 
 # Add a modal (prompt button) to an embed
 
