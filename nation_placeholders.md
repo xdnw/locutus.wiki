@@ -1423,11 +1423,7 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-**Arguments:**
-
-`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
-
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+`This command has no arguments`
 
 
 ---
@@ -1513,7 +1509,9 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1521,17 +1519,6 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](https://t.ly/maKT#long)
-
-> A whole number
-
-**Required Permissions:**
-
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
 
 ---
 

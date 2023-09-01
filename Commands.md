@@ -140,7 +140,7 @@ Force an update of all interview channels and print the results
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -206,7 +206,7 @@ Set the types of nations to receive automatic beige alerts for
 **Required Permissions:**
 
 - `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Role(BEIGE_ALERT,BEIGE_ALERT_OPT_OUT, any)`: Has the aliased roles on discord. 
+- `Role(BEIGE_ALERT/BEIGE_ALERT_OPT_OUT, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -652,7 +652,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM,INTERNAL_AFFAIRS,ECON,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -683,7 +683,7 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF,ECON, any)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -731,7 +731,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -819,7 +819,7 @@ Prefix a column with `total:` to force a total
 
 **Required Permissions:**
 
-- `Role(ECON,MILCOM,FOREIGN_AFFAIRS,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1042,7 +1042,7 @@ Set the archive status of the bot's announcement
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,MILCOM,ADMIN,FOREIGN_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/MILCOM/ADMIN/FOREIGN_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1773,7 +1773,7 @@ List members who can see a discord channel
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ADMIN, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ADMIN, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1790,7 +1790,7 @@ Close a war room, interview or embassy discord channel
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,MILCOM,ECON,ECON_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/MILCOM/ECON/ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1816,7 +1816,7 @@ Close inactive channels in a category
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1924,7 +1924,7 @@ List discord channels a member has access to
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ADMIN, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ADMIN, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3780,7 +3780,7 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 - `Whitelist()`: Must be run in a guild whitelisted by the bot developer
 - `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `Role(ECON_STAFF,ECON,ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON/ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4630,7 +4630,7 @@ Ranking of nations by how many advertisements they have registered (WIP)
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4663,7 +4663,7 @@ Set the discord category for an interview channel
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4687,7 +4687,7 @@ List the interview channels, by category + activity
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4707,7 +4707,7 @@ Settings: `REWARD_MENTOR` and `REWARD_REFERRAL`
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4879,7 +4879,7 @@ Set yourself as the referrer for a user
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,INTERVIEWER,MENTOR,RECRUITER, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/INTERVIEWER/MENTOR/RECRUITER, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4900,7 +4900,7 @@ Allowed categories: `INACTIVE,ENTRY,RAIDS,BANK,SPIES,BUILD,COUNTERS,TEST,ARCHIVE
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4915,7 +4915,7 @@ Force an update of all interview channels and print the results
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5497,7 +5497,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF,ECON)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5567,7 +5567,7 @@ Set the in-game position of a player in the alliance.
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5711,7 +5711,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM,ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6003,7 +6003,7 @@ If allies are specified, only offshores that are not allied with any of the alli
 
 **Required Permissions:**
 
-- `Role(ECON,MILCOM, any)`: Has the aliased roles on discord. 
+- `Role(ECON/MILCOM, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6073,7 +6073,7 @@ Optionally specify warchest and offshoring account
 
 **Required Permissions:**
 
-- `Role(MEMBER,ECON,ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
+- `Role(MEMBER/ECON/ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6147,7 +6147,7 @@ Sheet of projects each nation has
 
 **Required Permissions:**
 
-- `Role(ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6315,7 +6315,7 @@ Add a loan for a nation or alliance
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6337,7 +6337,7 @@ Delete all loan information
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6357,7 +6357,7 @@ Note: To delete all loans use the loan purge command
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6386,7 +6386,7 @@ If no loan status is provided, all loans are returned
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,ECON_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6418,7 +6418,7 @@ If no other arguments are provided, only the last updated date will be set
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6440,7 +6440,7 @@ It is useful for loan reporting to remain accurate
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6471,7 +6471,7 @@ This is not affect member balances and is solely for sharing information with th
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6524,7 +6524,7 @@ Generate a sheet of all the community reports for players
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,ECON_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6849,7 +6849,7 @@ See: `$self list`
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6868,7 +6868,7 @@ Delete an alliance or guild setting
 
 **Required Permissions:**
 
-- `Role(ADMIN,INTERNAL_AFFAIRS,ECON,MILCOM,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6895,7 +6895,7 @@ Configure any alliance or guild settings
 
 **Required Permissions:**
 
-- `Role(ADMIN,INTERNAL_AFFAIRS,ECON,MILCOM,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6910,7 +6910,7 @@ View set or delete alliance or guild google sheets
 
 **Required Permissions:**
 
-- `Role(ADMIN,INTERNAL_AFFAIRS,ECON,MILCOM,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9141,7 +9141,7 @@ Sheet of projects each nation has
 
 **Required Permissions:**
 
-- `Role(ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9231,7 +9231,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF,ECON)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9262,7 +9262,7 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF,ECON, any)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9283,7 +9283,7 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Required Permissions:**
 
-- `Role(ECON,ECON_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(ECON/ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9426,7 +9426,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9457,7 +9457,7 @@ Numbers represent the % of that turn a nation logs in
 
 **Required Permissions:**
 
-- `Role(MILCOM,INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9488,7 +9488,7 @@ Numbers represent the % of that turn a nation logs in
 
 **Required Permissions:**
 
-- `Role(MILCOM,INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9519,7 +9519,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM,INTERNAL_AFFAIRS,ECON,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9554,7 +9554,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM,ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9697,7 +9697,7 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 **Required Permissions:**
 
-- `Role(MILCOM,INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10162,7 +10162,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10869,7 +10869,7 @@ Prefix a column with `total:` to force a total
 
 **Required Permissions:**
 
-- `Role(ECON,MILCOM,FOREIGN_AFFAIRS,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
+- `Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11566,7 +11566,7 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Required Permissions:**
 
-- `Role(ECON,ECON_STAFF, any)`: Has the aliased roles on discord. 
+- `Role(ECON/ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12469,7 +12469,7 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 **Required Permissions:**
 
-- `Role(ECON_WITHDRAW_SELF,ECON, any, alliance)`: Has the aliased roles on discord. 
+- `Role(ECON_WITHDRAW_SELF/ECON, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12592,7 +12592,7 @@ Optionally specify warchest and offshoring account
 
 **Required Permissions:**
 
-- `Role(MEMBER,ECON,ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
+- `Role(MEMBER/ECON/ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12678,7 +12678,7 @@ Disburse raw resources needed to operate cities
 
 **Required Permissions:**
 
-- `Role(ECON_WITHDRAW_SELF,ECON, any, alliance)`: Has the aliased roles on discord. 
+- `Role(ECON_WITHDRAW_SELF/ECON, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12760,7 +12760,7 @@ Transfer from the alliance bank (alliance deposits)
 
 **Required Permissions:**
 
-- `Role(ECON,ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
+- `Role(ECON/ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12837,7 +12837,7 @@ Withdraw from the alliance bank (your deposits)
 
 **Required Permissions:**
 
-- `Role(ECON_WITHDRAW_SELF,ECON, any)`: Has the aliased roles on discord. 
+- `Role(ECON_WITHDRAW_SELF/ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12919,7 +12919,7 @@ Transfer the missing resource amounts per city to a list of nations
 
 **Required Permissions:**
 
-- `Role(ECON,ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
+- `Role(ECON/ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13639,7 +13639,7 @@ Defaults to 7d inactive
 
 **Required Permissions:**
 
-- `Role(MEMBER,APPLICANT, any)`: Has the aliased roles on discord. 
+- `Role(MEMBER/APPLICANT, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 

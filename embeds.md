@@ -1,8 +1,8 @@
-Create or update embeds with custom title, description, and buttons
-Buttons can run commands, either directly, or open prompts for input from the user
-Buttons can submit arguments with set values or use placeholders based on the nation using it
-Run one or more commands in other channels via a button
-Set the behavior to remove the embed, allow single use, or show the result only to the user
+- Create or update embeds with custom title, description, and buttons
+- Buttons can run commands, either directly, or open prompts for input from the user
+- Buttons can submit arguments with set values or use placeholders based on the nation using it
+- Run one or more commands in other channels via a button
+- Set the behavior to remove the embed, allow single use, or show the result only to the user
 
 # Embed templates
 
