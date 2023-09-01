@@ -34,9 +34,10 @@ Needed for alliance functions and information access, such as calculating resour
 
 **Arguments:**
 
-`<apiKeys>` - [List<String>](https://t.ly/maKT#liststring)
+`<apiKeys>` - [List<String>[TextArea]](https://t.ly/maKT#liststringtextarea)
 
 > Multiple words or text separated by spaces
+> Use quotes for multi-word arguments
 
 
 

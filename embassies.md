@@ -1,33 +1,231 @@
-# Creating embassy category
+Create or update embeds with custom title, description, and buttons
+Buttons can run commands, either directly, or open prompts for input from the user
+Buttons can submit arguments with set values or use placeholders based on the nation using it
+Run one or more commands in other channels via a button
+Set the behavior to remove the embed, allow single use, or show the result only to the user
 
-The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1015170851873763338>)
+# Embed templates
 
-### `/embassy`
-Create an embassy channel in the embassy category
+Create an embed with preset title, description and command buttons.
+See:
+
+<details><summary>### `/embed template guerilla`</summary>### `/embed template guerilla`
+High infra targets where you are losing
+To find contestable range, see: strengthTierGraph
 
 **Arguments:**
 
-`[nation=%user%]` - [DBNation](https://t.ly/maKT#dbnation)
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
-> The nation to create an embassy for
+> A discord channel name or mention
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template spy_sheets`</summary>### `/embed template spy_sheets`
+Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets
+
+**Arguments:**
+
+`[allies=spyops]` - [String[GuildCoalition]](https://t.ly/maKT#stringguildcoalition)
+
+> A name for a default or custom Locutus coalition
+
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+`[spySheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template ally_enemy_sheets`</summary>### `/embed template ally_enemy_sheets`
+Generates sheets for a coalition war:- All enemies
+- Priority enemies
+- All allies
+- Underutilized allies
+
+**Arguments:**
+
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+`[allEnemiesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+`[priorityEnemiesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+`[allAlliesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+`[underutilizedAlliesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template spy_enemy`</summary>### `/embed template spy_enemy`
+Enemy espionage finder discord embed template
+
+**Arguments:**
+
+`[coalition]` - [String[GuildCoalition]](https://t.ly/maKT#stringguildcoalition)
+
+> A name for a default or custom Locutus coalition
+
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template unblockade_requests`</summary>### `/embed template unblockade_requests`
+Blockader Target & Requests discord embed template
+
+**Arguments:**
+
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template war_winning`</summary>### `/embed template war_winning`
+Enemy war targets when you are winning
+Prioritizes down declares
+To find contestable range, see: strengthTierGraph
+
+**Arguments:**
+
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+`[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template member_econ`</summary>### `/embed template member_econ`
+Econ panel for members
+
+**Arguments:**
+
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+`[-d showDepositsInDms]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template war_contested_range`</summary>### `/embed template war_contested_range`
+Enemy war targets where a score range is not contestable
+To find contestable range, see: strengthTierGraph
+
+**Arguments:**
+
+`<greaterOrLess>` - [Operation](https://t.ly/maKT#operation)
+
+> If the cutoff is greater or less than the score
+> (Math comparison operation)
+
+`<score>` - [double](https://t.ly/maKT#double)
+
+> The score at which the conflict is not contestable
+> (A decimal number)
+
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+`[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
+
+
+
+---
+
+</details>
+
+<details><summary>### `/embed template deposits`</summary>### `/embed template deposits`
+Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds
+
+**Arguments:**
+
+`[bankerNation]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> Only applicable to corporate servers. The nation accepting trades for bank deposits. Defaults to the bot owner's nation
 > (nation id, name or url)
 
+`[-c outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
 
 
 ---
 
+</details>
 
-
-# Set the rank required for opening embassies:
-
-### `/settings_role autorole_alliance_rank`
-The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
+<details><summary>### `/embed template raid`</summary>### `/embed template raid`
+Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets
 
 **Arguments:**
 
-`<allianceRank>` - [Rank](https://t.ly/maKT#rank)
+`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
-> One of the default in-game position levels
+> A discord channel name or mention
+
+
+
+---
+
+</details>
+
+# View the commands for a template
+
+To show the commands needed to create or copy a template
+
+### `/embed info`
+Show the title, description and commands for a bot embed
+
+**Arguments:**
+
+`<embedMessage>` - [Message](https://t.ly/maKT#message)
+
+> A discord message url
+
+`[copyToMessage]` - [Message](https://t.ly/maKT#message)
+
+> Show commands to update`copyToMessage` with the info from the `embedMessage`
+> (A discord message url)
 
 
 
@@ -35,16 +233,138 @@ The ingame rank required to get an alliance role. (default: member) Options: { L
 
 
 
-# Open an embassy
+# Create an embed with title and description
 
-Ensure you are registered to the bot:
+`/embed create title: Your Title description: Your Description`
 
-`/register`
+# Update the title and description
 
-To open an embassy for yourself:
+Copy the message url for an embed
 
-`/embassy`
+`/embed title discmessage:  title: New Title`
 
-Or for another player:
+`/embed description discmessage:  description: New Description`
 
-`/embassy nation: @Borg`
+# Remove a button from a template
+
+# Add a button to an embed
+
+### `/embed add command`
+Add a button to a discord embed from this bot which runs a command
+
+**Arguments:**
+
+`<message>` - [Message](https://t.ly/maKT#message)
+
+> A discord message url
+
+`<label>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<behavior>` - [CommandBehavior](https://t.ly/maKT#commandbehavior)
+
+> The behavior for a command button
+
+`<command>` - [ICommand](https://t.ly/maKT#icommand)
+
+> A discord slash command reference for the bot
+
+`[arguments]` - [String](https://t.ly/maKT#string)
+
+> The arguments and values you want to submit to the command
+> Example: `myarg1:myvalue1 myarg2:myvalue2`
+> For placeholders: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A single line of text)
+
+`[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+
+
+---
+
+
+
+Copy the message url for an embed, and use the name of the button
+
+`/embed remove button message:  labels: button name`
+
+# Add a modal (prompt button) to an embed
+
+### `/embed add modal`
+Add a modal button to a discord embed from this bot, which creates a prompt for a command
+
+**Arguments:**
+
+`<message>` - [Message](https://t.ly/maKT#message)
+
+> A discord message url
+
+`<label>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<behavior>` - [CommandBehavior](https://t.ly/maKT#commandbehavior)
+
+> The behavior for a command button
+
+`<command>` - [ICommand](https://t.ly/maKT#icommand)
+
+> A discord slash command reference for the bot
+
+`<arguments>` - [String](https://t.ly/maKT#string)
+
+> A comma separated list of the command arguments to prompt for
+> (A single line of text)
+
+`[defaults]` - [String](https://t.ly/maKT#string)
+
+> The default arguments and values you want to submit to the command
+> Example: `myarg1:myvalue1 myarg2:myvalue2`
+> For placeholders: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A single line of text)
+
+`[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+
+
+---
+
+
+
+# Multiple commands
+
+Use `\n` for newlines between commands
+
+### `/embed add raw`
+Add a button to a discord embed from this bot which runs a command
+Supports legacy commands and user command syntax.
+Unlike `embed add button`, this does not parse and validate command input.
+
+**Arguments:**
+
+`<message>` - [Message](https://t.ly/maKT#message)
+
+> A discord message url
+
+`<label>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<behavior>` - [CommandBehavior](https://t.ly/maKT#commandbehavior)
+
+> The behavior for a command button
+
+`<command>` - [String](https://t.ly/maKT#string)
+
+`[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+
+
+---

@@ -1,4 +1,4 @@
-Locutus is a bot on the discord server which assists with war calculations and alliance affairs for the game Politics and War. To get started, add the bot to your server.""",
+Locutus is a bot on the discord server which assists with war calculations and alliance affairs for the game Politics and War.
 
 Support Server: [<kbd> <br> Discord Support Server <br> </kbd>][Link]
 
@@ -139,9 +139,10 @@ Here is a list of all the roles:
 - `BLITZ_PARTICIPANT_OPT_OUT`  | requires setting `ALLIANCE_ID` - Opt in to blitz participation (clear this regularly)
 - `TEMP`  | requires setting `ALLIANCE_ID` - Role to signify temporary member, not elligable for grants
 - `MAIL`  | requires setting `API_KEY` - Can use mail commands
-- `BLOCKADED_ALERT`  | requires setting `BLOCKADED_ALERTS` - Gets alerts when you are blockaded
-- `UNBLOCKADED_ALERT`  | requires setting `UNBLOCKADED_ALERTS` - Gets alerts when you are unblockaded
-- `UNBLOCKADED_GOV_ROLE_ALERT`  | requires setting `UNBLOCKADED_ALERTS` - Gets alerts when any member is fully unblockaded
+- `BLOCKADED_ALERT`  | requires setting `BLOCKADED_ALERTS` - Gets a ping when you are blockaded
+- `UNBLOCKADED_ALERT`  | requires setting `UNBLOCKADED_ALERTS` - Gets a ping when you are unblockaded
+- `UNBLOCKADED_GOV_ROLE_ALERT`  | requires setting `UNBLOCKADED_ALERTS` - Pings this role when any member is fully unblockaded
+- `ESCROW_GOV_ALERT`  | requires setting `UNBLOCKADED_ALERTS` - Pings this role when any member is fully unblockaded and has an escrow balance
 - `TREASURE_ALERT`  | requires setting `TREASURE_ALERT_CHANNEL` - Gets alerts in the TREASURE_ALERT_CHANNEL if a treasure is spawning in their range
 - `TREASURE_ALERT_OPT_OUT`  | requires setting `TREASURE_ALERT_CHANNEL` - Does not receive treasure alerts (even with the treasure alert role)
 - `ENEMY_BEIGE_ALERT_AUDITOR`  | requires setting `ENEMY_BEIGED_ALERT_VIOLATIONS` - Role to receive pings when an enemy gets beiged

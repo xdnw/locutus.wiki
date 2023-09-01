@@ -33,11 +33,11 @@ Days since joining the alliance
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -48,11 +48,11 @@ Milliseconds since joining the alliance
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -115,11 +115,11 @@ Sheet lookup
 
 **Required Permissions:**
 
-- `RolePermission(value: { INTERNAL_AFFAIRS })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -158,11 +158,11 @@ If on the correct MMR for their alliance (if one is set)
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -319,11 +319,11 @@ The alliance tax rate necessary to break even when distributing raw resources
 
 **Required Permissions:**
 
-- `RolePermission(value: { ECON })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -384,11 +384,11 @@ All time defensive wars involved in
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -399,11 +399,11 @@ If `alliance` requires the role in the guild for that alliance
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -414,11 +414,11 @@ All time offensive wars involved in
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -429,11 +429,11 @@ All time wars involved in
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -444,11 +444,11 @@ Net nation deposits with their alliance guild
 
 **Required Permissions:**
 
-- `RolePermission(value: { ECON })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -459,11 +459,11 @@ Net nation deposits with their alliance guild divided by their city count
 
 **Required Permissions:**
 
-- `RolePermission(value: { ECON })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -566,7 +566,7 @@ Total stockpile value based on last war loss or espionage
 
 **Required Permissions:**
 
-- `WhitelistPermission()`: Must be run in a guild whitelisted by the bot developer
+- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
 
 ---
 
@@ -594,6 +594,16 @@ List of nation ids which are blockading this nation with their navy ships in-gam
 `This command is public`
 
 List of nation ids whuch are blockaded by this nation's navy ships in-game
+
+`This command has no arguments`
+
+
+---
+
+## \#getBountySums
+`This command is public`
+
+Get a map of each war type to the total value of bounties for that type that this nation has
 
 `This command has no arguments`
 
@@ -898,17 +908,13 @@ Their gross income (GNI)
 ## \#getGroundStrength
 `This command is public`
 
-Effective ground strength with munitions, enemy air control, and daily rebuy
+Effective ground strength with munitions and enemy air control
 
 **Arguments:**
 
 `<munitions>` - [boolean](https://t.ly/maKT#boolean)
 
 `<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
-
-`<includeRebuy>` - [double](https://t.ly/maKT#double)
-
-> A decimal number
 
 
 ---
@@ -944,11 +950,11 @@ Get unix timestamp of when a unit was purchased last
 
 **Required Permissions:**
 
-- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -1045,11 +1051,11 @@ Total money looted
 
 **Required Permissions:**
 
-- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -1135,6 +1141,16 @@ Number of offensive wars since date
 `This command is public`
 
 Number of built projects
+
+`This command has no arguments`
+
+
+---
+
+## \#getNumReports
+`This command is public`
+
+`No description provided`
 
 `This command has no arguments`
 
@@ -1279,11 +1295,11 @@ Set of projects this nation has
 
 **Required Permissions:**
 
-- `RolePermission(value: { MEMBER })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -1374,11 +1390,11 @@ Most recent spy count
 
 **Required Permissions:**
 
-- `RolePermission(value: { MILCOM })`: Must have the provided Locutus roles on discord
-If `any` requires ony of the roles instead of all
-If `root` requires the role on the Locutus server
-If `guild` requires the role in the guild matching that id
-If `alliance` requires the role in the guild for that alliance
+- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -1407,7 +1423,11 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-`This command has no arguments`
+**Arguments:**
+
+`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
+
+> 4 decimal numbers representing barracks, factory, hangar, drydock
 
 
 ---
@@ -1466,6 +1486,16 @@ ID of their in-game tax rate bracket
 `This command is public`
 
 Total land in their cities
+
+`This command has no arguments`
+
+
+---
+
+## \#getTurnsFromDC
+`This command is public`
+
+`No description provided`
 
 `This command has no arguments`
 
@@ -1694,6 +1724,20 @@ Has any bounties placed on them to detonate a nuke
 
 ---
 
+## \#hasPermission
+`This command is public`
+
+Check if the nation has a permissions
+
+**Arguments:**
+
+`<permission>` - [AlliancePermission](https://t.ly/maKT#alliancepermission)
+
+> In-game permission in an alliance
+
+
+---
+
 ## \#hasPriorBan
 `This command is public`
 
@@ -1913,7 +1957,7 @@ If in the milcom discord guild for their alliance
 ## \#isInSpyRange
 `This command is public`
 
-If a specified nation is within espionage range
+If a specified nation is within this nations espionage range
 
 **Arguments:**
 

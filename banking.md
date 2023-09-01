@@ -38,9 +38,10 @@ Needed for alliance functions and information access, such as calculating resour
 
 **Arguments:**
 
-`<apiKeys>` - [List<String>](https://t.ly/maKT#liststring)
+`<apiKeys>` - [List<String>[TextArea]](https://t.ly/maKT#liststringtextarea)
 
 > Multiple words or text separated by spaces
+> Use quotes for multi-word arguments
 
 
 
@@ -82,11 +83,13 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 
 
-**Alternatively** you can use the coalition command in your  to set `OFFSHORE` to the desired offshore alliance, and ensure `OFFSHORING` is empty
+**Alternatively** you can use the coalition command in your alliance server to set `OFFSHORE` to the desired offshore alliance, and ensure `OFFSHORING` is empty
 
 `/coalition create alliances:  coalitionname: OFFSHORE`
 
 `/coalition delete coalitionname: OFFSHORING`
+
+And ask an admin in the offshore alliance to add your alliance to the `OFFSHORING` coalition
 
 <details><summary>Legal/Disclaimer</summary>Offshoring and bot services are non political, and should be assumed to continue operating regardless of any attacks on Borg.
 
@@ -131,7 +134,8 @@ If there is a dispute with the above process, it must be resolved by the people 
 - Create a __private__ trade of either a `$0` ppu sell offer, or a food buy offer __over__ `$100,000` ppu.
 - Send the trade with a nation with bank access to an alliance using the offshore, who has provided credentials to the bot.
   (i.e. the bot owner `Borg`)
-- Use the command `/trade accept` in your discord server for the account you wish to deposit into.
+- Use the command e.g. `/trade accept` in the discord server you wish to deposit into (i.e. your alliance or corporate server)
+Set the banker as the receiver (e.g. `Borg`)
 
 <details><summary>### `/trade accept`</summary>### `/trade accept`
 Deposit your pending trades into your nation's holdings for this guild
@@ -169,7 +173,7 @@ The command must be run in the guild for that account.
 # Using the local alliance
 
 It is recommended to use an offshore instead, to avoid loot losses.
-To enable offshoring using the local alliance, use your alliance url in:
+To enable banking using the local alliance, use your alliance url in:
 
 `/offshore add offshorealliance: `
 

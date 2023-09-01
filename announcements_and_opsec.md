@@ -31,9 +31,10 @@ Needed for alliance functions and information access, such as calculating resour
 
 **Arguments:**
 
-`<apiKeys>` - [List<String>](https://t.ly/maKT#liststring)
+`<apiKeys>` - [List<String>[TextArea]](https://t.ly/maKT#liststringtextarea)
 
 > Multiple words or text separated by spaces
+> Use quotes for multi-word arguments
 
 
 
@@ -65,7 +66,7 @@ Append the channel id to the subject to direct responses there:
 
 > A single line of text
 
-`<message>` - [String](https://t.ly/maKT#string)
+`<message>` - [String[TextArea]](https://t.ly/maKT#stringtextarea)
 
 `[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -143,7 +144,7 @@ It is recommended to review the output sheet before confirming and sending the r
 > The locutus command to run
 > (A single line of text)
 
-`<body>` - [String](https://t.ly/maKT#string)
+`<body>` - [String[TextArea]](https://t.ly/maKT#stringtextarea)
 
 > Message to send along with the command result
 > (A single line of text)
@@ -198,12 +199,12 @@ Send an announcement to multiple nations, with random variations for each receiv
 > The subject used for sending an in-game mail if a discord direct message fails
 > (A single line of text)
 
-`<announcement>` - [String](https://t.ly/maKT#string)
+`<announcement>` - [String[TextArea]](https://t.ly/maKT#stringtextarea)
 
 > The message you want to send
 > (A single line of text)
 
-`<replacements>` - [String](https://t.ly/maKT#string)
+`<replacements>` - [String[TextArea]](https://t.ly/maKT#stringtextarea)
 
 > Lines of replacement words or phrases, separated by `|` for each variation
 > Add multiple lines for each replacement you want

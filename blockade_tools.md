@@ -36,11 +36,13 @@ The #channel to receive alerts for unblockades
 
 Link the blockade alert roles to a discord role (e.g. your member role)
 
-`/role setalias locutusrole: UNBLOCKADED_ALERT discordrole: `
+Gets a ping when you are unblockaded: `/role setalias locutusrole: UNBLOCKADED_ALERT discordrole: `
 
-`/role setalias locutusrole: BLOCKADED_ALERT discordrole: `
+Gets a ping when you are blockaded: `/role setalias locutusrole: BLOCKADED_ALERT discordrole: `
 
-`/role setalias locutusrole: UNBLOCKADED_GOV_ROLE_ALERT discordrole: `
+Pings this role when any member is fully unblockaded: `/role setalias locutusrole: UNBLOCKADED_GOV_ROLE_ALERT discordrole: `
+
+Pings this role when any member is fully unblockaded and has an escrow balance: `/role setalias locutusrole: ESCROW_GOV_ALERT discordrole: `
 
 # Member unblockade requests
 
@@ -69,7 +71,7 @@ e.g. `$war blockade request diff:4day note:i am low on warchest`
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`<note>` - [String](https://t.ly/maKT#string)
+`<note>` - [String[TextArea]](https://t.ly/maKT#stringtextarea)
 
 > A single line of text
 

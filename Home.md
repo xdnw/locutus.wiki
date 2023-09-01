@@ -113,6 +113,8 @@ Show the description, usage information and permissions for a nation placeholder
 > - Creating embassy category
 > - Set the rank required for opening embassies:
 > - Open an embassy
+### [deposits](../wiki/deposits)
+> - 
 ### [banking](../wiki/banking)
 > - Prerequisites
 > - Using the public offshore
@@ -176,3 +178,12 @@ Show the description, usage information and permissions for a nation placeholder
 > - Converting a screenshot to text
 > - Finding a nation from a message or invite
 > - Other announcement commands
+### [embassies](../wiki/embassies)
+> - Embed templates
+> - View the commands for a template
+> - Create an embed with title and description
+> - Update the title and description
+> - Remove a button from a template
+> - Add a button to an embed
+> - Add a modal (prompt button) to an embed
+> - Multiple commands

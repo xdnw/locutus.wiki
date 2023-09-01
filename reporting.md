@@ -40,7 +40,7 @@ Note: Submitting spam or maliciously false reports may result in being locked ou
 
 `<type>` - [ReportType](https://t.ly/maKT#reporttype)
 
-`<message>` - [String](https://t.ly/maKT#string)
+`<message>` - [String[TextArea]](https://t.ly/maKT#stringtextarea)
 
 > Description of report
 > (A single line of text)
@@ -166,8 +166,6 @@ List all reports about or submitted by a nation or user
 `[-i reportingNation]` - [Integer](https://t.ly/maKT#integer)
 
 `[-u reportingUser]` - [Long](https://t.ly/maKT#long)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 
 
