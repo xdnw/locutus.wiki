@@ -1509,9 +1509,7 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-`This command is public`
-
-Get number of a specific military unit
+Get units at a specific date
 
 **Arguments:**
 
@@ -1519,6 +1517,17 @@ Get number of a specific military unit
 
 > Military unit name
 
+`<date>` - [long](https://t.ly/maKT#long)
+
+> A whole number
+
+**Required Permissions:**
+
+- `Role(MILCOM)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 

@@ -4,6 +4,8 @@
 - Run one or more commands in other channels via a button
 - Set the behavior to remove the embed, allow single use, or show the result only to the user
 
+[Locutus/Wiki/nation_placeholders](../wiki/nation_placeholders)
+
 # Embed templates
 
 Create an embed with preset title, description and command buttons.
