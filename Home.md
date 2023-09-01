@@ -178,7 +178,7 @@ Show the description, usage information and permissions for a nation placeholder
 > - Converting a screenshot to text
 > - Finding a nation from a message or invite
 > - Other announcement commands
-### [embassies](../wiki/embassies)
+### [embeds](../wiki/embeds)
 > - Embed templates
 > - View the commands for a template
 > - Create an embed with title and description

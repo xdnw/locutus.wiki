@@ -38,7 +38,7 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -57,7 +57,7 @@ Import all emojis from another guild
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -80,7 +80,7 @@ Import all emojis from another guild
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -125,7 +125,7 @@ View a list of reactions on a message sent by or mentioning the bot
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -140,7 +140,7 @@ Force an update of all interview channels and print the results
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -155,7 +155,7 @@ Opt out of audit alerts
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -186,7 +186,7 @@ Set a reminder for when a nation leaves beige or VM
 
 - `Whitelist()`: Must be run in a guild whitelisted by the bot developer
 - `Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)`: Must be run in a guild added to a coalition by the bot developer
-- `Role(BEIGE_ALERT: `Gets pinged when a nation leaves beige (in their score range), and they have a slot free`)`: Has the aliased roles on discord. 
+- `Role(BEIGE_ALERT)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -206,7 +206,7 @@ Set the types of nations to receive automatic beige alerts for
 **Required Permissions:**
 
 - `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Role(BEIGE_ALERT: `Gets pinged when a nation leaves beige (in their score range), and they have a slot free`,BEIGE_ALERT_OPT_OUT: `Overrides the beige alert role`, any)`: Has the aliased roles on discord. 
+- `Role(BEIGE_ALERT,BEIGE_ALERT_OPT_OUT, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -222,7 +222,7 @@ Opt out of beige alerts
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -360,7 +360,7 @@ Create an alert for specific differences between buy and sell prices for in-game
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -394,7 +394,7 @@ Create an alert when an in-game trade for a resource is past the top price point
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -419,7 +419,7 @@ Create an alert when there are no standing offers for resources in-game
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -455,7 +455,7 @@ Create an alert when an in-game trade for a resource at an absolute price point
 
 **Required Permissions:**
 
-- `Role(TRADE_ALERT: `Gets pinged for trade alerts`)`: Has the aliased roles on discord. 
+- `Role(TRADE_ALERT)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -484,7 +484,7 @@ Create an alert when a top offer you have in-game is undercut by another nation
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -568,7 +568,7 @@ Run the command without arguments to get a list of attributes
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -652,7 +652,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM,INTERNAL_AFFAIRS,ECON,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -683,7 +683,7 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -731,7 +731,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,MILCOM_NO_PINGS: `Access to milcom related commands- doesn't receive pings`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -819,7 +819,7 @@ Prefix a column with `total:` to force a total
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`,INTERNAL_AFFAIRS: `Access to IA related commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,MILCOM,FOREIGN_AFFAIRS,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -838,7 +838,7 @@ View the percent times an alliance counters in-game wars
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -930,7 +930,7 @@ View the resources in a nation or alliance
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -952,7 +952,7 @@ Approve a pending treaty from an alliance
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, alliance)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -973,7 +973,7 @@ Cancel a treaty in-game
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1021,7 +1021,7 @@ Send a treaty to an alliance
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, alliance)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1042,7 +1042,7 @@ Set the archive status of the bot's announcement
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,MILCOM: `Access to milcom related commands`,ADMIN: `Admin has access to alliance / guild management commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,MILCOM,ADMIN,FOREIGN_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1113,7 +1113,7 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1137,7 +1137,7 @@ Find the announcement closest matching a message
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1156,7 +1156,7 @@ Find the announcement for the closest matching invite
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1199,7 +1199,7 @@ Get the invite for the linked milcom server
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1235,7 +1235,7 @@ Mark an announcement by the bot as read/unread
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1254,7 +1254,7 @@ View an announcement you have access to
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1273,7 +1273,7 @@ Returns the audit excerpt and lists nations who have not bought spies
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1315,7 +1315,7 @@ Generate an audit report of a list of nations
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1407,7 +1407,7 @@ If multiple keep modes are set the largest values will be used
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1431,7 +1431,7 @@ Set the withdrawal limit (per interval) of a banker
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1464,7 +1464,7 @@ Get a sheet of a nation or alliances transactions (excluding taxes)
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1537,7 +1537,7 @@ Only locks from game bans persist across restarts
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1656,7 +1656,7 @@ Add a build to a category with the specified city ranges
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1683,7 +1683,7 @@ Have the bot provide a pre set build based on city count
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1706,7 +1706,7 @@ Delete a build registered in a specific category with the provided min-cities
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1725,7 +1725,7 @@ Print the current city builds being used by a nation
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1740,7 +1740,7 @@ List the currently set build categories
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1773,7 +1773,7 @@ List members who can see a discord channel
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ADMIN: `Admin has access to alliance / guild management commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ADMIN, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1790,7 +1790,7 @@ Close a war room, interview or embassy discord channel
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,MILCOM: `Access to milcom related commands`,ECON: `Has access to econ gov commands`,ECON_STAFF: `Has access to economy information commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,MILCOM,ECON,ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1816,7 +1816,7 @@ Close inactive channels in a category
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,MILCOM_NO_PINGS: `Access to milcom related commands- doesn't receive pings`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`,FOREIGN_AFFAIRS_STAFF: `Role for some basic FA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1831,7 +1831,7 @@ list channels
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1882,7 +1882,7 @@ Delete a discord channel
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1905,7 +1905,7 @@ Purge a category's channels older than the time specified
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1924,7 +1924,7 @@ List discord channels a member has access to
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ADMIN: `Admin has access to alliance / guild management commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ADMIN, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1939,7 +1939,7 @@ List all guild channels and what members have access to each
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`, any)`: Has the aliased roles on discord. 
+- `Role(ADMIN, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1954,7 +1954,7 @@ Move a discord channel down 1 position
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1969,7 +1969,7 @@ Move a discord channel up 1 position
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1988,7 +1988,7 @@ Move an interview channel from the `interview-archive` category
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2029,7 +2029,7 @@ Modify the permissions for a list of nations in a channel.
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2048,7 +2048,7 @@ Set the category for a discord channel
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2070,7 +2070,7 @@ Default datasets cannot be deleted, and if a custom dataset is deleted, tasks wi
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2090,7 +2090,7 @@ To view a specific dataset see: /chat embedding view
 
 **Required Permissions:**
 
-- `Role(AI_COMMAND_ACCESS: `Access to AI commands on the discord server`)`: Has the aliased roles on discord. 
+- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2117,7 +2117,7 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2139,7 +2139,7 @@ Refer to API docs for details: <https://platform.openai.com/docs/api-reference/c
 
 **Required Permissions:**
 
-- `Role(AI_COMMAND_ACCESS: `Access to AI commands on the discord server`)`: Has the aliased roles on discord. 
+- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2155,7 +2155,7 @@ This includes status, rate limits, execution time, model, permissions, options.
 
 **Required Permissions:**
 
-- `Role(AI_COMMAND_ACCESS: `Access to AI commands on the discord server`)`: Has the aliased roles on discord. 
+- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2175,7 +2175,7 @@ Providers may be resumed.
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2193,7 +2193,7 @@ Check provider status with list command.
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2214,7 +2214,7 @@ Use provider list command to view types.
 
 **Required Permissions:**
 
-- `Role(AI_COMMAND_ACCESS: `Access to AI commands on the discord server`)`: Has the aliased roles on discord. 
+- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2241,7 +2241,7 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2408,7 +2408,7 @@ Note: Use `$coalition create` to use a nonstandard coalition
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2431,7 +2431,7 @@ Create a new coalition with the provided alliances
 
 **Required Permissions:**
 
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2450,7 +2450,7 @@ Delete an entire coalition
 
 **Required Permissions:**
 
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2478,7 +2478,7 @@ Generate a named coalition by the treaty web of an alliance
 
 **Required Permissions:**
 
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2506,7 +2506,7 @@ List the bot coalitions
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2530,7 +2530,7 @@ Note: Use `$coalition delete` to delete an entire coalition
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2621,7 +2621,7 @@ Save or paste a stored message
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2702,7 +2702,7 @@ Use `#expire=30d` to have the amount expire after X days
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2733,7 +2733,7 @@ The google sheet must have a column for nation (name, id or url) and a column na
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2791,7 +2791,7 @@ Balance info includes deposits, loans, grants, taxes and escrow
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2840,7 +2840,7 @@ Adjust nation's holdings by converting negative resource values of a specific no
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2869,7 +2869,7 @@ Add or subtract interest to a nation's balance based on their current balance
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2910,7 +2910,7 @@ Resets a nations deposits to net zero (of the specific note categories)
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2976,7 +2976,7 @@ Add `-f` to force an update
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3010,7 +3010,7 @@ Bulk shift resources in a nations holdings to another note category
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3067,7 +3067,7 @@ Add a button to a discord embed from this bot which runs a command
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3114,7 +3114,7 @@ Add a modal button to a discord embed from this bot, which creates a prompt for 
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3149,7 +3149,7 @@ Unlike `embed add button`, this does not parse and validate command input.
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3184,7 +3184,7 @@ Example:
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3205,7 +3205,7 @@ Create a simple embed with a title and description
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3228,7 +3228,7 @@ Set the description of an embed from this bot
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3252,7 +3252,7 @@ Show the title, description and commands for a bot embed
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3277,7 +3277,7 @@ Remove a button from an embed from this bot
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3309,7 +3309,7 @@ Generates sheets for a coalition war:- All enemies
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3334,7 +3334,7 @@ Discord embed for checking deposits, withdrawing funds, viewing your stockpile, 
 **Required Permissions:**
 
 - `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3354,7 +3354,7 @@ To find contestable range, see: strengthTierGraph
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3375,7 +3375,7 @@ Econ panel for members
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3394,7 +3394,7 @@ Makes a raid panel, which is a discord embed with buttons for different options 
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3417,7 +3417,7 @@ Enemy espionage finder discord embed template
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3444,7 +3444,7 @@ Discord embed for sheet to update ally and enemy spy counts, generate and send s
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3463,7 +3463,7 @@ Blockader Target & Requests discord embed template
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3495,7 +3495,7 @@ To find contestable range, see: strengthTierGraph
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3518,7 +3518,7 @@ To find contestable range, see: strengthTierGraph
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3541,7 +3541,7 @@ Set the title of an embed from this bot
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3570,7 +3570,7 @@ Update a bot embed
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3632,7 +3632,7 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3696,7 +3696,7 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3726,7 +3726,7 @@ Use the deposits sheet command to get a spreadsheet of the current escrow balanc
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3753,7 +3753,7 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3780,7 +3780,7 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 - `Whitelist()`: Must be run in a guild whitelisted by the bot developer
 - `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`,ECON_WITHDRAW_SELF: `Can withdraw own funds`, any)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON,ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3911,7 +3911,7 @@ Create a new build grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3968,7 +3968,7 @@ Create a new city grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4029,7 +4029,7 @@ Create a new infra grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4086,7 +4086,7 @@ Create a new land grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4143,7 +4143,7 @@ Create a new project grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4200,7 +4200,7 @@ Create a new raws grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4263,7 +4263,7 @@ Create a new warchest grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4284,7 +4284,7 @@ Delete a grant template
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4305,7 +4305,7 @@ Set an active grant template as disabled
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4324,7 +4324,7 @@ Set a disabled grant template as enabled
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4353,7 +4353,7 @@ Full information about a grant template
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4374,7 +4374,7 @@ List all grant templates for the specified category
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4413,7 +4413,7 @@ List all grant templates for the specified category
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4469,7 +4469,7 @@ Use keywords for relevant results, or ask a question.
 
 **Required Permissions:**
 
-- `Role(AI_COMMAND_ACCESS: `Access to AI commands on the discord server`)`: Has the aliased roles on discord. 
+- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4497,7 +4497,7 @@ Use keywords for relevant results, or ask a question.
 
 **Required Permissions:**
 
-- `Role(AI_COMMAND_ACCESS: `Access to AI commands on the discord server`)`: Has the aliased roles on discord. 
+- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4525,7 +4525,7 @@ Use keywords for relevant results, or ask a question.
 
 **Required Permissions:**
 
-- `Role(AI_COMMAND_ACCESS: `Access to AI commands on the discord server`)`: Has the aliased roles on discord. 
+- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4630,7 +4630,7 @@ Ranking of nations by how many advertisements they have registered (WIP)
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4663,7 +4663,7 @@ Set the discord category for an interview channel
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4687,7 +4687,7 @@ List the interview channels, by category + activity
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4707,7 +4707,7 @@ Settings: `REWARD_MENTOR` and `REWARD_REFERRAL`
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4732,7 +4732,7 @@ Send a message to the interview channels of the nations specified
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4770,7 +4770,7 @@ List mentors, grouped by their respective mentees
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4791,7 +4791,7 @@ Assign yourself as someone's mentor
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4814,7 +4814,7 @@ Assign a mentor to a mentee
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4838,7 +4838,7 @@ List mentees, grouped by their respective mentors
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4879,7 +4879,7 @@ Set yourself as the referrer for a user
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`,INTERVIEWER: `Role to get pinged when a user requests an interview`,MENTOR: `Role to get pinged when a user requests mentoring (can be same as interviewer)`,RECRUITER: `Role to get pinged for recruitment messages (if enabled)`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,INTERVIEWER,MENTOR,RECRUITER, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4900,7 +4900,7 @@ Allowed categories: `INACTIVE,ENTRY,RAIDS,BANK,SPIES,BUILD,COUNTERS,TEST,ARCHIVE
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4915,7 +4915,7 @@ Force an update of all interview channels and print the results
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -4934,7 +4934,7 @@ Unassign a mentee from all mentors
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5011,7 +5011,7 @@ It is recommended to review the output sheet before confirming and sending the r
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5027,7 +5027,7 @@ Test your alliance recruitment message by sending it to the bot creator's nation
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5064,7 +5064,7 @@ See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
 **Required Permissions:**
 
-- `Role(MAIL: `Can use mail commands`)`: Has the aliased roles on discord. 
+- `Role(MAIL)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5125,7 +5125,7 @@ Other bulk mail commands forward to this command
 **Required Permissions:**
 
 - `HasApi()`: Must be used in a guild with a valid API_KEY configured
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5179,7 +5179,7 @@ Send spy or war blitz sheets to individual nations
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5266,7 +5266,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5412,7 +5412,7 @@ Shows how much you will receive if you defeat a nation
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5497,7 +5497,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5567,7 +5567,7 @@ Set the in-game position of a player in the alliance.
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5599,7 +5599,7 @@ Notes:
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5626,7 +5626,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF: `Has access to economy information commands`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5650,7 +5650,7 @@ See also: `$nation set taxbracket` and `$settings key:TAX_BASE`
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5677,7 +5677,7 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF: `Has access to economy information commands`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5711,7 +5711,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`,ECON: `Has access to econ gov commands`,INTERNAL_AFFAIRS: `Access to IA related commands`, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM,ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5757,7 +5757,7 @@ If `spies-used` is provided, it will cap the odds at using that number of spies
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5852,7 +5852,7 @@ View the resources in a nation or alliance
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5961,7 +5961,7 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -5976,7 +5976,7 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6003,7 +6003,7 @@ If allies are specified, only offshores that are not allied with any of the alli
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,MILCOM, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6026,7 +6026,7 @@ Find potential offshores used by an alliance
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6073,7 +6073,7 @@ Optionally specify warchest and offshoring account
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`,ECON: `Has access to econ gov commands`,ECON_STAFF: `Has access to economy information commands`, any, alliance)`: Has the aliased roles on discord. 
+- `Role(MEMBER,ECON,ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6096,7 +6096,7 @@ Only locks from game bans persist across restarts
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6147,7 +6147,7 @@ Sheet of projects each nation has
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,INTERNAL_AFFAIRS: `Access to IA related commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6315,7 +6315,7 @@ Add a loan for a nation or alliance
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6337,7 +6337,7 @@ Delete all loan information
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6357,7 +6357,7 @@ Note: To delete all loans use the loan purge command
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6386,7 +6386,7 @@ If no loan status is provided, all loans are returned
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`,ECON_STAFF: `Has access to economy information commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6418,7 +6418,7 @@ If no other arguments are provided, only the last updated date will be set
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6440,7 +6440,7 @@ It is useful for loan reporting to remain accurate
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6471,7 +6471,7 @@ This is not affect member balances and is solely for sharing information with th
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6524,7 +6524,7 @@ Generate a sheet of all the community reports for players
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`,INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`,ECON_STAFF: `Has access to economy information commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS,INTERNAL_AFFAIRS_STAFF,ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6555,7 +6555,7 @@ Add a discord role to all users in a server
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6572,7 +6572,7 @@ Add or remove the configured auto roles to all users in this discord guild
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6608,7 +6608,7 @@ Clear the bot managed roles on discord
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6627,7 +6627,7 @@ Clear all nicknames on discord
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6650,7 +6650,7 @@ Lists the shared servers where a user has a role.
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6680,7 +6680,7 @@ Add or remove a role from a set of members on discord
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6716,7 +6716,7 @@ Remove a role from adding/removing specified roles
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6748,7 +6748,7 @@ Set the discord roles the bot uses for command permissions
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6772,7 +6772,7 @@ Remove a discord role the bot uses for command permissions
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6815,7 +6815,7 @@ Allow a role to add/remove roles from users
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6849,7 +6849,7 @@ See: `$self list`
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,MILCOM_NO_PINGS: `Access to milcom related commands- doesn't receive pings`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`,FOREIGN_AFFAIRS_STAFF: `Role for some basic FA commands`, any)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS_STAFF,INTERNAL_AFFAIRS,ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS,FOREIGN_AFFAIRS,FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6868,7 +6868,7 @@ Delete an alliance or guild setting
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, any)`: Has the aliased roles on discord. 
+- `Role(ADMIN,INTERNAL_AFFAIRS,ECON,MILCOM,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6895,7 +6895,7 @@ Configure any alliance or guild settings
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, any)`: Has the aliased roles on discord. 
+- `Role(ADMIN,INTERNAL_AFFAIRS,ECON,MILCOM,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6910,7 +6910,7 @@ View set or delete alliance or guild google sheets
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, any)`: Has the aliased roles on discord. 
+- `Role(ADMIN,INTERNAL_AFFAIRS,ECON,MILCOM,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6929,7 +6929,7 @@ This is an alternative to an open ai key
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6955,7 +6955,7 @@ Used to limit costs incurred from excessive usageUsage is only tracked per sessi
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6976,7 +6976,7 @@ Valid values: GPT_4, GPT_4_32K, GPT_3_5_TURBO, GPT_3_5_TURBO_16K, TEXT_DAVINCI_0
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -6995,7 +6995,7 @@ A comma separated list of audit types to ignore: { GRAY,HIGH_INFRA,UNPROFITABLE_
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7014,7 +7014,7 @@ The #channel to ping members about audits
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7033,7 +7033,7 @@ The channel to receive alerts when a member leaves
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7052,7 +7052,7 @@ The channel to receive alerts when a member buys infra
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7080,7 +7080,7 @@ All nation filters are supported. Use `*` as the city filter to match all nation
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7099,7 +7099,7 @@ Amount of warchest to recommend per city in form `{steel=1234,aluminum=5678,gaso
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7129,7 +7129,7 @@ All nation filters are supported. Use `*` as the city filter to match all nation
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7148,7 +7148,7 @@ The daily withdraw limit (from the offshore) of non admins
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7167,7 +7167,7 @@ The time period the withdraw limit applies to (defaults to 1 day)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7186,7 +7186,7 @@ The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7203,7 +7203,7 @@ Whether members can use </offshore send:1015168434847363132> (true/false)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7220,7 +7220,7 @@ Whether members can use </transfer resources:1015168434776051740> or !grant` to 
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7237,7 +7237,7 @@ Whether members can withdraw during wartime (true/false)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7254,7 +7254,7 @@ Public offshores allow other alliances to see and register to use this alliance 
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7273,7 +7273,7 @@ Use `#cash` as the note when depositing or transferring funds
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7290,7 +7290,7 @@ Whether members's withdraw limit ignores their grants (true/false)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7316,7 +7316,7 @@ The highest value for each resource will be usedFormat: `role_id:resource1,resou
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7336,7 +7336,7 @@ Do not specify an alliance to set the default withdraw channel
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7357,7 +7357,7 @@ alliance1:#channel
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7376,7 +7376,7 @@ The id of the member you want to add to the blacklist
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7395,7 +7395,7 @@ The #channel to receive alerts when balance is added
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7414,7 +7414,7 @@ The #channel to receive alerts e.g. for custom `!BankAlerts`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7433,7 +7433,7 @@ The #channel to receive alerts when a nation makes a deposit (this will no longe
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7451,7 +7451,7 @@ To add interest you must manually run: </deposits interest:1015168434776051741>
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7468,7 +7468,7 @@ Whether members's deposits are displayed by default with a breakdown of each cat
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7487,7 +7487,7 @@ The #channel for users to request grants in
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7506,7 +7506,7 @@ The #channel to receive alerts when a nation requests a transfer
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7526,7 +7526,7 @@ The #channel to receive alerts when a raid target leaves beige.
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7545,7 +7545,7 @@ The #channel to receive alerts when an enemy nation leaves beige
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7568,7 +7568,7 @@ Options:
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7588,7 +7588,7 @@ Defaults to `#active_m<7200` (active in the past 5 days)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7607,7 +7607,7 @@ The #channel to receive alerts when an enemy gets beiged
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7626,7 +7626,7 @@ The #channel to receive alerts when an enemy gets beiged (without reason)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7645,7 +7645,7 @@ The #channel to receive alerts when a member in `enemies` coalitions changes MMR
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7699,7 +7699,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7749,7 +7749,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7800,7 +7800,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7819,7 +7819,7 @@ The channel to receive alerts when a bounty is placed
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7838,7 +7838,7 @@ The channel to receive alerts when a treasure moves to another nation or is abou
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7857,7 +7857,7 @@ The guild to delegate unset settings to
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7876,7 +7876,7 @@ Your alliance id
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7899,7 +7899,7 @@ Needed for alliance functions and information access, such as calculating resour
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7918,7 +7918,7 @@ Your alliance id
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7940,7 +7940,7 @@ Defaults to `0`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7959,7 +7959,7 @@ The name or id of the CATEGORY you would like embassy channels created in (for <
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7978,7 +7978,7 @@ The guild to defer coalitions to
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -7997,7 +7997,7 @@ The #channel to receive alerts for treaty changes
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8016,7 +8016,7 @@ The name or id of the CATEGORY you would like </channel close current:1015168434
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8035,7 +8035,7 @@ The channel to receive info spam about expired interview channels
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8054,7 +8054,7 @@ The channel to receive alerts when a member requests an interview
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8073,7 +8073,7 @@ Only do alliance ground unit alerts for the top X alliances (by active member sc
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8093,7 +8093,7 @@ See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8112,7 +8112,7 @@ The #channel to receive alerts for activity (e.g. pre blitz)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8131,7 +8131,7 @@ The channel to receive alerts when any nation in the game is banned)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8150,7 +8150,7 @@ The channel to receive alerts when any nation in the game deletes
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8169,7 +8169,7 @@ The #channel to receive alerts for war escalation alerts in orbis
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8188,7 +8188,7 @@ The #channel to receive alerts when multiple 5+ members leave an alliance  (top 
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8207,7 +8207,7 @@ The #channel to receive alerts when a nation is promoted to leader in an allianc
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8226,7 +8226,7 @@ The #channel to receive alerts when officers leave an alliance  (top 50)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8245,7 +8245,7 @@ The #channel to receive alerts when gov members increase MMR (top 80)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8265,7 +8265,7 @@ See </report add:1141362798606176256>
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8284,7 +8284,7 @@ The #channel to receive alerts for nation rerolls
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8304,7 +8304,7 @@ Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8323,7 +8323,7 @@ The amount of time to delay recruitment messages by
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8342,7 +8342,7 @@ The #channel to receive recruitment message output
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8362,7 +8362,7 @@ Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8381,7 +8381,7 @@ The reward (resources) for mentoring a nation in the form `{food=1,money=3.2}`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8400,7 +8400,7 @@ The reward (resources) for referring a nation in the form `{food=1,money=3.2}`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8419,7 +8419,7 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8439,7 +8439,7 @@ See also: </role clearnicks:1015168434847363134>
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8464,7 +8464,7 @@ See also:
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8483,7 +8483,7 @@ The ingame rank required to get an alliance role. (default: member) Options: { L
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8500,7 +8500,7 @@ Whether to give gov/member roles to allies (this is intended for coalition serve
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8520,7 +8520,7 @@ List of roles to autorole from ally servers
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8539,7 +8539,7 @@ Cannot be used in conjuction with `AUTOROLE_ALLY_GOV`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8558,7 +8558,7 @@ The number of top alliances to provide roles for, defaults to `0`
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8581,7 +8581,7 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8598,7 +8598,7 @@ Whether members can use </nation set taxbracket:1015168434776051733>
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8629,7 +8629,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8659,7 +8659,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8680,7 +8680,7 @@ Setting is retroactive. See also: </nation set taxinternal:1015168434776051733>
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8712,7 +8712,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8745,7 +8745,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8764,7 +8764,7 @@ The #channel to receive alerts for trades
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8783,7 +8783,7 @@ The #channel to receive alerts for blockades
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8804,7 +8804,7 @@ To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: 
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8823,7 +8823,7 @@ The channel to get alerts when a member has their units spied successfully
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8840,7 +8840,7 @@ Whether to hide war alerts for applicants
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8859,7 +8859,7 @@ The #channel to post wars when our side loses a war
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8878,7 +8878,7 @@ A nation filter to apply to limit what wars milcom gets pinged for.
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8900,7 +8900,7 @@ Wars against inactive nones do not create alerts
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8917,7 +8917,7 @@ Whether to show defensive war alerts for allies (true/false)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8934,7 +8934,7 @@ Whether to show offensive war alerts for allies (true/false)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8953,7 +8953,7 @@ The #channel to receive alerts for unblockades
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8972,7 +8972,7 @@ The #channel to receive alerts for unblockade requests
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -8989,7 +8989,7 @@ Whether to do war alerts for offshore alliances
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9008,7 +9008,7 @@ The #channel to receive alerts for changes to any war peace offers
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9027,7 +9027,7 @@ The #channel to post wars when our side wins a war (only includes actives)
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9045,7 +9045,7 @@ Note: Defensive war channels must be enabled to have auto war room creation
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9064,7 +9064,7 @@ The guild to defer war rooms to
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9091,7 +9091,7 @@ Get a sheet of ingame transfers for nations, filtered by the receiver
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9118,7 +9118,7 @@ Get a sheet of ingame transfers for nations, filtered by the sender
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9141,7 +9141,7 @@ Sheet of projects each nation has
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,INTERNAL_AFFAIRS: `Access to IA related commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9171,7 +9171,7 @@ Get a sheet of in-game transfers for nations
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9198,7 +9198,7 @@ Get a sheet of internal transfers for nations
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9231,7 +9231,7 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9262,7 +9262,7 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9283,7 +9283,7 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,ECON_STAFF: `Has access to economy information commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9312,7 +9312,7 @@ Get a sheet of a nation tax deposits over a period
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9343,7 +9343,7 @@ Generate a google sheet of tax revenue for a list of nations
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9379,7 +9379,7 @@ Filters out wars where nations did not perform actions
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9426,7 +9426,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,MILCOM_NO_PINGS: `Access to milcom related commands- doesn't receive pings`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9457,7 +9457,7 @@ Numbers represent the % of that turn a nation logs in
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM,INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9488,7 +9488,7 @@ Numbers represent the % of that turn a nation logs in
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM,INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9519,7 +9519,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM,INTERNAL_AFFAIRS,ECON,FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9554,7 +9554,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`,ECON: `Has access to econ gov commands`,INTERNAL_AFFAIRS: `Access to IA related commands`, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM,ECON,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9578,7 +9578,7 @@ Nations not in an alliance registered to this guild can only show the public day
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9620,7 +9620,7 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9668,7 +9668,7 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9697,7 +9697,7 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`,INTERNAL_AFFAIRS: `Access to IA related commands`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(MILCOM,INTERNAL_AFFAIRS,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9749,7 +9749,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9781,7 +9781,7 @@ Damage columns:
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9835,7 +9835,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9876,7 +9876,7 @@ War cost (for each nation) broken down by war type
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9901,7 +9901,7 @@ Generate a sheet of nations and their military units relative to the nations the
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9928,7 +9928,7 @@ Convert hidude's spy sheet format to the bot's format
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9955,7 +9955,7 @@ Convert TKR's spy sheet format to the bot's format
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9982,7 +9982,7 @@ Convert dtc's spy sheet format to the bot's format
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10028,7 +10028,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10052,7 +10052,7 @@ e.g. `$sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAl
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10082,7 +10082,7 @@ Add `true` for the day-change argument to double the offensive op limit
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10115,7 +10115,7 @@ Add `-i` to list concluded wars
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10162,7 +10162,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Required Permissions:**
 
-- `Role(ECON_STAFF: `Has access to economy information commands`,ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,MILCOM_NO_PINGS: `Access to milcom related commands- doesn't receive pings`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF,ECON,MILCOM,MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10348,7 +10348,7 @@ Use `success>80` to specify a cutoff for spyop success
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10375,7 +10375,7 @@ See who was online at the time of a spy op (UTC)
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10410,7 +10410,7 @@ Find nations to gather intel on (sorted by infra * days since last intel)
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10459,7 +10459,7 @@ e.g. `$spy find target targets:enemies operations:spies`
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10486,7 +10486,7 @@ Convert hidude's spy sheet format to the bot's format
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10513,7 +10513,7 @@ Convert TKR's spy sheet format to the bot's format
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10540,7 +10540,7 @@ Convert dtc's spy sheet format to the bot's format
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10586,7 +10586,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10679,7 +10679,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10727,7 +10727,7 @@ e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10757,7 +10757,7 @@ Add `true` for the day-change argument to double the offensive op limit
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -10869,7 +10869,7 @@ Prefix a column with `total:` to force a total
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,MILCOM: `Access to milcom related commands`,FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`,INTERNAL_AFFAIRS: `Access to IA related commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,MILCOM,FOREIGN_AFFAIRS,INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11036,7 +11036,7 @@ Generate a graph of average buy and sell trade price by day
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11219,7 +11219,7 @@ View the percent times an alliance counters in-game wars
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11566,7 +11566,7 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,ECON_STAFF: `Has access to economy information commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,ECON_STAFF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11601,7 +11601,7 @@ If a tax base is set for the nation or alliance then only the portion within mem
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11638,7 +11638,7 @@ Note: this command does set nations brackets. See: `$tax setNationBracketAuto` a
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF: `Has access to economy information commands`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11667,7 +11667,7 @@ Get a sheet of a nation tax deposits over a period
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11694,7 +11694,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF: `Has access to economy information commands`)`: Has the aliased roles on discord. 
+- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11727,7 +11727,7 @@ Only resources sold for $0 or food bought for cash are accepted
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11767,7 +11767,7 @@ Generate a graph comparing market values of two resource amounts by day
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11851,7 +11851,7 @@ List nations who have bought and sold the most of a resource over a period
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11888,7 +11888,7 @@ Generate a graph of average trade buy and sell margin by day
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -11969,7 +11969,7 @@ Create a bot trade offer on discord for buying a resource
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12005,7 +12005,7 @@ List the bot offers nations have on discord for you buying a given resource
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12035,7 +12035,7 @@ Delete one of your bot trade offers on discord
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12055,7 +12055,7 @@ View the details of a bot trade offer on discord
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12070,7 +12070,7 @@ List the bot trade offers you have on discord
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12125,7 +12125,7 @@ Create a bot trade offer on discord for selling a resource
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12161,7 +12161,7 @@ List the bot offers nations have on discord for you selling a given resource
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12217,7 +12217,7 @@ Update one of your bot trade offers on discord
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`, guild: 672217848311054346)`: Has the aliased roles on discord. 
+- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12251,7 +12251,7 @@ Generate a graph of average buy and sell trade price by day
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12314,7 +12314,7 @@ Generate a graph of average trade buy and sell total by day
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12335,7 +12335,7 @@ Credits are grouped by 10,000, food by 10, everything else is actual price
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12395,7 +12395,7 @@ Generate a graph of average trade buy and sell volume by day
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12469,7 +12469,7 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 **Required Permissions:**
 
-- `Role(ECON_WITHDRAW_SELF: `Can withdraw own funds`,ECON: `Has access to econ gov commands`, any, alliance)`: Has the aliased roles on discord. 
+- `Role(ECON_WITHDRAW_SELF,ECON, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12518,7 +12518,7 @@ Send from your alliance offshore account to another account (internal transfer)
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12561,7 +12561,7 @@ Send from your nation's deposits) to another account (internal transfer
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12592,7 +12592,7 @@ Optionally specify warchest and offshoring account
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`,ECON: `Has access to econ gov commands`,ECON_STAFF: `Has access to economy information commands`, any, alliance)`: Has the aliased roles on discord. 
+- `Role(MEMBER,ECON,ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12678,7 +12678,7 @@ Disburse raw resources needed to operate cities
 
 **Required Permissions:**
 
-- `Role(ECON_WITHDRAW_SELF: `Can withdraw own funds`,ECON: `Has access to econ gov commands`, any, alliance)`: Has the aliased roles on discord. 
+- `Role(ECON_WITHDRAW_SELF,ECON, any, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12760,7 +12760,7 @@ Transfer from the alliance bank (alliance deposits)
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,ECON_WITHDRAW_SELF: `Can withdraw own funds`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12837,7 +12837,7 @@ Withdraw from the alliance bank (your deposits)
 
 **Required Permissions:**
 
-- `Role(ECON_WITHDRAW_SELF: `Can withdraw own funds`,ECON: `Has access to econ gov commands`, any)`: Has the aliased roles on discord. 
+- `Role(ECON_WITHDRAW_SELF,ECON, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12919,7 +12919,7 @@ Transfer the missing resource amounts per city to a list of nations
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`,ECON_WITHDRAW_SELF: `Can withdraw own funds`, any)`: Has the aliased roles on discord. 
+- `Role(ECON,ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12942,7 +12942,7 @@ Approve a pending treaty from an alliance
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, alliance)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -12963,7 +12963,7 @@ Cancel a treaty in-game
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13011,7 +13011,7 @@ Send a treaty to an alliance
 **Required Permissions:**
 
 - `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`, alliance)`: Has the aliased roles on discord. 
+- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13082,7 +13082,7 @@ Cancel your requests to have your blockades broken
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13119,7 +13119,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13145,7 +13145,7 @@ e.g. `$war blockade request diff:4day note:i am low on warchest`
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13167,7 +13167,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13226,7 +13226,7 @@ Add `-m` to send standard counter messages
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13279,7 +13279,7 @@ Add `-a` to only list active nations (past hour)
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13325,7 +13325,7 @@ Add `-e` to include enemies not attacking
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13344,7 +13344,7 @@ View the percent times an alliance counters in-game wars
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13397,7 +13397,7 @@ Add `-a` to only list active nations (past hour)
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13436,7 +13436,7 @@ Target alliances are sorted by free war slots
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13463,7 +13463,7 @@ Find nations with high bounties within your war range
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13527,7 +13527,7 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13592,7 +13592,7 @@ Defaults to `enemies` coalition
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13639,7 +13639,7 @@ Defaults to 7d inactive
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`,APPLICANT: `Applying to join the alliance (this role doesn't grant any elevated permissions)`, any)`: Has the aliased roles on discord. 
+- `Role(MEMBER,APPLICANT, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13666,7 +13666,7 @@ Find nations in war range that have a treasure
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13703,7 +13703,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13757,7 +13757,7 @@ Not suitable if you have no military
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13832,7 +13832,7 @@ Add `-m` to send standard counter messages
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13882,7 +13882,7 @@ Create war rooms from a blitz sheet
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13897,7 +13897,7 @@ Update the pin in the current war room channel
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13918,7 +13918,7 @@ Run this command in a war room to assign it to a category
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13934,7 +13934,7 @@ e.g. `warcat-c1-10`
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -13969,7 +13969,7 @@ Filters out wars where nations did not perform actions
 
 **Required Permissions:**
 
-- `Role(ADMIN: `Admin has access to alliance / guild management commands`)`: Has the aliased roles on discord. 
+- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -14065,7 +14065,7 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -14119,7 +14119,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -14160,7 +14160,7 @@ War cost (for each nation) broken down by war type
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -14196,7 +14196,7 @@ Check that all nations are in range of their blitz targets, are still in the all
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -14229,7 +14229,7 @@ Add `-i` to list concluded wars
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -14249,7 +14249,7 @@ Add `-i` to list concluded wars
 **Required Permissions:**
 
 - `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 

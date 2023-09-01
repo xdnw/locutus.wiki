@@ -33,7 +33,7 @@ Days since joining the alliance
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -48,7 +48,7 @@ Milliseconds since joining the alliance
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -115,7 +115,7 @@ Sheet lookup
 
 **Required Permissions:**
 
-- `Role(INTERNAL_AFFAIRS: `Access to IA related commands`)`: Has the aliased roles on discord. 
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -158,7 +158,7 @@ If on the correct MMR for their alliance (if one is set)
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -319,7 +319,7 @@ The alliance tax rate necessary to break even when distributing raw resources
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -384,7 +384,7 @@ All time defensive wars involved in
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -399,7 +399,7 @@ All time defensive wars involved in
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -414,7 +414,7 @@ All time offensive wars involved in
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -429,7 +429,7 @@ All time wars involved in
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -444,7 +444,7 @@ Net nation deposits with their alliance guild
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -459,7 +459,7 @@ Net nation deposits with their alliance guild divided by their city count
 
 **Required Permissions:**
 
-- `Role(ECON: `Has access to econ gov commands`)`: Has the aliased roles on discord. 
+- `Role(ECON)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -908,13 +908,17 @@ Their gross income (GNI)
 ## \#getGroundStrength
 `This command is public`
 
-Effective ground strength with munitions and enemy air control
+Effective ground strength with munitions, enemy air control, and daily rebuy
 
 **Arguments:**
 
 `<munitions>` - [boolean](https://t.ly/maKT#boolean)
 
 `<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
+
+`<includeRebuy>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
 
 
 ---
@@ -950,7 +954,7 @@ Get unix timestamp of when a unit was purchased last
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1051,7 +1055,7 @@ Total money looted
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1295,7 +1299,7 @@ Set of projects this nation has
 
 **Required Permissions:**
 
-- `Role(MEMBER: `Members can run commands`)`: Has the aliased roles on discord. 
+- `Role(MEMBER)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1390,7 +1394,7 @@ Most recent spy count
 
 **Required Permissions:**
 
-- `Role(MILCOM: `Access to milcom related commands`)`: Has the aliased roles on discord. 
+- `Role(MILCOM)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -1423,11 +1427,7 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-**Arguments:**
-
-`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
-
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+`This command has no arguments`
 
 
 ---
