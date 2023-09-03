@@ -247,7 +247,7 @@ Copy the message url for an embed
 
 `/embed description discmessage:  description: New Description`
 
-# Remove a button from a template
+# Remove a button from an embed
 
 Copy the message url for an embed, and use the name of the button
 
@@ -338,7 +338,7 @@ Add a modal button to a discord embed from this bot, which creates a prompt for 
 
 
 
-# Multiple commands
+# Multiple commands in one button
 
 Use `\n` for newlines between commands
 

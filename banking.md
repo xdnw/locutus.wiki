@@ -131,11 +131,19 @@ If there is a dispute with the above process, it must be resolved by the people 
 [How-To: Obtaining Guild Id](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
 
 **Option 2:** Via Trade
+
+Specify a receiver nation that has bank access to an alliance using the offshore, who has provided credentials to the bot (i.e. `/credentials login`)
+
+- Input the amount you wish to deposit
+
+- Run the command in the discord server you wish to deposit into (i.e. your alliance or corporate server)
+
+`/trade accept receiver: Borg amount: {food=1,coal=3,money=4}`
+
+Note: If the banker only has provided api details, but not their login, you will need to send the trades to the receiver.
 - Create a __private__ trade of either a `$0` ppu sell offer, or a food buy offer __over__ `$100,000` ppu.
-- Send the trade with a nation with bank access to an alliance using the offshore, who has provided credentials to the bot.
-  (i.e. the bot owner `Borg`)
-- Use the command e.g. `/trade accept` in the discord server you wish to deposit into (i.e. your alliance or corporate server)
-Set the banker as the receiver (e.g. `Borg`)
+- You will run the commands in the discord server you wish to deposit into (i.e. your alliance or corporate server)
+- Use the command `/trade accept` without specifying an amount, only the receiver who you sent the trades to
 
 <details><summary>### `/trade accept`</summary>### `/trade accept`
 Deposit your pending trades into your nation's holdings for this guild
@@ -147,6 +155,12 @@ Only resources sold for $0 or food bought for cash are accepted
 `<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
 
 > nation id, name or url
+
+`[amount]` - [Map<ResourceType, Double>](https://t.ly/maKT#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`[-a useLogin]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 

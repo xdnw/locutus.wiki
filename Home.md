@@ -8,38 +8,6 @@
 
 # Using the help commands
 
-List available settings
-
-`/settings info`
-
-
-
----
-
-
-
-List ALL settings
-
-`/settings info listall: true`
-
-
-
----
-
-
-
-View a setting
-
-For example, the `ALLIANCE_ID` settings
-
-`/settings info key: ALLIANCE_ID`
-
-
-
----
-
-
-
 Show the description, usage information and permissions for a command
 
 `/help command`
@@ -86,6 +54,34 @@ Use keywords for relevant results, or ask a question.
 Show the description, usage information and permissions for a nation placeholder
 
 `/help nation_placeholder`
+
+## For server owners
+
+List available settings
+
+`/settings info`
+
+
+
+---
+
+
+
+List ALL settings
+
+`/settings info listall: true`
+
+
+
+---
+
+
+
+View a setting
+
+For example, the `ALLIANCE_ID` settings
+
+`/settings info key: ALLIANCE_ID`
 
 # Overview of this Wiki
 
@@ -183,7 +179,7 @@ Show the description, usage information and permissions for a nation placeholder
 > - View the commands for a template
 > - Create an embed with title and description
 > - Update the title and description
-> - Remove a button from a template
+> - Remove a button from an embed
 > - Add a button to an embed
 > - Add a modal (prompt button) to an embed
-> - Multiple commands
+> - Multiple commands in one button

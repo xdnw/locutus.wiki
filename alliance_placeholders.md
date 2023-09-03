@@ -908,13 +908,17 @@ Their gross income (GNI)
 ## \#getGroundStrength
 `This command is public`
 
-Effective ground strength with munitions and enemy air control
+Effective ground strength with munitions, enemy air control, and daily rebuy
 
 **Arguments:**
 
 `<munitions>` - [boolean](https://t.ly/maKT#boolean)
 
 `<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
+
+`<includeRebuy>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
 
 
 ---

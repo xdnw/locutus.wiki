@@ -6621,7 +6621,7 @@ Clear all nicknames on discord
 
 **Arguments:**
 
-`[undo]` - [boolean](https://t.ly/maKT#boolean)
+`[undo]` - [Boolean](https://t.ly/maKT#boolean)
 
 > Undo the last recent use of this command
 
@@ -7245,6 +7245,23 @@ Whether members can withdraw during wartime (true/false)
 
 ---
 
+## /settings_bank_access NON_AA_MEMBERS_CAN_BANK
+Whether nations which are not a member of the alliance ingame can use any configured banking functions, such as withdrawals
+
+**Arguments:**
+
+`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /settings_bank_access PUBLIC_OFFSHORING
 Public offshores allow other alliances to see and register to use this alliance as an offshore without approval
 
@@ -7385,7 +7402,7 @@ The id of the member you want to add to the blacklist
 ---
 
 ## /settings_bank_info ADDBALANCE_ALERT_CHANNEL
-The #channel to receive alerts when balance is added
+The #channel to receive alerts when there is a large tranfer in the game or a nation VMs with resources
 
 **Arguments:**
 
@@ -7430,24 +7447,6 @@ The #channel to receive alerts when a nation makes a deposit (this will no longe
 `<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
 > A discord channel name or mention
-
-**Required Permissions:**
-
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-
----
-
-## /settings_bank_info DEPOSIT_INTEREST
-If members should expect to receive interest on their deposits
-To add interest you must manually run: </deposits interest:1015168434776051741>
-
-**Arguments:**
-
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -8428,7 +8427,7 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 ---
 
 ## /settings_role AUTONICK
-Options: { FALSE,LEADER,NATION,DISCORD }
+Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
 See also: </role clearnicks:1015168434847363134>
 
 **Arguments:**
@@ -11723,6 +11722,12 @@ Only resources sold for $0 or food bought for cash are accepted
 
 > nation id, name or url
 
+`[amount]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`[-a useLogin]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
@@ -13456,6 +13461,10 @@ Find nations with high bounties within your war range
 `[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
 
 > Ignore the do not raid settings for this server
+
+`[-b bountyTypes]` - [Set&lt;WarType&gt;](https://t.ly/maKT#setwartype)
+
+> A comma separated list of war declaration types
 
 `[-n numResults=5]` - [Integer](https://t.ly/maKT#integer)
 
