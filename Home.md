@@ -147,6 +147,12 @@ For example, the `ALLIANCE_ID` settings
 > - Setup a recruitment message
 > - Send a test message
 > - Other recruitment strategies
+### [countering](../wiki/countering)
+> - Find a member in range of an enemy
+> - Create a sheet of uncountered enemies
+> - Create a war room
+> - Auto find counters and create war rooms
+> - General player tips for countering:
 ### [blockade_tools](../wiki/blockade_tools)
 > - Set the blockade alert channels
 > - Blockade Roles
