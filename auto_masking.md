@@ -1,0 +1,192 @@
+Set user nicknames.
+
+Automatically add and remove discord roles:
+- Applicant and member roles
+- Set city range roles (e.g. `c1-10`, `c11+`)
+- Tax bracket roles (e.g. `25/25`)
+- Specific or top alliance name roles
+- Sync roles (e.g. for a coalition or milcom server)
+
+# Prerequisites
+
+Configure your role aliases, as seen on the [Locutus/Wiki/setup](../wiki/setup) page.
+
+# Nicknames
+
+### `/settings_role autonick`
+Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
+See also: </role clearnicks:1015168434847363134>
+
+**Arguments:**
+
+`<mode>` - [AutoNickOption](https://t.ly/maKT#autonickoption)
+
+> Mode for automatically giving discord nicknames
+
+
+
+---
+
+
+
+### `/role clearnicks`
+Clear all nicknames on discord
+
+**Arguments:**
+
+`[undo]` - [Boolean](https://t.ly/maKT#boolean)
+
+> Undo the last recent use of this command
+
+
+
+---
+
+
+
+# Verified roles
+
+Give a role to all nations registered with the bot using `/register`
+
+`/role setalias locutusrole: REGISTERED discordrole: @registered`
+
+# Manually running the autorole task
+
+### For all users
+
+`/role autoassign`
+
+### For a single user
+
+`/role autorole member: @user`
+
+# Alliance Name Roles
+
+Options
+- FALSE: `No roles given`
+- ALL: `Alliance roles created for all (see: `AUTOROLE_TOP_X`)`
+- ALLIES: `Alliance roles created for allies (see: `allies` coalition)`
+
+`/settings_role autorole_alliances mode: ALL`
+
+### `/settings_role autorole_alliance_rank`
+The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
+
+**Arguments:**
+
+`<allianceRank>` - [Rank](https://t.ly/maKT#rank)
+
+> One of the default in-game position levels
+
+
+
+---
+
+
+
+### Give alliance name roles to the top alliances (or set it to 0)
+
+### `/settings_role autorole_top_x`
+The number of top alliances to provide roles for, defaults to `0`
+Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`` are still included outside this range
+
+**Arguments:**
+
+`<topScoreRank>` - [Integer](https://t.ly/maKT#integer)
+
+> A whole number
+
+
+
+---
+
+
+
+### Add specific alliances
+
+`/coalition add alliances:  coalitionname: MASKEDALLIANCES`
+
+## Clear alliance roles
+
+Options
+- UNUSED: `Alliance name roles which have no members`
+- ALLIANCE: `All alliance name roles`
+- UNREGISTERED: `Alliance name roles with no valid in-game alliance`
+
+`/role clearallianceroles type: `
+
+# Applicant / Member roles
+
+Register your alliance:
+
+`/settings_default registeralliance alliances: `
+
+Create the roles on discord:
+
+`/role setalias locutusrole: APPLICANT discordrole: @applicant`
+
+`/role setalias locutusrole: MEMBER discordrole: @member`
+
+Enable auto role for member and applicant:
+
+`/settings_role autorole_member_apps enabled: true`
+
+# City Range roles
+
+Create a discord role.
+All city name roles start with `c`, and are inclusive:
+- To create range, use a dash: `c1-10`
+- For a single city count, use a number: `c11`
+- For a range to infinity, use a plus: `c12+`
+
+Overlapping ranges are not supported. Run the auto role command to assign.
+
+# Tax roles
+
+Ensure you have provided your api key
+
+`/settings_default registerapikey apikeys: `
+
+To create and assign a tax role:
+- Create a discord role named as the tax rate, i.e. `25/25`.
+- Run the auto role command.
+
+No other formats are currently supported.
+
+# Sync roles
+
+Give the aliased locutus roles to all members based on the roles they have in their respective alliance server
+
+This cannot be enabled on an alliance server, and is intended for coalitions
+
+Set the allies coalition:
+
+`/coalition add alliances:  coalitionname: ALLIES`
+
+`/coalition list`
+
+Enable ally gov roles:
+
+`/settings_role autorole_ally_gov enabled: true`
+
+Specify the roles
+
+### `/settings_role autorole_ally_roles`
+List of roles to autorole from ally servers
+(this is intended for coalition servers to give gov roles to allies)
+
+**Arguments:**
+
+`<roles>` - [Set<Roles>](https://t.ly/maKT#setroles)
+
+> A comma separated list of bot Roles
+
+
+
+---
+
+
+
+# See also
+
+[Locutus/Wiki/self_roles](../wiki/self_roles)

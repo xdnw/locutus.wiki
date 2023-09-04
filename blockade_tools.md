@@ -63,7 +63,7 @@ The #channel to receive alerts for unblockade requests
 
 ### `/war blockade request`
 Request your blockade be broken within a specific timeframe
-e.g. `$war blockade request diff:4day note:i am low on warchest`
+e.g. `/war blockade request diff:4day note:i am low on warchest`
 
 **Arguments:**
 

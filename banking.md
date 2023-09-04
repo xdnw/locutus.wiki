@@ -322,6 +322,10 @@ Do not specify an alliance to set the default withdraw channel
 
 **Arguments:**
 
+`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
 `[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
 
 > An alliance name id or url
@@ -392,8 +396,8 @@ Whether members can withdraw during wartime (true/false)
 - last one, if their withdrawal limit ignores their grants when calculating total deposits
 
 
-### `/settings_bank_access withdraw_ignores_grants`
-Whether members's withdraw limit ignores their grants (true/false)
+### `/settings_bank_access withdraw_ignores_expire`
+Whether members's withdraw limit ignores their expiring grants (true/false)
 
 **Arguments:**
 

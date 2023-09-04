@@ -40,6 +40,14 @@ Use keywords for relevant results, or ask a question.
 
 
 
+Show the description, usage information and permissions for a nation placeholder
+
+`/help nation_placeholder`
+
+## For server owners
+
+List available settings
+
 Locate a setting you are looking for.
 Use keywords for relevant results, or ask a question.
 
@@ -50,14 +58,6 @@ Use keywords for relevant results, or ask a question.
 ---
 
 
-
-Show the description, usage information and permissions for a nation placeholder
-
-`/help nation_placeholder`
-
-## For server owners
-
-List available settings
 
 `/settings info`
 
@@ -105,6 +105,24 @@ For example, the `ALLIANCE_ID` settings
 > List and description of all nation placeholders and filters.
 ### [alliance_placeholders](../wiki/alliance_placeholders)
 > List and description of all alliance placeholders.
+### [war alerts](../wiki/war_alerts)
+> - Prerequisites
+> - War Declarations
+> - War Status Updates
+> - Espionage
+> - Target alerts
+> - Militarization
+> - Login Alerts
+### [auto masking](../wiki/auto_masking)
+> - Prerequisites
+> - Nicknames
+> - Verified roles
+> - Manually running the autorole task
+> - Alliance Name Roles
+> - Applicant / Member roles
+> - City Range roles
+> - Tax roles
+> - Sync roles
 ### [embassies](../wiki/embassies)
 > - Creating embassy category
 > - Set the rank required for opening embassies:
@@ -129,12 +147,11 @@ For example, the `ALLIANCE_ID` settings
 > - Setup a recruitment message
 > - Send a test message
 > - Other recruitment strategies
-### [blockade tools](../wiki/blockade_tools)
+### [blockade_tools](../wiki/blockade_tools)
 > - Set the blockade alert channels
 > - Blockade Roles
 > - Member unblockade requests
 > - Target finder enemies blockading allies
-> - See also
 ### [beige cycling](../wiki/beige_cycling)
 > - Alerts When Enemies Are Beiged
 > - Set member beige cycling requirements

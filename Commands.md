@@ -251,7 +251,7 @@ Defaults to $15m
 
 ## /alerts beige beigeAlertRequiredStatus
 Only get the automatic beige alerts if you have the online status on discord
-Note: You will still receive alerts for targets you have subscribed to via `$alerts beige beigereminders`
+Note: You will still receive alerts for targets you have subscribed to via `/alerts beige beigereminders`
 
 **Arguments:**
 
@@ -2394,7 +2394,7 @@ Get the revenue of a city or build json
 
 ## /coalition add
 Add alliances to an existing coalition
-Note: Use `$coalition create` to use a nonstandard coalition
+Note: Use `/coalition create` to use a nonstandard coalition
 
 **Arguments:**
 
@@ -2516,7 +2516,7 @@ List the bot coalitions
 
 ## /coalition remove
 Remove alliances to a coalition
-Note: Use `$coalition delete` to delete an entire coalition
+Note: Use `/coalition delete` to delete an entire coalition
 
 **Arguments:**
 
@@ -3160,14 +3160,14 @@ Unlike `embed add button`, this does not parse and validate command input.
 ## /embed commands
 Generate a card which runs a command when users react to it.
 Put commands inside "quotes".
-Prefix a command with a #channel e.g. `"#channel $embedcommand"` to have the command output go there
+Prefix a command with a #channel e.g. `"#channel /embedcommand"` to have the command output go there
 
-Prefix the command with:`~$command` to remove the user's reaction upon use and keep the card
-`_$command` to remove ALL reactions upon use and keep the card
-`.$command` to keep the card upon use
+Prefix the command with:`~/command` to remove the user's reaction upon use and keep the card
+`_/command` to remove ALL reactions upon use and keep the card
+`./command` to keep the card upon use
 
 Example:
-`$embed 'Some Title' 'My First Embed' '~$fun say Hello {nation}' '$fun say "Goodbye {nation}"'`
+`/embed 'Some Title' 'My First Embed' '~/fun say Hello {nation}' '/fun say "Goodbye {nation}"'`
 
 **Arguments:**
 
@@ -3778,7 +3778,6 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 **Required Permissions:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
 - `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
 - `Role(ECON_STAFF/ECON/ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
@@ -5579,8 +5578,8 @@ Set the in-game position of a player in the alliance.
 ## /nation set taxbracket
 List or set your tax bracket.
 Notes:
-- Internal tax rate affects what portion of taxes are not included in `$deposits check` (typically used when 100/100 taxes)
-- Set the alliance internal tax rate with: `$settings key:TAX_BASE` (retroactive)
+- Internal tax rate affects what portion of taxes are not included in `/deposits check` (typically used when 100/100 taxes)
+- Set the alliance internal tax rate with: `/settings key:TAX_BASE` (retroactive)
 - This command is not retroactive and overrides the alliance internal taxrate
 
 **Arguments:**
@@ -5636,7 +5635,7 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 ## /nation set taxinternal
 Set nation's internal taxrate
-See also: `$nation set taxbracket` and `$settings key:TAX_BASE`
+See also: `/nation set taxbracket` and `/settings key:TAX_BASE`
 
 **Arguments:**
 
@@ -5902,7 +5901,7 @@ Show war info for a nation
 
 Get detailed information about a nation
 Nation argument can be nation name, id, link, or discord tag
-e.g. `$who @borg`
+e.g. `/who @borg`
 
 **Arguments:**
 
@@ -6784,7 +6783,7 @@ Remove a discord role the bot uses for command permissions
 `This command is public`
 
 Add discord role to a user
-See: `$self list`
+See: `/self list`
 
 **Arguments:**
 
@@ -6835,7 +6834,7 @@ List the self roles that you can assign yourself via the bot
 
 ## /self remove
 Remove a role to a user
-See: `$self list`
+See: `/self list`
 
 **Arguments:**
 
@@ -6964,15 +6963,15 @@ Used to limit costs incurred from excessive usageUsage is only tracked per sessi
 ---
 
 ## /settings_artificial_intelligence register_openai_key
-OpenAI model type
+OpenAI API key
 Used for chat responses and completion
-Valid values: GPT_4, GPT_4_32K, GPT_3_5_TURBO, GPT_3_5_TURBO_16K, TEXT_DAVINCI_003, TEXT_DAVINCI_002, TEXT_DAVINCI_001, TEXT_CURIE_001, TEXT_BABBAGE_001, TEXT_ADA_001, DAVINCI, CURIE, BABBAGE, ADA, CODE_DAVINCI_002, CODE_DAVINCI_001, CODE_CUSHMAN_002, CODE_CUSHMAN_001, DAVINCI_CODEX, CUSHMAN_CODEX, TEXT_DAVINCI_EDIT_001, CODE_DAVINCI_EDIT_001, TEXT_EMBEDDING_ADA_002, TEXT_SIMILARITY_DAVINCI_001, TEXT_SIMILARITY_CURIE_001, TEXT_SIMILARITY_BABBAGE_001, TEXT_SIMILARITY_ADA_001, TEXT_SEARCH_DAVINCI_DOC_001, TEXT_SEARCH_CURIE_DOC_001, TEXT_SEARCH_BABBAGE_DOC_001, TEXT_SEARCH_ADA_DOC_001, CODE_SEARCH_BABBAGE_CODE_001, CODE_SEARCH_ADA_CODE_001
+Get a key from: <https://platform.openai.com/account/api-keys>
 
 **Arguments:**
 
-`<model>` - [ModelType](https://t.ly/maKT#modeltype)
+`<apiKey>` - [String](https://t.ly/maKT#string)
 
-> A GPT model name
+> A single line of text
 
 **Required Permissions:**
 
@@ -7298,8 +7297,8 @@ Use `#cash` as the note when depositing or transferring funds
 
 ---
 
-## /settings_bank_access WITHDRAW_IGNORES_GRANTS
-Whether members's withdraw limit ignores their grants (true/false)
+## /settings_bank_access WITHDRAW_IGNORES_EXPIRE
+Whether members's withdraw limit ignores their expiring grants (true/false)
 
 **Arguments:**
 
@@ -7347,6 +7346,10 @@ Do not specify an alliance to set the default withdraw channel
 
 **Arguments:**
 
+`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
 `[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
 
 > An alliance name id or url
@@ -7370,7 +7373,11 @@ alliance1:#channel
 ```
 
 
-`This command has no arguments`
+**Arguments:**
+
+`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
 
 **Required Permissions:**
 
@@ -7616,25 +7623,6 @@ The #channel to receive alerts when an enemy gets beiged
 
 ## /settings_beige_alerts ENEMY_BEIGED_ALERT_VIOLATIONS
 The #channel to receive alerts when an enemy gets beiged (without reason)
-
-**Arguments:**
-
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
-
-> A discord channel name or mention
-
-**Required Permissions:**
-
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-
----
-
-## /settings_beige_alerts ENEMY_MMR_CHANGE_ALERTS
-The #channel to receive alerts when a member in `enemies` coalitions changes MMR
 
 **Arguments:**
 
@@ -7925,6 +7913,25 @@ Your alliance id
 
 ---
 
+## /settings_foreign_affairs ALLIANCE_CREATE_ALERTS
+The #channel to receive alerts for alliance creation
+
+**Arguments:**
+
+`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /settings_foreign_affairs DO_NOT_RAID_TOP_X
 The number of top alliances to include in the Do Not Raid (DNR) list
 Members are not permitted to declare on members of these alliances or their direct allies
@@ -8119,6 +8126,25 @@ The #channel to receive alerts for activity (e.g. pre blitz)
 
 ---
 
+## /settings_orbis_alerts ALLIANCE_EXODUS_TOP_X
+The rank threshold to post exodus alerts for
+
+**Arguments:**
+
+`<rank>` - [int](https://t.ly/maKT#int)
+
+> A whole number
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /settings_orbis_alerts BAN_ALERT_CHANNEL
 The channel to receive alerts when any nation in the game is banned)
 
@@ -8177,7 +8203,8 @@ The #channel to receive alerts for war escalation alerts in orbis
 ---
 
 ## /settings_orbis_alerts ORBIS_ALLIANCE_EXODUS_ALERTS
-The #channel to receive alerts when multiple 5+ members leave an alliance  (top 80)
+The #channel to receive alerts when multiple 5+ members leave an alliance
+See also: </settings_orbis_alerts alliance_exodus_top_x:1104571317719670894>
 
 **Arguments:**
 
@@ -8548,6 +8575,7 @@ Cannot be used in conjuction with `AUTOROLE_ALLY_GOV`
 
 ## /settings_role AUTOROLE_TOP_X
 The number of top alliances to provide roles for, defaults to `0`
+Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`` are still included outside this range
 
 **Arguments:**
 
@@ -8794,6 +8822,25 @@ The #channel to receive alerts for blockades
 The #channel to receive alerts for defensive wars
 Members and `MILCOM are pinged for defensive wars
 To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: `
+
+**Arguments:**
+
+`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /settings_war_alerts ENEMY_MMR_CHANGE_ALERTS
+The #channel to receive alerts when a member in `enemies` coalitions changes MMR
 
 **Arguments:**
 
@@ -9636,7 +9683,7 @@ Generate a list of raidable targets to gather intel on
 Add `-l` to remove targets with loot history
 Add `-d` to list targets currently on the dnr
 
-e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
+e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Arguments:**
 
@@ -10037,7 +10084,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 ## /sheets_milcom lootValueSheet
 Generate a list of nations and their expected raid loot
-e.g. `$sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAlliance`
+e.g. `/sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAlliance`
 
 **Arguments:**
 
@@ -10423,7 +10470,7 @@ Use `*` for the alliance to target enemies with active wars against allies
 Use `*` for op type to automatically find the best op type
 Use e.g. `80` as the `requiredSuccess` to only list operations above 80% success
 
-e.g. `$spy find target targets:enemies operations:spies`
+e.g. `/spy find target targets:enemies operations:spies`
 
 **Arguments:**
 
@@ -10695,7 +10742,7 @@ Generate a list of raidable targets to gather intel on
 Add `-l` to remove targets with loot history
 Add `-d` to list targets currently on the dnr
 
-e.g. `$sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
+e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Arguments:**
 
@@ -11626,7 +11673,7 @@ View a nation's taxability, in-game tax rate, and internal tax-rate
 
 ## /tax listBracketAuto
 List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set
-Note: this command does set nations brackets. See: `$tax setNationBracketAuto` and `$nation set taxinternalAuto` 
+Note: this command does set nations brackets. See: `/tax setNationBracketAuto` and `/nation set taxinternalAuto` 
 
 **Arguments:**
 
@@ -13134,7 +13181,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 ## /war blockade request
 Request your blockade be broken within a specific timeframe
-e.g. `$war blockade request diff:4day note:i am low on warchest`
+e.g. `/war blockade request diff:4day note:i am low on warchest`
 
 **Arguments:**
 
@@ -13483,7 +13530,7 @@ Find nations with high bounties within your war range
 ## /war find damage
 Find a high infrastructure target
 optional alliance and sorting (default: active nations, sorted by damage stimate).
-	To see a list of coalitions, use `$coalition list`.
+	To see a list of coalitions, use `/coalition list`.
 	Damage estimate is based on attacks you can perform (i.e. if you are stronger or have the project for missiles/nukes), and chance of success
 
 **Arguments:**
@@ -13916,7 +13963,7 @@ Update the pin in the current war room channel
 
 ## /war room setCategory
 Run this command in a war room to assign it to a category
-`$war room setcategory category:raid`
+`/war room setcategory category:raid`
 
 **Arguments:**
 
@@ -14271,7 +14318,7 @@ Add `-i` to list concluded wars
 
 Get detailed information about a nation
 Nation argument can be nation name, id, link, or discord tag
-e.g. `$who @borg`
+e.g. `/who @borg`
 
 **Arguments:**
 
