@@ -11,9 +11,8 @@
 Create an embed with preset title, description and command buttons.
 See:
 
-> [!NOTE]
->High infra targets where you are losing
-> To find contestable range, see: strengthTierGraph
+| :books:  High infra targets where you are losing |
+|-|
 
 <details><summary><bold><kbd>/embed template guerilla</kbd><br></bold></summary>High infra targets where you are losing
 To find contestable range, see: strengthTierGraph
@@ -26,8 +25,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets
+| :books:  Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets |
+|-|
 
 <details><summary><bold><kbd>/embed template spy_sheets</kbd><br></bold></summary>Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets
 
@@ -47,11 +46,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Generates sheets for a coalition war:- All enemies
-> - Priority enemies
-> - All allies
-> - Underutilized allies
+| :books:  Generates sheets for a coalition war:- All enemies |
+|-|
 
 <details><summary><bold><kbd>/embed template ally_enemy_sheets</kbd><br></bold></summary>Generates sheets for a coalition war:- All enemies
 - Priority enemies
@@ -76,8 +72,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Enemy espionage finder discord embed template
+| :books:  Enemy espionage finder discord embed template |
+|-|
 
 <details><summary><bold><kbd>/embed template spy_enemy</kbd><br></bold></summary>Enemy espionage finder discord embed template
 
@@ -93,8 +89,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Blockader Target & Requests discord embed template
+| :books:  Blockader Target & Requests discord embed template |
+|-|
 
 <details><summary><bold><kbd>/embed template unblockade_requests</kbd><br></bold></summary>Blockader Target & Requests discord embed template
 
@@ -106,10 +102,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Enemy war targets when you are winning
-> Prioritizes down declares
-> To find contestable range, see: strengthTierGraph
+| :books:  Enemy war targets when you are winning |
+|-|
 
 <details><summary><bold><kbd>/embed template war_winning</kbd><br></bold></summary>Enemy war targets when you are winning
 Prioritizes down declares
@@ -125,8 +119,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Econ panel for members
+| :books:  Econ panel for members |
+|-|
 
 <details><summary><bold><kbd>/embed template member_econ</kbd><br></bold></summary>Econ panel for members
 
@@ -140,9 +134,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Enemy war targets where a score range is not contestable
-> To find contestable range, see: strengthTierGraph
+| :books:  Enemy war targets where a score range is not contestable |
+|-|
 
 <details><summary><bold><kbd>/embed template war_contested_range</kbd><br></bold></summary>Enemy war targets where a score range is not contestable
 To find contestable range, see: strengthTierGraph
@@ -167,8 +160,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds
+| :books:  Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds |
+|-|
 
 <details><summary><bold><kbd>/embed template deposits</kbd><br></bold></summary>Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds
 
@@ -185,8 +178,8 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-> [!NOTE]
->Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets
+| :books:  Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets |
+|-|
 
 <details><summary><bold><kbd>/embed template raid</kbd><br></bold></summary>Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets
 

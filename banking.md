@@ -406,8 +406,8 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 # Transfer commands
 
-> [!NOTE]
->Withdraw from the alliance bank (your deposits)
+| :books:  Withdraw from the alliance bank (your deposits) |
+|-|
 
 <details><summary><bold><kbd>/transfer self</kbd><br></bold></summary>Withdraw from the alliance bank (your deposits)
 
@@ -477,8 +477,8 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 </details>
 
-> [!NOTE]
->Transfer from the alliance bank (alliance deposits)
+| :books:  Transfer from the alliance bank (alliance deposits) |
+|-|
 
 <details><summary><bold><kbd>/transfer resources</kbd><br></bold></summary>Transfer from the alliance bank (alliance deposits)
 
@@ -552,11 +552,8 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 </details>
 
-> [!NOTE]
->Send multiple transfers to nations/alliances according to a sheet
-> The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
-> and then there must be a column named for each resource type you wish to transfer
-> OR use a column called `resources` which has a resource list (e.g. a json object of the resources)
+| :books:  Send multiple transfers to nations/alliances according to a sheet |
+|-|
 
 <details><summary><bold><kbd>/transfer bulk</kbd><br></bold></summary>Send multiple transfers to nations/alliances according to a sheet
 The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
@@ -623,8 +620,8 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 </details>
 
-> [!NOTE]
->Disburse raw resources needed to operate cities
+| :books:  Disburse raw resources needed to operate cities |
+|-|
 
 <details><summary><bold><kbd>/transfer raws</kbd><br></bold></summary>Disburse raw resources needed to operate cities
 
@@ -701,8 +698,8 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 </details>
 
-> [!NOTE]
->Transfer the missing resource amounts per city to a list of nations
+| :books:  Transfer the missing resource amounts per city to a list of nations |
+|-|
 
 <details><summary><bold><kbd>/transfer warchest</kbd><br></bold></summary>Transfer the missing resource amounts per city to a list of nations
 
