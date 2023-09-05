@@ -1,6 +1,8 @@
 - In built coalitions have functionality, such as for do not raid, or banking.
 - Create custom coalitions for your own use.
-- Mention coalitions in commands using `~coalitionName`
+- Mention coalitions in commands using `~coalitionName` e.g.
+
+`/who nationoralliances: ~coalitionName,#position>1`
 
 # In built coalitions
 

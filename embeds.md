@@ -11,7 +11,7 @@
 Create an embed with preset title, description and command buttons.
 See:
 
-<details><summary>### `/embed template guerilla`</summary>### `/embed template guerilla`
+<details><summary><bold><kbd>`/embed template guerilla`</kbd></bold></summary>### `/embed template guerilla`
 High infra targets where you are losing
 To find contestable range, see: strengthTierGraph
 
@@ -27,7 +27,7 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-<details><summary>### `/embed template spy_sheets`</summary>### `/embed template spy_sheets`
+<details><summary><bold><kbd>`/embed template spy_sheets`</kbd></bold></summary>### `/embed template spy_sheets`
 Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets
 
 **Arguments:**
@@ -50,7 +50,7 @@ Discord embed for sheet to update ally and enemy spy counts, generate and send s
 
 </details>
 
-<details><summary>### `/embed template ally_enemy_sheets`</summary>### `/embed template ally_enemy_sheets`
+<details><summary><bold><kbd>`/embed template ally_enemy_sheets`</kbd></bold></summary>### `/embed template ally_enemy_sheets`
 Generates sheets for a coalition war:- All enemies
 - Priority enemies
 - All allies
@@ -78,7 +78,7 @@ Generates sheets for a coalition war:- All enemies
 
 </details>
 
-<details><summary>### `/embed template spy_enemy`</summary>### `/embed template spy_enemy`
+<details><summary><bold><kbd>`/embed template spy_enemy`</kbd></bold></summary>### `/embed template spy_enemy`
 Enemy espionage finder discord embed template
 
 **Arguments:**
@@ -97,7 +97,7 @@ Enemy espionage finder discord embed template
 
 </details>
 
-<details><summary>### `/embed template unblockade_requests`</summary>### `/embed template unblockade_requests`
+<details><summary><bold><kbd>`/embed template unblockade_requests`</kbd></bold></summary>### `/embed template unblockade_requests`
 Blockader Target & Requests discord embed template
 
 **Arguments:**
@@ -112,7 +112,7 @@ Blockader Target & Requests discord embed template
 
 </details>
 
-<details><summary>### `/embed template war_winning`</summary>### `/embed template war_winning`
+<details><summary><bold><kbd>`/embed template war_winning`</kbd></bold></summary>### `/embed template war_winning`
 Enemy war targets when you are winning
 Prioritizes down declares
 To find contestable range, see: strengthTierGraph
@@ -131,7 +131,7 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-<details><summary>### `/embed template member_econ`</summary>### `/embed template member_econ`
+<details><summary><bold><kbd>`/embed template member_econ`</kbd></bold></summary>### `/embed template member_econ`
 Econ panel for members
 
 **Arguments:**
@@ -148,7 +148,7 @@ Econ panel for members
 
 </details>
 
-<details><summary>### `/embed template war_contested_range`</summary>### `/embed template war_contested_range`
+<details><summary><bold><kbd>`/embed template war_contested_range`</kbd></bold></summary>### `/embed template war_contested_range`
 Enemy war targets where a score range is not contestable
 To find contestable range, see: strengthTierGraph
 
@@ -176,7 +176,7 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-<details><summary>### `/embed template deposits`</summary>### `/embed template deposits`
+<details><summary><bold><kbd>`/embed template deposits`</kbd></bold></summary>### `/embed template deposits`
 Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds
 
 **Arguments:**
@@ -196,7 +196,7 @@ Discord embed for checking deposits, withdrawing funds, viewing your stockpile, 
 
 </details>
 
-<details><summary>### `/embed template raid`</summary>### `/embed template raid`
+<details><summary><bold><kbd>`/embed template raid`</kbd></bold></summary>### `/embed template raid`
 Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets
 
 **Arguments:**

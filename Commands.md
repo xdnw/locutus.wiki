@@ -7465,6 +7465,23 @@ The #channel to receive alerts when a nation makes a deposit (this will no longe
 
 ---
 
+## /settings_bank_info DISPLAY_CONDENSED_DEPOSITS
+Display deposits in a condensed format
+
+**Arguments:**
+
+`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /settings_bank_info DISPLAY_ITEMIZED_DEPOSITS
 Whether members's deposits are displayed by default with a breakdown of each category (true/false)
 

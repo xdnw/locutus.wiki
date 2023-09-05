@@ -53,6 +53,8 @@ Defaults to `0`
 
 # Check the DNR
 
+`/coalition list filter: dnr`
+
 ### `/war dnr`
 Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) settings
 

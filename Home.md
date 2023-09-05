@@ -172,6 +172,16 @@ For example, the `ALLIANCE_ID` settings
 > - Create a war room
 > - Auto find counters and create war rooms
 > - General player tips for countering:
+### [auditing](../wiki/auditing)
+> - Auditing MMR
+> - Auditing Warchest
+> - Join Leave Alerts
+> - Automatic Attack Audits
+> - Create or send audit reports
+> - New applicant auditing
+> - Econ related auditing
+> - Day change
+> - Espionage
 ### [blockade_tools](../wiki/blockade_tools)
 > - Set the blockade alert channels
 > - Blockade Roles

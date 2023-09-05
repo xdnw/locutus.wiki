@@ -145,7 +145,7 @@ Note: If the banker only has provided api details, but not their login, you will
 - You will run the commands in the discord server you wish to deposit into (i.e. your alliance or corporate server)
 - Use the command `/trade accept` without specifying an amount, only the receiver who you sent the trades to
 
-<details><summary>### `/trade accept`</summary>### `/trade accept`
+<details><summary><bold><kbd>`/trade accept`</kbd></bold></summary>### `/trade accept`
 Deposit your pending trades into your nation's holdings for this guild
 The receiver must be authenticated with the bot and have bank access in an alliance
 Only resources sold for $0 or food bought for cash are accepted
@@ -411,7 +411,7 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 # Transfer commands
 
-<details><summary>### `/transfer self`</summary>### `/transfer self`
+<details><summary><bold><kbd>`/transfer self`</kbd></bold></summary>### `/transfer self`
 Withdraw from the alliance bank (your deposits)
 
 **Arguments:**
@@ -484,7 +484,7 @@ Withdraw from the alliance bank (your deposits)
 
 </details>
 
-<details><summary>### `/transfer resources`</summary>### `/transfer resources`
+<details><summary><bold><kbd>`/transfer resources`</kbd></bold></summary>### `/transfer resources`
 Transfer from the alliance bank (alliance deposits)
 
 **Arguments:**
@@ -561,7 +561,7 @@ Transfer from the alliance bank (alliance deposits)
 
 </details>
 
-<details><summary>### `/transfer bulk`</summary>### `/transfer bulk`
+<details><summary><bold><kbd>`/transfer bulk`</kbd></bold></summary>### `/transfer bulk`
 Send multiple transfers to nations/alliances according to a sheet
 The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
 and then there must be a column named for each resource type you wish to transfer
@@ -631,7 +631,7 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 </details>
 
-<details><summary>### `/transfer raws`</summary>### `/transfer raws`
+<details><summary><bold><kbd>`/transfer raws`</kbd></bold></summary>### `/transfer raws`
 Disburse raw resources needed to operate cities
 
 **Arguments:**
@@ -711,7 +711,7 @@ Disburse raw resources needed to operate cities
 
 </details>
 
-<details><summary>### `/transfer warchest`</summary>### `/transfer warchest`
+<details><summary><bold><kbd>`/transfer warchest`</kbd></bold></summary>### `/transfer warchest`
 Transfer the missing resource amounts per city to a list of nations
 
 **Arguments:**
