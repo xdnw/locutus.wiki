@@ -19,18 +19,13 @@ This allows you to use nation related commands.
 
 `/register`
 
-<details><summary><bold><kbd>`/register`</kbd></bold></summary>### `/register`
-Register your discord user with your Politics And War nation.
+<details><summary><bold><kbd>/register</kbd><br></bold></summary>Register your discord user with your Politics And War nation.
 
 **Arguments:**
 
 `<nation>` - [DBNation](https://t.ly/maKT#dbnation)
 
 > nation id, name or url
-
-
-
----
 
 </details>
 
@@ -53,8 +48,7 @@ Your alliance id
 The bot uses discord roles to manage notifications and access to commands
 You must register these discord roles using
 
-<details><summary><bold><kbd>`/role setalias`</kbd></bold></summary>### `/role setalias`
-Set the discord roles the bot uses for command permissions
+<details><summary><bold><kbd>/role setalias</kbd><br></bold></summary>Set the discord roles the bot uses for command permissions
 
 **Arguments:**
 
@@ -74,10 +68,6 @@ Set the discord roles the bot uses for command permissions
 `[-r removeRole]` - [boolean](https://t.ly/maKT#boolean)
 
 > Remove the existing mapping instead of setting it
-
-
-
----
 
 </details>
 

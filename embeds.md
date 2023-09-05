@@ -11,8 +11,11 @@
 Create an embed with preset title, description and command buttons.
 See:
 
-<details><summary><bold><kbd>`/embed template guerilla`</kbd></bold></summary>### `/embed template guerilla`
-High infra targets where you are losing
+> [!NOTE]
+>High infra targets where you are losing
+> To find contestable range, see: strengthTierGraph
+
+<details><summary><bold><kbd>/embed template guerilla</kbd><br></bold></summary>High infra targets where you are losing
 To find contestable range, see: strengthTierGraph
 
 **Arguments:**
@@ -21,14 +24,12 @@ To find contestable range, see: strengthTierGraph
 
 > A discord channel name or mention
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template spy_sheets`</kbd></bold></summary>### `/embed template spy_sheets`
-Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets
+> [!NOTE]
+>Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets
+
+<details><summary><bold><kbd>/embed template spy_sheets</kbd><br></bold></summary>Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets
 
 **Arguments:**
 
@@ -44,14 +45,15 @@ Discord embed for sheet to update ally and enemy spy counts, generate and send s
 
 > A google spreadsheet id or url
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template ally_enemy_sheets`</kbd></bold></summary>### `/embed template ally_enemy_sheets`
-Generates sheets for a coalition war:- All enemies
+> [!NOTE]
+>Generates sheets for a coalition war:- All enemies
+> - Priority enemies
+> - All allies
+> - Underutilized allies
+
+<details><summary><bold><kbd>/embed template ally_enemy_sheets</kbd><br></bold></summary>Generates sheets for a coalition war:- All enemies
 - Priority enemies
 - All allies
 - Underutilized allies
@@ -72,14 +74,12 @@ Generates sheets for a coalition war:- All enemies
 
 `[underutilizedAlliesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template spy_enemy`</kbd></bold></summary>### `/embed template spy_enemy`
-Enemy espionage finder discord embed template
+> [!NOTE]
+>Enemy espionage finder discord embed template
+
+<details><summary><bold><kbd>/embed template spy_enemy</kbd><br></bold></summary>Enemy espionage finder discord embed template
 
 **Arguments:**
 
@@ -91,14 +91,12 @@ Enemy espionage finder discord embed template
 
 > A discord channel name or mention
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template unblockade_requests`</kbd></bold></summary>### `/embed template unblockade_requests`
-Blockader Target & Requests discord embed template
+> [!NOTE]
+>Blockader Target & Requests discord embed template
+
+<details><summary><bold><kbd>/embed template unblockade_requests</kbd><br></bold></summary>Blockader Target & Requests discord embed template
 
 **Arguments:**
 
@@ -106,14 +104,14 @@ Blockader Target & Requests discord embed template
 
 > A discord channel name or mention
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template war_winning`</kbd></bold></summary>### `/embed template war_winning`
-Enemy war targets when you are winning
+> [!NOTE]
+>Enemy war targets when you are winning
+> Prioritizes down declares
+> To find contestable range, see: strengthTierGraph
+
+<details><summary><bold><kbd>/embed template war_winning</kbd><br></bold></summary>Enemy war targets when you are winning
 Prioritizes down declares
 To find contestable range, see: strengthTierGraph
 
@@ -125,14 +123,12 @@ To find contestable range, see: strengthTierGraph
 
 `[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template member_econ`</kbd></bold></summary>### `/embed template member_econ`
-Econ panel for members
+> [!NOTE]
+>Econ panel for members
+
+<details><summary><bold><kbd>/embed template member_econ</kbd><br></bold></summary>Econ panel for members
 
 **Arguments:**
 
@@ -142,14 +138,13 @@ Econ panel for members
 
 `[-d showDepositsInDms]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template war_contested_range`</kbd></bold></summary>### `/embed template war_contested_range`
-Enemy war targets where a score range is not contestable
+> [!NOTE]
+>Enemy war targets where a score range is not contestable
+> To find contestable range, see: strengthTierGraph
+
+<details><summary><bold><kbd>/embed template war_contested_range</kbd><br></bold></summary>Enemy war targets where a score range is not contestable
 To find contestable range, see: strengthTierGraph
 
 **Arguments:**
@@ -170,14 +165,12 @@ To find contestable range, see: strengthTierGraph
 
 `[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template deposits`</kbd></bold></summary>### `/embed template deposits`
-Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds
+> [!NOTE]
+>Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds
+
+<details><summary><bold><kbd>/embed template deposits</kbd><br></bold></summary>Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds
 
 **Arguments:**
 
@@ -190,24 +183,18 @@ Discord embed for checking deposits, withdrawing funds, viewing your stockpile, 
 
 > A discord channel name or mention
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/embed template raid`</kbd></bold></summary>### `/embed template raid`
-Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets
+> [!NOTE]
+>Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets
+
+<details><summary><bold><kbd>/embed template raid</kbd><br></bold></summary>Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets
 
 **Arguments:**
 
 `[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
 > A discord channel name or mention
-
-
-
----
 
 </details>
 

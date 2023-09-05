@@ -145,8 +145,7 @@ Note: If the banker only has provided api details, but not their login, you will
 - You will run the commands in the discord server you wish to deposit into (i.e. your alliance or corporate server)
 - Use the command `/trade accept` without specifying an amount, only the receiver who you sent the trades to
 
-<details><summary><bold><kbd>`/trade accept`</kbd></bold></summary>### `/trade accept`
-Deposit your pending trades into your nation's holdings for this guild
+<details><summary><bold><kbd>/trade accept</kbd><br></bold></summary>Deposit your pending trades into your nation's holdings for this guild
 The receiver must be authenticated with the bot and have bank access in an alliance
 Only resources sold for $0 or food bought for cash are accepted
 
@@ -163,10 +162,6 @@ Only resources sold for $0 or food bought for cash are accepted
 `[-a useLogin]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-
-
----
 
 </details>
 
@@ -411,8 +406,10 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 # Transfer commands
 
-<details><summary><bold><kbd>`/transfer self`</kbd></bold></summary>### `/transfer self`
-Withdraw from the alliance bank (your deposits)
+> [!NOTE]
+>Withdraw from the alliance bank (your deposits)
+
+<details><summary><bold><kbd>/transfer self</kbd><br></bold></summary>Withdraw from the alliance bank (your deposits)
 
 **Arguments:**
 
@@ -478,14 +475,12 @@ Withdraw from the alliance bank (your deposits)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/transfer resources`</kbd></bold></summary>### `/transfer resources`
-Transfer from the alliance bank (alliance deposits)
+> [!NOTE]
+>Transfer from the alliance bank (alliance deposits)
+
+<details><summary><bold><kbd>/transfer resources</kbd><br></bold></summary>Transfer from the alliance bank (alliance deposits)
 
 **Arguments:**
 
@@ -555,14 +550,15 @@ Transfer from the alliance bank (alliance deposits)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/transfer bulk`</kbd></bold></summary>### `/transfer bulk`
-Send multiple transfers to nations/alliances according to a sheet
+> [!NOTE]
+>Send multiple transfers to nations/alliances according to a sheet
+> The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
+> and then there must be a column named for each resource type you wish to transfer
+> OR use a column called `resources` which has a resource list (e.g. a json object of the resources)
+
+<details><summary><bold><kbd>/transfer bulk</kbd><br></bold></summary>Send multiple transfers to nations/alliances according to a sheet
 The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
 and then there must be a column named for each resource type you wish to transfer
 OR use a column called `resources` which has a resource list (e.g. a json object of the resources)
@@ -625,14 +621,12 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 > Universally Unique IDentifier
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/transfer raws`</kbd></bold></summary>### `/transfer raws`
-Disburse raw resources needed to operate cities
+> [!NOTE]
+>Disburse raw resources needed to operate cities
+
+<details><summary><bold><kbd>/transfer raws</kbd><br></bold></summary>Disburse raw resources needed to operate cities
 
 **Arguments:**
 
@@ -705,14 +699,12 @@ Disburse raw resources needed to operate cities
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
 </details>
 
-<details><summary><bold><kbd>`/transfer warchest`</kbd></bold></summary>### `/transfer warchest`
-Transfer the missing resource amounts per city to a list of nations
+> [!NOTE]
+>Transfer the missing resource amounts per city to a list of nations
+
+<details><summary><bold><kbd>/transfer warchest</kbd><br></bold></summary>Transfer the missing resource amounts per city to a list of nations
 
 **Arguments:**
 
@@ -782,10 +774,6 @@ Transfer the missing resource amounts per city to a list of nations
 `[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-
-
----
 
 </details>
 
