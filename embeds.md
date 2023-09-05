@@ -11,7 +11,7 @@
 Create an embed with preset title, description and command buttons.
 See:
 
-| :books:  High infra targets where you are losing |
+| :books:  High infra targets where you are losing... |
 |-|
 
 <details><summary><bold><kbd>/embed template guerilla</kbd><br></bold></summary>High infra targets where you are losing
@@ -46,7 +46,7 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-| :books:  Generates sheets for a coalition war:- All enemies |
+| :books:  Generates sheets for a coalition war:- All enemies... |
 |-|
 
 <details><summary><bold><kbd>/embed template ally_enemy_sheets</kbd><br></bold></summary>Generates sheets for a coalition war:- All enemies
@@ -102,7 +102,7 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-| :books:  Enemy war targets when you are winning |
+| :books:  Enemy war targets when you are winning... |
 |-|
 
 <details><summary><bold><kbd>/embed template war_winning</kbd><br></bold></summary>Enemy war targets when you are winning
@@ -134,7 +134,7 @@ To find contestable range, see: strengthTierGraph
 
 </details>
 
-| :books:  Enemy war targets where a score range is not contestable |
+| :books:  Enemy war targets where a score range is not contestable... |
 |-|
 
 <details><summary><bold><kbd>/embed template war_contested_range</kbd><br></bold></summary>Enemy war targets where a score range is not contestable

@@ -16,7 +16,7 @@ Register your alliance
 
 ## Defensive Wars
 
-| :books:  The #channel to receive alerts for defensive wars |
+| :books:  The #channel to receive alerts for defensive wars... |
 |-|
 
 <details><summary><bold><kbd>/settings_war_alerts defense_war_channel</kbd><br></bold></summary>The #channel to receive alerts for defensive wars
@@ -41,7 +41,7 @@ Set the milcom role to ping
 ---
 
 
-| :books:  A nation filter to apply to limit what wars milcom gets pinged for.  |
+| :books:  A nation filter to apply to limit what wars milcom gets pinged for. |
 |-|
 
 <details><summary><bold><kbd>/settings_war_alerts mention_milcom_filter</kbd><br></bold></summary>A nation filter to apply to limit what wars milcom gets pinged for. 
@@ -89,7 +89,7 @@ Set the milcom role to ping
 
 ## Offensive wars
 
-| :books:  The #channel to receive alerts for offensive wars |
+| :books:  The #channel to receive alerts for offensive wars... |
 |-|
 
 <details><summary><bold><kbd>/settings_war_alerts offensive_war_channel</kbd><br></bold></summary>The #channel to receive alerts for offensive wars
@@ -177,7 +177,7 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 
 # Espionage
 
-| :books:  API key found at the bottom of: <https://politicsandwar.com/account/> |
+| :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
 |-|
 
 <details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary>API key found at the bottom of: <https://politicsandwar.com/account/>
@@ -224,7 +224,7 @@ Needed for alliance functions and information access, such as calculating resour
 
 </details>
 
-| :books:  The mode for the enemy alert channel to determine what alerts are posted and who is pinged |
+| :books:  The mode for the enemy alert channel to determine what alerts are posted and who is pinged... |
 |-|
 
 <details><summary><bold><kbd>/settings_beige_alerts enemy_alert_channel_mode</kbd><br></bold></summary>The mode for the enemy alert channel to determine what alerts are posted and who is pinged
@@ -241,7 +241,7 @@ Options:
 
 </details>
 
-| :books:  A filter for enemies to alert on when they leave beige |
+| :books:  A filter for enemies to alert on when they leave beige... |
 |-|
 
 <details><summary><bold><kbd>/settings_beige_alerts enemy_alert_filter</kbd><br></bold></summary>A filter for enemies to alert on when they leave beige
@@ -263,7 +263,7 @@ To opt out of enemy alerts:
 
 `/role setalias locutusrole: BEIGE_ALERT discordrole: @member`
 
-| :books:  The #channel to receive alerts when a raid target leaves beige. |
+| :books:  The #channel to receive alerts when a raid target leaves beige.... |
 |-|
 
 <details><summary><bold><kbd>/settings_beige_alerts beige_alert_channel</kbd><br></bold></summary>The #channel to receive alerts when a raid target leaves beige.
@@ -322,7 +322,7 @@ To opt out of enemy alerts:
 
 </details>
 
-| :books:  Set the required amount of loot for automatic beige alerts |
+| :books:  Set the required amount of loot for automatic beige alerts... |
 |-|
 
 <details><summary><bold><kbd>/alerts beige beigealertrequiredloot</kbd><br></bold></summary>Set the required amount of loot for automatic beige alerts
@@ -338,7 +338,7 @@ Defaults to $15m
 
 </details>
 
-| :books:  Only get the automatic beige alerts if you have the online status on discord |
+| :books:  Only get the automatic beige alerts if you have the online status on discord... |
 |-|
 
 <details><summary><bold><kbd>/alerts beige beigealertrequiredstatus</kbd><br></bold></summary>Only get the automatic beige alerts if you have the online status on discord
@@ -417,7 +417,7 @@ Note: You will still receive alerts for targets you have subscribed to via `/ale
 
 </details>
 
-| :books:  The channel to send alerts when alliance ground units increase by 10% or more. |
+| :books:  The channel to send alerts when alliance ground units increase by 10% or more.... |
 |-|
 
 <details><summary><bold><kbd>/settings_orbis_alerts aa_ground_unit_alerts</kbd><br></bold></summary>The channel to send alerts when alliance ground units increase by 10% or more.
@@ -472,7 +472,7 @@ See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias
 
 # Login Alerts
 
-| :books:  Get an alert on discord when a target logs in within the next 5 days |
+| :books:  Get an alert on discord when a target logs in within the next 5 days... |
 |-|
 
 <details><summary><bold><kbd>/alerts login</kbd><br></bold></summary>Get an alert on discord when a target logs in within the next 5 days

@@ -552,7 +552,7 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 </details>
 
-| :books:  Send multiple transfers to nations/alliances according to a sheet |
+| :books:  Send multiple transfers to nations/alliances according to a sheet... |
 |-|
 
 <details><summary><bold><kbd>/transfer bulk</kbd><br></bold></summary>Send multiple transfers to nations/alliances according to a sheet
