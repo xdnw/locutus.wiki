@@ -182,6 +182,14 @@ For example, the `ALLIANCE_ID` settings
 > - Econ related auditing
 > - Day change
 > - Espionage
+### [escrow](../wiki/escrow)
+> - Viewing escrow
+> - Using escrow with transfer commands
+> - Withdraw escrow
+> - Add escrow
+> - Reset escrow
+> - Add or set escrow using a sheet
+> - Escrow alerts
 ### [blockade_tools](../wiki/blockade_tools)
 > - Set the blockade alert channels
 > - Blockade Roles
@@ -228,7 +236,7 @@ For example, the `ALLIANCE_ID` settings
 > - Other announcement commands
 ### [embeds](../wiki/embeds)
 > - Embed templates
-> - View the commands for a template
+> - View the commands for an embed
 > - Create an embed with title and description
 > - Update the title and description
 > - Remove a button from an embed

@@ -101,10 +101,10 @@ Run audits on a nation, multiple nations, and optionally mail results
 
 </details>
 
-| :books:  A comma separated list of audit types to ignore: { GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE } |
+| :books:  A comma separated list of audit types to ignore:... |
 |-|
 
-<details><summary><bold><kbd>/settings_audit disabled_member_audits</kbd><br></bold></summary><p>A comma separated list of audit types to ignore: { GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE }</p><p><strong>Arguments:</strong></p><p><code>&lt;audits&gt;</code> - <a href="https://t.ly/maKT#setautoaudittype">Set</a></p><blockquote>A comma separated list of auto audit types<br></blockquote>
+<details><summary><bold><kbd>/settings_audit disabled_member_audits</kbd><br></bold></summary><p>A comma separated list of audit types to ignore:<br>{ GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE }</p><p><strong>Arguments:</strong></p><p><code>&lt;audits&gt;</code> - <a href="https://t.ly/maKT#setautoaudittype">Set</a></p><blockquote>A comma separated list of auto audit types<br></blockquote>
 
 ---
 
@@ -159,15 +159,6 @@ Run audits on a nation, multiple nations, and optionally mail results
 
 # Econ related auditing
 
-| :books:  Generate a sheet of member tax brackets and internal tax rates... |
-|-|
-
-<details><summary><bold><kbd>/sheets_econ taxbracketsheet</kbd><br></bold></summary><p>Generate a sheet of member tax brackets and internal tax rates<br><code>note: internal tax rate is the TAX_BASE and determines what % of their taxes is excluded from deposits</code></p><p><strong>Arguments:</strong></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-a includeApplicants]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
-
----
-
-</details>
-
 | :books:  Get a sheet of members and their revenue (compared to optimal city builds) |
 |-|
 
@@ -217,6 +208,15 @@ Run audits on a nation, multiple nations, and optionally mail results
 |-|
 
 <details><summary><bold><kbd>/build get</kbd><br></bold></summary><p>Print the current city builds being used by a nation</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote>
+
+---
+
+</details>
+
+| :books:  Generate a sheet of member tax brackets and internal tax rates... |
+|-|
+
+<details><summary><bold><kbd>/sheets_econ taxbracketsheet</kbd><br></bold></summary><p>Generate a sheet of member tax brackets and internal tax rates<br><code>note: internal tax rate is the TAX_BASE and determines what % of their taxes is excluded from deposits</code></p><p><strong>Arguments:</strong></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-a includeApplicants]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
 
 ---
 

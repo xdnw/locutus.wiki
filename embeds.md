@@ -101,9 +101,9 @@ See:
 
 </details>
 
-# View the commands for a template
+# View the commands for an embed
 
-To show the commands needed to create or copy a template
+To show the commands needed to create or copy an embed
 
 | :books:  Show the title, description and commands for a bot embed |
 |-|

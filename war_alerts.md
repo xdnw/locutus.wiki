@@ -19,7 +19,7 @@ Register your alliance
 | :books:  The #channel to receive alerts for defensive wars... |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts defense_war_channel</kbd><br></bold></summary><p>The #channel to receive alerts for defensive wars<br>Members and <code>MILCOM are pinged for defensive wars<br>To set the </code>MILCOM<code> role, see: </code>/role setalias locutusrole: MILCOM discordrole: <code><br><br>**Arguments:**<br><br></code>` - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts defense_war_channel</kbd><br></bold></summary><p>The #channel to receive alerts for defensive wars<br>Members and <code>MILCOM</code> are pinged for defensive wars<br>To set the <code>MILCOM</code> role, see: <code>/role setalias locutusrole: MILCOM discordrole: </code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 

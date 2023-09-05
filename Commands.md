@@ -6984,7 +6984,8 @@ Get a key from: <https://platform.openai.com/account/api-keys>
 ---
 
 ## /settings_audit DISABLED_MEMBER_AUDITS
-A comma separated list of audit types to ignore: { GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE }
+A comma separated list of audit types to ignore:
+{ GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE }
 
 **Arguments:**
 
@@ -8839,7 +8840,7 @@ The #channel to receive alerts for blockades
 
 ## /settings_war_alerts DEFENSE_WAR_CHANNEL
 The #channel to receive alerts for defensive wars
-Members and `MILCOM are pinged for defensive wars
+Members and `MILCOM` are pinged for defensive wars
 To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: `
 
 **Arguments:**
