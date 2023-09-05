@@ -66,7 +66,11 @@ You can set a role to be pinged
 | :books:  List your wars you are allowed to beige... |
 |-|
 
-<details><summary><bold><kbd>/nation canibeige</kbd><br></bold></summary><p>List your wars you are allowed to beige<br>As set by this guild&apos;s configured beige policy: <code>ALLOWED_BEIGE_REASONS</code></p><p><strong>Arguments:</strong></p><p><code>[nation]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>The nation which is beiging<br>Defaults to your own nation<br>(nation id, name or url)<br></blockquote></details>
+<details><summary><bold><kbd>/nation canibeige</kbd><br></bold></summary><p>List your wars you are allowed to beige<br>As set by this guild&apos;s configured beige policy: <code>ALLOWED_BEIGE_REASONS</code></p><p><strong>Arguments:</strong></p><p><code>[nation]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>The nation which is beiging<br>Defaults to your own nation<br>(nation id, name or url)<br></blockquote>
+
+---
+
+</details>
 
 # What is Beige
 A nation defeated in war gets 2 more days of being on the beige color. Beige protects from new war declarations. We want to have active enemies always in war, so they don't have the opportunity to build back up.

@@ -35,22 +35,38 @@ The following are reportable offenses:
 | :books:  Report a nation or user's game behavior to the bot for things such as fraud... |
 |-|
 
-<details><summary><bold><kbd>/report add</kbd><br></bold></summary><p>Report a nation or user&apos;s game behavior to the bot for things such as fraud<br>Note: Submitting spam or maliciously false reports may result in being locked out of reporting commands</p><p><strong>Arguments:</strong></p><p><code>&lt;type&gt;</code> - <a href="https://t.ly/maKT#reporttype">ReportType</a></p><p><code>&lt;message&gt;</code> - <a href="https://t.ly/maKT#stringtextarea">String[TextArea]</a></p><blockquote>Description of report<br>(A single line of text)<br></blockquote><p><code>[nation]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>Nation to report<br>(nation id, name or url)<br></blockquote><p><code>[discord_user_id]</code> - <a href="https://t.ly/maKT#long">Long</a></p><blockquote>Discord user to report<br>(A whole number)<br></blockquote><p><code>[-i imageEvidenceUrl]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>Image evidence of report<br>(A single line of text)<br></blockquote><p><code>[-p forum_post]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>Link to relevant forum post<br>(A single line of text)<br></blockquote><p><code>[-m news_post]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>Link to relevant news post<br>(A single line of text)<br></blockquote><p><code>[-u updateReport]</code> - <a href="https://t.ly/maKT#report">Report</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report add</kbd><br></bold></summary><p>Report a nation or user&apos;s game behavior to the bot for things such as fraud<br>Note: Submitting spam or maliciously false reports may result in being locked out of reporting commands</p><p><strong>Arguments:</strong></p><p><code>&lt;type&gt;</code> - <a href="https://t.ly/maKT#reporttype">ReportType</a></p><p><code>&lt;message&gt;</code> - <a href="https://t.ly/maKT#stringtextarea">String[TextArea]</a></p><blockquote>Description of report<br>(A single line of text)<br></blockquote><p><code>[nation]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>Nation to report<br>(nation id, name or url)<br></blockquote><p><code>[discord_user_id]</code> - <a href="https://t.ly/maKT#long">Long</a></p><blockquote>Discord user to report<br>(A whole number)<br></blockquote><p><code>[-i imageEvidenceUrl]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>Image evidence of report<br>(A single line of text)<br></blockquote><p><code>[-p forum_post]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>Link to relevant forum post<br>(A single line of text)<br></blockquote><p><code>[-m news_post]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>Link to relevant news post<br>(A single line of text)<br></blockquote><p><code>[-u updateReport]</code> - <a href="https://t.ly/maKT#report">Report</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 | :books:  Remove a report of a nation or user |
 |-|
 
-<details><summary><bold><kbd>/report remove</kbd><br></bold></summary><p>Remove a report of a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#reportreportperms">Report[ReportPerms]</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report remove</kbd><br></bold></summary><p>Remove a report of a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#reportreportperms">Report[ReportPerms]</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 | :books:  Add a short comment to a report |
 |-|
 
-<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#report">Report</a></p><p><code>&lt;comment&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#report">Report</a></p><p><code>&lt;comment&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 | :books:  Remove a comment on a report |
 |-|
 
-<details><summary><bold><kbd>/report comment delete</kbd><br></bold></summary><p>Remove a comment on a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#reportreportperms">Report[ReportPerms]</a></p><p><code>[nationCommenting]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report comment delete</kbd><br></bold></summary><p>Remove a comment on a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#reportreportperms">Report[ReportPerms]</a></p><p><code>[nationCommenting]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 
 
@@ -59,32 +75,56 @@ The following are reportable offenses:
 | :books:  Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors |
 |-|
 
-<details><summary><bold><kbd>/report analyze</kbd><br></bold></summary><p>Show an analysis of a nation&apos;s risk factors including: Reports, loans, discord &amp; game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote></details>
+<details><summary><bold><kbd>/report analyze</kbd><br></bold></summary><p>Show an analysis of a nation&apos;s risk factors including: Reports, loans, discord &amp; game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote>
+
+---
+
+</details>
 
 | :books:  List all reports about or submitted by a nation or user |
 |-|
 
-<details><summary><bold><kbd>/report search</kbd><br></bold></summary><p>List all reports about or submitted by a nation or user</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote><p><code>[-d userIdReported]</code> - <a href="https://t.ly/maKT#long">Long</a></p><p><code>[-i reportingNation]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><p><code>[-u reportingUser]</code> - <a href="https://t.ly/maKT#long">Long</a></p></details>
+<details><summary><bold><kbd>/report search</kbd><br></bold></summary><p>List all reports about or submitted by a nation or user</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote><p><code>[-d userIdReported]</code> - <a href="https://t.ly/maKT#long">Long</a></p><p><code>[-i reportingNation]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><p><code>[-u reportingUser]</code> - <a href="https://t.ly/maKT#long">Long</a></p>
+
+---
+
+</details>
 
 | :books:  View a report and its comments |
 |-|
 
-<details><summary><bold><kbd>/report show</kbd><br></bold></summary><p>View a report and its comments</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#report">Report</a></p></details>
+<details><summary><bold><kbd>/report show</kbd><br></bold></summary><p>View a report and its comments</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#report">Report</a></p>
+
+---
+
+</details>
 
 | :books:  View the list of bans for a nation id |
 |-|
 
-<details><summary><bold><kbd>/nation list bans</kbd><br></bold></summary><p>View the list of bans for a nation id</p><p><strong>Arguments:</strong></p><p><code>&lt;nationId&gt;</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>A whole number<br></blockquote></details>
+<details><summary><bold><kbd>/nation list bans</kbd><br></bold></summary><p>View the list of bans for a nation id</p><p><strong>Arguments:</strong></p><p><code>&lt;nationId&gt;</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>A whole number<br></blockquote>
+
+---
+
+</details>
 
 | :books:  Generate a sheet of all the community reports for players |
 |-|
 
-<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote></details>
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+
+---
+
+</details>
 
 | :books:  The channel to receive alerts when any nation or user is reported to the bot... |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary><p>The channel to receive alerts when any nation or user is reported to the bot<br>See </p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote></details>
+<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary><p>The channel to receive alerts when any nation or user is reported to the bot<br>See </p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+
+---
+
+</details>
 
 # A report of me is false or no longer valid
 
@@ -93,7 +133,11 @@ You can add a comment to your report, which may result in a review
 | :books:  Add a short comment to a report |
 |-|
 
-<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#report">Report</a></p><p><code>&lt;comment&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#report">Report</a></p><p><code>&lt;comment&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 Alternatively, you can join the Locutus server and create a ticket
 
@@ -116,29 +160,53 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Approv a report for a nation or user |
 |-|
 
-<details><summary><bold><kbd>/report approve</kbd><br></bold></summary><p>Approv a report for a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#reportreportperms">Report[ReportPerms]</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report approve</kbd><br></bold></summary><p>Approv a report for a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="https://t.ly/maKT#reportreportperms">Report[ReportPerms]</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 | :books:  Mass delete reports about or submitted by a user or nation |
 |-|
 
-<details><summary><bold><kbd>/report purge</kbd><br></bold></summary><p>Mass delete reports about or submitted by a user or nation</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote><p><code>[-d userIdReported]</code> - <a href="https://t.ly/maKT#long">Long</a></p><p><code>[-i reportingNation]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><p><code>[-u reportingUser]</code> - <a href="https://t.ly/maKT#long">Long</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report purge</kbd><br></bold></summary><p>Mass delete reports about or submitted by a user or nation</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote><p><code>[-d userIdReported]</code> - <a href="https://t.ly/maKT#long">Long</a></p><p><code>[-i reportingNation]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><p><code>[-u reportingUser]</code> - <a href="https://t.ly/maKT#long">Long</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 | :books:  Ban a nation from submitting new reports... |
 |-|
 
-<details><summary><bold><kbd>/report ban</kbd><br></bold></summary><p>Ban a nation from submitting new reports<br>Reports they have already submitted will remain<br>Use the purge command to delete existing reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>&lt;timestamp&gt;</code> - <a href="https://t.ly/maKT#longtimestamp">long[Timestamp]</a></p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>&lt;reason&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report ban</kbd><br></bold></summary><p>Ban a nation from submitting new reports<br>Reports they have already submitted will remain<br>Use the purge command to delete existing reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>&lt;timestamp&gt;</code> - <a href="https://t.ly/maKT#longtimestamp">long[Timestamp]</a></p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>&lt;reason&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 | :books:  Remove a ban on a nation submitting new reports |
 |-|
 
-<details><summary><bold><kbd>/report unban</kbd><br></bold></summary><p>Remove a ban on a nation submitting new reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
+<details><summary><bold><kbd>/report unban</kbd><br></bold></summary><p>Remove a ban on a nation submitting new reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
 
 | :books:  Import the legacy sheet of reports from a google sheet... |
 |-|
 
-<details><summary><bold><kbd>/report upload legacy_reports</kbd><br></bold></summary><p>Import the legacy sheet of reports from a google sheet<br>Expects the columns: <code>Discord ID</code>, <code>Nation ID</code>, <code>Reason</code>, <code>Reporting Entity</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote></details>
+<details><summary><bold><kbd>/report upload legacy_reports</kbd><br></bold></summary><p>Import the legacy sheet of reports from a google sheet<br>Expects the columns: <code>Discord ID</code>, <code>Nation ID</code>, <code>Reason</code>, <code>Reporting Entity</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+
+---
+
+</details>
 
 | :books:  Generate a sheet of all the community reports for players |
 |-|
 
-<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote></details>
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+
+---
+
+</details>

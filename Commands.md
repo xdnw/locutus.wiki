@@ -8516,7 +8516,9 @@ See also:
 ---
 
 ## /settings_role AUTOROLE_ALLIANCE_RANK
-The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
+The ingame rank required to get an alliance role.
+Default: member
+Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
 
 **Arguments:**
 

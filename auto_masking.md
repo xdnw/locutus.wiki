@@ -16,12 +16,20 @@ Configure your role aliases, as seen on the [Locutus/Wiki/setup](../wiki/setup) 
 | :books:  Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: </p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - <a href="https://t.ly/maKT#autonickoption">AutoNickOption</a></p><blockquote>Mode for automatically giving discord nicknames<br></blockquote></details>
+<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: </p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - <a href="https://t.ly/maKT#autonickoption">AutoNickOption</a></p><blockquote>Mode for automatically giving discord nicknames<br></blockquote>
+
+---
+
+</details>
 
 | :books:  Clear all nicknames on discord |
 |-|
 
-<details><summary><bold><kbd>/role clearnicks</kbd><br></bold></summary><p>Clear all nicknames on discord</p><p><strong>Arguments:</strong></p><p><code>[undo]</code> - <a href="https://t.ly/maKT#boolean">Boolean</a></p><blockquote>Undo the last recent use of this command<br></blockquote></details>
+<details><summary><bold><kbd>/role clearnicks</kbd><br></bold></summary><p>Clear all nicknames on discord</p><p><strong>Arguments:</strong></p><p><code>[undo]</code> - <a href="https://t.ly/maKT#boolean">Boolean</a></p><blockquote>Undo the last recent use of this command<br></blockquote>
+
+---
+
+</details>
 
 # Verified roles
 
@@ -48,17 +56,25 @@ Options
 
 `/settings_role autorole_alliances mode: ALL`
 
-| :books:  The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE } |
+| :books:  The ingame rank required to get an alliance role.... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - <a href="https://t.ly/maKT#rank">Rank</a></p><blockquote>One of the default in-game position levels<br></blockquote></details>
+<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br>Default: member<br>Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - <a href="https://t.ly/maKT#rank">Rank</a></p><blockquote>One of the default in-game position levels<br></blockquote>
+
+---
+
+</details>
 
 ### Give alliance name roles to the top alliances (or set it to 0)
 
 | :books:  The number of top alliances to provide roles for, defaults to `0`... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_top_x</kbd><br></bold></summary><p>The number of top alliances to provide roles for, defaults to <code>0</code><br>Alliances added to <code>MASKEDALLIANCES: </code>Additional alliances to mask with <code>/role autoassign</code> (if alliance masking is enabled)<code></code> are still included outside this range</p><p><strong>Arguments:</strong></p><p><code>&lt;topScoreRank&gt;</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote></details>
+<details><summary><bold><kbd>/settings_role autorole_top_x</kbd><br></bold></summary><p>The number of top alliances to provide roles for, defaults to <code>0</code><br>Alliances added to <code>MASKEDALLIANCES: </code>Additional alliances to mask with <code>/role autoassign</code> (if alliance masking is enabled)<code></code> are still included outside this range</p><p><strong>Arguments:</strong></p><p><code>&lt;topScoreRank&gt;</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote>
+
+---
+
+</details>
 
 ### Add specific alliances
 
@@ -132,7 +148,11 @@ Specify the roles
 | :books:  List of roles to autorole from ally servers... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_ally_roles</kbd><br></bold></summary><p>List of roles to autorole from ally servers<br>(this is intended for coalition servers to give gov roles to allies)</p><p><strong>Arguments:</strong></p><p><code>&lt;roles&gt;</code> - <a href="https://t.ly/maKT#setroles">Set</a></p><blockquote>A comma separated list of bot Roles<br></blockquote></details>
+<details><summary><bold><kbd>/settings_role autorole_ally_roles</kbd><br></bold></summary><p>List of roles to autorole from ally servers<br>(this is intended for coalition servers to give gov roles to allies)</p><p><strong>Arguments:</strong></p><p><code>&lt;roles&gt;</code> - <a href="https://t.ly/maKT#setroles">Set</a></p><blockquote>A comma separated list of bot Roles<br></blockquote>
+
+---
+
+</details>
 
 # See also
 
