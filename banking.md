@@ -308,6 +308,15 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 
 </details>
 
+| :books:  Whether nations which are not a member of the alliance ingame can use any configured banking functions, such as withdrawals |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access non_aa_members_can_bank</kbd><br></bold></summary><p>Whether nations which are not a member of the alliance ingame can use any configured banking functions, such as withdrawals</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
+
 - last one, if their withdrawal limit ignores their grants when calculating total deposits
 
 

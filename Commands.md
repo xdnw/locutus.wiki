@@ -7280,7 +7280,7 @@ Public offshores allow other alliances to see and register to use this alliance 
 ---
 
 ## /settings_bank_access RESOURCE_CONVERSION
-If the alliance can convert resources to cash.
+If members can convert resources to cash.
 This is done virtually in </deposits check:1015168434776051741>Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds
 

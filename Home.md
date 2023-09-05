@@ -128,7 +128,17 @@ For example, the `ALLIANCE_ID` settings
 > - Set the rank required for opening embassies:
 > - Open an embassy
 ### [deposits](../wiki/deposits)
-> - 
+> - Viewing balances
+> - Transfer Notes
+> - Tax accounts & Including taxes in deposits
+> - Manually adding/subtracing balances
+> - Shifting balance notes
+> - Converting negative deposits
+> - Resetting deposits
+> - Allow members to withdraw or offshore
+> - Resource conversion
+> - Alerts
+> - Transfer command arguments
 ### [banking](../wiki/banking)
 > - Prerequisites
 > - Using the public offshore
