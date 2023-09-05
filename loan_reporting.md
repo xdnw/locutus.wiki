@@ -18,8 +18,10 @@ Only those with the `INTERNAL_AFFAIRS` role can update or remove a loan.
 
 # Adding, updating and removing a single loan
 
-### `/report loan add`
-Add a loan for a nation or alliance
+| :books:  Add a loan for a nation or alliance |
+|-|
+
+<details><summary><bold><kbd>/report loan add</kbd><br></bold></summary>Add a loan for a nation or alliance
 
 **Arguments:**
 
@@ -51,14 +53,12 @@ Add a loan for a nation or alliance
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Update a loan for a nation or alliance... |
+|-|
 
----
-
-
-
-### `/report loan update`
-Update a loan for a nation or alliance
+<details><summary><bold><kbd>/report loan update</kbd><br></bold></summary>Update a loan for a nation or alliance
 If no other arguments are provided, only the last updated date will be set
 
 **Arguments:**
@@ -79,14 +79,12 @@ If no other arguments are provided, only the last updated date will be set
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Delete a loan for a nation or alliance... |
+|-|
 
----
-
-
-
-### `/report loan remove`
-Delete a loan for a nation or alliance
+<details><summary><bold><kbd>/report loan remove</kbd><br></bold></summary>Delete a loan for a nation or alliance
 Note: To delete all loans use the loan purge command
 
 **Arguments:**
@@ -95,16 +93,14 @@ Note: To delete all loans use the loan purge command
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Viewing loans
 
-### `/report loan sheet`
-Generate a google sheet of all loan information banks and alliances have submitted
+| :books:  Generate a google sheet of all loan information banks and alliances have submitted... |
+|-|
+
+<details><summary><bold><kbd>/report loan sheet</kbd><br></bold></summary>Generate a google sheet of all loan information banks and alliances have submitted
 If no nations are provided, only the loans for this server are returned
 If no loan status is provided, all loans are returned
 
@@ -122,16 +118,14 @@ If no loan status is provided, all loans are returned
 
 > A comma separated list of the status of a nation's loan
 
-
-
----
-
-
+</details>
 
 # Using Sheets to bulk add, update or replace loans
 
-### `/report loan upload`
-Import loan report data from a google sheet
+| :books:  Import loan report data from a google sheet... |
+|-|
+
+<details><summary><bold><kbd>/report loan upload</kbd><br></bold></summary>Import loan report data from a google sheet
 Expects the columns: Receiver, Principal, Remaining, Status, Due Date, Loan Date, Paid, Interest
 This is not affect member balances and is solely for sharing information with the public
 
@@ -151,16 +145,14 @@ This is not affect member balances and is solely for sharing information with th
 
 `[-a addLoans]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Bulk deleting loans
 
-### `/report loan purge`
-Delete all loan information
+| :books:  Delete all loan information |
+|-|
+
+<details><summary><bold><kbd>/report loan purge</kbd><br></bold></summary>Delete all loan information
 
 **Arguments:**
 
@@ -171,11 +163,7 @@ Delete all loan information
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Marking loan information as updated
 
@@ -183,8 +171,10 @@ Active loans which have been reported will be flagged as outdated if they have n
 
 To mark all loans as updated, use the following command
 
-### `/report loan update_all`
-Mark all active loans by this guild as up to date
+| :books:  Mark all active loans by this guild as up to date... |
+|-|
+
+<details><summary><bold><kbd>/report loan update_all</kbd><br></bold></summary>Mark all active loans by this guild as up to date
 It is useful for loan reporting to remain accurate
 
 **Arguments:**
@@ -195,16 +185,14 @@ It is useful for loan reporting to remain accurate
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Global Loan and Report alert channel
 
-### `/settings_orbis_alerts report_alert_channel`
-The channel to receive alerts when any nation or user is reported to the bot
+| :books:  The channel to receive alerts when any nation or user is reported to the bot... |
+|-|
+
+<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary>The channel to receive alerts when any nation or user is reported to the bot
 See </report add:1141362798606176256>
 
 **Arguments:**
@@ -213,11 +201,7 @@ See </report add:1141362798606176256>
 
 > A discord channel name or mention
 
-
-
----
-
-
+</details>
 
 # Player bank discord server
 

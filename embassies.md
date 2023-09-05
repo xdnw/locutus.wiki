@@ -2,8 +2,10 @@
 
 The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1015170851873763338>)
 
-### `/embassy`
-Create an embassy channel in the embassy category
+| :books:  Create an embassy channel in the embassy category |
+|-|
+
+<details><summary><bold><kbd>/embassy</kbd><br></bold></summary>Create an embassy channel in the embassy category
 
 **Arguments:**
 
@@ -12,16 +14,14 @@ Create an embassy channel in the embassy category
 > The nation to create an embassy for
 > (nation id, name or url)
 
-
-
----
-
-
+</details>
 
 # Set the rank required for opening embassies:
 
-### `/settings_role autorole_alliance_rank`
-The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
+| :books:  The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE } |
+|-|
+
+<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary>The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
 
 **Arguments:**
 
@@ -29,11 +29,7 @@ The ingame rank required to get an alliance role. (default: member) Options: { L
 
 > One of the default in-game position levels
 
-
-
----
-
-
+</details>
 
 # Open an embassy
 

@@ -13,8 +13,10 @@ Configure your role aliases, as seen on the [Locutus/Wiki/setup](../wiki/setup) 
 
 # Nicknames
 
-### `/settings_role autonick`
-Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
+| :books:  Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }... |
+|-|
+
+<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
 See also: </role clearnicks:1015168434847363134>
 
 **Arguments:**
@@ -23,14 +25,12 @@ See also: </role clearnicks:1015168434847363134>
 
 > Mode for automatically giving discord nicknames
 
+</details>
 
+| :books:  Clear all nicknames on discord |
+|-|
 
----
-
-
-
-### `/role clearnicks`
-Clear all nicknames on discord
+<details><summary><bold><kbd>/role clearnicks</kbd><br></bold></summary>Clear all nicknames on discord
 
 **Arguments:**
 
@@ -38,11 +38,7 @@ Clear all nicknames on discord
 
 > Undo the last recent use of this command
 
-
-
----
-
-
+</details>
 
 # Verified roles
 
@@ -69,8 +65,10 @@ Options
 
 `/settings_role autorole_alliances mode: ALL`
 
-### `/settings_role autorole_alliance_rank`
-The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
+| :books:  The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE } |
+|-|
+
+<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary>The ingame rank required to get an alliance role. (default: member) Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }
 
 **Arguments:**
 
@@ -78,16 +76,14 @@ The ingame rank required to get an alliance role. (default: member) Options: { L
 
 > One of the default in-game position levels
 
-
-
----
-
-
+</details>
 
 ### Give alliance name roles to the top alliances (or set it to 0)
 
-### `/settings_role autorole_top_x`
-The number of top alliances to provide roles for, defaults to `0`
+| :books:  The number of top alliances to provide roles for, defaults to `0`... |
+|-|
+
+<details><summary><bold><kbd>/settings_role autorole_top_x</kbd><br></bold></summary>The number of top alliances to provide roles for, defaults to `0`
 Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role autoassign` (if alliance masking is enabled)`` are still included outside this range
 
 **Arguments:**
@@ -96,11 +92,7 @@ Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role a
 
 > A whole number
 
-
-
----
-
-
+</details>
 
 ### Add specific alliances
 
@@ -171,8 +163,10 @@ Enable ally gov roles:
 
 Specify the roles
 
-### `/settings_role autorole_ally_roles`
-List of roles to autorole from ally servers
+| :books:  List of roles to autorole from ally servers... |
+|-|
+
+<details><summary><bold><kbd>/settings_role autorole_ally_roles</kbd><br></bold></summary>List of roles to autorole from ally servers
 (this is intended for coalition servers to give gov roles to allies)
 
 **Arguments:**
@@ -181,11 +175,7 @@ List of roles to autorole from ally servers
 
 > A comma separated list of bot Roles
 
-
-
----
-
-
+</details>
 
 # See also
 

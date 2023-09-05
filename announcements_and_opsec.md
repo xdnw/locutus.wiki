@@ -8,8 +8,10 @@ This bot has tools for bulk communication, and for tracking leaks.
 
 Set your alliance and api key
 
-### `/settings_default registeralliance`
-Your alliance id
+| :books:  Your alliance id |
+|-|
+
+<details><summary><bold><kbd>/settings_default registeralliance</kbd><br></bold></summary>Your alliance id
 
 **Arguments:**
 
@@ -17,14 +19,12 @@ Your alliance id
 
 > A comma separated list of alliances
 
+</details>
 
+| :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
+|-|
 
----
-
-
-
-### `/settings_default registerapikey`
-API key found at the bottom of: <https://politicsandwar.com/account/>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary>API key found at the bottom of: <https://politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
 ![Api Key Example](https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png)
@@ -36,11 +36,7 @@ Needed for alliance functions and information access, such as calculating resour
 > Multiple words or text separated by spaces
 > Use quotes for multi-word arguments
 
-
-
----
-
-
+</details>
 
 Set a role for who can use the mail commands
 
@@ -48,8 +44,10 @@ Set a role for who can use the mail commands
 
 # Bulk mail
 
-### `/mail send`
-Send in-game mail to a list of nations
+| :books:  Send in-game mail to a list of nations... |
+|-|
+
+<details><summary><bold><kbd>/mail send</kbd><br></bold></summary>Send in-game mail to a list of nations
 Supports subject and body nation placeholders
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 Append the channel id to the subject to direct responses there:
@@ -79,16 +77,14 @@ Append the channel id to the subject to direct responses there:
 > The api key to use to send the mail
 > (A single line of text)
 
-
-
----
-
-
+</details>
 
 # Reply to messages
 
-### `/mail reply`
-Reply to an in-game mail message
+| :books:  Reply to an in-game mail message... |
+|-|
+
+<details><summary><bold><kbd>/mail reply</kbd><br></bold></summary>Reply to an in-game mail message
 Supports subject and body nation placeholders
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
@@ -114,16 +110,14 @@ See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > Must be the same account that received the mail
 > (nation id, name or url)
 
-
-
----
-
-
+</details>
 
 # Mail command results
 
-### `/mail command`
-Bulk send the result of a bot command to a list of nations in your alliance
+| :books:  Bulk send the result of a bot command to a list of nations in your alliance... |
+|-|
+
+<details><summary><bold><kbd>/mail command</kbd><br></bold></summary>Bulk send the result of a bot command to a list of nations in your alliance
 The command will run as each user
 Nations which are not registered or lack permission to use a command will result in an error
 It is recommended to review the output sheet before confirming and sending the results
@@ -153,16 +147,14 @@ It is recommended to review the output sheet before confirming and sending the r
 
 > A google spreadsheet id or url
 
-
-
----
-
-
+</details>
 
 # Mail a google spreadsheet
 
-### `/mail sheet`
-Bulk send in-game mail from a google sheet
+| :books:  Bulk send in-game mail from a google sheet... |
+|-|
+
+<details><summary><bold><kbd>/mail sheet</kbd><br></bold></summary>Bulk send in-game mail from a google sheet
 Columns: `nation`, `subject`, `body`
 Other bulk mail commands forward to this command
 
@@ -174,18 +166,16 @@ Other bulk mail commands forward to this command
 
 `[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Sending unique announcements
 
 Supports sending dms, mail and clickable discord embeds
 
-### `/announcement create`
-Send an announcement to multiple nations, with random variations for each receiver
+| :books:  Send an announcement to multiple nations, with random variations for each receiver |
+|-|
+
+<details><summary><bold><kbd>/announcement create</kbd><br></bold></summary>Send an announcement to multiple nations, with random variations for each receiver
 
 
 **Arguments:**
@@ -245,16 +235,14 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Sending unique invites
 
-### `/announcement invite`
-Get the invite for the linked milcom server
+| :books:  Get the invite for the linked milcom server |
+|-|
+
+<details><summary><bold><kbd>/announcement invite</kbd><br></bold></summary>Get the invite for the linked milcom server
 
 **Arguments:**
 
@@ -286,16 +274,14 @@ Get the invite for the linked milcom server
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Converting a screenshot to text
 
-### `/announcement ocr`
-Get the text from a discord image
+| :books:  Get the text from a discord image... |
+|-|
+
+<details><summary><bold><kbd>/announcement ocr</kbd><br></bold></summary>Get the text from a discord image
 It is recommended to crop the image first
 
 **Arguments:**
@@ -304,16 +290,14 @@ It is recommended to crop the image first
 
 > A single line of text
 
-
-
----
-
-
+</details>
 
 # Finding a nation from a message or invite
 
-### `/announcement find`
-Find the announcement closest matching a message
+| :books:  Find the announcement closest matching a message |
+|-|
+
+<details><summary><bold><kbd>/announcement find</kbd><br></bold></summary>Find the announcement closest matching a message
 
 **Arguments:**
 
@@ -325,14 +309,12 @@ Find the announcement closest matching a message
 
 > A single line of text
 
+</details>
 
+| :books:  Find the announcement for the closest matching invite |
+|-|
 
----
-
-
-
-### `/announcement find_invite`
-Find the announcement for the closest matching invite
+<details><summary><bold><kbd>/announcement find_invite</kbd><br></bold></summary>Find the announcement for the closest matching invite
 
 **Arguments:**
 
@@ -340,16 +322,14 @@ Find the announcement for the closest matching invite
 
 > A single line of text
 
-
-
----
-
-
+</details>
 
 # Other announcement commands
 
-### `/announcement archive`
-Set the archive status of the bot's announcement
+| :books:  Set the archive status of the bot's announcement |
+|-|
+
+<details><summary><bold><kbd>/announcement archive</kbd><br></bold></summary>Set the archive status of the bot's announcement
 
 **Arguments:**
 
@@ -359,14 +339,12 @@ Set the archive status of the bot's announcement
 
 `[archive]` - [Boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Mark an announcement by the bot as read/unread |
+|-|
 
----
-
-
-
-### `/announcement read`
-Mark an announcement by the bot as read/unread
+<details><summary><bold><kbd>/announcement read</kbd><br></bold></summary>Mark an announcement by the bot as read/unread
 
 **Arguments:**
 
@@ -376,14 +354,12 @@ Mark an announcement by the bot as read/unread
 
 `[markRead]` - [Boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  View an announcement you have access to |
+|-|
 
----
-
-
-
-### `/announcement view`
-View an announcement you have access to
+<details><summary><bold><kbd>/announcement view</kbd><br></bold></summary>View an announcement you have access to
 
 **Arguments:**
 
@@ -391,6 +367,4 @@ View an announcement you have access to
 
 > A whole number
 
-
-
----
+</details>

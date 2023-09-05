@@ -195,8 +195,10 @@ To find contestable range, see: strengthTierGraph
 
 To show the commands needed to create or copy a template
 
-### `/embed info`
-Show the title, description and commands for a bot embed
+| :books:  Show the title, description and commands for a bot embed |
+|-|
+
+<details><summary><bold><kbd>/embed info</kbd><br></bold></summary>Show the title, description and commands for a bot embed
 
 **Arguments:**
 
@@ -209,11 +211,7 @@ Show the title, description and commands for a bot embed
 > Show commands to update`copyToMessage` with the info from the `embedMessage`
 > (A discord message url)
 
-
-
----
-
-
+</details>
 
 # Create an embed with title and description
 
@@ -235,8 +233,10 @@ Copy the message url for an embed, and use the name of the button
 
 # Add a button to an embed
 
-### `/embed add command`
-Add a button to a discord embed from this bot which runs a command
+| :books:  Add a button to a discord embed from this bot which runs a command |
+|-|
+
+<details><summary><bold><kbd>/embed add command</kbd><br></bold></summary>Add a button to a discord embed from this bot which runs a command
 
 **Arguments:**
 
@@ -267,16 +267,14 @@ Add a button to a discord embed from this bot which runs a command
 
 > A discord channel name or mention
 
-
-
----
-
-
+</details>
 
 # Add a modal (prompt button) to an embed
 
-### `/embed add modal`
-Add a modal button to a discord embed from this bot, which creates a prompt for a command
+| :books:  Add a modal button to a discord embed from this bot, which creates a prompt for a command |
+|-|
+
+<details><summary><bold><kbd>/embed add modal</kbd><br></bold></summary>Add a modal button to a discord embed from this bot, which creates a prompt for a command
 
 **Arguments:**
 
@@ -312,18 +310,16 @@ Add a modal button to a discord embed from this bot, which creates a prompt for 
 
 > A discord channel name or mention
 
-
-
----
-
-
+</details>
 
 # Multiple commands in one button
 
 Use `\n` for newlines between commands
 
-### `/embed add raw`
-Add a button to a discord embed from this bot which runs a command
+| :books:  Add a button to a discord embed from this bot which runs a command... |
+|-|
+
+<details><summary><bold><kbd>/embed add raw</kbd><br></bold></summary>Add a button to a discord embed from this bot which runs a command
 Supports legacy commands and user command syntax.
 Unlike `embed add button`, this does not parse and validate command input.
 
@@ -347,6 +343,4 @@ Unlike `embed add button`, this does not parse and validate command input.
 
 > A discord channel name or mention
 
-
-
----
+</details>

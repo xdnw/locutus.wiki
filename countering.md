@@ -2,8 +2,10 @@
 
 Using the enemies nation link
 
-### `/war counter nation`
-Get a list of nations to counter an enemy
+| :books:  Get a list of nations to counter an enemy... |
+|-|
+
+<details><summary><bold><kbd>/war counter nation</kbd><br></bold></summary>Get a list of nations to counter an enemy
 Add `-o` to ignore nations with 5 offensive slots
 Add `-w` to filter out weak attackers
 Add `-a` to only list active nations (past hour)
@@ -45,16 +47,14 @@ Add `-a` to only list active nations (past hour)
 
 > Include counters from the same alliance as the defender
 
-
-
----
-
-
+</details>
 
 Using the war url
 
-### `/war counter url`
-Get a list of nations to counter a war
+| :books:  Get a list of nations to counter a war... |
+|-|
+
+<details><summary><bold><kbd>/war counter url</kbd><br></bold></summary>Get a list of nations to counter a war
 Add `-o` to ignore nations with 5 offensive slots
 Add `-w` to filter out weak attackers
 Add `-a` to only list active nations (past hour)
@@ -96,16 +96,14 @@ Add `-a` to only list active nations (past hour)
 
 > Include counters from the same alliance as the defender
 
-
-
----
-
-
+</details>
 
 # Create a sheet of uncountered enemies
 
-### `/war counter sheet`
-Generate a sheet with a list of nations attacking `allies`
+| :books:  Generate a sheet with a list of nations attacking `allies`... |
+|-|
+
+<details><summary><bold><kbd>/war counter sheet</kbd><br></bold></summary>Generate a sheet with a list of nations attacking `allies`
 (Defaults to those attacking allies)
 Please still check the war history in case it is not valid to counter (and add a note to the note column indicating such)
 Add `-a` to filter out applicants
@@ -140,16 +138,14 @@ Add `-e` to include enemies not attacking
 
 > A single line of text
 
-
-
----
-
-
+</details>
 
 # Create a war room
 
-### `/war room create`
-Create a war room
+| :books:  Create a war room... |
+|-|
+
+<details><summary><bold><kbd>/war room create</kbd><br></bold></summary>Create a war room
 Add `-p` to ping users that are added
 Add `-a` to skip adding users
 Add `-f` to force create channels (if checks fail)
@@ -199,16 +195,14 @@ Add `-m` to send standard counter messages
 
 > Send counter message ingame to the nations countering
 
-
-
----
-
-
+</details>
 
 # Auto find counters and create war rooms
 
-### `/war counter auto`
-Auto generate counters
+| :books:  Auto generate counters... |
+|-|
+
+<details><summary><bold><kbd>/war counter auto</kbd><br></bold></summary>Auto generate counters
 Add `-p` to ping users that are added
 Add `-a` to skip adding users
 Add `-m` to send standard counter messages
@@ -242,11 +236,7 @@ Add `-m` to send standard counter messages
 
 > Send counter message ingame to the nations countering
 
-
-
----
-
-
+</details>
 
 # General player tips for countering:
 A counter is when an alliance declares a war on a nation for attacking one of its members/applicants. They are usually authorized counters for unprovoked attacks on members.

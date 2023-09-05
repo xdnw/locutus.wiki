@@ -33,8 +33,10 @@ Alliances to e.g. request peace before countering
 
 # Set DNR to top alliances
 
-### `/settings_foreign_affairs do_not_raid_top_x`
-The number of top alliances to include in the Do Not Raid (DNR) list
+| :books:  The number of top alliances to include in the Do Not Raid (DNR) list... |
+|-|
+
+<details><summary><bold><kbd>/settings_foreign_affairs do_not_raid_top_x</kbd><br></bold></summary>The number of top alliances to include in the Do Not Raid (DNR) list
 Members are not permitted to declare on members of these alliances or their direct allies
 Results in the DNR will be excluded from commands, and will alert Foreign Affairs if violated
 Defaults to `0`
@@ -45,18 +47,16 @@ Defaults to `0`
 
 > A whole number
 
-
-
----
-
-
+</details>
 
 # Check the DNR
 
 `/coalition list filter: dnr`
 
-### `/war dnr`
-Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) settings
+| :books:  Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) settings |
+|-|
+
+<details><summary><bold><kbd>/war dnr</kbd><br></bold></summary>Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) settings
 
 **Arguments:**
 
@@ -64,11 +64,7 @@ Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) s
 
 > nation id, name or url
 
-
-
----
-
-
+</details>
 
 # DNR an alliance and its applicants
 

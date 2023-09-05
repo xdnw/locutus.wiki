@@ -13,8 +13,10 @@ Setting up member roles: [Registering Roles](../wiki/initial_setup#creating-and-
 
 If you are an alliance:
 
-### `/settings_default registeralliance`
-Your alliance id
+| :books:  Your alliance id |
+|-|
+
+<details><summary><bold><kbd>/settings_default registeralliance</kbd><br></bold></summary>Your alliance id
 
 **Arguments:**
 
@@ -22,16 +24,14 @@ Your alliance id
 
 > A comma separated list of alliances
 
-
-
----
-
-
+</details>
 
 If you want to run your own offshore, or use the local bank:
 
-### `/settings_default registerapikey`
-API key found at the bottom of: <https://politicsandwar.com/account/>
+| :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
+|-|
+
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary>API key found at the bottom of: <https://politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
 ![Api Key Example](https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png)
@@ -43,11 +43,7 @@ Needed for alliance functions and information access, such as calculating resour
 > Multiple words or text separated by spaces
 > Use quotes for multi-word arguments
 
-
-
----
-
-
+</details>
 
 # Using the public offshore
 
@@ -65,8 +61,10 @@ Use the who command to see the current offshore alliance
 
 Set that alliance as your offshore:
 
-### `/offshore add`
-Set the bot managed offshore for this guild
+| :books:  Set the bot managed offshore for this guild... |
+|-|
+
+<details><summary><bold><kbd>/offshore add</kbd><br></bold></summary>Set the bot managed offshore for this guild
 The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` set, and the coalitions `offshore` and `offshoring` set to include the offshore alliance
 
 **Arguments:**
@@ -77,11 +75,7 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 **Alternatively** you can use the coalition command in your alliance server to set `OFFSHORE` to the desired offshore alliance, and ensure `OFFSHORING` is empty
 
@@ -298,21 +292,21 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 
 ### To enable that role to withdraw:
 
-### `/settings_bank_access member_can_withdraw`
-Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false)
+| :books:  Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false) |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary>Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false)
 
 **Arguments:**
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Set the resource withdrawal channel to the current channel... |
+|-|
 
----
-
-
-
-### `/settings_bank_access addresourcechannel`
-Set the resource withdrawal channel to the current channel
+<details><summary><bold><kbd>/settings_bank_access addresourcechannel</kbd><br></bold></summary>Set the resource withdrawal channel to the current channel
 Do not specify an alliance to set the default withdraw channel
 
 **Arguments:**
@@ -325,29 +319,25 @@ Do not specify an alliance to set the default withdraw channel
 
 > An alliance name id or url
 
-
-
----
-
-
+</details>
 
 ### Allow members to offshore
 
-### `/settings_bank_access member_can_offshore`
-Whether members can use </offshore send:1015168434847363132> (true/false)
+| :books:  Whether members can use </offshore send:1015168434847363132> (true/false) |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary>Whether members can use </offshore send:1015168434847363132> (true/false)
 
 **Arguments:**
 
 `<value>` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Send the funds in the alliance bank to an alliance added to the `offshore` coalition in the bot... |
+|-|
 
----
-
-
-
-### `/transfer offshore`
-Send the funds in the alliance bank to an alliance added to the `offshore` coalition in the bot
+<details><summary><bold><kbd>/transfer offshore</kbd><br></bold></summary>Send the funds in the alliance bank to an alliance added to the `offshore` coalition in the bot
 Optionally specify warchest and offshoring account
 
 **Arguments:**
@@ -367,42 +357,34 @@ Optionally specify warchest and offshoring account
 > The account to offshore with (defaults to the sender alliance)
 > (A nation or alliance name, url or id, or a guild id)
 
-
-
----
-
-
+</details>
 
 ### Optional Settings:
 
-### `/settings_bank_access member_can_withdraw_wartime`
-Whether members can withdraw during wartime (true/false)
+| :books:  Whether members can withdraw during wartime (true/false) |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access member_can_withdraw_wartime</kbd><br></bold></summary>Whether members can withdraw during wartime (true/false)
 
 **Arguments:**
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 - last one, if their withdrawal limit ignores their grants when calculating total deposits
 
 
-### `/settings_bank_access withdraw_ignores_expire`
-Whether members's withdraw limit ignores their expiring grants (true/false)
+| :books:  Whether members's withdraw limit ignores their expiring grants (true/false) |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access withdraw_ignores_expire</kbd><br></bold></summary>Whether members's withdraw limit ignores their expiring grants (true/false)
 
 **Arguments:**
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 # Transfer commands
 
@@ -778,8 +760,10 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 Set how much a banker can withdraw by default each interval (default 1 day)
 
-### `/settings_bank_access banker_withdraw_limit`
-The daily withdraw limit (from the offshore) of non admins
+| :books:  The daily withdraw limit (from the offshore) of non admins |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access banker_withdraw_limit</kbd><br></bold></summary>The daily withdraw limit (from the offshore) of non admins
 
 **Arguments:**
 
@@ -787,16 +771,14 @@ The daily withdraw limit (from the offshore) of non admins
 
 > A whole number
 
-
-
----
-
-
+</details>
 
 Override the default and set how much a nation can withdraw each interval
 
-### `/bank limits settransferlimit`
-Set the withdrawal limit (per interval) of a banker
+| :books:  Set the withdrawal limit (per interval) of a banker |
+|-|
+
+<details><summary><bold><kbd>/bank limits settransferlimit</kbd><br></bold></summary>Set the withdrawal limit (per interval) of a banker
 
 **Arguments:**
 
@@ -808,17 +790,15 @@ Set the withdrawal limit (per interval) of a banker
 
 > A decimal number
 
-
-
----
-
-
+</details>
 
 Note: It is recommended to set the global `BANKER_WITHDRAW_LIMIT` to a low value so that users who have no individual limit set do not have unwarranted access to funds
 Set the interval the limit applies to (e.g. 1h)
 
-### `/settings_bank_access banker_withdraw_limit_interval`
-The time period the withdraw limit applies to (defaults to 1 day)
+| :books:  The time period the withdraw limit applies to (defaults to 1 day) |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access banker_withdraw_limit_interval</kbd><br></bold></summary>The time period the withdraw limit applies to (defaults to 1 day)
 
 **Arguments:**
 
@@ -826,11 +806,7 @@ The time period the withdraw limit applies to (defaults to 1 day)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-
-
----
-
-
+</details>
 
 # Offshore browser addon
 

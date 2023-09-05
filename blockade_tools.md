@@ -2,8 +2,10 @@ Post a card to a channel, and optionally ping members or gov when a member is bl
 
 # Set the blockade alert channels
 
-### `/settings_war_alerts blockaded_alerts`
-The #channel to receive alerts for blockades
+| :books:  The #channel to receive alerts for blockades |
+|-|
+
+<details><summary><bold><kbd>/settings_war_alerts blockaded_alerts</kbd><br></bold></summary>The #channel to receive alerts for blockades
 
 **Arguments:**
 
@@ -11,14 +13,12 @@ The #channel to receive alerts for blockades
 
 > A discord channel name or mention
 
+</details>
 
+| :books:  The #channel to receive alerts for unblockades |
+|-|
 
----
-
-
-
-### `/settings_war_alerts unblockaded_alerts`
-The #channel to receive alerts for unblockades
+<details><summary><bold><kbd>/settings_war_alerts unblockaded_alerts</kbd><br></bold></summary>The #channel to receive alerts for unblockades
 
 **Arguments:**
 
@@ -26,11 +26,7 @@ The #channel to receive alerts for unblockades
 
 > A discord channel name or mention
 
-
-
----
-
-
+</details>
 
 # Blockade Roles
 
@@ -46,8 +42,10 @@ Pings this role when any member is fully unblockaded and has an escrow balance: 
 
 # Member unblockade requests
 
-### `/settings_war_alerts unblockade_requests`
-The #channel to receive alerts for unblockade requests
+| :books:  The #channel to receive alerts for unblockade requests |
+|-|
+
+<details><summary><bold><kbd>/settings_war_alerts unblockade_requests</kbd><br></bold></summary>The #channel to receive alerts for unblockade requests
 
 **Arguments:**
 
@@ -55,14 +53,12 @@ The #channel to receive alerts for unblockade requests
 
 > A discord channel name or mention
 
+</details>
 
+| :books:  Request your blockade be broken within a specific timeframe... |
+|-|
 
----
-
-
-
-### `/war blockade request`
-Request your blockade be broken within a specific timeframe
+<details><summary><bold><kbd>/war blockade request</kbd><br></bold></summary>Request your blockade be broken within a specific timeframe
 e.g. `/war blockade request diff:4day note:i am low on warchest`
 
 **Arguments:**
@@ -77,25 +73,21 @@ e.g. `/war blockade request diff:4day note:i am low on warchest`
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Cancel your requests to have your blockades broken |
+|-|
 
----
-
-
-
-### `/war blockade cancelrequest`
-Cancel your requests to have your blockades broken
+<details><summary><bold><kbd>/war blockade cancelrequest</kbd><br></bold></summary>Cancel your requests to have your blockades broken
 
 `This command has no arguments`
 
+</details>
 
+| :books:  Blockader Target & Requests discord embed template |
+|-|
 
----
-
-
-
-### `/embed template unblockade_requests`
-Blockader Target & Requests discord embed template
+<details><summary><bold><kbd>/embed template unblockade_requests</kbd><br></bold></summary>Blockader Target & Requests discord embed template
 
 **Arguments:**
 
@@ -103,16 +95,14 @@ Blockader Target & Requests discord embed template
 
 > A discord channel name or mention
 
-
-
----
-
-
+</details>
 
 # Target finder enemies blockading allies
 
-### `/war find unblockade`
-Find nations blockading your allies
+| :books:  Find nations blockading your allies... |
+|-|
+
+<details><summary><bold><kbd>/war find unblockade</kbd><br></bold></summary>Find nations blockading your allies
 Allies with requests to have their blockade lifted are prioritized
 
 **Arguments:**
@@ -138,11 +128,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 > A whole number
 
-
-
----
-
-
+</details>
 
 # See also
 

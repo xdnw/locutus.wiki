@@ -11,8 +11,10 @@ Alliances with 9 or less members (non inactive) will also require an online nati
 
 First ensure you have your alliance and api key set
 
-### `/settings_default registeralliance`
-Your alliance id
+| :books:  Your alliance id |
+|-|
+
+<details><summary><bold><kbd>/settings_default registeralliance</kbd><br></bold></summary>Your alliance id
 
 **Arguments:**
 
@@ -20,14 +22,12 @@ Your alliance id
 
 > A comma separated list of alliances
 
+</details>
 
+| :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
+|-|
 
----
-
-
-
-### `/settings_default registerapikey`
-API key found at the bottom of: <https://politicsandwar.com/account/>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary>API key found at the bottom of: <https://politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
 ![Api Key Example](https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png)
@@ -39,16 +39,14 @@ Needed for alliance functions and information access, such as calculating resour
 > Multiple words or text separated by spaces
 > Use quotes for multi-word arguments
 
-
-
----
-
-
+</details>
 
 Then set the message subject, content, and output channel
 
-### `/settings_recruit recruit_message_subject`
-The recruit message subject
+| :books:  The recruit message subject... |
+|-|
+
+<details><summary><bold><kbd>/settings_recruit recruit_message_subject</kbd><br></bold></summary>The recruit message subject
 Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 **Arguments:**
@@ -57,14 +55,12 @@ Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 > A single line of text
 
+</details>
 
+| :books:  The recruit message body... |
+|-|
 
----
-
-
-
-### `/settings_recruit recruit_message_content`
-The recruit message body
+<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary>The recruit message body
 Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 **Arguments:**
@@ -73,14 +69,12 @@ Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 > A single line of text
 
+</details>
 
+| :books:  The #channel to receive recruitment message output |
+|-|
 
----
-
-
-
-### `/settings_recruit recruit_message_output`
-The #channel to receive recruitment message output
+<details><summary><bold><kbd>/settings_recruit recruit_message_output</kbd><br></bold></summary>The #channel to receive recruitment message output
 
 **Arguments:**
 
@@ -88,16 +82,14 @@ The #channel to receive recruitment message output
 
 > A discord channel name or mention
 
-
-
----
-
-
+</details>
 
 Optional:
 
-### `/settings_recruit recruit_message_delay`
-The amount of time to delay recruitment messages by
+| :books:  The amount of time to delay recruitment messages by |
+|-|
+
+<details><summary><bold><kbd>/settings_recruit recruit_message_delay</kbd><br></bold></summary>The amount of time to delay recruitment messages by
 
 **Arguments:**
 
@@ -105,24 +97,18 @@ The amount of time to delay recruitment messages by
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-
-
----
-
-
+</details>
 
 # Send a test message
 
-### `/mail recruit`
-Test your alliance recruitment message by sending it to the bot creator's nation
+| :books:  Test your alliance recruitment message by sending it to the bot creator's nation |
+|-|
+
+<details><summary><bold><kbd>/mail recruit</kbd><br></bold></summary>Test your alliance recruitment message by sending it to the bot creator's nation
 
 `This command has no arguments`
 
-
-
----
-
-
+</details>
 
 # Other recruitment strategies
 - Members inviting their friends to the game

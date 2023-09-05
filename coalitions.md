@@ -33,8 +33,10 @@
 
 # Listing your current coalitions
 
-### `/coalition list`
-List the bot coalitions
+| :books:  List the bot coalitions |
+|-|
+
+<details><summary><bold><kbd>/coalition list</kbd><br></bold></summary>List the bot coalitions
 
 **Arguments:**
 
@@ -51,11 +53,7 @@ List the bot coalitions
 
 > Ignore deleted alliances
 
-
-
----
-
-
+</details>
 
 # Removing a coalition
 
@@ -73,8 +71,10 @@ List the bot coalitions
 
 # Generating a coalition from treaty web
 
-### `/coalition generate`
-Generate a named coalition by the treaty web of an alliance
+| :books:  Generate a named coalition by the treaty web of an alliance |
+|-|
+
+<details><summary><bold><kbd>/coalition generate</kbd><br></bold></summary>Generate a named coalition by the treaty web of an alliance
 
 **Arguments:**
 
@@ -91,11 +91,7 @@ Generate a named coalition by the treaty web of an alliance
 > Include only the top alliances
 > (A whole number)
 
-
-
----
-
-
+</details>
 
 # Using guilds in coalitions
 

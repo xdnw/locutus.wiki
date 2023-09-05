@@ -32,8 +32,10 @@ The following are reportable offenses:
 
 # Creating and editing a report
 
-### `/report add`
-Report a nation or user's game behavior to the bot for things such as fraud
+| :books:  Report a nation or user's game behavior to the bot for things such as fraud... |
+|-|
+
+<details><summary><bold><kbd>/report add</kbd><br></bold></summary>Report a nation or user's game behavior to the bot for things such as fraud
 Note: Submitting spam or maliciously false reports may result in being locked out of reporting commands
 
 **Arguments:**
@@ -74,14 +76,12 @@ Note: Submitting spam or maliciously false reports may result in being locked ou
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Remove a report of a nation or user |
+|-|
 
----
-
-
-
-### `/report remove`
-Remove a report of a nation or user
+<details><summary><bold><kbd>/report remove</kbd><br></bold></summary>Remove a report of a nation or user
 
 **Arguments:**
 
@@ -89,14 +89,12 @@ Remove a report of a nation or user
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Add a short comment to a report |
+|-|
 
----
-
-
-
-### `/report comment add`
-Add a short comment to a report
+<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary>Add a short comment to a report
 
 **Arguments:**
 
@@ -108,14 +106,12 @@ Add a short comment to a report
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Remove a comment on a report |
+|-|
 
----
-
-
-
-### `/report comment delete`
-Remove a comment on a report
+<details><summary><bold><kbd>/report comment delete</kbd><br></bold></summary>Remove a comment on a report
 
 **Arguments:**
 
@@ -127,18 +123,16 @@ Remove a comment on a report
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 
 
 # Viewing reports
 
-### `/report analyze`
-Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors
+| :books:  Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors |
+|-|
+
+<details><summary><bold><kbd>/report analyze</kbd><br></bold></summary>Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors
 
 **Arguments:**
 
@@ -146,14 +140,12 @@ Show an analysis of a nation's risk factors including: Reports, loans, discord &
 
 > nation id, name or url
 
+</details>
 
+| :books:  List all reports about or submitted by a nation or user |
+|-|
 
----
-
-
-
-### `/report search`
-List all reports about or submitted by a nation or user
+<details><summary><bold><kbd>/report search</kbd><br></bold></summary>List all reports about or submitted by a nation or user
 
 **Arguments:**
 
@@ -167,27 +159,23 @@ List all reports about or submitted by a nation or user
 
 `[-u reportingUser]` - [Long](https://t.ly/maKT#long)
 
+</details>
 
+| :books:  View a report and its comments |
+|-|
 
----
-
-
-
-### `/report show`
-View a report and its comments
+<details><summary><bold><kbd>/report show</kbd><br></bold></summary>View a report and its comments
 
 **Arguments:**
 
 `<report>` - [Report](https://t.ly/maKT#report)
 
+</details>
 
+| :books:  View the list of bans for a nation id |
+|-|
 
----
-
-
-
-### `/nation list bans`
-View the list of bans for a nation id
+<details><summary><bold><kbd>/nation list bans</kbd><br></bold></summary>View the list of bans for a nation id
 
 **Arguments:**
 
@@ -195,14 +183,12 @@ View the list of bans for a nation id
 
 > A whole number
 
+</details>
 
+| :books:  Generate a sheet of all the community reports for players |
+|-|
 
----
-
-
-
-### `/report sheet generate`
-Generate a sheet of all the community reports for players
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary>Generate a sheet of all the community reports for players
 
 **Arguments:**
 
@@ -210,14 +196,12 @@ Generate a sheet of all the community reports for players
 
 > A google spreadsheet id or url
 
+</details>
 
+| :books:  The channel to receive alerts when any nation or user is reported to the bot... |
+|-|
 
----
-
-
-
-### `/settings_orbis_alerts report_alert_channel`
-The channel to receive alerts when any nation or user is reported to the bot
+<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary>The channel to receive alerts when any nation or user is reported to the bot
 See </report add:1141362798606176256>
 
 **Arguments:**
@@ -226,18 +210,16 @@ See </report add:1141362798606176256>
 
 > A discord channel name or mention
 
-
-
----
-
-
+</details>
 
 # A report of me is false or no longer valid
 
 You can add a comment to your report, which may result in a review
 
-### `/report comment add`
-Add a short comment to a report
+| :books:  Add a short comment to a report |
+|-|
+
+<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary>Add a short comment to a report
 
 **Arguments:**
 
@@ -249,11 +231,7 @@ Add a short comment to a report
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-
-
----
-
-
+</details>
 
 Alternatively, you can join the Locutus server and create a ticket
 
@@ -273,8 +251,10 @@ Join the Locutus server and create a ticket to request the IA role
 
 # Administrating reports (Locutus server only)
 
-### `/report approve`
-Approv a report for a nation or user
+| :books:  Approv a report for a nation or user |
+|-|
+
+<details><summary><bold><kbd>/report approve</kbd><br></bold></summary>Approv a report for a nation or user
 
 **Arguments:**
 
@@ -282,14 +262,12 @@ Approv a report for a nation or user
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Mass delete reports about or submitted by a user or nation |
+|-|
 
----
-
-
-
-### `/report purge`
-Mass delete reports about or submitted by a user or nation
+<details><summary><bold><kbd>/report purge</kbd><br></bold></summary>Mass delete reports about or submitted by a user or nation
 
 **Arguments:**
 
@@ -305,14 +283,12 @@ Mass delete reports about or submitted by a user or nation
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Ban a nation from submitting new reports... |
+|-|
 
----
-
-
-
-### `/report ban`
-Ban a nation from submitting new reports
+<details><summary><bold><kbd>/report ban</kbd><br></bold></summary>Ban a nation from submitting new reports
 Reports they have already submitted will remain
 Use the purge command to delete existing reports
 
@@ -332,14 +308,12 @@ Use the purge command to delete existing reports
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Remove a ban on a nation submitting new reports |
+|-|
 
----
-
-
-
-### `/report unban`
-Remove a ban on a nation submitting new reports
+<details><summary><bold><kbd>/report unban</kbd><br></bold></summary>Remove a ban on a nation submitting new reports
 
 **Arguments:**
 
@@ -349,14 +323,12 @@ Remove a ban on a nation submitting new reports
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+</details>
 
+| :books:  Import the legacy sheet of reports from a google sheet... |
+|-|
 
----
-
-
-
-### `/report upload legacy_reports`
-Import the legacy sheet of reports from a google sheet
+<details><summary><bold><kbd>/report upload legacy_reports</kbd><br></bold></summary>Import the legacy sheet of reports from a google sheet
 Expects the columns: `Discord ID`, `Nation ID`, `Reason`, `Reporting Entity`
 
 **Arguments:**
@@ -365,14 +337,12 @@ Expects the columns: `Discord ID`, `Nation ID`, `Reason`, `Reporting Entity`
 
 > A google spreadsheet id or url
 
+</details>
 
+| :books:  Generate a sheet of all the community reports for players |
+|-|
 
----
-
-
-
-### `/report sheet generate`
-Generate a sheet of all the community reports for players
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary>Generate a sheet of all the community reports for players
 
 **Arguments:**
 
@@ -380,6 +350,4 @@ Generate a sheet of all the community reports for players
 
 > A google spreadsheet id or url
 
-
-
----
+</details>
