@@ -16,34 +16,14 @@ If you are an alliance:
 | :books:  Your alliance id |
 |-|
 
-<details><summary><bold><kbd>/settings_default registeralliance</kbd><br></bold></summary>Your alliance id
-
-**Arguments:**
-
-`<alliances>` - [Set<DBAlliance>](https://t.ly/maKT#setdballiance)
-
-> A comma separated list of alliances
-
-</details>
+<details><summary><bold><kbd>/settings_default registeralliance</kbd><br></bold></summary><p>Your alliance id</p><p><strong>Arguments:</strong></p><p><code>&lt;alliances&gt;</code> - <a href="https://t.ly/maKT#setdballiance">Set</a></p><blockquote>A comma separated list of alliances<br></blockquote></details>
 
 If you want to run your own offshore, or use the local bank:
 
 | :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
 |-|
 
-<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary>API key found at the bottom of: <https://politicsandwar.com/account/>
-Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
-Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
-![Api Key Example](https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png)
-
-**Arguments:**
-
-`<apiKeys>` - [List<String>[TextArea]](https://t.ly/maKT#liststringtextarea)
-
-> Multiple words or text separated by spaces
-> Use quotes for multi-word arguments
-
-</details>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a><br>Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br>Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br><img src="https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png" alt="Api Key Example"/></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="https://t.ly/maKT#liststringtextarea">List[TextArea]</a></p><blockquote>Multiple words or text separated by spaces<br>Use quotes for multi-word arguments<br></blockquote></details>
 
 # Using the public offshore
 
@@ -64,18 +44,7 @@ Set that alliance as your offshore:
 | :books:  Set the bot managed offshore for this guild... |
 |-|
 
-<details><summary><bold><kbd>/offshore add</kbd><br></bold></summary>Set the bot managed offshore for this guild
-The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` set, and the coalitions `offshore` and `offshoring` set to include the offshore alliance
-
-**Arguments:**
-
-`<offshoreAlliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> An alliance name id or url
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/offshore add</kbd><br></bold></summary><p>Set the bot managed offshore for this guild<br>The alliance must use a guild with locutus settings <code>ALLIANCE_ID</code> and <code>API_KEY</code> set, and the coalitions <code>offshore</code> and <code>offshoring</code> set to include the offshore alliance</p><p><strong>Arguments:</strong></p><p><code>&lt;offshoreAlliance&gt;</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>An alliance name id or url<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 **Alternatively** you can use the coalition command in your alliance server to set `OFFSHORE` to the desired offshore alliance, and ensure `OFFSHORING` is empty
 
@@ -139,25 +108,7 @@ Note: If the banker only has provided api details, but not their login, you will
 - You will run the commands in the discord server you wish to deposit into (i.e. your alliance or corporate server)
 - Use the command `/trade accept` without specifying an amount, only the receiver who you sent the trades to
 
-<details><summary><bold><kbd>/trade accept</kbd><br></bold></summary>Deposit your pending trades into your nation's holdings for this guild
-The receiver must be authenticated with the bot and have bank access in an alliance
-Only resources sold for $0 or food bought for cash are accepted
-
-**Arguments:**
-
-`<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-`[amount]` - [Map<ResourceType, Double>](https://t.ly/maKT#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
-`[-a useLogin]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/trade accept</kbd><br></bold></summary><p>Deposit your pending trades into your nation&apos;s holdings for this guild<br>The receiver must be authenticated with the bot and have bank access in an alliance<br>Only resources sold for $0 or food bought for cash are accepted</p><p><strong>Arguments:</strong></p><p><code>&lt;receiver&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[amount]</code> - <a href="https://t.ly/maKT#mapresourcetype-double">Map</a></p><blockquote>A comma separated list of resources and their amounts<br></blockquote><p><code>[-a useLogin]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 # For my nation
 
@@ -295,82 +246,31 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary>Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false)
-
-**Arguments:**
-
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary><p>Whether members can use  or !grant<code> to access their own funds (true/false)<br><br>**Arguments:**<br><br></code>` - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 | :books:  Set the resource withdrawal channel to the current channel... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access addresourcechannel</kbd><br></bold></summary>Set the resource withdrawal channel to the current channel
-Do not specify an alliance to set the default withdraw channel
-
-**Arguments:**
-
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
-
-> A discord channel name or mention
-
-`[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> An alliance name id or url
-
-</details>
+<details><summary><bold><kbd>/settings_bank_access addresourcechannel</kbd><br></bold></summary><p>Set the resource withdrawal channel to the current channel<br>Do not specify an alliance to set the default withdraw channel</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote><p><code>[alliance]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>An alliance name id or url<br></blockquote></details>
 
 ### Allow members to offshore
 
 | :books:  Whether members can use </offshore send:1015168434847363132> (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary>Whether members can use </offshore send:1015168434847363132> (true/false)
-
-**Arguments:**
-
-`<value>` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use  (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 | :books:  Send the funds in the alliance bank to an alliance added to the `offshore` coalition in the bot... |
 |-|
 
-<details><summary><bold><kbd>/transfer offshore</kbd><br></bold></summary>Send the funds in the alliance bank to an alliance added to the `offshore` coalition in the bot
-Optionally specify warchest and offshoring account
-
-**Arguments:**
-
-`[to]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> Offshore alliance to send funds to
-> (An alliance name id or url)
-
-`[warchest={}]` - [Map<ResourceType, Double>](https://t.ly/maKT#mapresourcetype-double)
-
-> The amount of resources to keep in the bank
-> (A comma separated list of resources and their amounts)
-
-`[account]` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
-
-> The account to offshore with (defaults to the sender alliance)
-> (A nation or alliance name, url or id, or a guild id)
-
-</details>
+<details><summary><bold><kbd>/transfer offshore</kbd><br></bold></summary><p>Send the funds in the alliance bank to an alliance added to the <code>offshore</code> coalition in the bot<br>Optionally specify warchest and offshoring account</p><p><strong>Arguments:</strong></p><p><code>[to]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>Offshore alliance to send funds to<br>(An alliance name id or url)<br></blockquote><p><code>[warchest={}]</code> - <a href="https://t.ly/maKT#mapresourcetype-double">Map</a></p><blockquote>The amount of resources to keep in the bank<br>(A comma separated list of resources and their amounts)<br></blockquote><p><code>[account]</code> - <a href="https://t.ly/maKT#nationorallianceorguild">NationOrAllianceOrGuild</a></p><blockquote>The account to offshore with (defaults to the sender alliance)<br>(A nation or alliance name, url or id, or a guild id)<br></blockquote></details>
 
 ### Optional Settings:
 
 | :books:  Whether members can withdraw during wartime (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_withdraw_wartime</kbd><br></bold></summary>Whether members can withdraw during wartime (true/false)
-
-**Arguments:**
-
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/settings_bank_access member_can_withdraw_wartime</kbd><br></bold></summary><p>Whether members can withdraw during wartime (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 - last one, if their withdrawal limit ignores their grants when calculating total deposits
 
@@ -378,383 +278,34 @@ Optionally specify warchest and offshoring account
 | :books:  Whether members's withdraw limit ignores their expiring grants (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access withdraw_ignores_expire</kbd><br></bold></summary>Whether members's withdraw limit ignores their expiring grants (true/false)
-
-**Arguments:**
-
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/settings_bank_access withdraw_ignores_expire</kbd><br></bold></summary><p>Whether members&apos;s withdraw limit ignores their expiring grants (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 # Transfer commands
 
 | :books:  Withdraw from the alliance bank (your deposits) |
 |-|
 
-<details><summary><bold><kbd>/transfer self</kbd><br></bold></summary>Withdraw from the alliance bank (your deposits)
-
-**Arguments:**
-
-`<transfer>` - [Map<ResourceType, Double>[NationDepositLimit]](https://t.ly/maKT#mapresourcetype-doublenationdepositlimit)
-
-> A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
-
-`[depositType=#deposit]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
-
-> A DepositType optionally with a value and a city tag
-
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
-
-> The nation account to deduct from
-> (nation id, name or url)
-
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance bank to send from
-> Defaults to the offshore
-> (An alliance name id or url)
-
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance account to deduct from
-> Alliance must be registered to this guild
-> Defaults to all the alliances of this guild
-> (An alliance name id or url)
-
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
-
-> The tax account to deduct from
-> (A tax id or url)
-
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
-
-> Deduct from the receiver's tax bracket account
-
-`[-m onlyMissingFunds]` - [boolean](https://t.ly/maKT#boolean)
-
-> Only send funds the receiver is lacking from the amount
-
-`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
-
-> Have the transfer ignored from nation holdings after a timeframe
-> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
-
-`[-g token]` - [UUID](https://t.ly/maKT#uuid)
-
-> Universally Unique IDentifier
-
-`[-c convertCash]` - [boolean](https://t.ly/maKT#boolean)
-
-> Transfer valued at cash equivalent in nation holdings
-
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
-
-> The mode for escrowing funds (e.g. if the receiver is blockaded)
-> Defaults to never
-> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
-
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/transfer self</kbd><br></bold></summary><p>Withdraw from the alliance bank (your deposits)</p><p><strong>Arguments:</strong></p><p><code>&lt;transfer&gt;</code> - <a href="https://t.ly/maKT#mapresourcetype-doublenationdepositlimit">Map[NationDepositLimit]</a></p><blockquote>A comma separated list of resources and their amounts, which will be restricted by an nations&apos;s account balance<br></blockquote><p><code>[depositType=#deposit]</code> - <a href="https://t.ly/maKT#deposittypeinfo">DepositTypeInfo</a></p><blockquote>A DepositType optionally with a value and a city tag<br></blockquote><p><code>[-n depositsAccount]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>The nation account to deduct from<br>(nation id, name or url)<br></blockquote><p><code>[-a useAllianceBank]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance bank to send from<br>Defaults to the offshore<br>(An alliance name id or url)<br></blockquote><p><code>[-o useOffshoreAccount]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance account to deduct from<br>Alliance must be registered to this guild<br>Defaults to all the alliances of this guild<br>(An alliance name id or url)<br></blockquote><p><code>[-t taxAccount]</code> - <a href="https://t.ly/maKT#taxbracket">TaxBracket</a></p><blockquote>The tax account to deduct from<br>(A tax id or url)<br></blockquote><p><code>[-ta existingTaxAccount]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Deduct from the receiver&apos;s tax bracket account<br></blockquote><p><code>[-m onlyMissingFunds]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Only send funds the receiver is lacking from the amount<br></blockquote><p><code>[-e expire]</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>Have the transfer ignored from nation holdings after a timeframe<br>(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br></blockquote><p><code>[-g token]</code> - <a href="https://t.ly/maKT#uuid">UUID</a></p><blockquote>Universally Unique IDentifier<br></blockquote><p><code>[-c convertCash]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Transfer valued at cash equivalent in nation holdings<br></blockquote><p><code>[-em escrow_mode]</code> - <a href="https://t.ly/maKT#escrowmode">EscrowMode</a></p><blockquote>The mode for escrowing funds (e.g. if the receiver is blockaded)<br>Defaults to never<br>(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)<br></blockquote><p><code>[-b bypassChecks]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 | :books:  Transfer from the alliance bank (alliance deposits) |
 |-|
 
-<details><summary><bold><kbd>/transfer resources</kbd><br></bold></summary>Transfer from the alliance bank (alliance deposits)
-
-**Arguments:**
-
-`<receiver>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
-
-> A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
-
-`<transfer>` - [Map<ResourceType, Double>[AllianceDepositLimit]](https://t.ly/maKT#mapresourcetype-doublealliancedepositlimit)
-
-> A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
-
-`<depositType>` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
-
-> A DepositType optionally with a value and a city tag
-
-`[-n nationAccount]` - [DBNation](https://t.ly/maKT#dbnation)
-
-> The nation account to deduct from
-> (nation id, name or url)
-
-`[-a senderAlliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance bank to send from
-> Defaults to the offshore
-> (An alliance name id or url)
-
-`[-o allianceAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance account to deduct from
-> Alliance must be registered to this guild
-> Defaults to all the alliances of this guild
-> (An alliance name id or url)
-
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
-
-> The tax account to deduct from
-> (A tax id or url)
-
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
-
-> Deduct from the receiver's tax bracket account
-
-`[-m onlyMissingFunds]` - [boolean](https://t.ly/maKT#boolean)
-
-> Only send funds the receiver is lacking from the amount
-
-`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
-
-> Have the transfer ignored from nation holdings after a timeframe
-> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
-
-`[-g token]` - [UUID](https://t.ly/maKT#uuid)
-
-> Universally Unique IDentifier
-
-`[-c convertCash]` - [boolean](https://t.ly/maKT#boolean)
-
-> Transfer valued at cash equivalent in nation holdings
-
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
-
-> The mode for escrowing funds (e.g. if the receiver is blockaded)
-> Defaults to never
-> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
-
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/transfer resources</kbd><br></bold></summary><p>Transfer from the alliance bank (alliance deposits)</p><p><strong>Arguments:</strong></p><p><code>&lt;receiver&gt;</code> - <a href="https://t.ly/maKT#nationoralliance">NationOrAlliance</a></p><blockquote>A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id<br></blockquote><p><code>&lt;transfer&gt;</code> - <a href="https://t.ly/maKT#mapresourcetype-doublealliancedepositlimit">Map[AllianceDepositLimit]</a></p><blockquote>A comma separated list of resources and their amounts, which will be restricted by an alliance&apos;s account balance<br></blockquote><p><code>&lt;depositType&gt;</code> - <a href="https://t.ly/maKT#deposittypeinfo">DepositTypeInfo</a></p><blockquote>A DepositType optionally with a value and a city tag<br></blockquote><p><code>[-n nationAccount]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>The nation account to deduct from<br>(nation id, name or url)<br></blockquote><p><code>[-a senderAlliance]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance bank to send from<br>Defaults to the offshore<br>(An alliance name id or url)<br></blockquote><p><code>[-o allianceAccount]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance account to deduct from<br>Alliance must be registered to this guild<br>Defaults to all the alliances of this guild<br>(An alliance name id or url)<br></blockquote><p><code>[-t taxAccount]</code> - <a href="https://t.ly/maKT#taxbracket">TaxBracket</a></p><blockquote>The tax account to deduct from<br>(A tax id or url)<br></blockquote><p><code>[-ta existingTaxAccount]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Deduct from the receiver&apos;s tax bracket account<br></blockquote><p><code>[-m onlyMissingFunds]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Only send funds the receiver is lacking from the amount<br></blockquote><p><code>[-e expire]</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>Have the transfer ignored from nation holdings after a timeframe<br>(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br></blockquote><p><code>[-g token]</code> - <a href="https://t.ly/maKT#uuid">UUID</a></p><blockquote>Universally Unique IDentifier<br></blockquote><p><code>[-c convertCash]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Transfer valued at cash equivalent in nation holdings<br></blockquote><p><code>[-em escrow_mode]</code> - <a href="https://t.ly/maKT#escrowmode">EscrowMode</a></p><blockquote>The mode for escrowing funds (e.g. if the receiver is blockaded)<br>Defaults to never<br>(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)<br></blockquote><p><code>[-b bypassChecks]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 | :books:  Send multiple transfers to nations/alliances according to a sheet... |
 |-|
 
-<details><summary><bold><kbd>/transfer bulk</kbd><br></bold></summary>Send multiple transfers to nations/alliances according to a sheet
-The transfer sheet columns must be `nations` (which has the nations or alliance name/id/url)
-and then there must be a column named for each resource type you wish to transfer
-OR use a column called `resources` which has a resource list (e.g. a json object of the resources)
-
-**Arguments:**
-
-`<sheet>` - [TransferSheet](https://t.ly/maKT#transfersheet)
-
-> A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource
-
-`<depositType>` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
-
-> A DepositType optionally with a value and a city tag
-
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
-
-> The nation account to deduct from
-> (nation id, name or url)
-
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance bank to send from
-> Defaults to the offshore
-> (An alliance name id or url)
-
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance account to deduct from
-> Alliance must be registered to this guild
-> Defaults to all the alliances of this guild
-> (An alliance name id or url)
-
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
-
-> The tax account to deduct from
-> (A tax id or url)
-
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
-
-> Deduct from the receiver's tax bracket account
-
-`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
-
-> Have the transfer ignored from nation holdings after a timeframe
-> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
-
-`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
-
-> The mode for escrowing funds (e.g. if the receiver is blockaded)
-> Defaults to never
-> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
-
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-k key]` - [UUID](https://t.ly/maKT#uuid)
-
-> Universally Unique IDentifier
-
-</details>
+<details><summary><bold><kbd>/transfer bulk</kbd><br></bold></summary><p>Send multiple transfers to nations/alliances according to a sheet<br>The transfer sheet columns must be <code>nations</code> (which has the nations or alliance name/id/url)<br>and then there must be a column named for each resource type you wish to transfer<br>OR use a column called <code>resources</code> which has a resource list (e.g. a json object of the resources)</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#transfersheet">TransferSheet</a></p><blockquote>A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource<br></blockquote><p><code>&lt;depositType&gt;</code> - <a href="https://t.ly/maKT#deposittypeinfo">DepositTypeInfo</a></p><blockquote>A DepositType optionally with a value and a city tag<br></blockquote><p><code>[-n depositsAccount]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>The nation account to deduct from<br>(nation id, name or url)<br></blockquote><p><code>[-a useAllianceBank]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance bank to send from<br>Defaults to the offshore<br>(An alliance name id or url)<br></blockquote><p><code>[-o useOffshoreAccount]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance account to deduct from<br>Alliance must be registered to this guild<br>Defaults to all the alliances of this guild<br>(An alliance name id or url)<br></blockquote><p><code>[-t taxAccount]</code> - <a href="https://t.ly/maKT#taxbracket">TaxBracket</a></p><blockquote>The tax account to deduct from<br>(A tax id or url)<br></blockquote><p><code>[-ta existingTaxAccount]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Deduct from the receiver&apos;s tax bracket account<br></blockquote><p><code>[-e expire]</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>Have the transfer ignored from nation holdings after a timeframe<br>(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br></blockquote><p><code>[-m convertToMoney]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-em escrow_mode]</code> - <a href="https://t.ly/maKT#escrowmode">EscrowMode</a></p><blockquote>The mode for escrowing funds (e.g. if the receiver is blockaded)<br>Defaults to never<br>(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)<br></blockquote><p><code>[-b bypassChecks]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-k key]</code> - <a href="https://t.ly/maKT#uuid">UUID</a></p><blockquote>Universally Unique IDentifier<br></blockquote></details>
 
 | :books:  Disburse raw resources needed to operate cities |
 |-|
 
-<details><summary><bold><kbd>/transfer raws</kbd><br></bold></summary>Disburse raw resources needed to operate cities
-
-**Arguments:**
-
-`<nationList>` - [NationList](https://t.ly/maKT#nationlist)
-
-> A comma separated list of nations, alliances and filters
-
-`<daysDefault>` - [double](https://t.ly/maKT#double)
-
-> Days of operation to send
-> (A decimal number)
-
-`[depositType=#tax]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
-
-> The transfer note
-> Use `#IGNORE` to not deduct from deposits
-> (A DepositType optionally with a value and a city tag)
-
-`[-d noDailyCash]` - [boolean](https://t.ly/maKT#boolean)
-
-> Do not send money below the daily login bonus
-
-`[-c noCash]` - [boolean](https://t.ly/maKT#boolean)
-
-> Do not send ANY money
-
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
-
-> The nation account to deduct from
-> (nation id, name or url)
-
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance bank to send from
-> Defaults to the offshore
-> (An alliance name id or url)
-
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance account to deduct from
-> Alliance must be registered to this guild
-> Defaults to all the alliances of this guild
-> (An alliance name id or url)
-
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
-
-> The tax account to deduct from
-> (A tax id or url)
-
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
-
-> Deduct from the receiver's tax bracket account
-
-`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
-
-> Have the transfer ignored from nation holdings after a timeframe
-> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
-
-`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
-
-> Have the transfer valued as cash in nation holdings
-
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
-
-> The mode for escrowing funds (e.g. if the receiver is blockaded)
-> Defaults to never
-> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
-
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/transfer raws</kbd><br></bold></summary><p>Disburse raw resources needed to operate cities</p><p><strong>Arguments:</strong></p><p><code>&lt;nationList&gt;</code> - <a href="https://t.ly/maKT#nationlist">NationList</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>&lt;daysDefault&gt;</code> - <a href="https://t.ly/maKT#double">double</a></p><blockquote>Days of operation to send<br>(A decimal number)<br></blockquote><p><code>[depositType=#tax]</code> - <a href="https://t.ly/maKT#deposittypeinfo">DepositTypeInfo</a></p><blockquote>The transfer note<br>Use `#IGNORE` to not deduct from deposits<br>(A DepositType optionally with a value and a city tag)<br></blockquote><p><code>[-d noDailyCash]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Do not send money below the daily login bonus<br></blockquote><p><code>[-c noCash]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Do not send ANY money<br></blockquote><p><code>[-n depositsAccount]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>The nation account to deduct from<br>(nation id, name or url)<br></blockquote><p><code>[-a useAllianceBank]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance bank to send from<br>Defaults to the offshore<br>(An alliance name id or url)<br></blockquote><p><code>[-o useOffshoreAccount]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance account to deduct from<br>Alliance must be registered to this guild<br>Defaults to all the alliances of this guild<br>(An alliance name id or url)<br></blockquote><p><code>[-t taxAccount]</code> - <a href="https://t.ly/maKT#taxbracket">TaxBracket</a></p><blockquote>The tax account to deduct from<br>(A tax id or url)<br></blockquote><p><code>[-ta existingTaxAccount]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Deduct from the receiver&apos;s tax bracket account<br></blockquote><p><code>[-e expire]</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>Have the transfer ignored from nation holdings after a timeframe<br>(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br></blockquote><p><code>[-m convertToMoney]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Have the transfer valued as cash in nation holdings<br></blockquote><p><code>[-em escrow_mode]</code> - <a href="https://t.ly/maKT#escrowmode">EscrowMode</a></p><blockquote>The mode for escrowing funds (e.g. if the receiver is blockaded)<br>Defaults to never<br>(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)<br></blockquote><p><code>[-b bypassChecks]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 | :books:  Transfer the missing resource amounts per city to a list of nations |
 |-|
 
-<details><summary><bold><kbd>/transfer warchest</kbd><br></bold></summary>Transfer the missing resource amounts per city to a list of nations
-
-**Arguments:**
-
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
-
-> A comma separated list of nations, alliances and filters
-
-`<resourcesPerCity>` - [Map<ResourceType, Double>](https://t.ly/maKT#mapresourcetype-double)
-
-> The resources each nation needs for each city
-> Only resources they are missing is sent
-> (A comma separated list of resources and their amounts)
-
-`[note]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
-
-> The transfer note to use
-> Defaults to `#WARCHEST`
-> (A DepositType optionally with a value and a city tag)
-
-`[-s skipStockpile]` - [boolean](https://t.ly/maKT#boolean)
-
-> Do not check nation stockpile
-> Sends the full amount of resources to each nation
-
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
-
-> The nation account to deduct from
-> (nation id, name or url)
-
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance bank to send from
-> Defaults to the offshore
-> (An alliance name id or url)
-
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> The alliance account to deduct from
-> Alliance must be registered to this guild
-> Defaults to all the alliances of this guild
-> (An alliance name id or url)
-
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
-
-> The tax account to deduct from
-> (A tax id or url)
-
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
-
-> Deduct from the receiver's tax bracket account
-
-`[-e expire]` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
-
-> Have the transfer ignored from nation holdings after a timeframe
-> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
-
-`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
-
-> Have the transfer valued as cash in nation holdings
-
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
-
-> The mode for escrowing funds (e.g. if the receiver is blockaded)
-> Defaults to never
-> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
-
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-</details>
+<details><summary><bold><kbd>/transfer warchest</kbd><br></bold></summary><p>Transfer the missing resource amounts per city to a list of nations</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="https://t.ly/maKT#nationlist">NationList</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>&lt;resourcesPerCity&gt;</code> - <a href="https://t.ly/maKT#mapresourcetype-double">Map</a></p><blockquote>The resources each nation needs for each city<br>Only resources they are missing is sent<br>(A comma separated list of resources and their amounts)<br></blockquote><p><code>[note]</code> - <a href="https://t.ly/maKT#deposittypeinfo">DepositTypeInfo</a></p><blockquote>The transfer note to use<br>Defaults to `#WARCHEST`<br>(A DepositType optionally with a value and a city tag)<br></blockquote><p><code>[-s skipStockpile]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Do not check nation stockpile<br>Sends the full amount of resources to each nation<br></blockquote><p><code>[-n depositsAccount]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>The nation account to deduct from<br>(nation id, name or url)<br></blockquote><p><code>[-a useAllianceBank]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance bank to send from<br>Defaults to the offshore<br>(An alliance name id or url)<br></blockquote><p><code>[-o useOffshoreAccount]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>The alliance account to deduct from<br>Alliance must be registered to this guild<br>Defaults to all the alliances of this guild<br>(An alliance name id or url)<br></blockquote><p><code>[-t taxAccount]</code> - <a href="https://t.ly/maKT#taxbracket">TaxBracket</a></p><blockquote>The tax account to deduct from<br>(A tax id or url)<br></blockquote><p><code>[-ta existingTaxAccount]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Deduct from the receiver&apos;s tax bracket account<br></blockquote><p><code>[-e expire]</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>Have the transfer ignored from nation holdings after a timeframe<br>(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br></blockquote><p><code>[-m convertToMoney]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Have the transfer valued as cash in nation holdings<br></blockquote><p><code>[-em escrow_mode]</code> - <a href="https://t.ly/maKT#escrowmode">EscrowMode</a></p><blockquote>The mode for escrowing funds (e.g. if the receiver is blockaded)<br>Defaults to never<br>(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)<br></blockquote><p><code>[-b bypassChecks]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p></details>
 
 # Transfer limits
 
@@ -763,34 +314,14 @@ Set how much a banker can withdraw by default each interval (default 1 day)
 | :books:  The daily withdraw limit (from the offshore) of non admins |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access banker_withdraw_limit</kbd><br></bold></summary>The daily withdraw limit (from the offshore) of non admins
-
-**Arguments:**
-
-`<amount>` - [long](https://t.ly/maKT#long)
-
-> A whole number
-
-</details>
+<details><summary><bold><kbd>/settings_bank_access banker_withdraw_limit</kbd><br></bold></summary><p>The daily withdraw limit (from the offshore) of non admins</p><p><strong>Arguments:</strong></p><p><code>&lt;amount&gt;</code> - <a href="https://t.ly/maKT#long">long</a></p><blockquote>A whole number<br></blockquote></details>
 
 Override the default and set how much a nation can withdraw each interval
 
 | :books:  Set the withdrawal limit (per interval) of a banker |
 |-|
 
-<details><summary><bold><kbd>/bank limits settransferlimit</kbd><br></bold></summary>Set the withdrawal limit (per interval) of a banker
-
-**Arguments:**
-
-`<nations>` - [Set<DBNation>](https://t.ly/maKT#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
-`<limit>` - [double](https://t.ly/maKT#double)
-
-> A decimal number
-
-</details>
+<details><summary><bold><kbd>/bank limits settransferlimit</kbd><br></bold></summary><p>Set the withdrawal limit (per interval) of a banker</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>&lt;limit&gt;</code> - <a href="https://t.ly/maKT#double">double</a></p><blockquote>A decimal number<br></blockquote></details>
 
 Note: It is recommended to set the global `BANKER_WITHDRAW_LIMIT` to a low value so that users who have no individual limit set do not have unwarranted access to funds
 Set the interval the limit applies to (e.g. 1h)
@@ -798,15 +329,7 @@ Set the interval the limit applies to (e.g. 1h)
 | :books:  The time period the withdraw limit applies to (defaults to 1 day) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access banker_withdraw_limit_interval</kbd><br></bold></summary>The time period the withdraw limit applies to (defaults to 1 day)
-
-**Arguments:**
-
-`<timediff>` - [Long[Timediff]](https://t.ly/maKT#longtimediff)
-
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
-
-</details>
+<details><summary><bold><kbd>/settings_bank_access banker_withdraw_limit_interval</kbd><br></bold></summary><p>The time period the withdraw limit applies to (defaults to 1 day)</p><p><strong>Arguments:</strong></p><p><code>&lt;timediff&gt;</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>A time difference or unix timestamp which will resolve as a difference relative to the current date<br></blockquote></details>
 
 # Offshore browser addon
 

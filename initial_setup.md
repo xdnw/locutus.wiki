@@ -19,15 +19,7 @@ This allows you to use nation related commands.
 
 `/register`
 
-<details><summary><bold><kbd>/register</kbd><br></bold></summary>Register your discord user with your Politics And War nation.
-
-**Arguments:**
-
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-</details>
+<details><summary><bold><kbd>/register</kbd><br></bold></summary><p>Register your discord user with your Politics And War nation.</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote></details>
 
 Example:
 
@@ -48,28 +40,7 @@ Your alliance id
 The bot uses discord roles to manage notifications and access to commands
 You must register these discord roles using
 
-<details><summary><bold><kbd>/role setalias</kbd><br></bold></summary>Set the discord roles the bot uses for command permissions
-
-**Arguments:**
-
-`[locutusRole]` - [Roles](https://t.ly/maKT#roles)
-
-> A discord role name, mention or id
-
-`[discordRole]` - [Role](https://t.ly/maKT#role)
-
-> A discord role name or mention
-
-`[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> If the role mapping is only for a specific alliance (WIP)
-> (An alliance name id or url)
-
-`[-r removeRole]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove the existing mapping instead of setting it
-
-</details>
+<details><summary><bold><kbd>/role setalias</kbd><br></bold></summary><p>Set the discord roles the bot uses for command permissions</p><p><strong>Arguments:</strong></p><p><code>[locutusRole]</code> - <a href="https://t.ly/maKT#roles">Roles</a></p><blockquote>A discord role name, mention or id<br></blockquote><p><code>[discordRole]</code> - <a href="https://t.ly/maKT#role">Role</a></p><blockquote>A discord role name or mention<br></blockquote><p><code>[alliance]</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>If the role mapping is only for a specific alliance (WIP)<br>(An alliance name id or url)<br></blockquote><p><code>[-r removeRole]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove the existing mapping instead of setting it<br></blockquote></details>
 
 Let's register three discord roles to the bot (first create the discord roles if they do not exist)
 

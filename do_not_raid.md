@@ -36,18 +36,7 @@ Alliances to e.g. request peace before countering
 | :books:  The number of top alliances to include in the Do Not Raid (DNR) list... |
 |-|
 
-<details><summary><bold><kbd>/settings_foreign_affairs do_not_raid_top_x</kbd><br></bold></summary>The number of top alliances to include in the Do Not Raid (DNR) list
-Members are not permitted to declare on members of these alliances or their direct allies
-Results in the DNR will be excluded from commands, and will alert Foreign Affairs if violated
-Defaults to `0`
-
-**Arguments:**
-
-`<topAllianceScore>` - [Integer](https://t.ly/maKT#integer)
-
-> A whole number
-
-</details>
+<details><summary><bold><kbd>/settings_foreign_affairs do_not_raid_top_x</kbd><br></bold></summary><p>The number of top alliances to include in the Do Not Raid (DNR) list<br>Members are not permitted to declare on members of these alliances or their direct allies<br>Results in the DNR will be excluded from commands, and will alert Foreign Affairs if violated<br>Defaults to <code>0</code></p><p><strong>Arguments:</strong></p><p><code>&lt;topAllianceScore&gt;</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote></details>
 
 # Check the DNR
 
@@ -56,15 +45,7 @@ Defaults to `0`
 | :books:  Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) settings |
 |-|
 
-<details><summary><bold><kbd>/war dnr</kbd><br></bold></summary>Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) settings
-
-**Arguments:**
-
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-</details>
+<details><summary><bold><kbd>/war dnr</kbd><br></bold></summary><p>Check if declaring war on a nation is allowed by the guild&apos;s Do Not Raid (DNR) settings</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote></details>
 
 # DNR an alliance and its applicants
 

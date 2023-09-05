@@ -5,238 +5,35 @@ Using the enemies nation link
 | :books:  Get a list of nations to counter an enemy... |
 |-|
 
-<details><summary><bold><kbd>/war counter nation</kbd><br></bold></summary>Get a list of nations to counter an enemy
-Add `-o` to ignore nations with 5 offensive slots
-Add `-w` to filter out weak attackers
-Add `-a` to only list active nations (past hour)
-
-**Arguments:**
-
-`<target>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-`[counterWith]` - [Set<DBNation>](https://t.ly/maKT#setdbnation)
-
-> Nations to counter with
-> Default: This guild's alliance nations
-> (A comma separated list of nations, alliances and filters)
-
-`[-o allowAttackersWithMaxOffensives]` - [boolean](https://t.ly/maKT#boolean)
-
-> Show counters from nations at max offensive wars
-> i.e. They can counter when they finish a war
-
-`[-w filterWeak]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations weaker than the enemy
-
-`[-a onlyActive]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations that are inactive (2 days)
-
-`[-d requireDiscord]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations NOT registered with Locutus
-
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
-
-> Include the discord mention of countering nations
-
-`[-s allowSameAlliance]` - [boolean](https://t.ly/maKT#boolean)
-
-> Include counters from the same alliance as the defender
-
-</details>
+<details><summary><bold><kbd>/war counter nation</kbd><br></bold></summary><p>Get a list of nations to counter an enemy<br>Add <code>-o</code> to ignore nations with 5 offensive slots<br>Add <code>-w</code> to filter out weak attackers<br>Add <code>-a</code> to only list active nations (past hour)</p><p><strong>Arguments:</strong></p><p><code>&lt;target&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[counterWith]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>Nations to counter with<br>Default: This guild&apos;s alliance nations<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[-o allowAttackersWithMaxOffensives]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Show counters from nations at max offensive wars<br>i.e. They can counter when they finish a war<br></blockquote><p><code>[-w filterWeak]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations weaker than the enemy<br></blockquote><p><code>[-a onlyActive]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations that are inactive (2 days)<br></blockquote><p><code>[-d requireDiscord]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations NOT registered with Locutus<br></blockquote><p><code>[-p ping]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Include the discord mention of countering nations<br></blockquote><p><code>[-s allowSameAlliance]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Include counters from the same alliance as the defender<br></blockquote></details>
 
 Using the war url
 
 | :books:  Get a list of nations to counter a war... |
 |-|
 
-<details><summary><bold><kbd>/war counter url</kbd><br></bold></summary>Get a list of nations to counter a war
-Add `-o` to ignore nations with 5 offensive slots
-Add `-w` to filter out weak attackers
-Add `-a` to only list active nations (past hour)
-
-**Arguments:**
-
-`<war>` - [DBWar](https://t.ly/maKT#dbwar)
-
-> A war id or url
-
-`[counterWith]` - [Set<DBNation>](https://t.ly/maKT#setdbnation)
-
-> Nations to counter with
-> Default: This guild's alliance nations
-> (A comma separated list of nations, alliances and filters)
-
-`[-o allowAttackersWithMaxOffensives]` - [boolean](https://t.ly/maKT#boolean)
-
-> Show counters from nations at max offensive wars
-> i.e. They can counter when they finish a war
-
-`[-w filterWeak]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations weaker than the enemy
-
-`[-a onlyActive]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations that are inactive (2 days)
-
-`[-d requireDiscord]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations NOT registered with Locutus
-
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
-
-> Include the discord mention of countering nations
-
-`[-s allowSameAlliance]` - [boolean](https://t.ly/maKT#boolean)
-
-> Include counters from the same alliance as the defender
-
-</details>
+<details><summary><bold><kbd>/war counter url</kbd><br></bold></summary><p>Get a list of nations to counter a war<br>Add <code>-o</code> to ignore nations with 5 offensive slots<br>Add <code>-w</code> to filter out weak attackers<br>Add <code>-a</code> to only list active nations (past hour)</p><p><strong>Arguments:</strong></p><p><code>&lt;war&gt;</code> - <a href="https://t.ly/maKT#dbwar">DBWar</a></p><blockquote>A war id or url<br></blockquote><p><code>[counterWith]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>Nations to counter with<br>Default: This guild&apos;s alliance nations<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[-o allowAttackersWithMaxOffensives]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Show counters from nations at max offensive wars<br>i.e. They can counter when they finish a war<br></blockquote><p><code>[-w filterWeak]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations weaker than the enemy<br></blockquote><p><code>[-a onlyActive]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations that are inactive (2 days)<br></blockquote><p><code>[-d requireDiscord]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations NOT registered with Locutus<br></blockquote><p><code>[-p ping]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Include the discord mention of countering nations<br></blockquote><p><code>[-s allowSameAlliance]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Include counters from the same alliance as the defender<br></blockquote></details>
 
 # Create a sheet of uncountered enemies
 
 | :books:  Generate a sheet with a list of nations attacking `allies`... |
 |-|
 
-<details><summary><bold><kbd>/war counter sheet</kbd><br></bold></summary>Generate a sheet with a list of nations attacking `allies`
-(Defaults to those attacking allies)
-Please still check the war history in case it is not valid to counter (and add a note to the note column indicating such)
-Add `-a` to filter out applicants
-Add `-i` to filter out inactive members
-Add `-e` to include enemies not attacking
-
-**Arguments:**
-
-`[enemyFilter]` - [Set<DBNation>](https://t.ly/maKT#setdbnation)
-
-> Only include these attackers
-> (A comma separated list of nations, alliances and filters)
-
-`[allies]` - [Set<DBAlliance>](https://t.ly/maKT#setdballiance)
-
-> Show attackers against these alliances
-> (A comma separated list of alliances)
-
-`[-a excludeApplicants]` - [boolean](https://t.ly/maKT#boolean)
-
-> Exclude applicants
-
-`[-i excludeInactives]` - [boolean](https://t.ly/maKT#boolean)
-
-> Exclude inactive nations (3.4 days)
-
-`[-e includeAllEnemies]` - [boolean](https://t.ly/maKT#boolean)
-
-> Include enemies not attacking
-
-`[-s sheetUrl]` - [String](https://t.ly/maKT#string)
-
-> A single line of text
-
-</details>
+<details><summary><bold><kbd>/war counter sheet</kbd><br></bold></summary><p>Generate a sheet with a list of nations attacking <code>allies</code><br>(Defaults to those attacking allies)<br>Please still check the war history in case it is not valid to counter (and add a note to the note column indicating such)<br>Add <code>-a</code> to filter out applicants<br>Add <code>-i</code> to filter out inactive members<br>Add <code>-e</code> to include enemies not attacking</p><p><strong>Arguments:</strong></p><p><code>[enemyFilter]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>Only include these attackers<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[allies]</code> - <a href="https://t.ly/maKT#setdballiance">Set</a></p><blockquote>Show attackers against these alliances<br>(A comma separated list of alliances)<br></blockquote><p><code>[-a excludeApplicants]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Exclude applicants<br></blockquote><p><code>[-i excludeInactives]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Exclude inactive nations (3.4 days)<br></blockquote><p><code>[-e includeAllEnemies]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Include enemies not attacking<br></blockquote><p><code>[-s sheetUrl]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote></details>
 
 # Create a war room
 
 | :books:  Create a war room... |
 |-|
 
-<details><summary><bold><kbd>/war room create</kbd><br></bold></summary>Create a war room
-Add `-p` to ping users that are added
-Add `-a` to skip adding users
-Add `-f` to force create channels (if checks fail)
-Add `-m` to send standard counter messages
-
-**Arguments:**
-
-`<enemy>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-`<attackers>` - [Set<DBNation>](https://t.ly/maKT#setdbnation)
-
-> Nations to counter with
-> Default: This guild's alliance nations
-> (A comma separated list of nations, alliances and filters)
-
-`[max=3]` - [int](https://t.ly/maKT#int)
-
-> Max number of nations to counter with
-> (A whole number)
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-`[-w excludeWeakAttackers]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations weaker than the enemy
-
-`[-d requireDiscord]` - [boolean](https://t.ly/maKT#boolean)
-
-> Remove countering nations NOT registered with Locutus
-
-`[-o allowAttackersWithMaxOffensives]` - [boolean](https://t.ly/maKT#boolean)
-
-> Show counters from nations at max offensive wars
-> i.e. They can counter when they finish a war
-
-`[-p pingMembers]` - [boolean](https://t.ly/maKT#boolean)
-
-> Ping the countering nations on discord
-
-`[-a skipAddMembers]` - [boolean](https://t.ly/maKT#boolean)
-
-> Do not add countering nations to a war room for the enemy
-
-`[-m sendMail]` - [boolean](https://t.ly/maKT#boolean)
-
-> Send counter message ingame to the nations countering
-
-</details>
+<details><summary><bold><kbd>/war room create</kbd><br></bold></summary><p>Create a war room<br>Add <code>-p</code> to ping users that are added<br>Add <code>-a</code> to skip adding users<br>Add <code>-f</code> to force create channels (if checks fail)<br>Add <code>-m</code> to send standard counter messages</p><p><strong>Arguments:</strong></p><p><code>&lt;enemy&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>&lt;attackers&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>Nations to counter with<br>Default: This guild&apos;s alliance nations<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[max=3]</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>Max number of nations to counter with<br>(A whole number)<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-w excludeWeakAttackers]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations weaker than the enemy<br></blockquote><p><code>[-d requireDiscord]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove countering nations NOT registered with Locutus<br></blockquote><p><code>[-o allowAttackersWithMaxOffensives]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Show counters from nations at max offensive wars<br>i.e. They can counter when they finish a war<br></blockquote><p><code>[-p pingMembers]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Ping the countering nations on discord<br></blockquote><p><code>[-a skipAddMembers]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Do not add countering nations to a war room for the enemy<br></blockquote><p><code>[-m sendMail]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Send counter message ingame to the nations countering<br></blockquote></details>
 
 # Auto find counters and create war rooms
 
 | :books:  Auto generate counters... |
 |-|
 
-<details><summary><bold><kbd>/war counter auto</kbd><br></bold></summary>Auto generate counters
-Add `-p` to ping users that are added
-Add `-a` to skip adding users
-Add `-m` to send standard counter messages
-
-**Arguments:**
-
-`<enemy>` - [DBNation](https://t.ly/maKT#dbnation)
-
-> nation id, name or url
-
-`[attackers]` - [Set<DBNation>](https://t.ly/maKT#setdbnation)
-
-> Nations to counter with
-> Default: This guild's alliance nations
-> (A comma separated list of nations, alliances and filters)
-
-`[max=3]` - [int](https://t.ly/maKT#int)
-
-> Max number of nations to counter with
-> (A whole number)
-
-`[-p pingMembers]` - [boolean](https://t.ly/maKT#boolean)
-
-> Ping the countering nations on discord
-
-`[-a skipAddMembers]` - [boolean](https://t.ly/maKT#boolean)
-
-> Do not add countering nations to a war room for the enemy
-
-`[-m sendMail]` - [boolean](https://t.ly/maKT#boolean)
-
-> Send counter message ingame to the nations countering
-
-</details>
+<details><summary><bold><kbd>/war counter auto</kbd><br></bold></summary><p>Auto generate counters<br>Add <code>-p</code> to ping users that are added<br>Add <code>-a</code> to skip adding users<br>Add <code>-m</code> to send standard counter messages</p><p><strong>Arguments:</strong></p><p><code>&lt;enemy&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[attackers]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>Nations to counter with<br>Default: This guild&apos;s alliance nations<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[max=3]</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>Max number of nations to counter with<br>(A whole number)<br></blockquote><p><code>[-p pingMembers]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Ping the countering nations on discord<br></blockquote><p><code>[-a skipAddMembers]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Do not add countering nations to a war room for the enemy<br></blockquote><p><code>[-m sendMail]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Send counter message ingame to the nations countering<br></blockquote></details>
 
 # General player tips for countering:
 A counter is when an alliance declares a war on a nation for attacking one of its members/applicants. They are usually authorized counters for unprovoked attacks on members.

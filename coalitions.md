@@ -36,24 +36,7 @@
 | :books:  List the bot coalitions |
 |-|
 
-<details><summary><bold><kbd>/coalition list</kbd><br></bold></summary>List the bot coalitions
-
-**Arguments:**
-
-`[filter]` - [String](https://t.ly/maKT#string)
-
-> Only list alliances or guilds containing this filter
-> (A single line of text)
-
-`[-i listIds]` - [boolean](https://t.ly/maKT#boolean)
-
-> List the alliance and guild ids instead of names
-
-`[-d ignoreDeleted]` - [boolean](https://t.ly/maKT#boolean)
-
-> Ignore deleted alliances
-
-</details>
+<details><summary><bold><kbd>/coalition list</kbd><br></bold></summary><p>List the bot coalitions</p><p><strong>Arguments:</strong></p><p><code>[filter]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>Only list alliances or guilds containing this filter<br>(A single line of text)<br></blockquote><p><code>[-i listIds]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>List the alliance and guild ids instead of names<br></blockquote><p><code>[-d ignoreDeleted]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Ignore deleted alliances<br></blockquote></details>
 
 # Removing a coalition
 
@@ -74,24 +57,7 @@
 | :books:  Generate a named coalition by the treaty web of an alliance |
 |-|
 
-<details><summary><bold><kbd>/coalition generate</kbd><br></bold></summary>Generate a named coalition by the treaty web of an alliance
-
-**Arguments:**
-
-`<coalition>` - [String](https://t.ly/maKT#string)
-
-> A single line of text
-
-`<rootAlliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
-
-> An alliance name id or url
-
-`[topX=80]` - [int](https://t.ly/maKT#int)
-
-> Include only the top alliances
-> (A whole number)
-
-</details>
+<details><summary><bold><kbd>/coalition generate</kbd><br></bold></summary><p>Generate a named coalition by the treaty web of an alliance</p><p><strong>Arguments:</strong></p><p><code>&lt;coalition&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;rootAlliance&gt;</code> - <a href="https://t.ly/maKT#dballiance">DBAlliance</a></p><blockquote>An alliance name id or url<br></blockquote><p><code>[topX=80]</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>Include only the top alliances<br>(A whole number)<br></blockquote></details>
 
 # Using guilds in coalitions
 
