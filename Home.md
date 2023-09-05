@@ -147,6 +147,25 @@ For example, the `ALLIANCE_ID` settings
 > - Setup a recruitment message
 > - Send a test message
 > - Other recruitment strategies
+### [do_not_raid](../wiki/do_not_raid)
+> - Violation Alerts
+> - Ignore another alliance's violations
+> - Ping milcom for an alliances violations
+> - Instruct FA to attempt peace
+> - Set DNR to top alliances
+> - Check the DNR
+> - DNR an alliance and its applicants
+> - Remove an alliance from the DNR coalition
+> - DNR only members
+> - DNR only inactive
+### [coalitions](../wiki/coalitions)
+> - In built coalitions
+> - Adding to in-built coalition
+> - Listing your current coalitions
+> - Removing a coalition
+> - Creating a custom coaltion
+> - Generating a coalition from treaty web
+> - Using guilds in coalitions
 ### [countering](../wiki/countering)
 > - Find a member in range of an enemy
 > - Create a sheet of uncountered enemies
