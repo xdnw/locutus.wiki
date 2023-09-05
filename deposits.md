@@ -92,24 +92,24 @@ Notes with values go in the form `#expire=60d`
 
 ## Primary Notes
 
-- `DEPOSIT`: null
-- `TAX`: null
-- `LOAN`: null
-- `GRANT`: null
-- `IGNORE`: null
+- `#deposit`: For funds directly deposited or withdrawn
+- `#tax`: For city raw consumption or taxes
+- `#loan`: For funds members are expected to repay at some date in the future
+- `#grant`: Can be excluded from withdrawal limit, considered a loan if no time is specified e.g. `#expire=60d`
+- `#ignore`: Excluded from deposits
 
 ## Modifier Notes
 
 These notes are used in addition to a primary note, and usually have a value
 
-- `GRANT CITY`: Go to <https://politicsandwar.com/city/create/> and purchase a new city
-- `GRANT PROJECT`: Go to <https://politicsandwar.com/nation/projects/> and purchase the desired project
-- `GRANT INFRA`: Go to your city <https://politicsandwar.com/cities/> and purchase the desired infrastructure
-- `GRANT LAND`: Go to your city <https://politicsandwar.com/cities/> and purchase the desired land
-- `GRANT BUILD`: Go to <https://politicsandwar.com/city/improvements/bulk-import/> and import the desired build
-- `GRANT WARCHEST`: Go to <https://politicsandwar.com/nation/military/> and purchase the desired units
-- `GRANT RAWS`: Raw resources for city consumption
-- `GRANT EXPIRE`: Will be excluded from deposits after the specified time e.g. `#expire=60d`
+- `#grant #city`: Go to <https://politicsandwar.com/city/create/> and purchase a new city
+- `#grant #project`: Go to <https://politicsandwar.com/nation/projects/> and purchase the desired project
+- `#grant #infra`: Go to your city <https://politicsandwar.com/cities/> and purchase the desired infrastructure
+- `#grant #land`: Go to your city <https://politicsandwar.com/cities/> and purchase the desired land
+- `#grant #build`: Go to <https://politicsandwar.com/city/improvements/bulk-import/> and import the desired build
+- `#grant #warchest`: Go to <https://politicsandwar.com/nation/military/> and purchase the desired units
+- `#grant #raws`: Raw resources for city consumption
+- `#grant #expire`: Will be excluded from deposits after the specified time e.g. `#expire=60d`
 
 ## Tracking alliances
 
