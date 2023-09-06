@@ -48,10 +48,7 @@ Show the description, usage information and permissions for a nation placeholder
 
 List available settings
 
-Locate a setting you are looking for.
-Use keywords for relevant results, or ask a question.
-
-`/help find_setting`
+`/settings info`
 
 
 
@@ -59,7 +56,10 @@ Use keywords for relevant results, or ask a question.
 
 
 
-`/settings info`
+Locate a setting you are looking for.
+Use keywords for relevant results, or ask a question.
+
+`/help find_setting`
 
 
 
@@ -176,6 +176,17 @@ For example, the `ALLIANCE_ID` settings
 > - Creating a custom coaltion
 > - Generating a coalition from treaty web
 > - Using guilds in coalitions
+### [war rooms](../wiki/war_rooms)
+> - Known limitations
+> - Enabling war rooms
+> - Using a war server
+> - Creating a war room
+> - Category sorting
+> - Generating from blitz sheet
+> - War room pins
+> - Manually closing war rooms
+> - Creating a sheet of war rooms
+> - Force update war rooms
 ### [countering](../wiki/countering)
 > - Find a member in range of an enemy
 > - Create a sheet of uncountered enemies
