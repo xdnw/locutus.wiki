@@ -193,6 +193,16 @@ For example, the `ALLIANCE_ID` settings
 > - Create a war room
 > - Auto find counters and create war rooms
 > - General player tips for countering:
+### [tax_automation](../wiki/tax_automation)
+> - Prerequisites
+> - Viewing tax records for a nation
+> - View tax brackets
+> - Setting the tax bracket for a nation
+> - Tax bracket accounts
+> - Internal tax rates
+> - Automated conditional tax brackets
+> - Automated conditional internal rates
+> - Letting members change their tax bracket
 ### [auditing](../wiki/auditing)
 > - Auditing MMR
 > - Auditing Warchest
