@@ -34,6 +34,7 @@ Multiple servers can share the same war server
 2. Copy the guild id of the war server ([How To Obtain Guild Id](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-))
 
 3. In your main server, set the war server:
+
 | :books:  The guild to defer war rooms to |
 |-|
 
