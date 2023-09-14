@@ -59,7 +59,7 @@ Register your alliance id and api key
 
 </details>
 
-# View tax brackets
+# View tax brackets / revenue
 
 | :books:  Generate a google sheet of tax revenue for a list of nations |
 |-|
@@ -100,7 +100,7 @@ This can be useful to tracking how much members pay into a growth circle
 
 Obtain the id of the tax bracket from the alliance's tax page
 
-`/deposits check nationorallianceorguild: #tax_id=1234 showtaxesseparately: true`
+`/deposits check nationorallianceorguild: #tax_id=1234 showcategories: true`
 
 ### Withdrawing from the tax bracket account
 

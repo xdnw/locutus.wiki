@@ -762,6 +762,8 @@ Graph an alliance metric over time for two coalitions
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -784,6 +786,8 @@ Compare the metric over time between multiple alliances
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -865,6 +869,8 @@ Graph the metric over time for a coalition
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -2037,6 +2043,35 @@ Modify the permissions for a list of nations in a channel.
 
 ---
 
+## /channel rename bulk
+Bulk rename channels using a google sheet or AI generated emojis
+The sheet expects columns `id`, `name` and optionally `description`
+If you do not provide a sheet, emojis and descriptions will be generated from the channel names
+
+**Arguments:**
+
+`[sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+`[-e excludeCategories]` - [Set&lt;Category&gt;](https://t.ly/maKT#setcategory)
+
+> A comma separated list of discord categories
+
+`[-c includeCategories]` - [Set&lt;Category&gt;](https://t.ly/maKT#setcategory)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /channel setCategory
 Set the category for a discord channel
 
@@ -2078,7 +2113,7 @@ Default datasets cannot be deleted, and if a custom dataset is deleted, tasks wi
 
 ---
 
-## /chat embedding list
+## /chat dataset list
 This command provides a list of accessible embedding datasets used for prompting GPT.
 Embedding datasets consist of vectors representing text strings, allowing for comparison between different strings.
 See: <https://github.com/xdnw/locutus/wiki> or <https://politicsandwar.fandom.com/wiki/Politics_and_War_Wiki>
@@ -2098,7 +2133,7 @@ To view a specific dataset see: /chat embedding view
 
 ---
 
-## /chat embedding view
+## /chat dataset view
 Save Google spreadsheet contents to a named embedding dataset.
 Requires two columns labeled "fact" or "question" and "answer" for vectors.
 Search finds nearest fact, or searches questions and returns corresponding answers if two columns.
@@ -2233,7 +2268,7 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 > A google spreadsheet id or url
 
-`<document_description>` - [String](https://t.ly/maKT#string)
+`<document_name>` - [String](https://t.ly/maKT#string)
 
 > A single line of text
 
@@ -2771,7 +2806,7 @@ Balance info includes deposits, loans, grants, taxes and escrow
 
 > Do NOT include manual offsets in account balance
 
-`[-t showTaxesSeparately]` - [Boolean](https://t.ly/maKT#boolean)
+`[-t showCategories]` - [Boolean](https://t.ly/maKT#boolean)
 
 > Show separate sections for taxes and deposits
 
@@ -4398,7 +4433,7 @@ List all grant templates for the specified category
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-i ignore]` - [boolean](https://t.ly/maKT#boolean)
+`[-i ignore]` - [Boolean](https://t.ly/maKT#boolean)
 
 `[-p customValue]` - [String](https://t.ly/maKT#string)
 
@@ -7061,13 +7096,15 @@ The channel to receive alerts when a member buys infra
 ---
 
 ## /settings_audit REQUIRED_MMR
-A list of filters to required MMR.
+Set the required MMR based on nation criteria
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+Accepts a list of filters to the required MMR.
 In the form:
 ```
 #cities<10:505X
 #cities>=10:0250
 ```
-All nation filters are supported. Use `*` as the city filter to match all nations.
+Use `*` as the filter to match all nations.
 
 **Arguments:**
 
@@ -7108,13 +7145,15 @@ Amount of warchest to recommend per city in form `{steel=1234,aluminum=5678,gaso
 ---
 
 ## /settings_audit addRequiredMMR
-A list of filters to required MMR.
+Set the required MMR based on nation criteria
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+Accepts a list of filters to the required MMR.
 In the form:
 ```
 #cities<10:505X
 #cities>=10:0250
 ```
-All nation filters are supported. Use `*` as the city filter to match all nations.
+Use `*` as the filter to match all nations.
 
 **Arguments:**
 
@@ -8613,6 +8652,44 @@ Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role a
 
 ---
 
+## /settings_role CONDITIONAL_ROLES
+Auto assign roles based on conditions
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+Accepts a list of filters to a role.
+In the form:
+```
+#cities<10:@someRole
+#cities>=10:@otherRole
+```
+Use `*` as the filter to match all nations.
+Only alliance members can be given roles
+Use </role autoassign:1015168434847363134> to auto assign
+
+**Arguments:**
+
+`<roleMap>` - [Map&lt;NationFilter, Role&gt;](https://t.ly/maKT#mapnationfilter-role)
+
+> Auto assign roles based on conditions
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> Accepts a list of filters to a role.
+> In the form:
+> ```
+> #cities<10:@someRole
+> #cities>=10:@otherRole
+> ```
+> Use `*` as the filter to match all nations.
+> Only alliance members can be given role
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /settings_role addAssignableRole
 Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </self add:1015168434847363135> </self remove:1015168434847363135>
 
@@ -8625,6 +8702,39 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 `<roles>` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
 
 > A comma separated list of discord role names or mentions
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /settings_role addConditionalRole
+Auto assign roles based on conditions
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+Accepts a list of filters to a role.
+In the form:
+```
+#cities<10:@someRole
+#cities>=10:@otherRole
+```
+Use `*` as the filter to match all nations.
+Only alliance members can be given roles
+Use </role autoassign:1015168434847363134> to auto assign
+
+**Arguments:**
+
+`<filter>` - [NationFilter](https://t.ly/maKT#nationfilter)
+
+> A comma separated list of filters (can include nations and alliances)
+
+`<role>` - [Role](https://t.ly/maKT#role)
+
+> A discord role name or mention
 
 **Required Permissions:**
 
@@ -10853,6 +10963,8 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 > Graph the total spies instead of average per nation
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -10878,6 +10990,8 @@ Graph an alliance metric over time for two coalitions
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -10900,6 +11014,8 @@ Compare the metric over time between multiple alliances
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -11062,6 +11178,8 @@ Create a graph of the radiation by turn
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -11099,6 +11217,8 @@ Generate a graph of average buy and sell trade price by day
 `<numDays>` - [int](https://t.ly/maKT#int)
 
 > A whole number
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -11158,6 +11278,8 @@ Generate a bar char comparing the nation at each city count (tiering) between tw
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -11206,6 +11328,8 @@ Generate a graph of nation counts by score between two coalitions
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -11230,6 +11354,8 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 `[-t total]` - [boolean](https://t.ly/maKT#boolean)
 
 > Graph the total spies instead of average per nation
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -11270,6 +11396,8 @@ Generate a graph of nation military strength by score between two coalitions
 
 > Use the score of coalition 2 nations at specific average infrastructure levels
 > (A decimal number)
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -11837,6 +11965,8 @@ Generate a graph comparing market values of two resource amounts by day
 
 > A whole number
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -11957,6 +12087,8 @@ Generate a graph of average trade buy and sell margin by day
 `[percent=true]` - [boolean](https://t.ly/maKT#boolean)
 
 > Use the margin percent instead of absolute difference
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -12321,6 +12453,8 @@ Generate a graph of average buy and sell trade price by day
 
 > A whole number
 
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -12383,6 +12517,8 @@ Generate a graph of average trade buy and sell total by day
 `<numDays>` - [int](https://t.ly/maKT#int)
 
 > A whole number
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -12464,6 +12600,8 @@ Generate a graph of average trade buy and sell volume by day
 `<numDays>` - [int](https://t.ly/maKT#int)
 
 > A whole number
+
+`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 

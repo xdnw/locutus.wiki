@@ -115,7 +115,7 @@ Specify a receiver nation that has bank access to an alliance using the offshore
 
 `/trade accept receiver: Borg amount: {food=1,coal=3,money=4}`
 
-Note: If the banker only has provided api details, but not their login, you will need to send the trades to the receiver.
+Note: If the banker has not provided their login, or the sender has not provided their api, then trades must be sent to the receiver.
 - Create a __private__ trade of either a `$0` ppu sell offer, or a food buy offer __over__ `$100,000` ppu.
 - You will run the commands in the discord server you wish to deposit into (i.e. your alliance or corporate server)
 - Use the command `/trade accept` without specifying an amount, only the receiver who you sent the trades to

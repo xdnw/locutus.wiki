@@ -127,6 +127,29 @@ To create and assign a tax role:
 
 No other formats are currently supported.
 
+# Conditional roles
+
+Auto assign roles based on conditions
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+Accepts a list of filters to a role.
+In the form:
+```
+#cities<10:@someRole
+#cities>=10:@otherRole
+```
+Use `*` as the filter to match all nations.
+Only alliance members can be given roles
+Use </role autoassign:1015168434847363134> to auto assign
+
+| :books:  Auto assign roles based on conditions... |
+|-|
+
+<details><summary><bold><kbd>/settings_role conditional_roles</kbd><br></bold></summary><p>Auto assign roles based on conditions<br>See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a><br>Accepts a list of filters to a role.<br>In the form:<br><code><br>#cities&lt;10:@someRole<br>#cities&gt;=10:@otherRole<br></code><br>Use <code>*</code> as the filter to match all nations.<br>Only alliance members can be given roles<br>Use  to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;roleMap&gt;</code> - <a href="https://t.ly/maKT#mapnationfilter-role">Map</a></p><blockquote>Auto assign roles based on conditions<br>See: <br>Accepts a list of filters to a role.<br>In the form:<br>`<br>#cities #cities&gt;=10:@otherRole<br>`<br>Use `*` as the filter to match all nations.<br>Only alliance members can be given role<br></blockquote>
+
+---
+
+</details>
+
 # Sync roles
 
 Give the aliased locutus roles to all members based on the roles they have in their respective alliance server

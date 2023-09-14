@@ -292,6 +292,16 @@ Days since last soldier purchase
 
 ---
 
+## \#daysSinceLastSpyBuy
+`This command is public`
+
+Days since last spy purchase
+
+`This command has no arguments`
+
+
+---
+
 ## \#daysSinceLastTankBuy
 `This command is public`
 
@@ -908,13 +918,17 @@ Their gross income (GNI)
 ## \#getGroundStrength
 `This command is public`
 
-Effective ground strength with munitions and enemy air control
+Effective ground strength with munitions, enemy air control, and daily rebuy
 
 **Arguments:**
 
 `<munitions>` - [boolean](https://t.ly/maKT#boolean)
 
 `<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
+
+`<includeRebuy>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
 
 
 ---
@@ -1384,17 +1398,12 @@ Number of soldiers
 ---
 
 ## \#getSpies
+`This command is public`
+
 Most recent spy count
 
 `This command has no arguments`
 
-**Required Permissions:**
-
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
 
 ---
 
@@ -1513,7 +1522,9 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1521,17 +1532,6 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](https://t.ly/maKT#long)
-
-> A whole number
-
-**Required Permissions:**
-
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
 
 ---
 
@@ -1697,6 +1697,16 @@ purchased ships today
 `This command is public`
 
 purchased soldiers today
+
+`This command has no arguments`
+
+
+---
+
+## \#hasBoughtSpiesToday
+`This command is public`
+
+purchased spies today
 
 `This command has no arguments`
 

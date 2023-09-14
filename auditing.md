@@ -6,19 +6,19 @@
 
 # Auditing MMR
 
-| :books:  A list of filters to required MMR.... |
+| :books:  Set the required MMR based on nation criteria... |
 |-|
 
-<details><summary><bold><kbd>/settings_audit required_mmr</kbd><br></bold></summary><p>A list of filters to required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>All nation filters are supported. Use <code>*</code> as the city filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;mmrMap&gt;</code> - <a href="https://t.ly/maKT#mapnationfilter-mmrmatcher">Map</a></p><blockquote>A map of nation filters to MMR<br>Use X for any military building<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
+<details><summary><bold><kbd>/settings_audit required_mmr</kbd><br></bold></summary><p>Set the required MMR based on nation criteria<br>See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a><br>Accepts a list of filters to the required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>Use <code>*</code> as the filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;mmrMap&gt;</code> - <a href="https://t.ly/maKT#mapnationfilter-mmrmatcher">Map</a></p><blockquote>A map of nation filters to MMR<br>Use X for any military building<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
 
 ---
 
 </details>
 
-| :books:  A list of filters to required MMR.... |
+| :books:  Set the required MMR based on nation criteria... |
 |-|
 
-<details><summary><bold><kbd>/settings_audit addrequiredmmr</kbd><br></bold></summary><p>A list of filters to required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>All nation filters are supported. Use <code>*</code> as the city filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - <a href="https://t.ly/maKT#nationfilter">NationFilter</a></p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote><p><code>&lt;mmr&gt;</code> - <a href="https://t.ly/maKT#mmrmatcher">MMRMatcher</a></p><blockquote>An string matching for a nation&apos;s military buildings (MMR)<br>In the form `505X` where `X` is any military building<br></blockquote>
+<details><summary><bold><kbd>/settings_audit addrequiredmmr</kbd><br></bold></summary><p>Set the required MMR based on nation criteria<br>See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a><br>Accepts a list of filters to the required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>Use <code>*</code> as the filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - <a href="https://t.ly/maKT#nationfilter">NationFilter</a></p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote><p><code>&lt;mmr&gt;</code> - <a href="https://t.ly/maKT#mmrmatcher">MMRMatcher</a></p><blockquote>An string matching for a nation&apos;s military buildings (MMR)<br>In the form `505X` where `X` is any military building<br></blockquote>
 
 ---
 

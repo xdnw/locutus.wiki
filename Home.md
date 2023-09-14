@@ -122,6 +122,7 @@ For example, the `ALLIANCE_ID` settings
 > - Applicant / Member roles
 > - City Range roles
 > - Tax roles
+> - Conditional roles
 > - Sync roles
 ### [embassies](../wiki/embassies)
 > - Creating embassy category
@@ -196,7 +197,7 @@ For example, the `ALLIANCE_ID` settings
 ### [tax_automation](../wiki/tax_automation)
 > - Prerequisites
 > - Viewing tax records for a nation
-> - View tax brackets
+> - View tax brackets / revenue
 > - Setting the tax bracket for a nation
 > - Tax bracket accounts
 > - Internal tax rates
