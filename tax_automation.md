@@ -232,7 +232,7 @@ Use the deposits add command, use a negative amount to subtract
 
 # Letting members change their tax bracket
 
-| :books:  Whether members can use </nation set taxbracket:1015168434776051733> |
+| :books:  Whether members can use `/nation set taxbracket` |
 |-|
 
 <details><summary><bold><kbd>/settings_tax member_can_set_bracket</kbd><br></bold></summary><p>Whether members can use </p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
