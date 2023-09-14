@@ -1,6 +1,6 @@
 # Creating embassy category
 
-The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1015170851873763338>)
+The name or id of the CATEGORY you would like embassy channels created in (for `/embassy`)
 
 | :books:  Create an embassy channel in the embassy category |
 |-|

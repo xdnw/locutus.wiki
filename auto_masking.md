@@ -139,7 +139,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use </role autoassign:1015168434847363134> to auto assign
+Use `/role autoassign` to auto assign
 
 | :books:  Auto assign roles based on conditions... |
 |-|
