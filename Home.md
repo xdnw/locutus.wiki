@@ -140,6 +140,11 @@ For example, the `ALLIANCE_ID` settings
 > - Resource conversion
 > - Alerts
 > - Transfer command arguments
+### [bank_flows](../wiki/bank_flows)
+> - Balance Flow types
+> - Viewing Balance Flow breakdown
+> - Adjusting Balance Flows
+> - Money Trades
 ### [banking](../wiki/banking)
 > - Prerequisites
 > - Using the public offshore
@@ -152,6 +157,7 @@ For example, the `ALLIANCE_ID` settings
 > - Enabling member withdrawals
 > - Transfer commands
 > - Transfer limits
+> - Route Withdrawals via Alliance Bank
 > - Offshore browser addon
 ### [recruitment](../wiki/recruitment)
 > - Set an `INTERNAL_AFFAIRS` role
@@ -275,3 +281,6 @@ For example, the `ALLIANCE_ID` settings
 > - Add a button to an embed
 > - Add a modal (prompt button) to an embed
 > - Multiple commands in one button
+### [ai_tools](../wiki/ai_tools)
+> - Locutus Chatbot,Work in progress
+> - Emojify your discord

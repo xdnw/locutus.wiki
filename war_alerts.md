@@ -300,10 +300,10 @@ To opt out of enemy alerts:
 
 </details>
 
-| :books:  The channel to send alerts when alliance ground units increase by 10% or more.... |
+| :books:  The channel to send alerts when alliance ground units increase by more than 2.5%... |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts aa_ground_unit_alerts</kbd><br></bold></summary><p>The channel to send alerts when alliance ground units increase by 10% or more.<br>See also setting <code>AA_GROUND_TOP_X</code> and coalition: <code>GROUND_ALERTS</code> and role alias: <code>GROUND_MILITARIZE_ALERT</code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_orbis_alerts aa_ground_unit_alerts</kbd><br></bold></summary><p>The channel to send alerts when alliance ground units increase by more than 2.5%<br>See also setting <code>AA_GROUND_TOP_X</code> and coalition: <code>GROUND_ALERTS</code> and role alias: <code>GROUND_MILITARIZE_ALERT</code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 

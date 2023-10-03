@@ -96,6 +96,62 @@ Decimal pct of days they login in the past week
 
 ---
 
+## \#canBeDeclaredOnByScore
+`This command is public`
+
+Can be declared on by a nation of score
+
+**Arguments:**
+
+`<score>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+
+---
+
+## \#canBeSpiedByScore
+`This command is public`
+
+Can be spied by a nation of score
+
+**Arguments:**
+
+`<score>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+
+---
+
+## \#canDeclareOnScore
+`This command is public`
+
+Can declare war on a nation of score
+
+**Arguments:**
+
+`<score>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+
+---
+
+## \#canSpyOnScore
+`This command is public`
+
+Can perform a spy attack against a nation of score
+
+**Arguments:**
+
+`<score>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+
+---
+
 ## \#cellLookup
 Sheet lookup
 
@@ -497,6 +553,20 @@ Globally unique id of the position in the alliance
 
 ---
 
+## \#getAllianceRank
+`This command is public`
+
+Alliance rank by score
+
+**Arguments:**
+
+`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+
+> A comma separated list of filters (can include nations and alliances)
+
+
+---
+
 ## \#getAllianceUrl
 `This command is public`
 
@@ -517,6 +587,20 @@ Alliance ID
 
 ---
 
+## \#getAttacking
+`This command is public`
+
+Get the number of active offensive wars with a list of nations
+
+**Arguments:**
+
+`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+
+---
+
 ## \#getAvgBuilding
 `This command is public`
 
@@ -526,6 +610,8 @@ Get number of buildings
 
 `<building>` - [Building](https://t.ly/maKT#building)
 
+> A city building type
+
 
 ---
 
@@ -534,7 +620,11 @@ Get number of buildings
 
 Number of buildings per city
 
-`This command has no arguments`
+**Arguments:**
+
+`[buildings]` - [Set&lt;Building&gt;](https://t.ly/maKT#setbuilding)
+
+> A comma separated list of building types
 
 
 ---
@@ -625,7 +715,11 @@ Get a map of each war type to the total value of bounties for that type that thi
 
 Number of buildings total
 
-`This command has no arguments`
+**Arguments:**
+
+`[buildings]` - [Set&lt;Building&gt;](https://t.ly/maKT#setbuilding)
+
+> A comma separated list of building types
 
 
 ---
@@ -815,6 +909,20 @@ Number of active defensive wars
 
 ---
 
+## \#getDefending
+`This command is public`
+
+Get the number of active defensive wars with a list of nations
+
+**Arguments:**
+
+`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+
+---
+
 ## \#getDomesticPolicy
 `This command is public`
 
@@ -885,6 +993,30 @@ Absolute turn when full espionage slots will reset
 
 ---
 
+## \#getFighting
+`This command is public`
+
+Get the number of active wars with a list of nations
+
+**Arguments:**
+
+`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+
+---
+
+## \#getFreeBuildings
+`This command is public`
+
+Get total free building slots in this nations cities
+
+`This command has no arguments`
+
+
+---
+
 ## \#getFreeOffensiveSlots
 `This command is public`
 
@@ -918,17 +1050,13 @@ Their gross income (GNI)
 ## \#getGroundStrength
 `This command is public`
 
-Effective ground strength with munitions, enemy air control, and daily rebuy
+Effective ground strength with munitions and enemy air control
 
 **Arguments:**
 
 `<munitions>` - [boolean](https://t.ly/maKT#boolean)
 
 `<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
-
-`<includeRebuy>` - [double](https://t.ly/maKT#double)
-
-> A decimal number
 
 
 ---
@@ -1337,6 +1465,38 @@ Relative strength compared to enemies its fighting (1 = equal)
 
 ---
 
+## \#getResource
+`This command is public`
+
+Gets a resource amount from a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`<resource>` - [ResourceType](https://t.ly/maKT#resourcetype)
+
+> The name of a resource
+
+
+---
+
+## \#getResourceValue
+`This command is public`
+
+Gets the total resource value for a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+
+---
+
 ## \#getRevenueConverted
 `This command is public`
 
@@ -1432,7 +1592,11 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-`This command has no arguments`
+**Arguments:**
+
+`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
+
+> 4 decimal numbers representing barracks, factory, hangar, drydock
 
 
 ---
@@ -1447,12 +1611,44 @@ Effective strength of the strongest nation this nation is fighting
 
 ---
 
+## \#getStrongestEnemyOfScore
+`This command is public`
+
+Get the effective military strength of the strongegst nation within the provided score range
+
+**Arguments:**
+
+`<minScore>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`<maxScore>` - [double](https://t.ly/maKT#double)
+
+
+---
+
 ## \#getStrongestEnemyRelative
 `This command is public`
 
 Relative strength of the strongest nation this nation is fighting (1 = equal)
 
 `This command has no arguments`
+
+
+---
+
+## \#getStrongestOffEnemyOfScore
+`This command is public`
+
+Effective strength of the strongest nation this nation is attacking (offensive war)
+
+**Arguments:**
+
+`<minScore>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`<maxScore>` - [double](https://t.ly/maKT#double)
 
 
 ---
@@ -1518,9 +1714,7 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-`This command is public`
-
-Get number of a specific military unit
+Get units at a specific date
 
 **Arguments:**
 
@@ -1528,6 +1722,17 @@ Get number of a specific military unit
 
 > Military unit name
 
+`<date>` - [long](https://t.ly/maKT#long)
+
+> A whole number
+
+**Required Permissions:**
+
+- `Role(MILCOM)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
 
 ---
 
@@ -1777,6 +1982,22 @@ If the nation has a project
 
 ---
 
+## \#hasProjects
+`This command is public`
+
+If the nation has all of the specified projects
+
+**Arguments:**
+
+`<projects>` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+
+> A comma separated list of alliance projects
+
+`[any]` - [boolean](https://t.ly/maKT#boolean)
+
+
+---
+
 ## \#hasTreasure
 `This command is public`
 
@@ -1859,6 +2080,38 @@ If nation color matches the alliance color
 
 ---
 
+## \#isAttackingEnemyOfCities
+`This command is public`
+
+If this nation has an offensive war against an enemy in the provided city range
+
+**Arguments:**
+
+`<minCities>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`<maxCities>` - [double](https://t.ly/maKT#double)
+
+
+---
+
+## \#isAttackingEnemyOfScore
+`This command is public`
+
+If this nation has an offensive war against an enemy in the provided score range
+
+**Arguments:**
+
+`<minScore>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`<maxScore>` - [double](https://t.ly/maKT#double)
+
+
+---
+
 ## \#isBanEvading
 `This command is public`
 
@@ -1909,6 +2162,32 @@ If blockading a nation in-game with navy ships
 
 ---
 
+## \#isDefendingEnemyOfCities
+`This command is public`
+
+If this nation has a defensive war from an enemy in the provided city range
+
+**Arguments:**
+
+`<minCities>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`<maxCities>` - [double](https://t.ly/maKT#double)
+
+
+---
+
+## \#isEnemy
+`This command is public`
+
+If this nation is in the enemies coalition
+
+`This command has no arguments`
+
+
+---
+
 ## \#isEspionageAvailable
 `This command is public`
 
@@ -1939,12 +2218,58 @@ If fighting a war against another active nation
 
 ---
 
+## \#isFightingEnemyOfCities
+`This command is public`
+
+If this nation has an war with an enemy in the provided city range
+
+**Arguments:**
+
+`<minCities>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`<maxCities>` - [double](https://t.ly/maKT#double)
+
+
+---
+
+## \#isFightingEnemyOfScore
+`This command is public`
+
+If this nation has a war with an enemy in the provided score range
+
+**Arguments:**
+
+`<minScore>` - [double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`<maxScore>` - [double](https://t.ly/maKT#double)
+
+
+---
+
 ## \#isGray
 `This command is public`
 
 If nation color is gray
 
 `This command has no arguments`
+
+
+---
+
+## \#isIn
+`This command is public`
+
+If this nation is in a nation list
+
+**Arguments:**
+
+`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
 
 
 ---
@@ -2189,6 +2514,16 @@ Total project slots (used + unused)
 `This command is public`
 
 Sum of all raid bounties placed on them
+
+`This command has no arguments`
+
+
+---
+
+## \#test
+`This command is public`
+
+`No description provided`
 
 `This command has no arguments`
 

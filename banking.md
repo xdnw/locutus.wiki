@@ -412,6 +412,17 @@ Set the interval the limit applies to (e.g. 1h)
 
 </details>
 
+# Route Withdrawals via Alliance Bank
+
+| :books:  If true, all transfers from the offshore will send via the alliance bank |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access route_alliance_bank</kbd><br></bold></summary><p>If true, all transfers from the offshore will send via the alliance bank</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
+
 # Offshore browser addon
 
 Userscript browser addon to more easily select / offshore the funds that you need.
