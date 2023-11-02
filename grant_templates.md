@@ -155,65 +155,18 @@ Modify the command to edit, use a new template name to create a copy.
 
 # Requirements
 
-<details><summary>Default Requirements</summary>- Nation does not match: `{filter}`
-- Grant is disabled. See: `/grant_template enable`
-- Grant limit reached: 2147483647 total grants
-- Grant limit reached: 2147483647 grants per day
-- Grant limit reached: 2147483647 total grants send from sender
-- Grant limit reached: 2147483647 grants per day send from sender
-- Nation has already received this grant
-- Nation is not verified: `/register`
-- Nation is not in an alliance
-- Nation is not a member of an alliance
-- Nation is in VM
-- Nation is gray
-- Nation is not in the alliance id: {allianceids}
-- Nation is blacklisted
-- Nation is not active in past 24h
-- Nation does not have 10d seniority
-- Nation is close to being beiged
-- Nation is blockaded
-- Nation has received a transfer since attempting this grant, please try again</details>
+<details><summary>Default Requirements</summary><ul><li>Nation does not match: <code>{filter}</code></li><li>Grant is disabled. See: </li><li>Grant limit reached: 2147483647 total grants</li><li>Grant limit reached: 2147483647 grants per day</li><li>Grant limit reached: 2147483647 total grants send from sender</li><li>Grant limit reached: 2147483647 grants per day send from sender</li><li>Nation has already received this grant</li><li>Nation is not verified: </li><li>Nation is not in an alliance</li><li>Nation is not a member of an alliance</li><li>Nation is in VM</li><li>Nation is gray</li><li>Nation is not in the alliance id: {allianceids}</li><li>Nation is blacklisted</li><li>Nation is not active in past 24h</li><li>Nation does not have 10d seniority</li><li>Nation is close to being beiged</li><li>Nation is blockaded</li><li>Nation has received a transfer since attempting this grant, please try again</li></ul></details>
 
-<details><summary>CITY Requirements</summary>- Amount must be greater than 0 not `1`
-- Cannot grant more 1 city at a time past city 10
-- Nation has built a city, please run the grant command again
-- Requires at least {min_city} cities
-- Cannot grant past {max_city} cities
-- Cannot have a city timer
-- Requires the project: URBAN_PLANNING
-- Requires the project: ADVANCED_URBAN_PLANNING
-- Requires the project: METROPOLITAN_PLANNING
-- Requires domestic policy to be MANIFEST_DESTINY
-- Already received a city grant in past 10 days
-- Already received a grant for a city</details>
+<details><summary>CITY Requirements</summary><ul><li>Amount must be greater than 0 not <code>1</code></li><li>Cannot grant more 1 city at a time past city 10</li><li>Nation has built a city, please run the grant command again</li><li>Requires at least {min_city} cities</li><li>Cannot grant past {max_city} cities</li><li>Cannot have a city timer</li><li>Requires the project: URBAN_PLANNING</li><li>Requires the project: ADVANCED_URBAN_PLANNING</li><li>Requires the project: METROPOLITAN_PLANNING</li><li>Requires domestic policy to be MANIFEST_DESTINY</li><li>Already received a city grant in past 10 days</li><li>Already received a grant for a city</li></ul></details>
 
-<details><summary>PROJECT Requirements</summary>- Has a project timer
-- Received transfer for {project} already
-- Has not received a project grant in the past 10 days
-- Already has the project {project}
-- Requires the projects: {required_projects}
-- Project requires at most {max_cities} cities
-- Project requires at least {min_cities} cities
-- Domestic policy must be technological advancement</details>
+<details><summary>PROJECT Requirements</summary><ul><li>Has a project timer</li><li>Received transfer for {project} already</li><li>Has not received a project grant in the past 10 days</li><li>Already has the project {project}</li><li>Requires the projects: {required_projects}</li><li>Project requires at most {max_cities} cities</li><li>Project requires at least {min_cities} cities</li><li>Domestic policy must be technological advancement</li></ul></details>
 
-<details><summary>INFRA Requirements</summary>- Infra granted cannot be greater than: {level}
-- Nation is fighting stronger nations or they have NRF/MLP
-- Missing the project: CENTER_FOR_CIVIL_ENGINEERING
-- Missing the project: ADVANCED_ENGINEERING_CORPS
-- Requires domestic policy to be URBANIZATION
-- Nation hasn't bought a city in the past 10 days</details>
+<details><summary>INFRA Requirements</summary><ul><li>Infra granted cannot be greater than: {level}</li><li>Nation is fighting stronger nations or they have NRF/MLP</li><li>Missing the project: CENTER_FOR_CIVIL_ENGINEERING</li><li>Missing the project: ADVANCED_ENGINEERING_CORPS</li><li>Requires domestic policy to be URBANIZATION</li><li>Nation hasn&apos;t bought a city in the past 10 days</li></ul></details>
 
-<details><summary>LAND Requirements</summary>- Land granted cannot be greater than: {level}
-- Missing the project: ARABLE_LAND_AGENCY
-- Missing the project: ADVANCED_ENGINEERING_CORPS
-- Nation hasn't bought a city in the past 10 days
-- Requires domestic policy to be RAPID_EXPANSION</details>
+<details><summary>LAND Requirements</summary><ul><li>Land granted cannot be greater than: {level}</li><li>Missing the project: ARABLE_LAND_AGENCY</li><li>Missing the project: ADVANCED_ENGINEERING_CORPS</li><li>Nation hasn&apos;t bought a city in the past 10 days</li><li>Requires domestic policy to be RAPID_EXPANSION</li></ul></details>
 
-<details><summary>BUILD Requirements</summary>- Too many buildings (max 4k infra)
-- Nation hasn't bought a city in the past 10 days (as onlyNewCities=True)
-- Nation has already received a new city build grant</details>
+<details><summary>BUILD Requirements</summary><ul><li>Too many buildings (max 4k infra)</li><li>Nation hasn&apos;t bought a city in the past 10 days (as onlyNewCities=True)</li><li>Nation has already received a new city build grant</li></ul></details>
 
-<details><summary>WARCHEST Requirements</summary>- </details>
+<details><summary>WARCHEST Requirements</summary><ul><li></li></ul></details>
 
-<details><summary>RAWS Requirements</summary>- Days granted cannot be greater than: {days}</details>
+<details><summary>RAWS Requirements</summary><ul><li>Days granted cannot be greater than: {days}</li></ul></details>
