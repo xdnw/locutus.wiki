@@ -4840,7 +4840,7 @@ Create a new warchest grant template
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+`[-repeat nonRepeatable]` - [boolean](https://t.ly/maKT#boolean)
 
 > If the template can be sent to the same receiver multiple times
 
