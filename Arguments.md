@@ -508,7 +508,7 @@ City url
 Examples:
 - city/id=371923
 ---
-## `DBLoan\[Autocomplete,GuildLoan\]`
+## `DBLoan\[GuildLoan,Autocomplete\]`
 `No description provided`
 
 `No examples provided`
@@ -708,13 +708,13 @@ Examples:
 - 3*4-6/2
 - 50.3m
 ---
-## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete,GuildLoan\]`
+## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete\]`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete\]`
+## `List<Entry<[String](#String), [String](#String)>>\[GuildLoan,Autocomplete\]`
 `No description provided`
 
 `No examples provided`
@@ -737,12 +737,6 @@ Examples:
 - raws
 - !food
 ---
-## `List<[String](#String)>\[Autocomplete,NationAttributeCallable\]`
-`No description provided`
-
-`No examples provided`
-
----
 ## `List<[String](#String)>\[Autocomplete\]`
 `No description provided`
 
@@ -756,6 +750,12 @@ Examples:
 
 ---
 ## `List<[String](#String)>\[GuildCoalition,Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `List<[String](#String)>\[NationAttributeCallable,Autocomplete\]`
 `No description provided`
 
 `No examples provided`
@@ -1198,7 +1198,7 @@ Options:
 - **GREATER**
 - **LESSER**
 ---
-## `ParametricCallable\[Autocomplete,NationAttributeCallable\]`
+## `ParametricCallable\[NationAttributeCallable,Autocomplete\]`
 `No description provided`
 
 `No examples provided`
