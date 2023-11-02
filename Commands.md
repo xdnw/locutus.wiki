@@ -6546,6 +6546,26 @@ e.g. `/who @borg`
 
 ---
 
+## /offshore accountSheet
+Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds
+
+**Arguments:**
+
+`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+**Required Permissions:**
+
+- `Role(ECON)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+
+---
+
 ## /offshore add
 Set the bot managed offshore for this guild
 The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` set, and the coalitions `offshore` and `offshoring` set to include the offshore alliance
@@ -6565,26 +6585,6 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
 `alliance` = has role on alliance's guild.
-
----
-
-## /offshore compareStockpile
-Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds
-
-**Arguments:**
-
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
-
-> A google spreadsheet id or url
-
-**Required Permissions:**
-
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
 
 ---
 

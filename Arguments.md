@@ -508,7 +508,7 @@ City url
 Examples:
 - city/id=371923
 ---
-## `DBLoan\[GuildLoan,Autocomplete\]`
+## `DBLoan\[Autocomplete,GuildLoan\]`
 `No description provided`
 
 `No examples provided`
@@ -708,19 +708,19 @@ Examples:
 - 3*4-6/2
 - 50.3m
 ---
+## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete,GuildLoan\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete,ReportPerms\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `List<Entry<[String](#String), [String](#String)>>\[GuildLoan,Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `List<Entry<[String](#String), [String](#String)>>\[ReportPerms,Autocomplete\]`
 `No description provided`
 
 `No examples provided`
@@ -737,6 +737,18 @@ Examples:
 - raws
 - !food
 ---
+## `List<[String](#String)>\[Autocomplete,GuildCoalition\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `List<[String](#String)>\[Autocomplete,NationAttributeCallable\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `List<[String](#String)>\[Autocomplete\]`
 `No description provided`
 
@@ -744,18 +756,6 @@ Examples:
 
 ---
 ## `List<[String](#String)>\[Autoparse\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `List<[String](#String)>\[GuildCoalition,Autocomplete\]`
-`No description provided`
-
-`No examples provided`
-
----
-## `List<[String](#String)>\[NationAttributeCallable,Autocomplete\]`
 `No description provided`
 
 `No examples provided`
@@ -1198,7 +1198,7 @@ Options:
 - **GREATER**
 - **LESSER**
 ---
-## `ParametricCallable\[NationAttributeCallable,Autocomplete\]`
+## `ParametricCallable\[Autocomplete,NationAttributeCallable\]`
 `No description provided`
 
 `No examples provided`
@@ -1383,13 +1383,13 @@ Options:
 - **PHISHING**
 - **BEHAVIOR_OOC**
 ---
-## `Report\[Autocomplete\]`
+## `Report\[Autocomplete,ReportPerms\]`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `Report\[ReportPerms,Autocomplete\]`
+## `Report\[Autocomplete\]`
 `No description provided`
 
 `No examples provided`
@@ -1730,13 +1730,13 @@ A single line of text
 Examples:
 - hello
 ---
-## `String\[Autoparse\]`
+## `String\[Autocomplete,GuildCoalition\]`
 `No description provided`
 
 `No examples provided`
 
 ---
-## `String\[GuildCoalition,Autocomplete\]`
+## `String\[Autoparse\]`
 `No description provided`
 
 `No examples provided`
