@@ -1353,6 +1353,16 @@ Total offensive espionage spy slots
 
 ---
 
+## \#getOnlineStatus
+`This command is public`
+
+Discord online status
+
+`This command has no arguments`
+
+
+---
+
 ## \#getPopulation
 `This command is public`
 
@@ -1592,11 +1602,7 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-**Arguments:**
-
-`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
-
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+`This command has no arguments`
 
 
 ---
@@ -1714,7 +1720,9 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1722,17 +1730,26 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](https://t.ly/maKT#long)
 
-> A whole number
+---
 
-**Required Permissions:**
+## \#getUserAgeDays
+`This command is public`
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+Age of discord account in days
+
+`This command has no arguments`
+
+
+---
+
+## \#getUserAgeMs
+`This command is public`
+
+Age of discord account in milliseconds
+
+`This command has no arguments`
+
 
 ---
 
@@ -1750,6 +1767,16 @@ The registered discord username and user discriminator
 `This command is public`
 
 The registered discord user id
+
+`This command has no arguments`
+
+
+---
+
+## \#getUserMention
+`This command is public`
+
+The registered discord user mention (or null)
 
 `This command has no arguments`
 
@@ -2304,6 +2331,16 @@ If a specified nation is within this nations espionage range
 `<other>` - [DBNation](https://t.ly/maKT#dbnation)
 
 > nation id, name or url
+
+
+---
+
+## \#isInWarRange
+`This command is public`
+
+If this nation is in war declare range of the current attacking nation
+
+`This command has no arguments`
 
 
 ---

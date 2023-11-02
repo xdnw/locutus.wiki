@@ -93,9 +93,9 @@ Here is a list of all the roles:
 - `ECON_WITHDRAW_ALERTS`  | requires setting `WITHDRAW_ALERT_CHANNEL` - Gets pinged when there is a withdrawal
 - `ECON_WITHDRAW_SELF`  | requires setting `MEMBER_CAN_WITHDRAW` - Can withdraw own funds
 - `ECON_GRANT_SELF`  | requires setting `MEMBER_CAN_WITHDRAW` - Role to allow member to grant themselves
-- `APPLICANT`  | requires setting `INTERVIEW_PENDING_ALERTS` - Applying to join the alliance (this role doesn't grant any elevated permissions)
-- `INTERVIEWER`  | requires setting `INTERVIEW_PENDING_ALERTS` - Role to get pinged when a user requests an interview
-- `MENTOR`  | requires setting `INTERVIEW_PENDING_ALERTS` - Role to get pinged when a user requests mentoring (can be same as interviewer)
+- `APPLICANT`  | requires setting `INTERVIEW_PENDING_ALERTS` - Applying to join the alliance in-game
+- `INTERVIEWER`  | requires setting `INTERVIEW_PENDING_ALERTS` - Role to get pinged when a user requests an interview to join the alliance
+- `MENTOR`  | requires setting `INTERVIEW_PENDING_ALERTS` - Role for mentoring applicants who have completed their interview
 - `GRADUATED`  | requires setting `INTERVIEW_PENDING_ALERTS` - Members with this role will have their interview channels archived
 - `RECRUITER`  | requires setting `RECRUIT_MESSAGE_OUTPUT` - Role to get pinged for recruitment messages (if enabled)
 - `TRADE_ALERT`  | requires setting `TRADE_ALERT_CHANNEL` - Gets pinged for trade alerts

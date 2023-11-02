@@ -1330,6 +1330,40 @@ Generate an audit report of a list of nations
 
 ---
 
+## /audit sheet
+Run audits on member nations and generate a google sheet of the results
+
+**Arguments:**
+
+`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+`[-i includeAudits]` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+
+> A comma separated list of audit types
+
+`[-e excludeAudits]` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+
+`[-u forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-v verbose]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+**Required Permissions:**
+
+- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- `Role(INTERNAL_AFFAIRS_STAFF/MENTOR/INTERVIEWER, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /bank deposit
 Instruct nations to deposit resources into the alliance bank
 If multiple keep modes are set the largest values will be used
@@ -2062,6 +2096,8 @@ If you do not provide a sheet, emojis and descriptions will be generated from th
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-j popCultureQuotes]` - [boolean](https://t.ly/maKT#boolean)
+
 **Required Permissions:**
 
 - `Role(ADMIN)`: Has the aliased roles on discord. 
@@ -2091,6 +2127,84 @@ Set the category for a discord channel
 
 ---
 
+## /chat conversion delete
+Delete a conversion task for a google document to a chat dataset
+
+**Arguments:**
+
+`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+
+> The name of an data set
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /chat conversion list
+Show the documents currently converting to a dataset
+Datasets are a list of information that can be used to generate chat responses
+
+**Arguments:**
+
+`[-r showRoot]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-a showOtherGuilds]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /chat conversion pause
+Pause conversion for a google document to a chat dataset
+Conversion can be resumed later
+
+**Arguments:**
+
+`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+
+> The name of an data set
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /chat conversion resume
+Resume conversion for a google document to a chat dataset
+
+**Arguments:**
+
+`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+
+> The name of an data set
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /chat dataset delete
 Delete your custom datasets.
 Default datasets cannot be deleted, and if a custom dataset is deleted, tasks will fall back to using the base datasets.
@@ -2100,6 +2214,33 @@ Default datasets cannot be deleted, and if a custom dataset is deleted, tasks wi
 `<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
 
 > The name of an data set
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /chat dataset import_sheet
+Save Google spreadsheet contents to a named embedding dataset.
+Requires two columns labeled "fact" or "question" and "answer" for vectors.
+Search finds nearest fact, or searches questions and returns corresponding answers if two columns.
+
+**Arguments:**
+
+`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+`<document_name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -2250,33 +2391,6 @@ Use provider list command to view types.
 **Required Permissions:**
 
 - `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-
----
-
-## /chat spreadsheet save
-Save Google spreadsheet contents to a named embedding dataset.
-Requires two columns labeled "fact" or "question" and "answer" for vectors.
-Search finds nearest fact, or searches questions and returns corresponding answers if two columns.
-
-**Arguments:**
-
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
-
-> A google spreadsheet id or url
-
-`<document_name>` - [String](https://t.ly/maKT#string)
-
-> A single line of text
-
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
-
-**Required Permissions:**
-
-- `Role(ADMIN)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -2654,6 +2768,10 @@ Save or paste a stored message
 > Require roles to paste the message
 > (A comma separated list of discord role names or mentions)
 
+`[-n formatNation]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> nation id, name or url
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -2787,7 +2905,7 @@ Balance info includes deposits, loans, grants, taxes and escrow
 > Account to check holdings for
 > (A nation or alliance name, url or id, or a guild id, or a tax id or url)
 
-`[-o offshores]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`[-a offshores]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
 
 > The alliances to check transfers from
 > Otherwise the guild configured ones will be used
@@ -2819,6 +2937,8 @@ Balance info includes deposits, loans, grants, taxes and escrow
 `[-i includeIgnored]` - [boolean](https://t.ly/maKT#boolean)
 
 > Include transfers marked as ignore
+
+`[-z allowCheckDeleted]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-h hideEscrowed]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -2876,6 +2996,29 @@ Adjust nation's holdings by converting negative resource values of a specific no
 **Required Permissions:**
 
 - `Role(ECON)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /deposits flows
+Check the flow for a specific transaction note, showing the net by internal addbalance, withdrawals, and deposits
+
+**Arguments:**
+
+`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+
+> nation id, name or url
+
+`<note>` - [DepositType](https://t.ly/maKT#deposittype)
+
+> A note to use for a bank transfer
+
+**Required Permissions:**
+
+- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -3003,9 +3146,16 @@ Add `-f` to force an update
 
 > Include past depositors
 
-`[-d noEscrowSheet]` - [boolean](https://t.ly/maKT#boolean)
+`[-e noEscrowSheet]` - [boolean](https://t.ly/maKT#boolean)
 
 > Do NOT include escrow sheet
+
+`[-n useFlowNote]` - [DepositType](https://t.ly/maKT#deposittype)
+
+> Only show the flow for this note
+> i.e. To only see funds marked as #TRADE
+> This is for transfer flow breakdown internal, withdrawal, and deposit
+> (A note to use for a bank transfer)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -3042,6 +3192,47 @@ Bulk shift resources in a nations holdings to another note category
 
 > Only transfers after this timeframe
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+
+**Required Permissions:**
+
+- `Role(ECON)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /deposits shiftFlow
+Shift the transfer note notegory flows for a nation.
+For adjusting whether amounts are internal, withdrawn or deposited.
+Does not change overall or note balance unless it is shifted to `#ignore`
+
+**Arguments:**
+
+`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+
+> nation id, name or url
+
+`<noteFrom>` - [DepositType](https://t.ly/maKT#deposittype)
+
+> A note to use for a bank transfer
+
+`<flowType>` - [FlowType](https://t.ly/maKT#flowtype)
+
+> Bank transaction flow type (internal, withdrawal, depost)
+
+`<amount>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`[noteTo]` - [DepositType](https://t.ly/maKT#deposittype)
+
+`[-a alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> An alliance name id or url
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -3099,6 +3290,8 @@ Add a button to a discord embed from this bot which runs a command
 `[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
 > A discord channel name or mention
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -3181,6 +3374,8 @@ Unlike `embed add button`, this does not parse and validate command input.
 `[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
 > A discord channel name or mention
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -3887,59 +4082,124 @@ Create a new build grant template
 
 `<name>` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The name of the template
+> Alphanumerical
+> (A single line of text)
 
 `<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
 
-> A comma separated list of filters (can include nations and alliances)
+> A filter for nations allowed to receive this grant
+> Use your alliance link for all nations
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A comma separated list of filters (can include nations and alliances))
 
 `[-c build]` - [CityBuild](https://t.ly/maKT#citybuild)
 
-> City build json or url
+> Only grant this specific city build
+> Defaults to allow any city build
+> (City build json or url)
 
 `[-m mmr]` - [MMRInt](https://t.ly/maKT#mmrint)
 
-> 4 whole numbers representing barracks,factory,hangar,drydock
+> The MMR required for grants via this template
+> (4 whole numbers representing barracks,factory,hangar,drydock)
 
 `[-o only_new_cities]` - [boolean](https://t.ly/maKT#boolean)
 
+> Only allow granting builds for new cities
+> (Past 10 days)
+
 `[-t allow_after_days]` - [Integer](https://t.ly/maKT#integer)
 
-> A whole number
+> Allow grants to cities that have not received a build in the past X days
+> Defaults to no limit
+> (A whole number)
 
 `[-a allow_after_offensive]` - [boolean](https://t.ly/maKT#boolean)
 
+> Allow sending to cities after the receiver has had an offensive war
+> e.g. For for switching builds after a counter
+> Defaults to False
+
 `[-i allow_after_infra]` - [boolean](https://t.ly/maKT#boolean)
+
+> Allow sending to cities where infrastructure has been damaged
+> Defaults to False
 
 `[-aa allow_all]` - [boolean](https://t.ly/maKT#boolean)
 
+> Always allow granting (even if they have received another city build grant)
+
 `[-lp allow_after_land_or_project]` - [boolean](https://t.ly/maKT#boolean)
+
+> Allow granting after purchasing land or a project
+> Defaults to False
 
 `[-e econRole]` - [Role](https://t.ly/maKT#role)
 
-> A discord role name or mention
+> The role that can grant this template to others
+> Defaults to the ECON role (see `{prefix}role setalias`)
+> (A discord role name or mention)
 
 `[-s selfRole]` - [Role](https://t.ly/maKT#role)
 
+> The role that can grant this template to itself
+> Defaults to disabled
+> (A discord role name or mention)
+
 `[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
 
-> A tax id or url
+> The tax bracket account to use for withdrawals
+> e.g. For a growth circle
+> Defaults to None
+> See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
+> (A tax id or url)
 
 `[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
 
+> If the receiver's tax bracket is used as the tax bracket account
+> Defaults to false
+> Alternative to `bracket`
+
 `[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+
+> Global grants allowed for this template
+> Defaults to unlimited
+> (A whole number)
 
 `[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template per day
+> Defaults to unlimited
+> (A whole number)
+
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+
+> Grants allowed for this template per day by the same sender
+> Defaults to unlimited
+> (A whole number)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template by the same sender
+> Defaults to unlimited
+> (A whole number)
+
 `[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Add a default expiry time to grants sent via this template
+> e.g. 60d
+> The granter can specify an expiry shorter than this value
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not include grants in member balances by default
+> Defaults to false
+
+`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+
+> If the template can be sent to the same receiver multiple times
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -3960,43 +4220,88 @@ Create a new city grant template
 
 `<name>` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The name of the template
+> Alphanumerical
+> (A single line of text)
 
 `<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
 
-> A comma separated list of filters (can include nations and alliances)
+> A filter for nations allowed to receive this grant
+> Use your alliance link for all nations
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A comma separated list of filters (can include nations and alliances))
 
 `<minCity>` - [Integer](https://t.ly/maKT#integer)
 
-> A whole number
+> The minimum city range allowed to receive grants
+> (A whole number)
 
 `<maxCity>` - [Integer](https://t.ly/maKT#integer)
 
+> The maximum city allowed to grant up to
+> (A whole number)
+
 `[-e econRole]` - [Role](https://t.ly/maKT#role)
 
-> A discord role name or mention
+> The role that can grant this template to others
+> Defaults to the ECON role (see `{prefix}role setalias`)
+> (A discord role name or mention)
 
 `[-s selfRole]` - [Role](https://t.ly/maKT#role)
 
+> The role that can grant this template to itself
+> Defaults to disabled
+> (A discord role name or mention)
+
 `[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
 
-> A tax id or url
+> The tax bracket account to use for withdrawals
+> e.g. For a growth circle
+> Defaults to None
+> See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
+> (A tax id or url)
 
 `[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
 
+> If the receiver's tax bracket is used as the tax bracket account
+> Defaults to false
+> Alternative to `bracket`
+
 `[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+
+> Global grants allowed for this template
+> Defaults to unlimited
+> (A whole number)
 
 `[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template per day
+> Defaults to unlimited
+> (A whole number)
+
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+
+> Grants allowed for this template per day by the same sender
+> Defaults to unlimited
+> (A whole number)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template by the same sender
+> Defaults to unlimited
+> (A whole number)
+
 `[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Add a default expiry time to grants sent via this template
+> e.g. 60d
+> The granter can specify an expiry shorter than this value
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not include grants in member balances by default
+> Defaults to false
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -4017,47 +4322,101 @@ Create a new infra grant template
 
 `<name>` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The name of the template
+> Alphanumerical
+> (A single line of text)
 
 `<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
 
-> A comma separated list of filters (can include nations and alliances)
+> A filter for nations allowed to receive this grant
+> Use your alliance link for all nations
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A comma separated list of filters (can include nations and alliances))
 
 `<level>` - [Integer](https://t.ly/maKT#integer)
 
-> A whole number
+> The infra level allowed to grant to
+> (A whole number)
 
 `[-n onlyNewCities]` - [boolean](https://t.ly/maKT#boolean)
 
+> Only allow grants to new cities (past 10 days)
+> Defaults to false
+
 `[-o requireNOffensives]` - [Integer](https://t.ly/maKT#integer)
+
+> Require N offensive wars before allowing infra grants
+> (A whole number)
 
 `[-a allowRebuild]` - [boolean](https://t.ly/maKT#boolean)
 
+> Allow granting infra to cities that have received a grant in the past provided it has received damage
+
 `[-e econRole]` - [Role](https://t.ly/maKT#role)
 
-> A discord role name or mention
+> The role that can grant this template to others
+> Defaults to the ECON role (see `{prefix}role setalias`)
+> (A discord role name or mention)
 
 `[-s selfRole]` - [Role](https://t.ly/maKT#role)
 
+> The role that can grant this template to itself
+> Defaults to disabled
+> (A discord role name or mention)
+
 `[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
 
-> A tax id or url
+> The tax bracket account to use for withdrawals
+> e.g. For a growth circle
+> Defaults to None
+> See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
+> (A tax id or url)
 
 `[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
 
+> If the receiver's tax bracket is used as the tax bracket account
+> Defaults to false
+> Alternative to `bracket`
+
 `[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+
+> Global grants allowed for this template
+> Defaults to unlimited
+> (A whole number)
 
 `[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template per day
+> Defaults to unlimited
+> (A whole number)
+
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+
+> Grants allowed for this template per day by the same sender
+> Defaults to unlimited
+> (A whole number)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template by the same sender
+> Defaults to unlimited
+> (A whole number)
+
 `[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Add a default expiry time to grants sent via this template
+> e.g. 60d
+> The granter can specify an expiry shorter than this value
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not include grants in member balances by default
+> Defaults to false
+
+`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+
+> If the template can be sent to the same receiver multiple times
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -4078,43 +4437,91 @@ Create a new land grant template
 
 `<name>` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The name of the template
+> Alphanumerical
+> (A single line of text)
 
 `<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
 
-> A comma separated list of filters (can include nations and alliances)
+> A filter for nations allowed to receive this grant
+> Use your alliance link for all nations
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A comma separated list of filters (can include nations and alliances))
 
 `<level>` - [Integer](https://t.ly/maKT#integer)
 
-> A whole number
+> The land level to grant up to (inclusive)
+> (A whole number)
 
 `[-n onlyNewCities]` - [boolean](https://t.ly/maKT#boolean)
 
+> Only allow grants to new cities (past 10 days)
+
 `[-e econRole]` - [Role](https://t.ly/maKT#role)
 
-> A discord role name or mention
+> The role that can grant this template to others
+> Defaults to the ECON role (see `{prefix}role setalias`)
+> (A discord role name or mention)
 
 `[-s selfRole]` - [Role](https://t.ly/maKT#role)
 
+> The role that can grant this template to itself
+> Defaults to disabled
+> (A discord role name or mention)
+
 `[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
 
-> A tax id or url
+> The tax bracket account to use for withdrawals
+> e.g. For a growth circle
+> Defaults to None
+> See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
+> (A tax id or url)
 
 `[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
 
+> If the receiver's tax bracket is used as the tax bracket account
+> Defaults to false
+> Alternative to `bracket`
+
 `[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+
+> Global grants allowed for this template
+> Defaults to unlimited
+> (A whole number)
 
 `[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template per day
+> Defaults to unlimited
+> (A whole number)
+
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+
+> Grants allowed for this template per day by the same sender
+> Defaults to unlimited
+> (A whole number)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template by the same sender
+> Defaults to unlimited
+> (A whole number)
+
 `[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Add a default expiry time to grants sent via this template
+> e.g. 60d
+> The granter can specify an expiry shorter than this value
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not include grants in member balances by default
+> Defaults to false
+
+`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+
+> If the template can be sent to the same receiver multiple times
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -4135,43 +4542,83 @@ Create a new project grant template
 
 `<name>` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The name of the template
+> Alphanumerical
+> (A single line of text)
 
 `<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
 
-> A comma separated list of filters (can include nations and alliances)
+> A filter for nations allowed to receive this grant
+> Use your alliance link for all nations
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A comma separated list of filters (can include nations and alliances))
 
 `<project>` - [Project](https://t.ly/maKT#project)
 
-> A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
+> The project to grant
+> (A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>)
 
 `[-e econRole]` - [Role](https://t.ly/maKT#role)
 
-> A discord role name or mention
+> The role that can grant this template to others
+> Defaults to the ECON role (see `{prefix}role setalias`)
+> (A discord role name or mention)
 
 `[-s selfRole]` - [Role](https://t.ly/maKT#role)
 
+> The role that can grant this template to itself
+> Defaults to disabled
+> (A discord role name or mention)
+
 `[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
 
-> A tax id or url
+> The tax bracket account to use for withdrawals
+> e.g. For a growth circle
+> Defaults to None
+> See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
+> (A tax id or url)
 
 `[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
 
+> If the receiver's tax bracket is used as the tax bracket account
+> Defaults to false
+> Alternative to `bracket`
+
 `[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
 
-> A whole number
+> Global grants allowed for this template
+> Defaults to unlimited
+> (A whole number)
 
 `[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template per day
+> Defaults to unlimited
+> (A whole number)
+
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+
+> Grants allowed for this template per day by the same sender
+> Defaults to unlimited
+> (A whole number)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template by the same sender
+> Defaults to unlimited
+> (A whole number)
+
 `[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Add a default expiry time to grants sent via this template
+> e.g. 60d
+> The granter can specify an expiry shorter than this value
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not include grants in member balances by default
+> Defaults to false
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -4192,43 +4639,93 @@ Create a new raws grant template
 
 `<name>` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The name of the template
+> Alphanumerical
+> (A single line of text)
 
 `<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
 
-> A comma separated list of filters (can include nations and alliances)
+> A filter for nations allowed to receive this grant
+> Use your alliance link for all nations
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A comma separated list of filters (can include nations and alliances))
 
 `<days>` - [long](https://t.ly/maKT#long)
 
-> A whole number
+> Allow disbursing raw resources to run cities for up to a number of days
+> (A whole number)
 
 `[-o overdrawPercent]` - [Long](https://t.ly/maKT#long)
 
+> Allow oversupply of resources by a certain percent
+> Defaults to: 20 (percent)
+> (A whole number)
+
 `[-e econRole]` - [Role](https://t.ly/maKT#role)
 
-> A discord role name or mention
+> The role that can grant this template to others
+> Defaults to the ECON role (see `{prefix}role setalias`)
+> (A discord role name or mention)
 
 `[-s selfRole]` - [Role](https://t.ly/maKT#role)
 
+> The role that can grant this template to itself
+> Defaults to disabled
+> (A discord role name or mention)
+
 `[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
 
-> A tax id or url
+> The tax bracket account to use for withdrawals
+> e.g. For a growth circle
+> Defaults to None
+> See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
+> (A tax id or url)
 
 `[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
 
+> If the receiver's tax bracket is used as the tax bracket account
+> Defaults to false
+> Alternative to `bracket`
+
 `[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+
+> Global grants allowed for this template
+> Defaults to unlimited
+> (A whole number)
 
 `[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template per day
+> Defaults to unlimited
+> (A whole number)
+
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+
+> Grants allowed for this template per day by the same sender
+> Defaults to unlimited
+> (A whole number)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template by the same sender
+> Defaults to unlimited
+> (A whole number)
+
 `[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Add a default expiry time to grants sent via this template
+> e.g. 60d
+> The granter can specify an expiry shorter than this value
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not include grants in member balances by default
+> Defaults to false
+
+`[-repeat nonRepeatable]` - [boolean](https://t.ly/maKT#boolean)
+
+> If the template can only sent to the same receiver once
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -4249,49 +4746,103 @@ Create a new warchest grant template
 
 `<name>` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The name of the template
+> Alphanumerical
+> (A single line of text)
 
 `<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
 
-> A comma separated list of filters (can include nations and alliances)
+> A filter for nations allowed to receive this grant
+> Use your alliance link for all nations
+> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+> (A comma separated list of filters (can include nations and alliances))
 
 `[-a allowancePerCity]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
 
-> A comma separated list of resources and their amounts
+> The warchest allowed to grant (per city)
+> Defaults to the guild setting: `WARCHEST_PER_CITY`
+> (A comma separated list of resources and their amounts)
 
 `[-t trackDays]` - [long](https://t.ly/maKT#long)
 
-> A whole number
+> Allow granting warchest if they have not received it in the past number of days
+> (A whole number)
 
-`[-s subtractExpenditure]` - [boolean](https://t.ly/maKT#boolean)
+`[-c subtractExpenditure]` - [boolean](https://t.ly/maKT#boolean)
 
-`[-o overdrawPercentCents]` - [long](https://t.ly/maKT#long)
+> Allow granting warchest that has been consumed in war
+
+`[-o overdrawPercent]` - [long](https://t.ly/maKT#long)
+
+> Allow granting a certain percent above the allowance to account for unintended losses (e.g. looting)
+> Defaults to 0 (percent)
+> (A whole number)
 
 `[-e econRole]` - [Role](https://t.ly/maKT#role)
 
-> A discord role name or mention
+> The role that can grant this template to others
+> Defaults to the ECON role (see `{prefix}role setalias`)
+> (A discord role name or mention)
 
 `[-s selfRole]` - [Role](https://t.ly/maKT#role)
 
+> The role that can grant this template to itself
+> Defaults to disabled
+> (A discord role name or mention)
+
 `[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
 
-> A tax id or url
+> The tax bracket account to use for withdrawals
+> e.g. For a growth circle
+> Defaults to None
+> See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
+> (A tax id or url)
 
 `[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
 
+> If the receiver's tax bracket is used as the tax bracket account
+> Defaults to false
+> Alternative to `bracket`
+
 `[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+
+> Global grants allowed for this template
+> Defaults to unlimited
+> (A whole number)
 
 `[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template per day
+> Defaults to unlimited
+> (A whole number)
+
 `[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+
+> Grants allowed for this template per day by the same sender
+> Defaults to unlimited
+> (A whole number)
 
 `[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
 
+> Grants allowed for this template by the same sender
+> Defaults to unlimited
+> (A whole number)
+
 `[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
 
-> A time difference or unix timestamp which will resolve as a difference relative to the current date
+> Add a default expiry time to grants sent via this template
+> e.g. 60d
+> The granter can specify an expiry shorter than this value
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+
+> Do not include grants in member balances by default
+> Defaults to false
+
+`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+
+> If the template can be sent to the same receiver multiple times
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -4377,13 +4928,23 @@ Full information about a grant template
 
 `[receiver]` - [DBNation](https://t.ly/maKT#dbnation)
 
-> nation id, name or url
+> View additional info related to granting the template to this nation
+> Such as cost/eligability
+> (nation id, name or url)
 
 `[value]` - [String](https://t.ly/maKT#string)
 
-> A single line of text
+> The value to provide to the grant template
+> Such as:
+> - Number (infra, land, grant, city, raws)
+> - City build json (build)
+> - Resources (warchest)
+> (A single line of text)
 
 `[-e show_command]` - [boolean](https://t.ly/maKT#boolean)
+
+> Show the command used to create this template
+> i.e. If you want to copy or recreate the template
 
 **Required Permissions:**
 
@@ -4402,9 +4963,13 @@ List all grant templates for the specified category
 
 `[category]` - [TemplateTypes](https://t.ly/maKT#templatetypes)
 
-> A category for a grant template
+> The category of templates to list
+> Defaults to all categories
+> (A category for a grant template)
 
 `[-d listDisabled]` - [boolean](https://t.ly/maKT#boolean)
+
+> List the disabled grant templates
 
 **Required Permissions:**
 
@@ -5555,13 +6120,13 @@ Calculate the score of various things. Each argument is option, and can go in an
 
 > A whole number
 
-`[-s soldiers]` - [Integer](https://t.ly/maKT#integer)
+`[-b soldiers]` - [Integer](https://t.ly/maKT#integer)
 
-`[-t tanks]` - [Integer](https://t.ly/maKT#integer)
+`[-f tanks]` - [Integer](https://t.ly/maKT#integer)
 
-`[-a aircraft]` - [Integer](https://t.ly/maKT#integer)
+`[-h aircraft]` - [Integer](https://t.ly/maKT#integer)
 
-`[-b boats]` - [Integer](https://t.ly/maKT#integer)
+`[-d ships]` - [Integer](https://t.ly/maKT#integer)
 
 `[-m missiles]` - [Integer](https://t.ly/maKT#integer)
 
@@ -5569,11 +6134,11 @@ Calculate the score of various things. Each argument is option, and can go in an
 
 `[-p projects]` - [Integer](https://t.ly/maKT#integer)
 
-`[-i avg_infra]` - [Integer](https://t.ly/maKT#integer)
+`[-a avg_infra]` - [Integer](https://t.ly/maKT#integer)
 
-`[-I infraTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-i infraTotal]` - [Integer](https://t.ly/maKT#integer)
 
-`[-b builtMMR]` - [MMRDouble](https://t.ly/maKT#mmrdouble)
+`[-mmr builtMMR]` - [MMRDouble](https://t.ly/maKT#mmrdouble)
 
 > 4 decimal numbers representing barracks, factory, hangar, drydock
 
@@ -6006,7 +6571,11 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 ## /offshore compareStockpile
 Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds
 
-`This command has no arguments`
+**Arguments:**
+
+`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
 
 **Required Permissions:**
 
@@ -7337,6 +7906,23 @@ Use `#cash` as the note when depositing or transferring funds
 
 ---
 
+## /settings_bank_access ROUTE_ALLIANCE_BANK
+If true, all transfers from the offshore will send via the alliance bank
+
+**Arguments:**
+
+`<value>` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /settings_bank_access WITHDRAW_IGNORES_EXPIRE
 Whether members's withdraw limit ignores their expiring grants (true/false)
 
@@ -7586,6 +8172,24 @@ The #channel to receive alerts when a raid target leaves beige.
 `<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
 > A discord channel name or mention
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /settings_beige_alerts BEIGE_VIOLATION_MAIL
+Whether to send a mail to the nation when a beige violation occurs
+Default: True
+
+**Arguments:**
+
+`<value>` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -8145,7 +8749,7 @@ Only do alliance ground unit alerts for the top X alliances (by active member sc
 ---
 
 ## /settings_orbis_alerts AA_GROUND_UNIT_ALERTS
-The channel to send alerts when alliance ground units increase by 10% or more.
+The channel to send alerts when alliance ground units increase by more than 2.5%
 See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias: `GROUND_MILITARIZE_ALERT`
 
 **Arguments:**
@@ -9181,6 +9785,27 @@ The #channel to receive alerts for changes to any war peace offers
 `<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
 
 > A discord channel name or mention
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /settings_war_alerts WAR_ROOM_FILTER
+A an additional filter to limit which nations are allowed for a war room.
+War rooms are only created and maintained when attacker and defender match this filter
+
+
+**Arguments:**
+
+`<value>` - [NationFilter](https://t.ly/maKT#nationfilter)
+
+> A comma separated list of filters (can include nations and alliances)
 
 **Required Permissions:**
 
@@ -11906,6 +12531,22 @@ Dummy command. No output
 
 ---
 
+## /test test_image
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<alliance1>` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+> An alliance name id or url
+
+`<alliance2>` - [DBAlliance](https://t.ly/maKT#dballiance)
+
+
+---
+
 ## /trade accept
 Deposit your pending trades into your nation's holdings for this guild
 The receiver must be authenticated with the bot and have bank access in an alliance
@@ -12520,6 +13161,10 @@ Generate a graph of average trade buy and sell total by day
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-r resources]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+
+> A comma separated list of resource types
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -12602,6 +13247,10 @@ Generate a graph of average trade buy and sell volume by day
 > A whole number
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-r resources]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+
+> A comma separated list of resource types
 
 **Required Permissions:**
 
@@ -13733,7 +14382,7 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 > Defaults to your score
 > (A decimal number)
 
-`[-n relativeNavalStrength]` - [Double](https://t.ly/maKT#double)
+`[-r relativeNavalStrength]` - [Double](https://t.ly/maKT#double)
 
 > Exclude targets with ships equal to this multiple relative to yours
 > i.e. `1.0` would be nations with ships equal or less than yours

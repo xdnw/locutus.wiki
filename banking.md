@@ -213,6 +213,17 @@ In the offshore server, as above, use the deposits command with the alliance or 
 
 `/deposits check nationorallianceorguild: `
 
+Or get a spreadsheet and breakdown
+
+| :books:  Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds |
+|-|
+
+<details><summary><bold><kbd>/offshore comparestockpile</kbd><br></bold></summary><p>Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+
+---
+
+</details>
+
 ### Adjust the balance of any alliance or corporation
 
 Deposits are automatically tracked, but you may need to adjust balances if funds are sent from another source, using the wrong note, or to set initial amounts.

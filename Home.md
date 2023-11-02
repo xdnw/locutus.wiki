@@ -159,6 +159,14 @@ For example, the `ALLIANCE_ID` settings
 > - Transfer limits
 > - Route Withdrawals via Alliance Bank
 > - Offshore browser addon
+### [grant_templates](../wiki/grant_templates)
+> - Template Types
+> - Creating a template
+> - Enabling or disabling a template
+> - Listing your template
+> - Viewing, copying and editing a template
+> - Deleting a template
+> - Requirements
 ### [recruitment](../wiki/recruitment)
 > - Set an `INTERNAL_AFFAIRS` role
 > - Setup a recruitment message

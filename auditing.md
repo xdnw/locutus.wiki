@@ -119,6 +119,17 @@ Run audits on a nation, multiple nations, and optionally mail results
 
 </details>
 
+## Audit sheet
+
+| :books:  Run audits on member nations and generate a google sheet of the results |
+|-|
+
+<details><summary><bold><kbd>/audit sheet</kbd><br></bold></summary><p>Run audits on member nations and generate a google sheet of the results</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-i includeAudits]</code> - <a href="https://t.ly/maKT#setaudittype">Set</a></p><blockquote>A comma separated list of audit types<br></blockquote><p><code>[-e excludeAudits]</code> - <a href="https://t.ly/maKT#setaudittype">Set</a></p><p><code>[-u forceUpdate]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-v verbose]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+
+---
+
+</details>
+
 # New applicant auditing
 
 | :books:  Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors |
