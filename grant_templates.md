@@ -7,8 +7,6 @@
 
 # Template Types
 
-Note: warchest grants not implemented yet
-
 - CITY
 - PROJECT
 - INFRA
@@ -165,12 +163,12 @@ The following is a list of requirement messages for each grant type.
 
 <details><summary>PROJECT Requirements</summary><ul><li>Must NOT have a project timer</li><li>Must not have received a transfer for <code>{project}</code> already</li><li>Has NOT received a project grant in the past 10 days</li><li>Requires the project <code>{project}</code></li><li>Requires the projects: <code>{required_projects}</code></li><li>Project requires at most <code>{max_cities}</code> cities</li><li>Project requires at least <code>{min_cities}</code> cities</li><li><strong>[Optional]</strong> Domestic policy must be <code>TECHNOLOGICAL_ADVANCEMENT</code></li></ul></details>
 
-<details><summary>INFRA Requirements</summary><ul><li>Infra granted must NOT exceed: <code>{level}</code></li><li>Requires 0 wars against nations stronger or with NRF/MLP</li><li><strong>[Optional]</strong> Requires the project: <code>CENTER_FOR_CIVIL_ENGINEERING</code></li><li><strong>[Optional]</strong> Requires the project: <code>ADVANCED_ENGINEERING_CORPS</code></li><li>Requires domestic policy to be <code>URBANIZATION</code></li><li><strong>[Optional]</strong> Nation must have purchased a city in the past 10 days (when <code>onlyNewCities: True</code></li></ul></details>
+<details><summary>INFRA Requirements</summary><ul><li>Infra granted must NOT exceed: <code>{level}</code></li><li>Requires 0 wars against nations stronger or with NRF/MLP</li><li><strong>[Optional]</strong> Requires the project: <code>CENTER_FOR_CIVIL_ENGINEERING</code></li><li><strong>[Optional]</strong> Requires the project: <code>ADVANCED_ENGINEERING_CORPS</code></li><li>Requires domestic policy to be <code>URBANIZATION</code></li><li><strong>[Optional]</strong> Nation must have purchased a city in the past 10 days (when <code>onlyNewCities: True</code>)</li></ul></details>
 
-<details><summary>LAND Requirements</summary><ul><li>Land granted must NOT exceed: <code>{level}</code></li><li><strong>[Optional]</strong> Requires the project: <code>ARABLE_LAND_AGENCY</code></li><li><strong>[Optional]</strong> Requires the project: <code>ADVANCED_ENGINEERING_CORPS</code></li><li><strong>[Optional]</strong> Must have purchased a city in the past 10 days (when <code>onlyNewCities: True</code></li><li><strong>[Optional]</strong> Requires domestic policy to be <code>RAPID_EXPANSION</code></li></ul></details>
+<details><summary>LAND Requirements</summary><ul><li>Land granted must NOT exceed: <code>{level}</code></li><li><strong>[Optional]</strong> Requires the project: <code>ARABLE_LAND_AGENCY</code></li><li><strong>[Optional]</strong> Requires the project: <code>ADVANCED_ENGINEERING_CORPS</code></li><li><strong>[Optional]</strong> Must have purchased a city in the past 10 days (when <code>onlyNewCities: True</code>)</li><li><strong>[Optional]</strong> Requires domestic policy to be <code>RAPID_EXPANSION</code></li></ul></details>
 
 <details><summary>BUILD Requirements</summary><ul><li>Build must NOT have more than 80 buildings (4k infra)</li><li><strong>[Optional]</strong> Must have purchased a city in the past 10 days (when <code>onlyNewCities: True</code>)</li><li>Nation must NOT have received a new city build grant (when <code>repeatable: False</code>)</li></ul></details>
 
-<details><summary>WARCHEST Requirements</summary><ul><li>Amount must not be negative: <code>{amount}</code></li><li>Amount cannot exceed remaining allowance: <code>{amount}</code> &gt; <code>{allowance_remaining}</code></li></ul></details>
+<details><summary>WARCHEST Requirements</summary><ul><li>Amount must NOT be negative: <code>{amount}</code></li><li>Amount must NOT exceed remaining allowance: <code>{amount}</code> &gt; <code>{allowance_remaining}</code></li></ul></details>
 
-<details><summary>RAWS Requirements</summary><ul><li>Days granted cannot be greater than: <code>{days}</code></li></ul></details>
+<details><summary>RAWS Requirements</summary><ul><li>Days granted must NOT exceed: <code>{days}</code></li></ul></details>
