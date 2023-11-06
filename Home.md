@@ -277,6 +277,7 @@ For example, the `ALLIANCE_ID` settings
 > - Mail a google spreadsheet
 > - Sending unique announcements
 > - Sending unique invites
+> - Sending unique documents
 > - Converting a screenshot to text
 > - Finding a nation from a message or invite
 > - Other announcement commands

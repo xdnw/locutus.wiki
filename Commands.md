@@ -1128,6 +1128,35 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 ---
 
+## /announcement document
+Create a document announcement
+
+**Arguments:**
+
+`<original>` - [GoogleDoc](https://t.ly/maKT#googledoc)
+
+> A google document id or url
+
+`<sendTo>` - [NationList](https://t.ly/maKT#nationlist)
+
+> A comma separated list of nations, alliances and filters
+
+`<replacements>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+
+> Lines of replacement words or phrases, separated by `|` for each variation
+> Add multiple lines for each replacement you want
+> (A single line of text)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /announcement find
 Find the announcement closest matching a message
 
@@ -1258,6 +1287,12 @@ View an announcement you have access to
 
 > A whole number
 
+`[-d document]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-n nation]` - [DBNation](https://t.ly/maKT#dbnation)
+
+> nation id, name or url
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -1337,17 +1372,31 @@ Run audits on member nations and generate a google sheet of the results
 
 `[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
 
-> A comma separated list of nations, alliances and filters
+> The nations to audit
+> Must be in your alliance
+> (A comma separated list of nations, alliances and filters)
 
 `[-i includeAudits]` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
 
-> A comma separated list of audit types
+> The audits to include in the sheet
+> Defaults to all audits
+> (A comma separated list of audit types)
 
 `[-e excludeAudits]` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
 
+> The audits to exclude from the sheet
+> Defaults to none
+> (A comma separated list of audit types)
+
 `[-u forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
+> Update nation information before running the audit
+> Otherwise the audit will be run on the last fetched info
+
 `[-v verbose]` - [boolean](https://t.ly/maKT#boolean)
+
+> Include full descriptions in the audit sheet results
+> Otherwise only raw data will be included
 
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -10659,6 +10708,8 @@ War cost (for each nation) broken down by war type
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
+`[endTime]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+
 `[-c excludeConsumption]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-i excludeInfra]` - [boolean](https://t.ly/maKT#boolean)
@@ -12538,11 +12589,9 @@ Dummy command. No output
 
 **Arguments:**
 
-`<alliance1>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<text>` - [String](https://t.ly/maKT#string)
 
-> An alliance name id or url
-
-`<alliance2>` - [DBAlliance](https://t.ly/maKT#dballiance)
+> A single line of text
 
 
 ---
@@ -15004,6 +15053,8 @@ War cost (for each nation) broken down by war type
 `<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+`[endTime]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
 
 `[-c excludeConsumption]` - [boolean](https://t.ly/maKT#boolean)
 

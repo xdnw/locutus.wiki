@@ -637,6 +637,13 @@ Options:
 `No examples provided`
 
 ---
+## `GoogleDoc`
+A google document id or url
+
+Examples:
+- document:1X2Y3Z4
+- https://docs.google.com/document/d/1X2Y3Z4/edit
+---
 ## `Guild`
 A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
@@ -1157,6 +1164,18 @@ Examples:
 `No examples provided`
 
 ---
+## `Newsletter\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
+## `Newsletter\[ReportPerms\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `Number`
 A decimal number
 
@@ -1332,6 +1351,18 @@ Options:
 - **REQUEST_TO_SPEAK**
 - **ADMINISTRATOR**
 - **UNKNOWN**
+---
+## `Predicate<[DBWar](#DBWar)>`
+`No description provided`
+
+`No examples provided`
+
+---
+## `Predicate<[IAttack](#IAttack)>`
+`No description provided`
+
+`No examples provided`
+
 ---
 ## `Project`
 A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>

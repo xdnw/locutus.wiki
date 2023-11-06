@@ -98,6 +98,17 @@ Supports sending dms, mail and clickable discord embeds
 
 </details>
 
+# Sending unique documents
+
+| :books:  Create a document announcement |
+|-|
+
+<details><summary><bold><kbd>/announcement document</kbd><br></bold></summary><p>Create a document announcement</p><p><strong>Arguments:</strong></p><p><code>&lt;original&gt;</code> - <a href="https://t.ly/maKT#googledoc">GoogleDoc</a></p><blockquote>A google document id or url<br></blockquote><p><code>&lt;sendTo&gt;</code> - <a href="https://t.ly/maKT#nationlist">NationList</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>&lt;replacements&gt;</code> - <a href="https://t.ly/maKT#stringtextarea">String[TextArea]</a></p><blockquote>Lines of replacement words or phrases, separated by `|` for each variation<br>Add multiple lines for each replacement you want<br>(A single line of text)<br></blockquote>
+
+---
+
+</details>
+
 # Converting a screenshot to text
 
 | :books:  Get the text from a discord image... |
@@ -152,7 +163,7 @@ Supports sending dms, mail and clickable discord embeds
 | :books:  View an announcement you have access to |
 |-|
 
-<details><summary><bold><kbd>/announcement view</kbd><br></bold></summary><p>View an announcement you have access to</p><p><strong>Arguments:</strong></p><p><code>&lt;ann_id&gt;</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>A whole number<br></blockquote>
+<details><summary><bold><kbd>/announcement view</kbd><br></bold></summary><p>View an announcement you have access to</p><p><strong>Arguments:</strong></p><p><code>&lt;ann_id&gt;</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>A whole number<br></blockquote><p><code>[-d document]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-n nation]</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote>
 
 ---
 
