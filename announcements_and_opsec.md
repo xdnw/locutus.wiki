@@ -92,7 +92,7 @@ Supports sending dms, mail and clickable discord embeds
 | :books:  Get the invite for the linked milcom server |
 |-|
 
-<details><summary><bold><kbd>/announcement invite</kbd><br></bold></summary><p>Get the invite for the linked milcom server</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;inviteTo&gt;</code> - <a href="https://t.ly/maKT#guild">Guild</a></p><blockquote>A discord guild id. See: <br></blockquote><p><code>[sendTo]</code> - <a href="https://t.ly/maKT#nationlist">NationList</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-e expire]</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>A time difference or unix timestamp which will resolve as a difference relative to the current date<br></blockquote><p><code>[-u maxUsesEach]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote><p><code>[-d sendDM]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Send the invite via discord direct message<br></blockquote><p><code>[-m sendMail]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+<details><summary><bold><kbd>/announcement invite</kbd><br></bold></summary><p>Get the invite for the linked milcom server</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;inviteTo&gt;</code> - <a href="https://t.ly/maKT#guild">Guild</a></p><blockquote>A discord guild id. See: <br></blockquote><p><code>[sendTo]</code> - <a href="https://t.ly/maKT#nationlist">NationList</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-e expire]</code> - <a href="https://t.ly/maKT#longtimediff">Long[Timediff]</a></p><blockquote>A time difference or unix timestamp which will resolve as a difference relative to the current date<br></blockquote><p><code>[-u maxUsesEach]</code> - <a href="https://t.ly/maKT#integer">Integer</a></p><blockquote>A whole number<br></blockquote><p><code>[-d sendDM]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Send the invite via discord direct message<br></blockquote><p><code>[-m sendMail]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-c allowCreation]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>If new invites are allowed to be made for new nations which match the filter<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
 
 ---
 
@@ -100,14 +100,31 @@ Supports sending dms, mail and clickable discord embeds
 
 # Sending unique documents
 
-| :books:  Create a document announcement |
+| :books:  Create an embed to view a google document for multiple nations, with random variations for each receiver |
 |-|
 
-<details><summary><bold><kbd>/announcement document</kbd><br></bold></summary><p>Create a document announcement</p><p><strong>Arguments:</strong></p><p><code>&lt;original&gt;</code> - <a href="https://t.ly/maKT#googledoc">GoogleDoc</a></p><blockquote>A google document id or url<br></blockquote><p><code>&lt;sendTo&gt;</code> - <a href="https://t.ly/maKT#nationlist">NationList</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>&lt;replacements&gt;</code> - <a href="https://t.ly/maKT#stringtextarea">String[TextArea]</a></p><blockquote>Lines of replacement words or phrases, separated by `|` for each variation<br>Add multiple lines for each replacement you want<br>(A single line of text)<br></blockquote>
+<details><summary><bold><kbd>/announcement document</kbd><br></bold></summary><p>Create an embed to view a google document for multiple nations, with random variations for each receiver</p><p><strong>Arguments:</strong></p><p><code>&lt;original&gt;</code> - <a href="https://t.ly/maKT#googledoc">GoogleDoc</a></p><blockquote>A google document id or url<br></blockquote><p><code>&lt;sendTo&gt;</code> - <a href="https://t.ly/maKT#nationlist">NationList</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>&lt;replacements&gt;</code> - <a href="https://t.ly/maKT#stringtextarea">String[TextArea]</a></p><blockquote>Lines of replacement words or phrases, separated by `|` for each variation<br>Add multiple lines for each replacement you want<br>(A single line of text)<br></blockquote>
 
 ---
 
 </details>
+
+# Sending unique polls
+
+Create a new spreadsheet, then add the following google app script:
+- <https://gist.github.com/xdnw/10c64fb8f78c7676c581273f04ed5c1a>
+
+App-Script Tutorial: <https://www.benlcollins.com/apps-script/google-apps-script-beginner-guide/>
+
+How to use this script:
+- Edit the `title` and `replacements` in the your script file (typically `Code.gs`)
+- Add your nations to the `nations` tab
+- Add your questions to the `questions` tab. See the `Set Example Questions` from the `Poll` menu. Refresh the page if you dont see the menu.
+- Press the `Create Polls` button from the `Poll` menu
+- View the created polls in the `nations` tab
+
+Note: Polls will not be created if one already exists in the `nations` tab
+
 
 # Converting a screenshot to text
 
