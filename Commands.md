@@ -1129,7 +1129,7 @@ Send an announcement to multiple nations, with random variations for each receiv
 ---
 
 ## /announcement document
-Create a document announcement
+Create an embed to view a google document for multiple nations, with random variations for each receiver
 
 **Arguments:**
 
@@ -1229,6 +1229,10 @@ Get the invite for the linked milcom server
 > Send the invite via discord direct message
 
 `[-m sendMail]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c allowCreation]` - [boolean](https://t.ly/maKT#boolean)
+
+> If new invites are allowed to be made for new nations which match the filter
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 

@@ -101,10 +101,6 @@ For example, the `ALLIANCE_ID` settings
 > List and description of all commands.
 ### [arguments](../wiki/arguments)
 > List and description of all command arguments.
-### [nation_placeholders](../wiki/nation_placeholders)
-> List and description of all nation placeholders and filters.
-### [alliance_placeholders](../wiki/alliance_placeholders)
-> List and description of all alliance placeholders.
 ### [war alerts](../wiki/war_alerts)
 > - Prerequisites
 > - War Declarations
@@ -278,6 +274,7 @@ For example, the `ALLIANCE_ID` settings
 > - Sending unique announcements
 > - Sending unique invites
 > - Sending unique documents
+> - Sending unique polls
 > - Converting a screenshot to text
 > - Finding a nation from a message or invite
 > - Other announcement commands
@@ -293,3 +290,34 @@ For example, the `ALLIANCE_ID` settings
 ### [ai_tools](../wiki/ai_tools)
 > - Locutus Chatbot,Work in progress
 > - Emojify your discord
+
+
+# Placeholders & Filters
+
+Used in commands to filter a selection, or as placeholders for sheets or messages
+
+- [AttackType_placeholders](../wiki/AttackType_placeholders)
+- [AuditType_placeholders](../wiki/AuditType_placeholders)
+- [Building_placeholders](../wiki/Building_placeholders)
+- [Continent_placeholders](../wiki/Continent_placeholders)
+- [Alliance_placeholders](../wiki/Alliance_placeholders)
+- [Ban_placeholders](../wiki/Ban_placeholders)
+- [Bounty_placeholders](../wiki/Bounty_placeholders)
+- [City_placeholders](../wiki/City_placeholders)
+- [Nation_placeholders](../wiki/Nation_placeholders)
+- [Trade_placeholders](../wiki/Trade_placeholders)
+- [Treasure_placeholders](../wiki/Treasure_placeholders)
+- [Guild_placeholders](../wiki/Guild_placeholders)
+- [IAttack_placeholders](../wiki/IAttack_placeholders)
+- [MilitaryUnit_placeholders](../wiki/MilitaryUnit_placeholders)
+- [NationColor_placeholders](../wiki/NationColor_placeholders)
+- [NationList_placeholders](../wiki/NationList_placeholders)
+- [NationOrAlliance_placeholders](../wiki/NationOrAlliance_placeholders)
+- [Project_placeholders](../wiki/Project_placeholders)
+- [ResourceType_placeholders](../wiki/ResourceType_placeholders)
+- [TaxBracket_placeholders](../wiki/TaxBracket_placeholders)
+- [TaxDeposit_placeholders](../wiki/TaxDeposit_placeholders)
+- [Transaction2_placeholders](../wiki/Transaction2_placeholders)
+- [Treaty_placeholders](../wiki/Treaty_placeholders)
+- [TreatyType_placeholders](../wiki/TreatyType_placeholders)
+- [UserWrapper_placeholders](../wiki/UserWrapper_placeholders)
