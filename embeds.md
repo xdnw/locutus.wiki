@@ -154,11 +154,13 @@ Copy the message url for an embed, and use the name of the button
 
 </details>
 
-Examples:
+Example with default:
 
 `/embed add modal message: <url> label: Who behavior: EPHEMERAL command: who arguments: nationoralliances defaults: list: True`
 
-`/embed add modal message: <url> label: Who Cities behavior: EPHEMERAL command: who arguments: num_cities defaults: nationoralliances: Rose,#cities>{num_cities}`
+Example with placeholder, and default
+
+`/embed add modal message: <url> label: Who Cities behavior: EPHEMERAL command: who arguments: num_cities,position defaults: nationoralliances: Rose,#cities>{num_cities},#position={position=1}`
 
 # Multiple commands in one button
 

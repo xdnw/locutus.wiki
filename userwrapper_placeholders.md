@@ -221,13 +221,9 @@ If this member has any roles
 ## \#hasPermission
 `This command is public`
 
-If this member has a permission in a channel
+If this member has a permission
 
 **Arguments:**
-
-`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
-
-> A discord guild channel name or mention
 
 `<permission>` - [Permission](https://t.ly/maKT#permission)
 
