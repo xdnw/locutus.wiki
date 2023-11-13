@@ -3380,6 +3380,7 @@ Add a modal button to a discord embed from this bot, which creates a prompt for 
 `<arguments>` - [String](https://t.ly/maKT#string)
 
 > A comma separated list of the command arguments to prompt for
+> Arguments can be one of the named arguments for the command, or the name of any `{placeholder}` you have for `defaults`
 > (A single line of text)
 
 `[defaults]` - [String](https://t.ly/maKT#string)
@@ -3625,6 +3626,34 @@ Discord embed for checking deposits, withdrawing funds, viewing your stockpile, 
 
 ---
 
+## /embed template econ_gov
+Discord embed for Econ Staff to view deposits, stockpiles, revenue, tax brackets, tax income, warchest and offshore funds
+
+**Arguments:**
+
+`[-c outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+`[-n useFlowNote]` - [DepositType](https://t.ly/maKT#deposittype)
+
+> A note to use for a bank transfer
+
+`[-p includePastDepositors]` - [Set&lt;Integer&gt;](https://t.ly/maKT#setinteger)
+
+> Include past depositors in deposits sheet
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+
+---
+
 ## /embed template guerilla
 High infra targets where you are losing
 To find contestable range, see: strengthTierGraph
@@ -3642,6 +3671,26 @@ To find contestable range, see: strengthTierGraph
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
 `alliance` = has role on alliance's guild.
+
+---
+
+## /embed template ia_gov
+Discord embed for Internal Affairs Staff to auto-assign roles and view member activity, audit results, daychange, spy purchase, mmr
+
+**Arguments:**
+
+`[-c outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+
+> A discord channel name or mention
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
 
 ---
 
@@ -12593,9 +12642,9 @@ Dummy command. No output
 
 **Arguments:**
 
-`<text>` - [String](https://t.ly/maKT#string)
+`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
-> A single line of text
+> A google spreadsheet id or url
 
 
 ---

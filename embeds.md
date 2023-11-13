@@ -148,11 +148,17 @@ Copy the message url for an embed, and use the name of the button
 | :books:  Add a modal button to a discord embed from this bot, which creates a prompt for a command |
 |-|
 
-<details><summary><bold><kbd>/embed add modal</kbd><br></bold></summary><p>Add a modal button to a discord embed from this bot, which creates a prompt for a command</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="https://t.ly/maKT#message">Message</a></p><blockquote>A discord message url<br></blockquote><p><code>&lt;label&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;behavior&gt;</code> - <a href="https://t.ly/maKT#commandbehavior">CommandBehavior</a></p><blockquote>The behavior for a command button<br></blockquote><p><code>&lt;command&gt;</code> - <a href="https://t.ly/maKT#icommand">ICommand</a></p><blockquote>A discord slash command reference for the bot<br></blockquote><p><code>&lt;arguments&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A comma separated list of the command arguments to prompt for<br>(A single line of text)<br></blockquote><p><code>[defaults]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>The default arguments and values you want to submit to the command<br>Example: `myarg1:myvalue1 myarg2:myvalue2`<br>For placeholders: <br>(A single line of text)<br></blockquote><p><code>[-c channel]</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/embed add modal</kbd><br></bold></summary><p>Add a modal button to a discord embed from this bot, which creates a prompt for a command</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="https://t.ly/maKT#message">Message</a></p><blockquote>A discord message url<br></blockquote><p><code>&lt;label&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;behavior&gt;</code> - <a href="https://t.ly/maKT#commandbehavior">CommandBehavior</a></p><blockquote>The behavior for a command button<br></blockquote><p><code>&lt;command&gt;</code> - <a href="https://t.ly/maKT#icommand">ICommand</a></p><blockquote>A discord slash command reference for the bot<br></blockquote><p><code>&lt;arguments&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A comma separated list of the command arguments to prompt for<br>Arguments can be one of the named arguments for the command, or the name of any `{placeholder}` you have for `defaults`<br>(A single line of text)<br></blockquote><p><code>[defaults]</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>The default arguments and values you want to submit to the command<br>Example: `myarg1:myvalue1 myarg2:myvalue2`<br>For placeholders: <br>(A single line of text)<br></blockquote><p><code>[-c channel]</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
 </details>
+
+Examples:
+
+`/embed add modal message: <url> label: Who behavior: EPHEMERAL command: who arguments: nationoralliances defaults: list: True`
+
+`/embed add modal message: <url> label: Who Cities behavior: EPHEMERAL command: who arguments: num_cities defaults: nationoralliances: Rose,#cities>{num_cities}`
 
 # Multiple commands in one button
 

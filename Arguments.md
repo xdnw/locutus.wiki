@@ -1352,14 +1352,152 @@ Options:
 - **ADMINISTRATOR**
 - **UNKNOWN**
 ---
+## `Predicate<[AttackType](#AttackType)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[AuditType](#AuditType)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[Building](#Building)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[Continent](#Continent)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[DBAlliance](#DBAlliance)>`
+<https://github.com/xdnw/locutus/wiki/alliance_placeholders>
+
+`No examples provided`
+
+---
+## `Predicate<[DBBan](#DBBan)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[DBBounty](#DBBounty)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[DBCity](#DBCity)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[DBNation](#DBNation)>`
+`/help find_nation_placeholder`
+
+`No examples provided`
+
+---
+## `Predicate<[DBTrade](#DBTrade)>`
+TODO CM REF
+
+`No examples provided`
+
+---
 ## `Predicate<[DBWar](#DBWar)>`
 `No description provided`
 
 `No examples provided`
 
 ---
+## `Predicate<[GuildDB](#GuildDB)>`
+TODO CM Ref
+
+`No examples provided`
+
+---
 ## `Predicate<[IAttack](#IAttack)>`
 `No description provided`
+
+`No examples provided`
+
+---
+## `Predicate<[MilitaryUnit](#MilitaryUnit)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[NationColor](#NationColor)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[NationList](#NationList)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[NationOrAlliance](#NationOrAlliance)>`
+TODO
+
+`No examples provided`
+
+---
+## `Predicate<[Project](#Project)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[ResourceType](#ResourceType)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[TaxBracket](#TaxBracket)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[TaxDeposit](#TaxDeposit)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[Transaction2](#Transaction2)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[Treaty](#Treaty)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[TreatyType](#TreatyType)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Predicate<[UserWrapper](#UserWrapper)>`
+TODO CM REF
 
 `No examples provided`
 
@@ -1619,14 +1757,56 @@ A comma separated list of alliances
 Examples:
 - Cataclysm,790
 ---
+## `Set<[DBBan](#DBBan)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[DBBounty](#DBBounty)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[DBCity](#DBCity)>`
+TODO CM REF
+
+`No examples provided`
+
+---
 ## `Set<[DBNation](#DBNation)>`
 A comma separated list of nations, alliances and filters
 
 Examples:
 - borg,AA:Cataclysm,#position>1
 ---
+## `Set<[DBTrade](#DBTrade)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[DBWar](#DBWar)>`
+TODO CM REF
+
+`No examples provided`
+
+---
 ## `Set<[EmbeddingSource](#EmbeddingSource)>`
 A comma separated list of data sets
+
+`No examples provided`
+
+---
+## `Set<[GuildDB](#GuildDB)>`
+TODO CM Ref
+
+`No examples provided`
+
+---
+## `Set<[IAttack](#IAttack)>`
+TODO CM REF
 
 `No examples provided`
 
@@ -1661,6 +1841,18 @@ A comma separated list of numeric nation attributes
 
 Examples:
 - score,soldiers
+---
+## `Set<[NationColor](#NationColor)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[NationList](#NationList)>`
+TODO CM REF
+
+`No examples provided`
+
 ---
 ## `Set<[NationOrAlliance](#NationOrAlliance)>`
 A comma separated list of nations and alliances
@@ -1698,6 +1890,12 @@ A comma separated list of provider types
 `No examples provided`
 
 ---
+## `Set<[ResourceType](#ResourceType)>`
+TODO CM REF
+
+`No examples provided`
+
+---
 ## `Set<[Role](#Role)>`
 A comma separated list of discord role names or mentions
 
@@ -1712,6 +1910,42 @@ A comma separated list of bot Roles
 ---
 ## `Set<[Status](#Status)>`
 A comma separated list of the status of a nation's loan
+
+`No examples provided`
+
+---
+## `Set<[TaxBracket](#TaxBracket)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[TaxDeposit](#TaxDeposit)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[Transaction2](#Transaction2)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[Treaty](#Treaty)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[TreatyType](#TreatyType)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `Set<[UserWrapper](#UserWrapper)>`
+TODO CM REF
 
 `No examples provided`
 
@@ -1864,6 +2098,156 @@ Options:
 - **PIAT**
 - **NAP**
 - **NPT**
+---
+## `TypedFunction<[AttackType](#AttackType), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[AuditType](#AuditType), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[Building](#Building), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[Continent](#Continent), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBAlliance](#DBAlliance), [String](#String)>`
+<https://github.com/xdnw/locutus/wiki/alliance_placeholders>
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBBan](#DBBan), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBBounty](#DBBounty), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBCity](#DBCity), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBNation](#DBNation), [String](#String)>`
+`/help find_nation_placeholder`
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBTrade](#DBTrade), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBWar](#DBWar), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[GuildDB](#GuildDB), [String](#String)>`
+TODO CM Ref
+
+`No examples provided`
+
+---
+## `TypedFunction<[IAttack](#IAttack), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[MilitaryUnit](#MilitaryUnit), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[NationColor](#NationColor), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[NationList](#NationList), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[NationOrAlliance](#NationOrAlliance), [String](#String)>`
+TODO
+
+`No examples provided`
+
+---
+## `TypedFunction<[Project](#Project), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[ResourceType](#ResourceType), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[TaxBracket](#TaxBracket), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[TaxDeposit](#TaxDeposit), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[Transaction2](#Transaction2), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[Treaty](#Treaty), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[TreatyType](#TreatyType), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[UserWrapper](#UserWrapper), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
 ---
 ## `UUID`
 Universally Unique IDentifier

@@ -1715,6 +1715,16 @@ Total land in their cities
 
 ---
 
+## \#getTreasureBonusPct
+`This command is public`
+
+Treasure bonus decimal percent
+
+`This command has no arguments`
+
+
+---
+
 ## \#getTurnsFromDC
 `This command is public`
 

@@ -182,6 +182,16 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
+## \#getNumTreasures
+`This command is public`
+
+Number of treasures in the alliance
+
+`This command has no arguments`
+
+
+---
+
 ## \#getNumWarsSince
 `This command is public`
 
@@ -282,6 +292,16 @@ Sum of nation attribute for specific nations in alliance
 `[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
+
+
+---
+
+## \#getTreasureBonus
+`This command is public`
+
+Treasure bonus (decimal percent between 0-1)
+
+`This command has no arguments`
 
 
 ---
