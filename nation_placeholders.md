@@ -161,9 +161,11 @@ Sheet lookup
 
 > A google spreadsheet id or url
 
-`<columnSearch>` - [String](https://t.ly/maKT#string)
+`<tabName>` - [String](https://t.ly/maKT#string)
 
 > A single line of text
+
+`<columnSearch>` - [String](https://t.ly/maKT#string)
 
 `<columnOutput>` - [String](https://t.ly/maKT#string)
 
@@ -613,6 +615,17 @@ Get the number of active offensive wars with a list of nations
 
 ---
 
+## \#getAvgBarracks
+`This command is public`
+
+Get number of barracks
+Shorthand for getAvgBuilding(barracks)
+
+`This command has no arguments`
+
+
+---
+
 ## \#getAvgBuilding
 `This command is public`
 
@@ -637,6 +650,39 @@ Number of buildings per city
 `[buildings]` - [Set&lt;Building&gt;](https://t.ly/maKT#setbuilding)
 
 > A comma separated list of building types
+
+
+---
+
+## \#getAvgDrydocks
+`This command is public`
+
+Get number of drydocks
+Shorthand for getAvgBuilding(drydock)
+
+`This command has no arguments`
+
+
+---
+
+## \#getAvgFactories
+`This command is public`
+
+Get number of factories
+Shorthand for getAvgBuilding(factory)
+
+`This command has no arguments`
+
+
+---
+
+## \#getAvgHangars
+`This command is public`
+
+Get number of hangars
+Shorthand for getAvgBuilding(hangar)
+
+`This command has no arguments`
 
 
 ---
@@ -1618,11 +1664,7 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-**Arguments:**
-
-`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
-
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+`This command has no arguments`
 
 
 ---
@@ -1750,7 +1792,9 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1758,17 +1802,6 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](https://t.ly/maKT#long)
-
-> A whole number
-
-**Required Permissions:**
-
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
 
 ---
 
@@ -2057,7 +2090,7 @@ If the nation has all of the specified projects
 
 `<projects>` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
 
-> A comma separated list of alliance projects
+> A comma separated list of nation projects
 
 `[any]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -2590,16 +2623,6 @@ Total project slots (used + unused)
 `This command is public`
 
 Sum of all raid bounties placed on them
-
-`This command has no arguments`
-
-
----
-
-## \#test
-`This command is public`
-
-`No description provided`
 
 `This command has no arguments`
 

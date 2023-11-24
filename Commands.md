@@ -764,6 +764,8 @@ Graph an alliance metric over time for two coalitions
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -788,6 +790,8 @@ Compare the metric over time between multiple alliances
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -871,6 +875,8 @@ Graph the metric over time for a coalition
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -1200,7 +1206,9 @@ Find the announcement for the closest matching invite
 ---
 
 ## /announcement invite
-Get the invite for the linked milcom server
+Create, send and record unique invites to a set of nations
+The invite can be sent via discord direct message, mail, viewed from an embed, or command
+If `allowCreation` is not enabled, only a single invite will be created per nation; invites may expire and no new invites are permitted.
 
 **Arguments:**
 
@@ -1232,7 +1240,9 @@ Get the invite for the linked milcom server
 
 `[-c allowCreation]` - [boolean](https://t.ly/maKT#boolean)
 
-> If new invites are allowed to be made for new nations which match the filter
+> Allow creating an invite when any nation matches `sendTo`, when they don't already have an invite, or theirs has expired
+> Invites can be created by using viewing the announcement embed or running the announcement view command
+> Defaults to false
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -2555,7 +2565,7 @@ Generate an optimal build json for a city
 `[-n nationalProjects]` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
 
 > Set the projects a city has access to
-> (A comma separated list of alliance projects)
+> (A comma separated list of nation projects)
 
 `[-m moneyPositive]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -6818,7 +6828,7 @@ Shows the cost of a project
 
 `<projects>` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
 
-> A comma separated list of alliance projects
+> A comma separated list of nation projects
 
 `[technologicalAdvancement=false]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -7393,6 +7403,46 @@ Add or remove a role from a set of members on discord
 
 ---
 
+## /role mask_sheet
+Add or remove a role from a set of members on discord based on a spreadsheet
+By default only roles will be added, specify `removeRoles` to remove roles from users not assigned the role in the sheet
+Specify `listMissing` to list nations that are not assigned a role in the sheet
+Columns:
+- `nation`, `leader`, `user`, `member` (at least one)
+- `role`, `role1`, `roleN` (multiple, or use comma separated values in one cell)
+
+**Arguments:**
+
+`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+
+`[-u removeRoles]` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+
+> Remove these roles from users not assigned the role in the sheet
+> (A comma separated list of discord role names or mentions)
+
+`[-ra removeAll]` - [boolean](https://t.ly/maKT#boolean)
+
+> Remove all roles mentioned in the sheet
+
+`[-ln listMissing]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> List nations that are not assigned a role in the sheet
+> (A comma separated list of nations, alliances and filters)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /role optOut
 `This command is public`
 
@@ -7478,6 +7528,41 @@ Remove a discord role the bot uses for command permissions
 **Required Permissions:**
 
 - `Role(ADMIN)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias list
+`This command is public`
+
+List custom selections
+
+**Arguments:**
+
+`[type]` - [Class\[PlaceholderType\]](https://t.ly/maKT#classplaceholdertype)
+
+> An entity type for a placeholder
+> Used for sheets or formatted messages
+
+
+---
+
+## /selection_alias remove
+View a custom sheet
+
+**Arguments:**
+
+`<selection>` - [SelectionAlias](https://t.ly/maKT#selectionalias)
+
+> A selection alias name that has been created in this guild
+> A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
@@ -9975,6 +10060,209 @@ The guild to defer war rooms to
 
 ---
 
+## /sheet_custom add_tab
+`No description provided`
+
+**Arguments:**
+
+`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+
+> A custom sheet name that has been created in this guild
+> Custom sheets have named tabs comprised of template-selection pairs
+
+`<tabName>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<alias>` - [SelectionAlias](https://t.ly/maKT#selectionalias)
+
+> A selection alias name that has been created in this guild
+> A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
+
+`<template>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_custom list
+List custom sheets
+
+`This command has no arguments`
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_custom remove_tab
+`No description provided`
+
+**Arguments:**
+
+`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+
+> A custom sheet name that has been created in this guild
+> Custom sheets have named tabs comprised of template-selection pairs
+
+`<tabName>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_custom update
+`No description provided`
+
+**Arguments:**
+
+`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+
+> A custom sheet name that has been created in this guild
+> Custom sheets have named tabs comprised of template-selection pairs
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_custom view
+`No description provided`
+
+**Arguments:**
+
+`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+
+> A custom sheet name that has been created in this guild
+> Custom sheets have named tabs comprised of template-selection pairs
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template list
+List custom sheets
+
+**Arguments:**
+
+`[type]` - [Class\[PlaceholderType\]](https://t.ly/maKT#classplaceholdertype)
+
+> An entity type for a placeholder
+> Used for sheets or formatted messages
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template remove
+Delete a custom spreadsheet
+
+**Arguments:**
+
+`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template remove_column
+Delete columns in a custom sheet
+
+**Arguments:**
+
+`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`<columns>` - [List&lt;Integer&gt;](https://t.ly/maKT#listinteger)
+
+> A list of whole numbers (comma separated)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template view
+View a custom sheet
+
+**Arguments:**
+
+`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /sheets_econ IngameNationTransfersByReceiver
 Get a sheet of ingame transfers for nations, filtered by the receiver
 
@@ -11139,7 +11427,7 @@ Simulate an attack between two nations and return the odds and casualties
 
 `[-ap attackerProjects]` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
 
-> A comma separated list of alliance projects
+> A comma separated list of nation projects
 
 `[-dp defenderProjects]` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
 
@@ -11678,11 +11966,11 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 **Arguments:**
 
-`<coalition1>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
 
 `[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -11692,7 +11980,11 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 > Graph the total spies instead of average per nation
 
+`[-b barGraph]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -11721,6 +12013,8 @@ Graph an alliance metric over time for two coalitions
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -11745,6 +12039,8 @@ Compare the metric over time between multiple alliances
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -11909,6 +12205,8 @@ Create a graph of the radiation by turn
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -11949,6 +12247,8 @@ Generate a graph of average buy and sell trade price by day
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -11973,11 +12273,11 @@ e.g. How many nations, soldiers etc. are at each city
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`<coalition1>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
 
 `[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -12005,9 +12305,13 @@ Generate a bar char comparing the nation at each city count (tiering) between tw
 
 `[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-b barGraph]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -12047,17 +12351,19 @@ Generate a graph of nation counts by score between two coalitions
 
 **Arguments:**
 
-`<coalition1>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
 
 `[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -12070,11 +12376,11 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 **Arguments:**
 
-`<coalition1>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
 
 `[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -12084,7 +12390,11 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 > Graph the total spies instead of average per nation
 
+`[-b barGraph]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -12096,11 +12406,11 @@ Generate a graph of nation military strength by score between two coalitions
 
 **Arguments:**
 
-`<coalition1>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
 
 `[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -12127,6 +12437,8 @@ Generate a graph of nation military strength by score between two coalitions
 > (A decimal number)
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-v attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 
 ---
@@ -12710,6 +13022,8 @@ Generate a graph comparing market values of two resource amounts by day
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -12832,6 +13146,8 @@ Generate a graph of average trade buy and sell margin by day
 > Use the margin percent instead of absolute difference
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
 
@@ -13198,6 +13514,8 @@ Generate a graph of average buy and sell trade price by day
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
 
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+
 **Required Permissions:**
 
 - `Role(MEMBER)`: Has the aliased roles on discord. 
@@ -13262,6 +13580,8 @@ Generate a graph of average trade buy and sell total by day
 > A whole number
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-r resources]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
 
@@ -13349,6 +13669,8 @@ Generate a graph of average trade buy and sell volume by day
 > A whole number
 
 `[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
 `[-r resources]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
 
@@ -14718,6 +15040,8 @@ Not suitable if you have no military
 
 > Only list targets within range of ALL attackers
 
+`[-o ignoreODP]` - [boolean](https://t.ly/maKT#boolean)
+
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
 **Required Permissions:**
@@ -15136,8 +15460,9 @@ War cost (for each nation) broken down by war type
 ---
 
 ## /war sheet validate
-Run checks on a blitz sheet
-Check that all nations are in range of their blitz targets, are still in the alliance and have no more than the provided number of offensive wars
+Run checks on nations in a blitz sheet
+- In range of their blitz targets- Still in the alliance- Have no more than the provided number of offensive wars
+Sheet columns: `nation`, `att1`, `att1`, `att3`
 
 **Arguments:**
 

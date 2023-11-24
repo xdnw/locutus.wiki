@@ -92,7 +92,7 @@ For example, the `ALLIANCE_ID` settings
 > - Creating and registering roles
 > - Remove a role alias
 > - Setting your API Key
-### [hosting locutus](../wiki/hosting_locutus)
+### [hosting_locutus](../wiki/hosting_locutus)
 > - Table of Contents
 > - 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
 > - 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
@@ -120,6 +120,7 @@ For example, the `ALLIANCE_ID` settings
 > - Tax roles
 > - Conditional roles
 > - Sync roles
+> - Bulk role add/remove
 ### [embassies](../wiki/embassies)
 > - Creating embassy category
 > - Set the rank required for opening embassies:
@@ -232,6 +233,10 @@ For example, the `ALLIANCE_ID` settings
 > - Reset escrow
 > - Add or set escrow using a sheet
 > - Escrow alerts
+### [sending targets](../wiki/sending_targets)
+> - Converting spy sheet formats
+> - Sheet validation
+> - Sending sheets
 ### [blockade_tools](../wiki/blockade_tools)
 > - Set the blockade alert channels
 > - Blockade Roles
@@ -321,4 +326,4 @@ Used in commands to filter a selection, or as placeholders for sheets or message
 - [transaction2_placeholders](../wiki/transaction2_placeholders)
 - [treaty_placeholders](../wiki/treaty_placeholders)
 - [treatytype_placeholders](../wiki/treatytype_placeholders)
-- [userwrapper_placeholders](../wiki/userwrapper_placeholders)
+- [user_placeholders](../wiki/user_placeholders)

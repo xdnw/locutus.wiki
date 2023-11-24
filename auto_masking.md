@@ -177,6 +177,30 @@ Specify the roles
 
 </details>
 
+# Bulk role add/remove
+
+Bulk add/remove a specific role
+
+| :books:  Add or remove a role from a set of members on discord |
+|-|
+
+<details><summary><bold><kbd>/role mask</kbd><br></bold></summary><p>Add or remove a role from a set of members on discord</p><p><strong>Arguments:</strong></p><p><code>&lt;members&gt;</code> - <a href="https://t.ly/maKT#setmember">Set</a></p><blockquote>A comma separated list of discord user mentions, or if a nation name, id or url if they are registered<br></blockquote><p><code>&lt;role&gt;</code> - <a href="https://t.ly/maKT#role">Role</a></p><blockquote>A discord role name or mention<br></blockquote><p><code>&lt;value&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-r toggleMaskFromOthers]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>If the role should be added or removed from all other members<br>If `value` is true, the role will be removed, else added<br></blockquote>
+
+---
+
+</details>
+
+Bulk add/remove multiple roles via a sheet
+
+| :books:  Add or remove a role from a set of members on discord based on a spreadsheet... |
+|-|
+
+<details><summary><bold><kbd>/role mask_sheet</kbd><br></bold></summary><p>Add or remove a role from a set of members on discord based on a spreadsheet<br>By default only roles will be added, specify <code>removeRoles</code> to remove roles from users not assigned the role in the sheet<br>Specify <code>listMissing</code> to list nations that are not assigned a role in the sheet<br>Columns:<br>- <code>nation</code>, <code>leader</code>, <code>user</code>, <code>member</code> (at least one)<br>- <code>role</code>, <code>role1</code>, <code>roleN</code> (multiple, or use comma separated values in one cell)</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote><p><code>[-u removeRoles]</code> - <a href="https://t.ly/maKT#setrole">Set</a></p><blockquote>Remove these roles from users not assigned the role in the sheet<br>(A comma separated list of discord role names or mentions)<br></blockquote><p><code>[-ra removeAll]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Remove all roles mentioned in the sheet<br></blockquote><p><code>[-ln listMissing]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>List nations that are not assigned a role in the sheet<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+
+---
+
+</details>
+
 # See also
 
 [Locutus/Wiki/self_roles](../wiki/self_roles)

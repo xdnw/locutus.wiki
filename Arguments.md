@@ -358,6 +358,16 @@ Examples:
 `No examples provided`
 
 ---
+## `Class\[PlaceholderType\]`
+An entity type for a placeholder
+Used for sheets or formatted messages
+
+Examples:
+- nation
+- city
+- alliance
+- war
+---
 ## `ClearRolesEnum`
 Types of users to clear roles of
 
@@ -469,6 +479,13 @@ Options:
 - **ASIA**
 - **AUSTRALIA**
 - **ANTARCTICA**
+---
+## `CustomSheet`
+A custom sheet name that has been created in this guild
+Custom sheets have named tabs comprised of template-selection pairs
+
+`No examples provided`
+
 ---
 ## `DBAlliance`
 An alliance name id or url
@@ -729,6 +746,12 @@ Examples:
 ---
 ## `List<Entry<[String](#String), [String](#String)>>\[Autocomplete\]`
 `No description provided`
+
+`No examples provided`
+
+---
+## `List<[Integer](#Integer)>`
+A list of whole numbers (comma separated)
 
 `No examples provided`
 
@@ -1697,6 +1720,13 @@ Options:
 - **NORMAL**
 - **COVERT**
 ---
+## `SelectionAlias`
+A selection alias name that has been created in this guild
+A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
+
+`No examples provided`
+
+---
 ## `Set<[AllianceMetric](#AllianceMetric)>`
 A comma separated list of alliance metrics
 
@@ -1879,7 +1909,7 @@ A comma separated list of spy operation types
 
 ---
 ## `Set<[Project](#Project)>`
-A comma separated list of alliance projects
+A comma separated list of nation projects
 
 `No examples provided`
 
@@ -1961,6 +1991,14 @@ A comma separated list of war declaration types
 
 Examples:
 - ATTRITION,RAID
+---
+## `SheetTemplate`
+A sheet template name that has been created in this guild
+Sheet templates are column formats for a sheet
+Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`No examples provided`
+
 ---
 ## `SpreadSheet`
 A google spreadsheet id or url

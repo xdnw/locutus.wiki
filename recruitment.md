@@ -1,6 +1,7 @@
-Locutus can send recruitment messages. This does NOT require login/username/password. 
-Messages will only be sent if you have an active nation in a leadership position.
-Alliances with 9 or less members (non inactive) will also require an online nation on discord with the INTERNAL_AFFAIRS role
+- Locutus can send recruitment messages.
+- This does NOT require login/username/password. 
+- Messages will only be sent if you have an active nation in a leadership position.
+- Alliances with 9 or less members (non inactive) will also require an online nation on discord with the INTERNAL_AFFAIRS role
 
 
 # Set an `INTERNAL_AFFAIRS` role
@@ -9,7 +10,10 @@ Alliances with 9 or less members (non inactive) will also require an online nati
 
 # Setup a recruitment message
 
-First ensure you have your alliance and api key set
+- Messages will automatically send once configured.
+- Disable by using`/settings delete key: RECRUIT_MESSAGE_OUTPUT`
+
+1. First ensure you have your alliance and api key set
 
 | :books:  Your alliance id |
 |-|
@@ -29,7 +33,7 @@ First ensure you have your alliance and api key set
 
 </details>
 
-Then set the message subject, content, and output channel
+2. Then set the message subject, content, and output channel
 
 | :books:  The recruit message subject... |
 |-|
