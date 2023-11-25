@@ -10,52 +10,10 @@
 
 To be added. Cannot be used alongside custom sheet templates. See the various disunified sheet commands below
 
-<details><summary>Internal Affairs Sheets</summary>`/audit sheet`
-`/sheets_ia daychange`
-`/sheets_ia activitysheet`
-`/sheets_ia activitysheetfromid`</details>
+<details><summary>Internal Affairs Sheets</summary><p><code>/audit sheet</code><br><code>/sheets_ia daychange</code><br><code>/sheets_ia activitysheet</code><br><code>/sheets_ia activitysheetfromid</code></p></details>
 
-## For milcom
+<details><summary>Milcom Sheets</summary><p><code>/sheets_milcom mmrsheet</code><br><code>/sheets_milcom warchestsheet</code><br><code>/sheets_milcom warsheet</code><br><code>/war sheet blitzsheet</code><br><code>/war sheet validate</code><br><code>/sheets_milcom combatantsheet</code><br><code>/sheets_milcom intelopsheet</code><br><code>/sheets_milcom spysheet</code><br><code>/sheets_milcom listspytargets</code><br><code>/sheets_milcom convertdtcspysheet</code><br><code>/sheets_milcom converthidudespysheet</code><br><code>/sheets_milcom converttkrspysheet</code><br><code>/sheets_milcom validatespyblitzsheet</code><br><code>/audit hasnotboughtspies</code><br><code>/sheets_milcom warcostbyalliancesheet</code><br><code>/sheets_milcom warcostbyresourcesheet</code><br><code>/sheets_milcom warcostsheet</code><br><code>/sheets_milcom lootvaluesheet</code><br><code>/sheets_milcom desertersheet</code></p></details>
 
-<details><summary>Milcom Sheets</summary>`/sheets_milcom mmrsheet`
-`/sheets_milcom warchestsheet`
-`/sheets_milcom warsheet`
-`/war sheet blitzsheet`
-`/war sheet validate`
-`/sheets_milcom combatantsheet`
-`/sheets_milcom intelopsheet`
-`/sheets_milcom spysheet`
-`/sheets_milcom listspytargets`
-`/sheets_milcom convertdtcspysheet`
-`/sheets_milcom converthidudespysheet`
-`/sheets_milcom converttkrspysheet`
-`/sheets_milcom validatespyblitzsheet`
-`/audit hasnotboughtspies`
-`/sheets_milcom warcostbyalliancesheet`
-`/sheets_milcom warcostbyresourcesheet`
-`/sheets_milcom warcostsheet`
-`/sheets_milcom lootvaluesheet`
-`/sheets_milcom desertersheet`</details>
+<details><summary>Econ Sheets</summary><p><code>/tax deposits</code><br><code>/escrow view_sheet</code><br><code>/sheets_econ warchestsheet</code><br><code>/sheets_econ stockpilesheet</code><br><code>/sheets_econ revenuesheet</code><br><code>/sheets_econ taxbracketsheet</code><br><code>/sheets_econ taxrevenue</code><br><code>/sheets_econ taxrecords</code><br><code>/sheets_econ projectsheet</code><br><code>/sheets_econ projectcostcsv</code><br><code>/bank records</code><br><code>/sheets_econ getingamenationtransfers</code><br><code>/sheets_econ getingametransactions</code><br><code>/sheets_econ ingamenationtransfersbyreceiver</code><br><code>/sheets_econ ingamenationtransfersbysender</code><br><code>/sheets_econ warreimbursebynationcsv</code></p></details>
 
-<details><summary>Econ Sheets</summary>`/tax deposits`
-`/escrow view_sheet`
-`/sheets_econ warchestsheet`
-`/sheets_econ stockpilesheet`
-`/sheets_econ revenuesheet`
-`/sheets_econ taxbracketsheet`
-`/sheets_econ taxrevenue`
-`/sheets_econ taxrecords`
-`/sheets_econ projectsheet`
-`/sheets_econ projectcostcsv`
-`/bank records`
-`/sheets_econ getingamenationtransfers`
-`/sheets_econ getingametransactions`
-`/sheets_econ ingamenationtransfersbyreceiver`
-`/sheets_econ ingamenationtransfersbysender`
-`/sheets_econ warreimbursebynationcsv`</details>
-
-<details><summary>General sheets</summary>`/nation sheet nationsheet`
-`/sheets_ia alliancesheet`
-`/alliance stats alliancenationssheet`
-`/report sheet generate`
-`/report loan sheet`</details>
+<details><summary>General sheets</summary><p><code>/nation sheet nationsheet</code><br><code>/sheets_ia alliancesheet</code><br><code>/alliance stats alliancenationssheet</code><br><code>/report sheet generate</code><br><code>/report loan sheet</code></p></details>

@@ -11214,7 +11214,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 ---
 
 ## /sheets_ia custom addColumns
-Add columns to a Audit Type sheet
+Add columns to a Continent sheet
 
 **Arguments:**
 
@@ -11224,55 +11224,55 @@ Add columns to a Audit Type sheet
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[column1]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column1]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
 > TODO CM REF
 
-`[column2]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column2]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column3]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column3]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column4]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column4]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column5]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column5]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column6]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column6]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column7]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column7]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column8]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column8]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column9]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column9]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column10]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column10]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column11]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column11]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column12]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column12]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column13]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column13]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column14]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column14]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column15]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column15]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column16]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column16]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column17]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column17]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column18]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column18]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column19]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column19]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column20]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column20]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column21]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column21]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column22]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column22]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column23]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column23]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-`[column24]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[column24]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
 **Required Permissions:**
 
@@ -11285,7 +11285,7 @@ Add columns to a Audit Type sheet
 ---
 
 ## /sheets_ia custom addSelectionAlias
-Add an alias for a selection of Audit Types
+Add an alias for a selection of continents
 
 **Arguments:**
 
@@ -11293,9 +11293,9 @@ Add an alias for a selection of Audit Types
 
 > A single line of text
 
-`<audit_types>` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+`<continents>` - [Set&lt;Continent&gt;](https://t.ly/maKT#setcontinent)
 
-> A comma separated list of audit types
+> A comma separated list of continents, or `*`
 
 **Required Permissions:**
 
