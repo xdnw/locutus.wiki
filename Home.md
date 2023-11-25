@@ -292,6 +292,8 @@ For example, the `ALLIANCE_ID` settings
 > - Add a button to an embed
 > - Add a modal (prompt button) to an embed
 > - Multiple commands in one button
+### [custom spreadsheets](../wiki/custom_spreadsheets)
+> - Premade sheet templates/selections
 ### [ai_tools](../wiki/ai_tools)
 > - Locutus Chatbot,Work in progress
 > - Emojify your discord

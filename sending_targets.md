@@ -71,12 +71,12 @@ To invert, set `groupByAttacker` to `true`
 # Sending sheets
 
 - Requires the api key to be set (see: [Setting the API Key](../wiki/initial_setup#setting-your-api-key))
-- Requires the `MAIL` role (see: [Registering Roles](../wiki/initial_setup#creating-and-registering-roles))
 - Send war blitz sheets, spy sheets, or both at the same time
 - Discord Direct Message (`dm`) requires `mail` role on the ROOT Locutus server
 - Set `allowedNations` to only mail to specific nations (See: [Nation Filters](../wiki/Nation_placeholders))
-- To replace default message, set `header` and set `hideDefaultBlurb: True` (HTML formatting. To convert [Markdown](https://euangoddard.github.io/clipboard2markdown/))
- | [HTML](https://markdowntohtml.com/)
+- To replace default message, set `header` and set `hideDefaultBlurb: True` (HTML formatting. To convert: [Markdown](https://euangoddard.github.io/clipboard2markdown/) | [HTML](https://markdowntohtml.com/)->)
+- Requires the `MAIL` role to set a custom message (see: [Registering Roles](../wiki/initial_setup#creating-and-registering-roles))
+
 
 | :books:  Send spy or war blitz sheets to individual nations |
 |-|

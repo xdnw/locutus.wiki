@@ -149,13 +149,9 @@ The resources that are available on this continent
 ## \#getSeasonModifier
 `This command is public`
 
-Returns the season modifier for this continent at the given date
+Returns the season modifier for this continent
 
-**Arguments:**
-
-`<date>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
-
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`This command has no arguments`
 
 
 ---

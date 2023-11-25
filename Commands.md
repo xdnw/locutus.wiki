@@ -7535,6 +7535,466 @@ Remove a discord role the bot uses for command permissions
 
 ---
 
+## /selection_alias add alliance
+Add an alias for a selection of alliances
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+
+> A comma separated list of alliances
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add attacktype
+Add an alias for a selection of attack types
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<attack_types>` - [Set&lt;AttackType&gt;](https://t.ly/maKT#setattacktype)
+
+> A comma separated list of attack types
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add audittype
+Add an alias for a selection of Audit Types
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<audit_types>` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+
+> A comma separated list of audit types
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add ban
+Add an alias for a selection of bans
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<bans>` - [Set&lt;DBBan&gt;](https://t.ly/maKT#setdbban)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add bounty
+Add an alias for a selection of bounties
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<bounties>` - [Set&lt;DBBounty&gt;](https://t.ly/maKT#setdbbounty)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add building
+Add an alias for a selection of Buildings
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<Buildings>` - [Set&lt;Building&gt;](https://t.ly/maKT#setbuilding)
+
+> A comma separated list of building types
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add city
+Add an alias for a selection of cities
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<cities>` - [Set&lt;DBCity&gt;](https://t.ly/maKT#setdbcity)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add continent
+Add an alias for a selection of continents
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<continents>` - [Set&lt;Continent&gt;](https://t.ly/maKT#setcontinent)
+
+> A comma separated list of continents, or `*`
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add guild
+Add an alias for a selection of guilds
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<guilds>` - [Set&lt;GuildDB&gt;](https://t.ly/maKT#setguilddb)
+
+> TODO CM Ref
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add militaryunit
+Add an alias for a selection of Military Units
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<military_units>` - [Set&lt;MilitaryUnit&gt;](https://t.ly/maKT#setmilitaryunit)
+
+> A comma separated list of military units
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add nation
+Add an alias for a selection of Nations
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add nationcolor
+Add an alias for a selection of Nation Colors
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<colors>` - [Set&lt;NationColor&gt;](https://t.ly/maKT#setnationcolor)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add nationlist
+Add an alias for a selection of nationlists
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<nationlists>` - [Set&lt;NationList&gt;](https://t.ly/maKT#setnationlist)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add nationoralliance
+Add an alias for a selection of NationOrAlliances
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<nationoralliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+
+> A comma separated list of nations and alliances
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add project
+Add an alias for a selection of Projects
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<projects>` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+
+> A comma separated list of nation projects
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add resourcetype
+Add an alias for a selection of resources
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<resources>` - [Set&lt;ResourceType&gt;](https://t.ly/maKT#setresourcetype)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add taxbracket
+Add an alias for a selection of tax brackets
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<taxbrackets>` - [Set&lt;TaxBracket&gt;](https://t.ly/maKT#settaxbracket)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add treaty
+Add an alias for a selection of treaties
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<treaties>` - [Set&lt;Treaty&gt;](https://t.ly/maKT#settreaty)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add treatytype
+Add an alias for a selection of Treaty Types
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<treaty_types>` - [Set&lt;TreatyType&gt;](https://t.ly/maKT#settreatytype)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /selection_alias add userwrapper
+Add an alias for a selection of users
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<users>` - [Set&lt;UserWrapper&gt;](https://t.ly/maKT#setuserwrapper)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /selection_alias list
 `This command is public`
 
@@ -10753,6 +11213,100 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 ---
 
+## /sheets_ia custom addColumns
+Add columns to a Audit Type sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[column1]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+> TODO CM REF
+
+`[column2]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column3]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column4]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column5]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column6]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column7]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column8]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column9]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column10]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column11]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column12]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column13]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column14]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column15]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column16]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column17]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column18]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column19]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column20]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column21]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column22]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column23]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[column24]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheets_ia custom addSelectionAlias
+Add an alias for a selection of Audit Types
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<audit_types>` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+
+> A comma separated list of audit types
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /sheets_ia daychange
 Generate a sheet of nations and their day change
 Nations not in an alliance registered to this guild can only show the public day change estimate based on unit purchases
@@ -12943,20 +13497,6 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 Dummy command. No output
 
 `This command has no arguments`
-
-
----
-
-## /test test_image
-`This command is public`
-
-`No description provided`
-
-**Arguments:**
-
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
-
-> A google spreadsheet id or url
 
 
 ---
