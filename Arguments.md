@@ -553,6 +553,12 @@ Examples:
 `No examples provided`
 
 ---
+## `DBTreasure`
+A named game treasure
+
+`No examples provided`
+
+---
 ## `DBWar`
 A war id or url
 
@@ -1435,6 +1441,12 @@ TODO CM REF
 `No examples provided`
 
 ---
+## `Predicate<[DBTreasure](#DBTreasure)>`
+TODO CM REF
+
+`No examples provided`
+
+---
 ## `Predicate<[DBWar](#DBWar)>`
 `No description provided`
 
@@ -1817,6 +1829,12 @@ TODO CM REF
 `No examples provided`
 
 ---
+## `Set<[DBTreasure](#DBTreasure)>`
+TODO CM REF
+
+`No examples provided`
+
+---
 ## `Set<[DBWar](#DBWar)>`
 TODO CM REF
 
@@ -2192,6 +2210,12 @@ TODO CM REF
 
 ---
 ## `TypedFunction<[DBTrade](#DBTrade), [String](#String)>`
+TODO CM REF
+
+`No examples provided`
+
+---
+## `TypedFunction<[DBTreasure](#DBTreasure), [String](#String)>`
 TODO CM REF
 
 `No examples provided`

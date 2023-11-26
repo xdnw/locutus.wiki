@@ -294,6 +294,10 @@ For example, the `ALLIANCE_ID` settings
 > - Multiple commands in one button
 ### [custom spreadsheets](../wiki/custom_spreadsheets)
 > - Premade sheet templates/selections
+> - Statistic sheets
+> - Selections
+> - Sheet templates
+> - Creating tabbed sheet
 ### [ai_tools](../wiki/ai_tools)
 > - Locutus Chatbot,Work in progress
 > - Emojify your discord

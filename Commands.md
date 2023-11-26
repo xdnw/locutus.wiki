@@ -7926,6 +7926,29 @@ Add an alias for a selection of tax brackets
 
 ---
 
+## /selection_alias add treasure
+Add an alias for a selection of Treasures
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`<treasures>` - [Set&lt;DBTreasure&gt;](https://t.ly/maKT#setdbtreasure)
+
+> TODO CM REF
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /selection_alias add treaty
 Add an alias for a selection of treaties
 
@@ -7972,7 +7995,7 @@ Add an alias for a selection of Treaty Types
 
 ---
 
-## /selection_alias add userwrapper
+## /selection_alias add user
 Add an alias for a selection of users
 
 **Arguments:**
@@ -10636,6 +10659,1497 @@ List custom sheets
 
 ---
 
+## /sheet_template add alliance
+Add columns to a Alliance sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[column1]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+> <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
+
+`[column2]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column3]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column4]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column5]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column6]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column7]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column8]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column9]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column10]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column11]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column12]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column13]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column14]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column15]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column16]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column17]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column18]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column19]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column20]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column21]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column22]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column23]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+`[column24]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add attacktype
+Add columns to a AttackType sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[c]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[d]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[e]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[f]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[g]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[h]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[i]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[j]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[k]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[l]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[m]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[n]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[o]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[p]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[q]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[r]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[s]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[t]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[u]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[v]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[w]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+`[x]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add audittype
+Add columns to a Audit Type sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[c]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[d]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[e]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[f]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[g]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[h]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[i]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[j]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[k]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[l]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[m]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[n]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[o]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[p]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[q]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[r]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[s]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[t]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[u]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[v]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[w]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+`[x]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add ban
+Add columns to a Ban sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[c]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[d]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[e]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[f]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[g]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[h]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[i]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[j]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[k]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[l]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[m]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[n]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[o]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[p]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[q]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[r]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[s]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[t]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[u]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[v]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[w]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+`[x]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add bounty
+Add columns to a bounty sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[c]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[d]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[e]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[f]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[g]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[h]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[i]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[j]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[k]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[l]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[m]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[n]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[o]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[p]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[q]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[r]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[s]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[t]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[u]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[v]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[w]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+`[x]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add building
+Add columns to a Building sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[c]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[d]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[e]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[f]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[g]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[h]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[i]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[j]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[k]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[l]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[m]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[n]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[o]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[p]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[q]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[r]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[s]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[t]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[u]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[v]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[w]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+`[x]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add city
+Add columns to a City sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[c]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[d]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[e]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[f]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[g]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[h]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[i]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[j]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[k]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[l]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[m]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[n]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[o]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[p]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[q]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[r]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[s]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[t]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[u]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[v]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[w]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+`[x]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add continent
+Add columns to a Continent sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[c]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[d]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[e]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[f]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[g]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[h]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[i]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[j]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[k]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[l]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[m]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[n]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[o]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[p]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[q]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[r]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[s]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[t]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[u]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[v]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[w]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+`[x]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add guild
+Add columns to a Guild sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+> TODO CM Ref
+
+`[b]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[c]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[d]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[e]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[f]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[g]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[h]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[i]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[j]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[k]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[l]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[m]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[n]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[o]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[p]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[q]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[r]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[s]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[t]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[u]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[v]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[w]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+`[x]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add militaryunit
+Add columns to a Military Unit sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[c]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[d]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[e]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[f]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[g]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[h]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[i]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[j]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[k]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[l]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[m]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[n]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[o]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[p]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[q]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[r]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[s]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[t]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[u]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[v]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[w]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+`[x]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add nation
+Add columns to a Nation sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[column1]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+> `/help find_nation_placeholder`
+
+`[column2]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column3]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column4]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column5]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column6]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column7]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column8]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column9]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column10]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column11]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column12]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column13]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column14]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column15]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column16]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column17]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column18]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column19]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column20]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column21]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column22]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column23]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+`[column24]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add nationcolor
+Add columns to a Nation Color sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[c]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[d]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[e]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[f]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[g]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[h]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[i]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[j]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[k]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[l]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[m]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[n]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[o]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[p]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[q]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[r]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[s]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[t]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[u]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[v]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[w]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+`[x]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add nationlist
+Add columns to a NationList sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[c]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[d]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[e]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[f]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[g]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[h]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[i]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[j]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[k]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[l]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[m]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[n]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[o]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[p]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[q]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[r]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[s]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[t]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[u]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[v]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[w]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+`[x]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add nationoralliance
+Add columns to a NationOrAlliance sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+> TODO
+
+`[b]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[c]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[d]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[e]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[f]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[g]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[h]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[i]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[j]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[k]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[l]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[m]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[n]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[o]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[p]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[q]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[r]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[s]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[t]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[u]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[v]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[w]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+`[x]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add project
+Add columns to a Project sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[c]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[d]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[e]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[f]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[g]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[h]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[i]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[j]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[k]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[l]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[m]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[n]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[o]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[p]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[q]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[r]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[s]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[t]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[u]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[v]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[w]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+`[x]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add resourcetype
+Add columns to a Resource sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[c]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[d]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[e]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[f]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[g]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[h]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[i]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[j]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[k]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[l]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[m]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[n]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[o]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[p]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[q]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[r]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[s]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[t]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[u]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[v]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[w]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+`[x]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add taxbracket
+Add columns to a TaxBracket sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[c]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[d]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[e]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[f]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[g]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[h]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[i]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[j]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[k]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[l]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[m]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[n]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[o]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[p]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[q]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[r]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[s]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[t]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[u]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[v]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[w]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+`[x]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add treasure
+Add columns to a treasure sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[c]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[d]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[e]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[f]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[g]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[h]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[i]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[j]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[k]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[l]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[m]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[n]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[o]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[p]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[q]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[r]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[s]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[t]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[u]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[v]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[w]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+`[x]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add treaty
+Add columns to a Treaty sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[c]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[d]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[e]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[f]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[g]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[h]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[i]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[j]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[k]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[l]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[m]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[n]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[o]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[p]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[q]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[r]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[s]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[t]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[u]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[v]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[w]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+`[x]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add treatytype
+Add columns to a TreatyType sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[c]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[d]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[e]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[f]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[g]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[h]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[i]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[j]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[k]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[l]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[m]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[n]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[o]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[p]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[q]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[r]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[s]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[t]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[u]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[v]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[w]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+`[x]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
+## /sheet_template add user
+Add columns to a User sheet
+
+**Arguments:**
+
+`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+`[a]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+> TODO CM REF
+
+`[b]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[c]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[d]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[e]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[f]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[g]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[h]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[i]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[j]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[k]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[l]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[m]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[n]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[o]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[p]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[q]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[r]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[s]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[t]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[u]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[v]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[w]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+`[x]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+
+**Required Permissions:**
+
+- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
+`any` = has any of the roles. 
+`root` = has role on bot's main guild. 
+`guild` = has role on that guild. 
+`alliance` = has role on alliance's guild.
+
+---
+
 ## /sheet_template list
 List custom sheets
 
@@ -11206,100 +12720,6 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 **Required Permissions:**
 
 - `Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-
----
-
-## /sheets_ia custom addColumns
-Add columns to a Continent sheet
-
-**Arguments:**
-
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
-
-> A sheet template name that has been created in this guild
-> Sheet templates are column formats for a sheet
-> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
-
-`[column1]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-> TODO CM REF
-
-`[column2]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column3]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column4]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column5]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column6]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column7]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column8]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column9]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column10]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column11]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column12]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column13]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column14]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column15]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column16]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column17]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column18]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column19]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column20]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column21]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column22]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column23]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-`[column24]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
-
-**Required Permissions:**
-
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-
----
-
-## /sheets_ia custom addSelectionAlias
-Add an alias for a selection of continents
-
-**Arguments:**
-
-`<name>` - [String](https://t.ly/maKT#string)
-
-> A single line of text
-
-`<continents>` - [Set&lt;Continent&gt;](https://t.ly/maKT#setcontinent)
-
-> A comma separated list of continents, or `*`
-
-**Required Permissions:**
-
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
 `any` = has any of the roles. 
 `root` = has role on bot's main guild. 
 `guild` = has role on that guild. 
