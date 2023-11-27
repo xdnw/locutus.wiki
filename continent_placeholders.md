@@ -149,6 +149,16 @@ The resources that are available on this continent
 ## \#getSeasonModifier
 `This command is public`
 
+Returns the season modifier for this continent
+
+`This command has no arguments`
+
+
+---
+
+## \#getSeasonModifierDate
+`This command is public`
+
 Returns the season modifier for this continent at the given date
 
 **Arguments:**

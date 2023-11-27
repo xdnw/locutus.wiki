@@ -1193,6 +1193,12 @@ Examples:
 `No examples provided`
 
 ---
+## `Newsletter`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `Newsletter\[Autocomplete\]`
 `No description provided`
 
