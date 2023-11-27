@@ -329,7 +329,7 @@ Used in commands to filter a selection, or as placeholders for sheets or message
 - [resourcetype_placeholders](../wiki/resourcetype_placeholders)
 - [taxbracket_placeholders](../wiki/taxbracket_placeholders)
 - [taxdeposit_placeholders](../wiki/taxdeposit_placeholders)
-- [transaction2_placeholders](../wiki/transaction2_placeholders)
+- [transaction_placeholders](../wiki/transaction_placeholders)
 - [treaty_placeholders](../wiki/treaty_placeholders)
 - [treatytype_placeholders](../wiki/treatytype_placeholders)
 - [user_placeholders](../wiki/user_placeholders)
