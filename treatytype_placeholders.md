@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 Get the name of the treaty.
@@ -36,7 +36,7 @@ Get the name of the treaty.
 
 ---
 
-## \#getStrength
+## \#getStrength - [int](arguments#int)
 `This command is public`
 
 Get the numeric strength of the treaty
@@ -46,7 +46,7 @@ Get the numeric strength of the treaty
 
 ---
 
-## \#isDefensive
+## \#isDefensive - [boolean](arguments#boolean)
 `This command is public`
 
 If this is a defensive treaty
@@ -56,7 +56,7 @@ If this is a defensive treaty
 
 ---
 
-## \#isOffensive
+## \#isOffensive - [boolean](arguments#boolean)
 `This command is public`
 
 If this is an offensive treaty

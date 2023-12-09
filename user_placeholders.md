@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getAgeMs
+## \#getAgeMs - [long](arguments#long)
 `This command is public`
 
 Get user age in milliseconds
@@ -36,7 +36,7 @@ Get user age in milliseconds
 
 ---
 
-## \#getAvatarUrl
+## \#getAvatarUrl - [String](arguments#String)
 `This command is public`
 
 Get user avatar url
@@ -46,7 +46,7 @@ Get user avatar url
 
 ---
 
-## \#getColor
+## \#getColor - [int](arguments#int)
 `This command is public`
 
 Get user color
@@ -56,7 +56,7 @@ Get user color
 
 ---
 
-## \#getColorRaw
+## \#getColorRaw - [int](arguments#int)
 `This command is public`
 
 Get user color raw
@@ -66,7 +66,7 @@ Get user color raw
 
 ---
 
-## \#getCreatedMs
+## \#getCreatedMs - [long](arguments#long)
 `This command is public`
 
 Get user date ceated in milliseconds
@@ -76,7 +76,7 @@ Get user date ceated in milliseconds
 
 ---
 
-## \#getEffectiveAvatarUrl
+## \#getEffectiveAvatarUrl - [String](arguments#String)
 `This command is public`
 
 Get user effective avatar url
@@ -86,7 +86,7 @@ Get user effective avatar url
 
 ---
 
-## \#getEffectiveName
+## \#getEffectiveName - [String](arguments#String)
 `This command is public`
 
 Get user effective name
@@ -96,7 +96,7 @@ Get user effective name
 
 ---
 
-## \#getMention
+## \#getMention - [String](arguments#String)
 `This command is public`
 
 Get user mention
@@ -106,7 +106,7 @@ Get user mention
 
 ---
 
-## \#getNickname
+## \#getNickname - [String](arguments#String)
 `This command is public`
 
 Get user nickname
@@ -116,7 +116,7 @@ Get user nickname
 
 ---
 
-## \#getOnlineStatus
+## \#getOnlineStatus - [OnlineStatus](arguments#OnlineStatus)
 `This command is public`
 
 Get user online status
@@ -126,7 +126,7 @@ Get user online status
 
 ---
 
-## \#getServerAgeMs
+## \#getServerAgeMs - [long](arguments#long)
 `This command is public`
 
 Get time since user join in milliseconds
@@ -136,7 +136,7 @@ Get time since user join in milliseconds
 
 ---
 
-## \#getTimeJoinedMs
+## \#getTimeJoinedMs - [long](arguments#long)
 `This command is public`
 
 Get user time joined in milliseconds
@@ -146,7 +146,7 @@ Get user time joined in milliseconds
 
 ---
 
-## \#getUrl
+## \#getUrl - [String](arguments#String)
 `This command is public`
 
 Get user url
@@ -156,7 +156,7 @@ Get user url
 
 ---
 
-## \#getUserId
+## \#getUserId - [long](arguments#long)
 `This command is public`
 
 Discord user id
@@ -166,7 +166,7 @@ Discord user id
 
 ---
 
-## \#getUserName
+## \#getUserName - [String](arguments#String)
 `This command is public`
 
 Discord user name
@@ -176,7 +176,7 @@ Discord user name
 
 ---
 
-## \#hasAccess
+## \#hasAccess - [boolean](arguments#boolean)
 `This command is public`
 
 If this member has access to a channel
@@ -190,7 +190,7 @@ If this member has access to a channel
 
 ---
 
-## \#hasAllRoles
+## \#hasAllRoles - [boolean](arguments#boolean)
 `This command is public`
 
 If this member has all roles
@@ -204,7 +204,7 @@ If this member has all roles
 
 ---
 
-## \#hasAnyRoles
+## \#hasAnyRoles - [boolean](arguments#boolean)
 `This command is public`
 
 If this member has any roles
@@ -218,7 +218,7 @@ If this member has any roles
 
 ---
 
-## \#hasPermission
+## \#hasPermission - [boolean](arguments#boolean)
 `This command is public`
 
 If this member has a permission
@@ -232,7 +232,7 @@ If this member has a permission
 
 ---
 
-## \#hasPermissionChannel
+## \#hasPermissionChannel - [boolean](arguments#boolean)
 `This command is public`
 
 If this member has a permission in a channel
@@ -250,7 +250,7 @@ If this member has a permission in a channel
 
 ---
 
-## \#hasRole
+## \#hasRole - [boolean](arguments#boolean)
 `This command is public`
 
 If this member has a role
@@ -264,7 +264,7 @@ If this member has a role
 
 ---
 
-## \#matches
+## \#matches - [boolean](arguments#boolean)
 `This command is public`
 
 Matches a nation filter

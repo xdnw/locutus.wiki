@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getSheetUrl
+## \#getSheetUrl - [String](arguments#String)
 `This command is public`
 
 Get the sheet url for this nation/alliance
@@ -36,7 +36,7 @@ Get the sheet url for this nation/alliance
 
 ---
 
-## \#isValid
+## \#isValid - [boolean](arguments#boolean)
 `This command is public`
 
 If this exists in game

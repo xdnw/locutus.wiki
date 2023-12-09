@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 Get the name of the color.
@@ -36,7 +36,7 @@ Get the name of the color.
 
 ---
 
-## \#getNumNations
+## \#getNumNations - [int](arguments#int)
 `This command is public`
 
 Get the number of nations on this color.
@@ -50,7 +50,7 @@ Get the number of nations on this color.
 
 ---
 
-## \#getTurnBonus
+## \#getTurnBonus - [int](arguments#int)
 `This command is public`
 
 Get the bonus turn income for nations on this color.
@@ -60,7 +60,7 @@ Get the bonus turn income for nations on this color.
 
 ---
 
-## \#getVotedName
+## \#getVotedName - [String](arguments#String)
 `This command is public`
 
 Get the name of the color that was voted by nations.
@@ -70,7 +70,7 @@ Get the name of the color that was voted by nations.
 
 ---
 
-## \#isTaxable
+## \#isTaxable - [boolean](arguments#boolean)
 `This command is public`
 
 If this is a taxable color

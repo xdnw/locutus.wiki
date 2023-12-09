@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getDate
+## \#getDate - [long](arguments#long)
 `This command is public`
 
 Date this treaty was signed
@@ -36,7 +36,7 @@ Date this treaty was signed
 
 ---
 
-## \#getEndTime
+## \#getEndTime - [long](arguments#long)
 `This command is public`
 
 Timestamp the treaty ends
@@ -46,7 +46,7 @@ Timestamp the treaty ends
 
 ---
 
-## \#getFrom
+## \#getFrom - [DBAlliance](arguments#DBAlliance)
 `This command is public`
 
 Get the alliance that sent this treaty
@@ -56,7 +56,7 @@ Get the alliance that sent this treaty
 
 ---
 
-## \#getFromId
+## \#getFromId - [int](arguments#int)
 `This command is public`
 
 id of the alliance that sent this treaty
@@ -66,7 +66,7 @@ id of the alliance that sent this treaty
 
 ---
 
-## \#getId
+## \#getId - [int](arguments#int)
 `This command is public`
 
 id of this treaty
@@ -76,7 +76,7 @@ id of this treaty
 
 ---
 
-## \#getTo
+## \#getTo - [DBAlliance](arguments#DBAlliance)
 `This command is public`
 
 Get the alliance that received this treaty
@@ -86,7 +86,7 @@ Get the alliance that received this treaty
 
 ---
 
-## \#getToId
+## \#getToId - [int](arguments#int)
 `This command is public`
 
 id of the alliance that received this treaty
@@ -96,7 +96,7 @@ id of the alliance that received this treaty
 
 ---
 
-## \#getTurnEnds
+## \#getTurnEnds - [long](arguments#long)
 `This command is public`
 
 Absolute turns (since unix epoch) this treaty ends
@@ -106,7 +106,7 @@ Absolute turns (since unix epoch) this treaty ends
 
 ---
 
-## \#getTurnsRemaining
+## \#getTurnsRemaining - [int](arguments#int)
 `This command is public`
 
 Number of turns until this treaty ends
@@ -116,7 +116,7 @@ Number of turns until this treaty ends
 
 ---
 
-## \#getType
+## \#getType - [TreatyType](arguments#TreatyType)
 `This command is public`
 
 Type of this treaty
@@ -126,7 +126,7 @@ Type of this treaty
 
 ---
 
-## \#isAlliance
+## \#isAlliance - [boolean](arguments#boolean)
 `This command is public`
 
 If this treaty is between the given alliances
@@ -140,7 +140,7 @@ If this treaty is between the given alliances
 
 ---
 
-## \#isPending
+## \#isPending - [boolean](arguments#boolean)
 `This command is public`
 
 If this treaty is pending approval

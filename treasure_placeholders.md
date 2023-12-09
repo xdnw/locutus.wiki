@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getBonus
+## \#getBonus - [int](arguments#int)
 `This command is public`
 
 Revenue bonus of this treasure (1% = 1)
@@ -36,7 +36,7 @@ Revenue bonus of this treasure (1% = 1)
 
 ---
 
-## \#getColor
+## \#getColor - [NationColor](arguments#NationColor)
 `This command is public`
 
 Color of this treasure (if any)
@@ -46,7 +46,7 @@ Color of this treasure (if any)
 
 ---
 
-## \#getContinent
+## \#getContinent - [Continent](arguments#Continent)
 `This command is public`
 
 Continent of this treasure (if any)
@@ -56,7 +56,7 @@ Continent of this treasure (if any)
 
 ---
 
-## \#getDaysRemaining
+## \#getDaysRemaining - [long](arguments#long)
 `This command is public`
 
 Days remaining until this treasure respawns
@@ -66,7 +66,7 @@ Days remaining until this treasure respawns
 
 ---
 
-## \#getId
+## \#getId - [int](arguments#int)
 `This command is public`
 
 ID of this treasure
@@ -76,7 +76,7 @@ ID of this treasure
 
 ---
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 Name of this treasure
@@ -86,7 +86,7 @@ Name of this treasure
 
 ---
 
-## \#getNation
+## \#getNation - [DBNation](arguments#DBNation)
 `This command is public`
 
 The nation holding this treasure
@@ -96,7 +96,7 @@ The nation holding this treasure
 
 ---
 
-## \#getNation_id
+## \#getNation_id - [int](arguments#int)
 `This command is public`
 
 Id of nation holding this treasure
@@ -106,17 +106,21 @@ Id of nation holding this treasure
 
 ---
 
-## \#getNationsInRange
+## \#getNationsInRange - [Set<DBNation>](arguments#Set<DBNation>)
 `This command is public`
 
 Get the nations that are in range of this treasure
 
-`This command has no arguments`
+**Arguments:**
+
+`<maxNationScore>` - [double](arguments#double)
+
+> A decimal number
 
 
 ---
 
-## \#getNumNationsInRange
+## \#getNumNationsInRange - [int](arguments#int)
 `This command is public`
 
 Get the number of nations that are in range of this treasure
@@ -126,7 +130,7 @@ Get the number of nations that are in range of this treasure
 
 ---
 
-## \#getSpawnDate
+## \#getSpawnDate - [long](arguments#long)
 `This command is public`
 
 Date this treasure spawned (epoch milliseconds)
@@ -136,7 +140,7 @@ Date this treasure spawned (epoch milliseconds)
 
 ---
 
-## \#getTimeUntilNextSpawn
+## \#getTimeUntilNextSpawn - [long](arguments#long)
 `This command is public`
 
 Time in milliseconds until this treasure respawns

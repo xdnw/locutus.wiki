@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#allianceSeniority
+## \#allianceSeniority - [int](arguments#int)
 Days since joining the alliance
 
 `This command has no arguments`
@@ -37,7 +37,7 @@ Days since joining the alliance
 
 ---
 
-## \#allianceSeniorityMs
+## \#allianceSeniorityMs - [long](arguments#long)
 Milliseconds since joining the alliance
 
 `This command has no arguments`
@@ -48,7 +48,7 @@ Milliseconds since joining the alliance
 
 ---
 
-## \#attritionBountyValue
+## \#attritionBountyValue - [double](arguments#double)
 `This command is public`
 
 Sum of all attrition bounties placed on them
@@ -58,7 +58,7 @@ Sum of all attrition bounties placed on them
 
 ---
 
-## \#avg_daily_login
+## \#avg_daily_login - [double](arguments#double)
 `This command is public`
 
 Decimal pct of days they login
@@ -68,7 +68,7 @@ Decimal pct of days they login
 
 ---
 
-## \#avg_daily_login_turns
+## \#avg_daily_login_turns - [double](arguments#double)
 `This command is public`
 
 Decimal pct of turns they login
@@ -78,7 +78,7 @@ Decimal pct of turns they login
 
 ---
 
-## \#avg_daily_login_week
+## \#avg_daily_login_week - [double](arguments#double)
 `This command is public`
 
 Decimal pct of days they login in the past week
@@ -88,7 +88,7 @@ Decimal pct of days they login in the past week
 
 ---
 
-## \#canBeDeclaredOnByScore
+## \#canBeDeclaredOnByScore - [boolean](arguments#boolean)
 `This command is public`
 
 Can be declared on by a nation of score
@@ -102,7 +102,7 @@ Can be declared on by a nation of score
 
 ---
 
-## \#canBeSpiedByScore
+## \#canBeSpiedByScore - [boolean](arguments#boolean)
 `This command is public`
 
 Can be spied by a nation of score
@@ -116,7 +116,7 @@ Can be spied by a nation of score
 
 ---
 
-## \#canDeclareOnScore
+## \#canDeclareOnScore - [boolean](arguments#boolean)
 `This command is public`
 
 Can declare war on a nation of score
@@ -130,7 +130,7 @@ Can declare war on a nation of score
 
 ---
 
-## \#canSpyOnScore
+## \#canSpyOnScore - [boolean](arguments#boolean)
 `This command is public`
 
 Can perform a spy attack against a nation of score
@@ -144,7 +144,7 @@ Can perform a spy attack against a nation of score
 
 ---
 
-## \#cellLookup
+## \#cellLookup - [Object](arguments#Object)
 Sheet lookup
 
 **Arguments:**
@@ -170,7 +170,7 @@ Sheet lookup
 
 ---
 
-## \#city
+## \#city - [String](arguments#String)
 `This command is public`
 
 Renamed to `cityurl`
@@ -184,7 +184,7 @@ Renamed to `cityurl`
 
 ---
 
-## \#cityUrl
+## \#cityUrl - [String](arguments#String)
 `This command is public`
 
 Get the city url by index
@@ -198,7 +198,7 @@ Get the city url by index
 
 ---
 
-## \#correctAllianceMMR
+## \#correctAllianceMMR - [boolean](arguments#boolean)
 If on the correct MMR for their alliance (if one is set)
 
 `This command has no arguments`
@@ -209,7 +209,7 @@ If on the correct MMR for their alliance (if one is set)
 
 ---
 
-## \#countWars
+## \#countWars - [int](arguments#int)
 `This command is public`
 
 Number of wars matching a filter
@@ -221,7 +221,7 @@ Number of wars matching a filter
 
 ---
 
-## \#daysSince3ConsecutiveLogins
+## \#daysSince3ConsecutiveLogins - [long](arguments#long)
 `This command is public`
 
 Days since the last three consecutive daily logins
@@ -231,7 +231,7 @@ Days since the last three consecutive daily logins
 
 ---
 
-## \#daysSince4ConsecutiveLogins
+## \#daysSince4ConsecutiveLogins - [long](arguments#long)
 `This command is public`
 
 Days since the last four consecutive daily logins
@@ -241,7 +241,7 @@ Days since the last four consecutive daily logins
 
 ---
 
-## \#daysSince5ConsecutiveLogins
+## \#daysSince5ConsecutiveLogins - [long](arguments#long)
 `This command is public`
 
 Days since the last five consecutive daily logins
@@ -251,7 +251,7 @@ Days since the last five consecutive daily logins
 
 ---
 
-## \#daysSince6ConsecutiveLogins
+## \#daysSince6ConsecutiveLogins - [long](arguments#long)
 `This command is public`
 
 Days since the last six consecutive daily logins
@@ -261,7 +261,7 @@ Days since the last six consecutive daily logins
 
 ---
 
-## \#daysSince7ConsecutiveLogins
+## \#daysSince7ConsecutiveLogins - [long](arguments#long)
 `This command is public`
 
 Days since the last seven consecutive daily logins
@@ -271,7 +271,7 @@ Days since the last seven consecutive daily logins
 
 ---
 
-## \#daysSinceConsecutiveLogins
+## \#daysSinceConsecutiveLogins - [long](arguments#long)
 `This command is public`
 
 Days since last specified consecutive daily logins
@@ -287,7 +287,7 @@ Days since last specified consecutive daily logins
 
 ---
 
-## \#daysSinceLastAircraftBuy
+## \#daysSinceLastAircraftBuy - [double](arguments#double)
 `This command is public`
 
 Days since last aircraft purchase
@@ -297,7 +297,7 @@ Days since last aircraft purchase
 
 ---
 
-## \#daysSinceLastBankDeposit
+## \#daysSinceLastBankDeposit - [double](arguments#double)
 `This command is public`
 
 Days since last bank deposit
@@ -307,7 +307,7 @@ Days since last bank deposit
 
 ---
 
-## \#daysSinceLastDefensiveWarLoss
+## \#daysSinceLastDefensiveWarLoss - [double](arguments#double)
 `This command is public`
 
 Days since last defensive war
@@ -317,7 +317,7 @@ Days since last defensive war
 
 ---
 
-## \#daysSinceLastMissileBuy
+## \#daysSinceLastMissileBuy - [double](arguments#double)
 `This command is public`
 
 Days since last missile purchase
@@ -327,7 +327,7 @@ Days since last missile purchase
 
 ---
 
-## \#daysSinceLastNukeBuy
+## \#daysSinceLastNukeBuy - [double](arguments#double)
 `This command is public`
 
 Days since last ship purchase
@@ -337,7 +337,7 @@ Days since last ship purchase
 
 ---
 
-## \#daysSinceLastOffensive
+## \#daysSinceLastOffensive - [double](arguments#double)
 `This command is public`
 
 Days since their last offensive war
@@ -347,7 +347,7 @@ Days since their last offensive war
 
 ---
 
-## \#daysSinceLastShipBuy
+## \#daysSinceLastShipBuy - [double](arguments#double)
 `This command is public`
 
 Days since last ship purchase
@@ -357,7 +357,7 @@ Days since last ship purchase
 
 ---
 
-## \#daysSinceLastSoldierBuy
+## \#daysSinceLastSoldierBuy - [double](arguments#double)
 `This command is public`
 
 Days since last soldier purchase
@@ -367,7 +367,7 @@ Days since last soldier purchase
 
 ---
 
-## \#daysSinceLastSpyBuy
+## \#daysSinceLastSpyBuy - [double](arguments#double)
 `This command is public`
 
 Days since last spy purchase
@@ -377,7 +377,7 @@ Days since last spy purchase
 
 ---
 
-## \#daysSinceLastTankBuy
+## \#daysSinceLastTankBuy - [double](arguments#double)
 `This command is public`
 
 Days since last tank purchase
@@ -387,7 +387,7 @@ Days since last tank purchase
 
 ---
 
-## \#daysSinceLastWar
+## \#daysSinceLastWar - [double](arguments#double)
 `This command is public`
 
 Days since last war
@@ -397,7 +397,7 @@ Days since last war
 
 ---
 
-## \#equilibriumTaxRate
+## \#equilibriumTaxRate - [double](arguments#double)
 The alliance tax rate necessary to break even when distributing raw resources
 
 `This command has no arguments`
@@ -408,7 +408,7 @@ The alliance tax rate necessary to break even when distributing raw resources
 
 ---
 
-## \#estimateGNI
+## \#estimateGNI - [double](arguments#double)
 `This command is public`
 
 Estimated daily Gross National Income (GNI)
@@ -418,7 +418,21 @@ Estimated daily Gross National Income (GNI)
 
 ---
 
-## \#getActive_m
+## \#getActiveWarsWith - [int](arguments#int)
+`This command is public`
+
+Get the number of wars with nations matching a filter
+
+**Arguments:**
+
+`<filter>` - [NationFilter](arguments#nationfilter)
+
+> A comma separated list of filters (can include nations and alliances)
+
+
+---
+
+## \#getActive_m - [int](arguments#int)
 `This command is public`
 
 Minutes since last active in-game
@@ -428,7 +442,7 @@ Minutes since last active in-game
 
 ---
 
-## \#getAgeDays
+## \#getAgeDays - [int](arguments#int)
 `This command is public`
 
 Days since creation
@@ -438,7 +452,7 @@ Days since creation
 
 ---
 
-## \#getAircraft
+## \#getAircraft - [int](arguments#int)
 `This command is public`
 
 Number of aircraft
@@ -448,7 +462,7 @@ Number of aircraft
 
 ---
 
-## \#getAircraftPct
+## \#getAircraftPct - [double](arguments#double)
 `This command is public`
 
 Decimal ratio of aircraft a nation has out of their maximum (between 0 and 1)
@@ -458,7 +472,7 @@ Decimal ratio of aircraft a nation has out of their maximum (between 0 and 1)
 
 ---
 
-## \#getAllTimeDefensiveWars
+## \#getAllTimeDefensiveWars - [int](arguments#int)
 All time defensive wars involved in
 
 `This command has no arguments`
@@ -469,7 +483,7 @@ All time defensive wars involved in
 
 ---
 
-## \#getAllTimeOffDefWars
+## \#getAllTimeOffDefWars - [Entry<Integer, Integer>](arguments#Entry<Integer, Integer>)
 `No description provided`
 
 `This command has no arguments`
@@ -480,7 +494,7 @@ All time defensive wars involved in
 
 ---
 
-## \#getAllTimeOffensiveWars
+## \#getAllTimeOffensiveWars - [int](arguments#int)
 All time offensive wars involved in
 
 `This command has no arguments`
@@ -491,7 +505,7 @@ All time offensive wars involved in
 
 ---
 
-## \#getAllTimeWars
+## \#getAllTimeWars - [int](arguments#int)
 All time wars involved in
 
 `This command has no arguments`
@@ -502,7 +516,7 @@ All time wars involved in
 
 ---
 
-## \#getAllianceDepositValue
+## \#getAllianceDepositValue - [double](arguments#double)
 Net nation deposits with their alliance guild
 
 `This command has no arguments`
@@ -513,7 +527,7 @@ Net nation deposits with their alliance guild
 
 ---
 
-## \#getAllianceDepositValuePerCity
+## \#getAllianceDepositValuePerCity - [double](arguments#double)
 Net nation deposits with their alliance guild divided by their city count
 
 `This command has no arguments`
@@ -524,7 +538,7 @@ Net nation deposits with their alliance guild divided by their city count
 
 ---
 
-## \#getAllianceName
+## \#getAllianceName - [String](arguments#String)
 `This command is public`
 
 Alliance Name
@@ -534,7 +548,7 @@ Alliance Name
 
 ---
 
-## \#getAlliancePositionId
+## \#getAlliancePositionId - [int](arguments#int)
 `This command is public`
 
 Globally unique id of the position in the alliance
@@ -544,7 +558,7 @@ Globally unique id of the position in the alliance
 
 ---
 
-## \#getAllianceRank
+## \#getAllianceRank - [int](arguments#int)
 `This command is public`
 
 Alliance rank by score
@@ -558,7 +572,7 @@ Alliance rank by score
 
 ---
 
-## \#getAllianceUrl
+## \#getAllianceUrl - [String](arguments#String)
 `This command is public`
 
 Game url for alliance
@@ -568,7 +582,7 @@ Game url for alliance
 
 ---
 
-## \#getAlliance_id
+## \#getAlliance_id - [int](arguments#int)
 `This command is public`
 
 Alliance ID
@@ -578,7 +592,7 @@ Alliance ID
 
 ---
 
-## \#getAttacking
+## \#getAttacking - [int](arguments#int)
 `This command is public`
 
 Get the number of active offensive wars with a list of nations
@@ -592,7 +606,7 @@ Get the number of active offensive wars with a list of nations
 
 ---
 
-## \#getAvgBarracks
+## \#getAvgBarracks - [double](arguments#double)
 `This command is public`
 
 Get number of barracks
@@ -603,7 +617,7 @@ Shorthand for getAvgBuilding(barracks)
 
 ---
 
-## \#getAvgBuilding
+## \#getAvgBuilding - [double](arguments#double)
 `This command is public`
 
 Get number of buildings
@@ -617,7 +631,7 @@ Get number of buildings
 
 ---
 
-## \#getAvgBuildings
+## \#getAvgBuildings - [double](arguments#double)
 `This command is public`
 
 Number of buildings per city
@@ -631,7 +645,7 @@ Number of buildings per city
 
 ---
 
-## \#getAvgDrydocks
+## \#getAvgDrydocks - [double](arguments#double)
 `This command is public`
 
 Get number of drydocks
@@ -642,7 +656,7 @@ Shorthand for getAvgBuilding(drydock)
 
 ---
 
-## \#getAvgFactories
+## \#getAvgFactories - [double](arguments#double)
 `This command is public`
 
 Get number of factories
@@ -653,7 +667,7 @@ Shorthand for getAvgBuilding(factory)
 
 ---
 
-## \#getAvgHangars
+## \#getAvgHangars - [double](arguments#double)
 `This command is public`
 
 Get number of hangars
@@ -664,7 +678,7 @@ Shorthand for getAvgBuilding(hangar)
 
 ---
 
-## \#getAvgLand
+## \#getAvgLand - [double](arguments#double)
 `This command is public`
 
 Average land per city
@@ -674,7 +688,7 @@ Average land per city
 
 ---
 
-## \#getAvg_infra
+## \#getAvg_infra - [double](arguments#double)
 `This command is public`
 
 average infrastructure in cities
@@ -684,7 +698,7 @@ average infrastructure in cities
 
 ---
 
-## \#getBeigeAbsoluteTurn
+## \#getBeigeAbsoluteTurn - [long](arguments#long)
 `This command is public`
 
 The absolute turn of leaving beige
@@ -694,7 +708,7 @@ The absolute turn of leaving beige
 
 ---
 
-## \#getBeigeLootTotal
+## \#getBeigeLootTotal - [double](arguments#double)
 Total stockpile value based on last war loss or espionage
 
 `This command has no arguments`
@@ -705,7 +719,7 @@ Total stockpile value based on last war loss or espionage
 
 ---
 
-## \#getBeigeTurns
+## \#getBeigeTurns - [int](arguments#int)
 `This command is public`
 
 Game turns left on the beige color bloc
@@ -715,7 +729,7 @@ Game turns left on the beige color bloc
 
 ---
 
-## \#getBlockadedBy
+## \#getBlockadedBy - [Set<Integer>](arguments#Set<Integer>)
 `This command is public`
 
 List of nation ids which are blockading this nation with their navy ships in-game
@@ -725,7 +739,7 @@ List of nation ids which are blockading this nation with their navy ships in-gam
 
 ---
 
-## \#getBlockading
+## \#getBlockading - [Set<Integer>](arguments#Set<Integer>)
 `This command is public`
 
 List of nation ids whuch are blockaded by this nation's navy ships in-game
@@ -735,7 +749,7 @@ List of nation ids whuch are blockaded by this nation's navy ships in-game
 
 ---
 
-## \#getBountySums
+## \#getBountySums - [Map<WarType, Long>](arguments#Map<WarType, Long>)
 `This command is public`
 
 Get a map of each war type to the total value of bounties for that type that this nation has
@@ -745,7 +759,7 @@ Get a map of each war type to the total value of bounties for that type that thi
 
 ---
 
-## \#getBuildings
+## \#getBuildings - [int](arguments#int)
 `This command is public`
 
 Number of buildings total
@@ -759,7 +773,7 @@ Number of buildings total
 
 ---
 
-## \#getCities
+## \#getCities - [int](arguments#int)
 `This command is public`
 
 Number of built cities
@@ -769,7 +783,7 @@ Number of built cities
 
 ---
 
-## \#getCitiesAt
+## \#getCitiesAt - [int](arguments#int)
 `This command is public`
 
 Number of cities at a date
@@ -783,7 +797,7 @@ Number of cities at a date
 
 ---
 
-## \#getCitiesSince
+## \#getCitiesSince - [int](arguments#int)
 `This command is public`
 
 Number of cities built since date
@@ -797,7 +811,7 @@ Number of cities built since date
 
 ---
 
-## \#getCityCostPerCitySince
+## \#getCityCostPerCitySince - [double](arguments#double)
 `This command is public`
 
 Cost of cities built since a date divided by the current city count
@@ -813,7 +827,7 @@ Cost of cities built since a date divided by the current city count
 
 ---
 
-## \#getCityCostSince
+## \#getCityCostSince - [double](arguments#double)
 `This command is public`
 
 Cost of cities built since a date
@@ -829,7 +843,7 @@ Cost of cities built since a date
 
 ---
 
-## \#getCityGroup
+## \#getCityGroup - [int](arguments#int)
 `This command is public`
 
 Get the min city count of the first matching city range
@@ -844,7 +858,7 @@ c1-10, c11-15
 
 ---
 
-## \#getCityTimerAbsoluteTurn
+## \#getCityTimerAbsoluteTurn - [long](arguments#long)
 `This command is public`
 
 Absolute turn the city time ends before being able to buy a city
@@ -854,7 +868,7 @@ Absolute turn the city time ends before being able to buy a city
 
 ---
 
-## \#getCityTurns
+## \#getCityTurns - [long](arguments#long)
 `This command is public`
 
 Turns left on the city timer
@@ -864,7 +878,7 @@ Turns left on the city timer
 
 ---
 
-## \#getColor
+## \#getColor - [NationColor](arguments#NationColor)
 `This command is public`
 
 Nation color bloc
@@ -874,7 +888,7 @@ Nation color bloc
 
 ---
 
-## \#getColorAbsoluteTurn
+## \#getColorAbsoluteTurn - [long](arguments#long)
 `This command is public`
 
 The absolute turn the color change timer expires
@@ -884,7 +898,7 @@ The absolute turn the color change timer expires
 
 ---
 
-## \#getColorTurns
+## \#getColorTurns - [long](arguments#long)
 `This command is public`
 
 The number of turns until the color timer expires
@@ -894,7 +908,7 @@ The number of turns until the color timer expires
 
 ---
 
-## \#getContinent
+## \#getContinent - [Continent](arguments#Continent)
 `This command is public`
 
 Continent
@@ -904,7 +918,7 @@ Continent
 
 ---
 
-## \#getDate
+## \#getDate - [long](arguments#long)
 `This command is public`
 
 Unix timestamp of date created
@@ -914,7 +928,7 @@ Unix timestamp of date created
 
 ---
 
-## \#getDaysSinceLastSpyReport
+## \#getDaysSinceLastSpyReport - [int](arguments#int)
 `This command is public`
 
 Days since a nation posted a spy report
@@ -924,7 +938,7 @@ Days since a nation posted a spy report
 
 ---
 
-## \#getDc_turn
+## \#getDc_turn - [int](arguments#int)
 `This command is public`
 
 The turn of the day (0-11) when their day change (DC) unit rebuy is available
@@ -934,7 +948,7 @@ The turn of the day (0-11) when their day change (DC) unit rebuy is available
 
 ---
 
-## \#getDef
+## \#getDef - [int](arguments#int)
 `This command is public`
 
 Number of active defensive wars
@@ -944,7 +958,7 @@ Number of active defensive wars
 
 ---
 
-## \#getDefending
+## \#getDefending - [int](arguments#int)
 `This command is public`
 
 Get the number of active defensive wars with a list of nations
@@ -958,7 +972,7 @@ Get the number of active defensive wars with a list of nations
 
 ---
 
-## \#getDomesticPolicy
+## \#getDomesticPolicy - [DomesticPolicy](arguments#DomesticPolicy)
 `This command is public`
 
 Domestic policy
@@ -968,7 +982,7 @@ Domestic policy
 
 ---
 
-## \#getDomesticPolicyAbsoluteTurn
+## \#getDomesticPolicyAbsoluteTurn - [long](arguments#long)
 `This command is public`
 
 The absolute turn the domestic policy change timer expires
@@ -978,7 +992,7 @@ The absolute turn the domestic policy change timer expires
 
 ---
 
-## \#getDomesticPolicyTurns
+## \#getDomesticPolicyTurns - [long](arguments#long)
 `This command is public`
 
 The number of turns until the domestic policy timer expires
@@ -988,7 +1002,7 @@ The number of turns until the domestic policy timer expires
 
 ---
 
-## \#getEnemies
+## \#getEnemies - [Set<Integer>](arguments#Set<Integer>)
 `This command is public`
 
 Set of nation ids fighting this nation
@@ -998,7 +1012,7 @@ Set of nation ids fighting this nation
 
 ---
 
-## \#getEnemyStrength
+## \#getEnemyStrength - [double](arguments#double)
 `This command is public`
 
 Estimated combined strength of the enemies its fighting
@@ -1008,7 +1022,7 @@ Estimated combined strength of the enemies its fighting
 
 ---
 
-## \#getEntered_vm
+## \#getEntered_vm - [long](arguments#long)
 `This command is public`
 
 Absolute turn number when entering Vacation Mode (VM)
@@ -1018,7 +1032,7 @@ Absolute turn number when entering Vacation Mode (VM)
 
 ---
 
-## \#getEspionageFullTurn
+## \#getEspionageFullTurn - [long](arguments#long)
 `This command is public`
 
 Absolute turn when full espionage slots will reset
@@ -1028,7 +1042,7 @@ Absolute turn when full espionage slots will reset
 
 ---
 
-## \#getFighting
+## \#getFighting - [int](arguments#int)
 `This command is public`
 
 Get the number of active wars with a list of nations
@@ -1042,7 +1056,7 @@ Get the number of active wars with a list of nations
 
 ---
 
-## \#getFreeBuildings
+## \#getFreeBuildings - [int](arguments#int)
 `This command is public`
 
 Get total free building slots in this nations cities
@@ -1052,7 +1066,7 @@ Get total free building slots in this nations cities
 
 ---
 
-## \#getFreeOffensiveSlots
+## \#getFreeOffensiveSlots - [int](arguments#int)
 `This command is public`
 
 Free offensive war slots
@@ -1062,7 +1076,7 @@ Free offensive war slots
 
 ---
 
-## \#getFreeProjectSlots
+## \#getFreeProjectSlots - [int](arguments#int)
 `This command is public`
 
 Number of free project slots
@@ -1072,7 +1086,7 @@ Number of free project slots
 
 ---
 
-## \#getGNI
+## \#getGNI - [double](arguments#double)
 `This command is public`
 
 Their gross income (GNI)
@@ -1082,7 +1096,7 @@ Their gross income (GNI)
 
 ---
 
-## \#getGroundStrength
+## \#getGroundStrength - [double](arguments#double)
 `This command is public`
 
 Effective ground strength with munitions, enemy air control, and daily rebuy
@@ -1100,7 +1114,7 @@ Effective ground strength with munitions, enemy air control, and daily rebuy
 
 ---
 
-## \#getId
+## \#getId - [int](arguments#int)
 `This command is public`
 
 The nation id
@@ -1110,7 +1124,7 @@ The nation id
 
 ---
 
-## \#getInfra
+## \#getInfra - [double](arguments#double)
 `This command is public`
 
 Total infra in all cities
@@ -1120,7 +1134,7 @@ Total infra in all cities
 
 ---
 
-## \#getLastUnitBuy
+## \#getLastUnitBuy - [Long](arguments#Long)
 Get unix timestamp of when a unit was purchased last
 
 **Arguments:**
@@ -1135,7 +1149,7 @@ Get unix timestamp of when a unit was purchased last
 
 ---
 
-## \#getLeader
+## \#getLeader - [String](arguments#String)
 `This command is public`
 
 Leader name
@@ -1145,7 +1159,7 @@ Leader name
 
 ---
 
-## \#getLeaving_vm
+## \#getLeaving_vm - [long](arguments#long)
 `This command is public`
 
 Absolute turn number when leaving Vacation Mode (VM)
@@ -1155,7 +1169,7 @@ Absolute turn number when leaving Vacation Mode (VM)
 
 ---
 
-## \#getLootRevenueTotal
+## \#getLootRevenueTotal - [double\[\]](arguments#double\[\])
 `This command is public`
 
 `No description provided`
@@ -1165,7 +1179,7 @@ Absolute turn number when leaving Vacation Mode (VM)
 
 ---
 
-## \#getMMR
+## \#getMMR - [String](arguments#String)
 `This command is public`
 
 Average military unit building capacity (unit mmr) in all cities as a whole number
@@ -1177,7 +1191,7 @@ Maximum is: 5553
 
 ---
 
-## \#getMMRBuildingArr
+## \#getMMRBuildingArr - [double\[\]](arguments#double\[\])
 `This command is public`
 
 Array of the average military buildings (building mmr) in all cities as a decimal
@@ -1189,7 +1203,7 @@ e.g. [5.0,5.0,5.0,3.0]
 
 ---
 
-## \#getMMRBuildingStr
+## \#getMMRBuildingStr - [String](arguments#String)
 `This command is public`
 
 The average military buildings (building mmr) in all cities as a whole number
@@ -1201,7 +1215,7 @@ Maximum is: 5553
 
 ---
 
-## \#getMaxOff
+## \#getMaxOff - [int](arguments#int)
 `This command is public`
 
 Maximum offensive war slots
@@ -1211,7 +1225,7 @@ Maximum offensive war slots
 
 ---
 
-## \#getMissiles
+## \#getMissiles - [int](arguments#int)
 `This command is public`
 
 Number of missiles
@@ -1221,7 +1235,7 @@ Number of missiles
 
 ---
 
-## \#getMoneyLooted
+## \#getMoneyLooted - [double](arguments#double)
 Total money looted
 
 `This command has no arguments`
@@ -1232,7 +1246,7 @@ Total money looted
 
 ---
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 The nation name
@@ -1242,7 +1256,7 @@ The nation name
 
 ---
 
-## \#getNation
+## \#getNation - [String](arguments#String)
 `This command is public`
 
 Nation Name
@@ -1252,7 +1266,7 @@ Nation Name
 
 ---
 
-## \#getNationUrl
+## \#getNationUrl - [String](arguments#String)
 `This command is public`
 
 Game url for nation
@@ -1262,7 +1276,7 @@ Game url for nation
 
 ---
 
-## \#getNation_id
+## \#getNation_id - [int](arguments#int)
 `This command is public`
 
 Nation ID
@@ -1272,7 +1286,7 @@ Nation ID
 
 ---
 
-## \#getNations
+## \#getNations - [int](arguments#int)
 `This command is public`
 
 Number of nations
@@ -1282,7 +1296,7 @@ Number of nations
 
 ---
 
-## \#getNukes
+## \#getNukes - [int](arguments#int)
 `This command is public`
 
 Number of nuclear weapons (nukes)
@@ -1292,7 +1306,7 @@ Number of nuclear weapons (nukes)
 
 ---
 
-## \#getNumDefWarsSince
+## \#getNumDefWarsSince - [int](arguments#int)
 `This command is public`
 
 Number of defensive wars since date
@@ -1306,7 +1320,7 @@ Number of defensive wars since date
 
 ---
 
-## \#getNumOffWarsSince
+## \#getNumOffWarsSince - [int](arguments#int)
 `This command is public`
 
 Number of offensive wars since date
@@ -1320,7 +1334,7 @@ Number of offensive wars since date
 
 ---
 
-## \#getNumProjects
+## \#getNumProjects - [int](arguments#int)
 `This command is public`
 
 Number of built projects
@@ -1330,7 +1344,7 @@ Number of built projects
 
 ---
 
-## \#getNumReports
+## \#getNumReports - [int](arguments#int)
 `This command is public`
 
 `No description provided`
@@ -1340,7 +1354,7 @@ Number of built projects
 
 ---
 
-## \#getNumWars
+## \#getNumWars - [int](arguments#int)
 `This command is public`
 
 Number of active offensive and defensive wars
@@ -1350,7 +1364,7 @@ Number of active offensive and defensive wars
 
 ---
 
-## \#getNumWarsAgainstActives
+## \#getNumWarsAgainstActives - [int](arguments#int)
 `This command is public`
 
 All time wars against active nations
@@ -1360,7 +1374,7 @@ All time wars against active nations
 
 ---
 
-## \#getNumWarsSince
+## \#getNumWarsSince - [int](arguments#int)
 `This command is public`
 
 Number of offensive and defensive wars since date
@@ -1374,7 +1388,7 @@ Number of offensive and defensive wars since date
 
 ---
 
-## \#getOff
+## \#getOff - [int](arguments#int)
 `This command is public`
 
 Number of active offensive wars
@@ -1384,7 +1398,7 @@ Number of active offensive wars
 
 ---
 
-## \#getOffSpySlots
+## \#getOffSpySlots - [int](arguments#int)
 `This command is public`
 
 Total offensive espionage spy slots
@@ -1394,7 +1408,7 @@ Total offensive espionage spy slots
 
 ---
 
-## \#getOnlineStatus
+## \#getOnlineStatus - [OnlineStatus](arguments#OnlineStatus)
 `This command is public`
 
 Discord online status
@@ -1404,7 +1418,7 @@ Discord online status
 
 ---
 
-## \#getPopulation
+## \#getPopulation - [int](arguments#int)
 `This command is public`
 
 Total population in all cities
@@ -1414,7 +1428,7 @@ Total population in all cities
 
 ---
 
-## \#getPosition
+## \#getPosition - [int](arguments#int)
 `This command is public`
 
 Raw positional value (0 = remove, 1 = app, 2 = member, 3 = officer 4 = heir, 5 = leader)
@@ -1424,7 +1438,7 @@ Raw positional value (0 = remove, 1 = app, 2 = member, 3 = officer 4 = heir, 5 =
 
 ---
 
-## \#getPositionEnum
+## \#getPositionEnum - [Rank](arguments#Rank)
 `This command is public`
 
 Alliance position enum id
@@ -1440,7 +1454,7 @@ Alliance position enum id
 
 ---
 
-## \#getPositionLevel
+## \#getPositionLevel - [int](arguments#int)
 `This command is public`
 
 Alliance unique id of the position level
@@ -1451,7 +1465,7 @@ As shown in the position edit page
 
 ---
 
-## \#getProjectAbsoluteTurn
+## \#getProjectAbsoluteTurn - [Long](arguments#Long)
 `This command is public`
 
 Turn epoch when project timer expires
@@ -1461,7 +1475,7 @@ Turn epoch when project timer expires
 
 ---
 
-## \#getProjectBitMask
+## \#getProjectBitMask - [long](arguments#long)
 `This command is public`
 
 The projects built as a bitmask
@@ -1471,7 +1485,7 @@ The projects built as a bitmask
 
 ---
 
-## \#getProjectTurns
+## \#getProjectTurns - [long](arguments#long)
 `This command is public`
 
 Turns left on the project timer before being able to buy a project
@@ -1481,7 +1495,7 @@ Turns left on the project timer before being able to buy a project
 
 ---
 
-## \#getProjects
+## \#getProjects - [Set<Project>](arguments#Set<Project>)
 Set of projects this nation has
 
 `This command has no arguments`
@@ -1492,7 +1506,7 @@ Set of projects this nation has
 
 ---
 
-## \#getRads
+## \#getRads - [double](arguments#double)
 `This command is public`
 
 The radiation level of the nation
@@ -1502,7 +1516,7 @@ The radiation level of the nation
 
 ---
 
-## \#getRelativeStrength
+## \#getRelativeStrength - [double](arguments#double)
 `This command is public`
 
 Relative strength compared to enemies its fighting (1 = equal)
@@ -1512,7 +1526,7 @@ Relative strength compared to enemies its fighting (1 = equal)
 
 ---
 
-## \#getResource
+## \#getResource - [double](arguments#double)
 `This command is public`
 
 Gets a resource amount from a map of resources
@@ -1530,7 +1544,7 @@ Gets a resource amount from a map of resources
 
 ---
 
-## \#getResourceValue
+## \#getResourceValue - [double](arguments#double)
 `This command is public`
 
 Gets the total resource value for a map of resources
@@ -1544,7 +1558,7 @@ Gets the total resource value for a map of resources
 
 ---
 
-## \#getRevenueConverted
+## \#getRevenueConverted - [double](arguments#double)
 `This command is public`
 
 Daily revenue value of nation
@@ -1554,7 +1568,7 @@ Daily revenue value of nation
 
 ---
 
-## \#getScore
+## \#getScore - [double](arguments#double)
 `This command is public`
 
 Nation Score (ns)
@@ -1564,7 +1578,7 @@ Nation Score (ns)
 
 ---
 
-## \#getShipPct
+## \#getShipPct - [double](arguments#double)
 `This command is public`
 
 Decimal ratio of ships a nation has out of their maximum (between 0 and 1)
@@ -1574,7 +1588,7 @@ Decimal ratio of ships a nation has out of their maximum (between 0 and 1)
 
 ---
 
-## \#getShips
+## \#getShips - [int](arguments#int)
 `This command is public`
 
 Number of navy ships
@@ -1584,7 +1598,7 @@ Number of navy ships
 
 ---
 
-## \#getSoldierPct
+## \#getSoldierPct - [double](arguments#double)
 `This command is public`
 
 Decimal ratio of soldiers a nation has out of their maximum (between 0 and 1)
@@ -1594,7 +1608,7 @@ Decimal ratio of soldiers a nation has out of their maximum (between 0 and 1)
 
 ---
 
-## \#getSoldiers
+## \#getSoldiers - [int](arguments#int)
 `This command is public`
 
 Number of soldiers
@@ -1604,7 +1618,7 @@ Number of soldiers
 
 ---
 
-## \#getSpies
+## \#getSpies - [int](arguments#int)
 `This command is public`
 
 Most recent spy count
@@ -1614,7 +1628,7 @@ Most recent spy count
 
 ---
 
-## \#getSpyCap
+## \#getSpyCap - [int](arguments#int)
 `This command is public`
 
 Maximum spies a nation can have
@@ -1624,7 +1638,7 @@ Maximum spies a nation can have
 
 ---
 
-## \#getSpyReportsToday
+## \#getSpyReportsToday - [int](arguments#int)
 `This command is public`
 
 How many spy reports they have posted today
@@ -1634,17 +1648,21 @@ How many spy reports they have posted today
 
 ---
 
-## \#getStrength
+## \#getStrength - [double](arguments#double)
 `This command is public`
 
 Military strength (1 plane = 1)
 
-`This command has no arguments`
+**Arguments:**
+
+`<mmr>` - [MMRDouble](arguments#mmrdouble)
+
+> 4 decimal numbers representing barracks, factory, hangar, drydock
 
 
 ---
 
-## \#getStrongestEnemy
+## \#getStrongestEnemy - [double](arguments#double)
 `This command is public`
 
 Effective strength of the strongest nation this nation is fighting
@@ -1654,7 +1672,7 @@ Effective strength of the strongest nation this nation is fighting
 
 ---
 
-## \#getStrongestEnemyOfScore
+## \#getStrongestEnemyOfScore - [double](arguments#double)
 `This command is public`
 
 Get the effective military strength of the strongegst nation within the provided score range
@@ -1670,7 +1688,7 @@ Get the effective military strength of the strongegst nation within the provided
 
 ---
 
-## \#getStrongestEnemyRelative
+## \#getStrongestEnemyRelative - [double](arguments#double)
 `This command is public`
 
 Relative strength of the strongest nation this nation is fighting (1 = equal)
@@ -1680,7 +1698,7 @@ Relative strength of the strongest nation this nation is fighting (1 = equal)
 
 ---
 
-## \#getStrongestOffEnemyOfScore
+## \#getStrongestOffEnemyOfScore - [double](arguments#double)
 `This command is public`
 
 Effective strength of the strongest nation this nation is attacking (offensive war)
@@ -1696,7 +1714,7 @@ Effective strength of the strongest nation this nation is attacking (offensive w
 
 ---
 
-## \#getTankPct
+## \#getTankPct - [double](arguments#double)
 `This command is public`
 
 Decimal ratio of tanks a nation has out of their maximum (between 0 and 1)
@@ -1706,7 +1724,7 @@ Decimal ratio of tanks a nation has out of their maximum (between 0 and 1)
 
 ---
 
-## \#getTanks
+## \#getTanks - [int](arguments#int)
 `This command is public`
 
 Number of tanks
@@ -1716,7 +1734,7 @@ Number of tanks
 
 ---
 
-## \#getTax_id
+## \#getTax_id - [int](arguments#int)
 `This command is public`
 
 ID of their in-game tax rate bracket
@@ -1726,7 +1744,7 @@ ID of their in-game tax rate bracket
 
 ---
 
-## \#getTotalLand
+## \#getTotalLand - [double](arguments#double)
 `This command is public`
 
 Total land in their cities
@@ -1736,7 +1754,7 @@ Total land in their cities
 
 ---
 
-## \#getTreasureBonusPct
+## \#getTreasureBonusPct - [double](arguments#double)
 `This command is public`
 
 Treasure bonus decimal percent
@@ -1746,7 +1764,7 @@ Treasure bonus decimal percent
 
 ---
 
-## \#getTurnsFromDC
+## \#getTurnsFromDC - [int](arguments#int)
 `This command is public`
 
 `No description provided`
@@ -1756,7 +1774,7 @@ Treasure bonus decimal percent
 
 ---
 
-## \#getTurnsTillDC
+## \#getTurnsTillDC - [int](arguments#int)
 `This command is public`
 
 Turns remaining until their day change (DC)
@@ -1766,8 +1784,10 @@ Turns remaining until their day change (DC)
 
 ---
 
-## \#getUnits
-Get units at a specific date
+## \#getUnits - [int](arguments#int)
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1775,17 +1795,10 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](arguments#long)
-
-> A whole number
-
-**Permission:**
-
-- [Role(MILCOM)](permissions#role)
 
 ---
 
-## \#getUserAgeDays
+## \#getUserAgeDays - [double](arguments#double)
 `This command is public`
 
 Age of discord account in days
@@ -1795,7 +1808,7 @@ Age of discord account in days
 
 ---
 
-## \#getUserAgeMs
+## \#getUserAgeMs - [long](arguments#long)
 `This command is public`
 
 Age of discord account in milliseconds
@@ -1805,7 +1818,7 @@ Age of discord account in milliseconds
 
 ---
 
-## \#getUserDiscriminator
+## \#getUserDiscriminator - [String](arguments#String)
 `This command is public`
 
 The registered discord username and user discriminator
@@ -1815,7 +1828,7 @@ The registered discord username and user discriminator
 
 ---
 
-## \#getUserId
+## \#getUserId - [Long](arguments#Long)
 `This command is public`
 
 The registered discord user id
@@ -1825,7 +1838,7 @@ The registered discord user id
 
 ---
 
-## \#getUserMention
+## \#getUserMention - [String](arguments#String)
 `This command is public`
 
 The registered discord user mention (or null)
@@ -1835,7 +1848,7 @@ The registered discord user mention (or null)
 
 ---
 
-## \#getVacationTurnsElapsed
+## \#getVacationTurnsElapsed - [int](arguments#int)
 `This command is public`
 
 Number of turns since entering Vacation Mode (VM)
@@ -1845,7 +1858,7 @@ Number of turns since entering Vacation Mode (VM)
 
 ---
 
-## \#getVm_turns
+## \#getVm_turns - [int](arguments#int)
 `This command is public`
 
 Number of turns in Vacation Mode (VM)
@@ -1855,7 +1868,7 @@ Number of turns in Vacation Mode (VM)
 
 ---
 
-## \#getWarPolicy
+## \#getWarPolicy - [WarPolicy](arguments#WarPolicy)
 `This command is public`
 
 War policy
@@ -1865,7 +1878,7 @@ War policy
 
 ---
 
-## \#getWarPolicyAbsoluteTurn
+## \#getWarPolicyAbsoluteTurn - [long](arguments#long)
 `This command is public`
 
 The absolute turn the war policy change timer expires
@@ -1875,7 +1888,7 @@ The absolute turn the war policy change timer expires
 
 ---
 
-## \#getWarPolicyTurns
+## \#getWarPolicyTurns - [long](arguments#long)
 `This command is public`
 
 The number of turns until the war policy timer expires
@@ -1885,7 +1898,7 @@ The number of turns until the war policy timer expires
 
 ---
 
-## \#getWars_lost
+## \#getWars_lost - [int](arguments#int)
 `This command is public`
 
 Total wars lost
@@ -1895,7 +1908,7 @@ Total wars lost
 
 ---
 
-## \#getWars_won
+## \#getWars_won - [int](arguments#int)
 `This command is public`
 
 Total wars won
@@ -1905,7 +1918,7 @@ Total wars won
 
 ---
 
-## \#hasAllPermission
+## \#hasAllPermission - [boolean](arguments#boolean)
 `This command is public`
 
 Check if the nation has all permissions
@@ -1919,7 +1932,7 @@ Check if the nation has all permissions
 
 ---
 
-## \#hasAnyPermission
+## \#hasAnyPermission - [boolean](arguments#boolean)
 `This command is public`
 
 Check if the nation has any permissions
@@ -1933,7 +1946,7 @@ Check if the nation has any permissions
 
 ---
 
-## \#hasBoughtAircraftToday
+## \#hasBoughtAircraftToday - [boolean](arguments#boolean)
 `This command is public`
 
 purchased aircraft today
@@ -1943,7 +1956,7 @@ purchased aircraft today
 
 ---
 
-## \#hasBoughtMissileToday
+## \#hasBoughtMissileToday - [boolean](arguments#boolean)
 `This command is public`
 
 purchased missiles today
@@ -1953,7 +1966,7 @@ purchased missiles today
 
 ---
 
-## \#hasBoughtNukeToday
+## \#hasBoughtNukeToday - [boolean](arguments#boolean)
 `This command is public`
 
 purchased nuclear weapons today
@@ -1963,7 +1976,7 @@ purchased nuclear weapons today
 
 ---
 
-## \#hasBoughtShipsToday
+## \#hasBoughtShipsToday - [boolean](arguments#boolean)
 `This command is public`
 
 purchased ships today
@@ -1973,7 +1986,7 @@ purchased ships today
 
 ---
 
-## \#hasBoughtSoldiersToday
+## \#hasBoughtSoldiersToday - [boolean](arguments#boolean)
 `This command is public`
 
 purchased soldiers today
@@ -1983,7 +1996,7 @@ purchased soldiers today
 
 ---
 
-## \#hasBoughtSpiesToday
+## \#hasBoughtSpiesToday - [boolean](arguments#boolean)
 `This command is public`
 
 purchased spies today
@@ -1993,7 +2006,7 @@ purchased spies today
 
 ---
 
-## \#hasBoughtTanksToday
+## \#hasBoughtTanksToday - [boolean](arguments#boolean)
 `This command is public`
 
 purchased tanks today
@@ -2003,7 +2016,7 @@ purchased tanks today
 
 ---
 
-## \#hasBounty
+## \#hasBounty - [boolean](arguments#boolean)
 `This command is public`
 
 Has any bounties placed on them to defeat them in war or detonate a nuke
@@ -2013,7 +2026,7 @@ Has any bounties placed on them to defeat them in war or detonate a nuke
 
 ---
 
-## \#hasNukeBounty
+## \#hasNukeBounty - [boolean](arguments#boolean)
 `This command is public`
 
 Has any bounties placed on them to detonate a nuke
@@ -2023,7 +2036,7 @@ Has any bounties placed on them to detonate a nuke
 
 ---
 
-## \#hasPermission
+## \#hasPermission - [boolean](arguments#boolean)
 `This command is public`
 
 Check if the nation has a permissions
@@ -2037,7 +2050,7 @@ Check if the nation has a permissions
 
 ---
 
-## \#hasPriorBan
+## \#hasPriorBan - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation has a previous ban attached to their nation or discord id
@@ -2047,7 +2060,7 @@ If this nation has a previous ban attached to their nation or discord id
 
 ---
 
-## \#hasProject
+## \#hasProject - [boolean](arguments#boolean)
 `This command is public`
 
 If the nation has a project
@@ -2061,7 +2074,7 @@ If the nation has a project
 
 ---
 
-## \#hasProjects
+## \#hasProjects - [boolean](arguments#boolean)
 `This command is public`
 
 If the nation has all of the specified projects
@@ -2077,7 +2090,7 @@ If the nation has all of the specified projects
 
 ---
 
-## \#hasTreasure
+## \#hasTreasure - [boolean](arguments#boolean)
 `This command is public`
 
 If the nation has the treasure
@@ -2087,7 +2100,7 @@ If the nation has the treasure
 
 ---
 
-## \#hasUnitBuyToday
+## \#hasUnitBuyToday - [boolean](arguments#boolean)
 `This command is public`
 
 If there is remaining purchase for a unit today
@@ -2101,7 +2114,7 @@ If there is remaining purchase for a unit today
 
 ---
 
-## \#hasUnsetMil
+## \#hasUnsetMil - [boolean](arguments#boolean)
 `This command is public`
 
 If they have undefined military values
@@ -2111,7 +2124,7 @@ If they have undefined military values
 
 ---
 
-## \#hasWarBounty
+## \#hasWarBounty - [boolean](arguments#boolean)
 `This command is public`
 
 Has any bounties placed on them to defeat them in war
@@ -2121,7 +2134,7 @@ Has any bounties placed on them to defeat them in war
 
 ---
 
-## \#infraAttackModifier
+## \#infraAttackModifier - [double](arguments#double)
 `This command is public`
 
 The modifier for infra damage
@@ -2135,7 +2148,7 @@ The modifier for infra damage
 
 ---
 
-## \#infraDefendModifier
+## \#infraDefendModifier - [double](arguments#double)
 `This command is public`
 
 The modifier for infra damage
@@ -2149,7 +2162,7 @@ The modifier for infra damage
 
 ---
 
-## \#isAllianceColor
+## \#isAllianceColor - [boolean](arguments#boolean)
 `This command is public`
 
 If nation color matches the alliance color
@@ -2159,7 +2172,7 @@ If nation color matches the alliance color
 
 ---
 
-## \#isAttackingEnemyOfCities
+## \#isAttackingEnemyOfCities - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation has an offensive war against an enemy in the provided city range
@@ -2175,7 +2188,7 @@ If this nation has an offensive war against an enemy in the provided city range
 
 ---
 
-## \#isAttackingEnemyOfScore
+## \#isAttackingEnemyOfScore - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation has an offensive war against an enemy in the provided score range
@@ -2191,7 +2204,7 @@ If this nation has an offensive war against an enemy in the provided score range
 
 ---
 
-## \#isBanEvading
+## \#isBanEvading - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation has a ban attached to their nation or discord id that has not expired
@@ -2201,7 +2214,7 @@ If this nation has a ban attached to their nation or discord id that has not exp
 
 ---
 
-## \#isBeige
+## \#isBeige - [boolean](arguments#boolean)
 `This command is public`
 
 If nation color is beige
@@ -2211,7 +2224,7 @@ If nation color is beige
 
 ---
 
-## \#isBlitzkrieg
+## \#isBlitzkrieg - [boolean](arguments#boolean)
 `This command is public`
 
 Whether their war policy is blitzkrieg and within the first 12 turns of switching to it
@@ -2221,7 +2234,7 @@ Whether their war policy is blitzkrieg and within the first 12 turns of switchin
 
 ---
 
-## \#isBlockaded
+## \#isBlockaded - [boolean](arguments#boolean)
 `This command is public`
 
 If blockaded by navy ships in-game
@@ -2231,7 +2244,7 @@ If blockaded by navy ships in-game
 
 ---
 
-## \#isBlockader
+## \#isBlockader - [boolean](arguments#boolean)
 `This command is public`
 
 If blockading a nation in-game with navy ships
@@ -2241,7 +2254,7 @@ If blockading a nation in-game with navy ships
 
 ---
 
-## \#isDefendingEnemyOfCities
+## \#isDefendingEnemyOfCities - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation has a defensive war from an enemy in the provided city range
@@ -2257,7 +2270,7 @@ If this nation has a defensive war from an enemy in the provided city range
 
 ---
 
-## \#isEnemy
+## \#isEnemy - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation is in the enemies coalition
@@ -2267,7 +2280,7 @@ If this nation is in the enemies coalition
 
 ---
 
-## \#isEspionageAvailable
+## \#isEspionageAvailable - [boolean](arguments#boolean)
 `This command is public`
 
 If there are remaining espionage slots
@@ -2277,7 +2290,7 @@ If there are remaining espionage slots
 
 ---
 
-## \#isEspionageFull
+## \#isEspionageFull - [boolean](arguments#boolean)
 `This command is public`
 
 If espionage slots are full
@@ -2287,7 +2300,7 @@ If espionage slots are full
 
 ---
 
-## \#isFightingActive
+## \#isFightingActive - [boolean](arguments#boolean)
 `This command is public`
 
 If fighting a war against another active nation
@@ -2297,7 +2310,7 @@ If fighting a war against another active nation
 
 ---
 
-## \#isFightingEnemyOfCities
+## \#isFightingEnemyOfCities - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation has an war with an enemy in the provided city range
@@ -2313,7 +2326,7 @@ If this nation has an war with an enemy in the provided city range
 
 ---
 
-## \#isFightingEnemyOfScore
+## \#isFightingEnemyOfScore - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation has a war with an enemy in the provided score range
@@ -2329,7 +2342,7 @@ If this nation has a war with an enemy in the provided score range
 
 ---
 
-## \#isGray
+## \#isGray - [boolean](arguments#boolean)
 `This command is public`
 
 If nation color is gray
@@ -2339,7 +2352,7 @@ If nation color is gray
 
 ---
 
-## \#isIn
+## \#isIn - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation is in a nation list
@@ -2353,7 +2366,7 @@ If this nation is in a nation list
 
 ---
 
-## \#isInAllianceGuild
+## \#isInAllianceGuild - [boolean](arguments#boolean)
 `This command is public`
 
 If in the discord guild for their alliance
@@ -2363,7 +2376,7 @@ If in the discord guild for their alliance
 
 ---
 
-## \#isInMilcomGuild
+## \#isInMilcomGuild - [boolean](arguments#boolean)
 `This command is public`
 
 If in the milcom discord guild for their alliance
@@ -2373,7 +2386,7 @@ If in the milcom discord guild for their alliance
 
 ---
 
-## \#isInSpyRange
+## \#isInSpyRange - [boolean](arguments#boolean)
 `This command is public`
 
 If a specified nation is within this nations espionage range
@@ -2387,7 +2400,7 @@ If a specified nation is within this nations espionage range
 
 ---
 
-## \#isInWarRange
+## \#isInWarRange - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation is in war declare range of the current attacking nation
@@ -2397,7 +2410,7 @@ If this nation is in war declare range of the current attacking nation
 
 ---
 
-## \#isOnline
+## \#isOnline - [boolean](arguments#boolean)
 `This command is public`
 
 If online ingame or discord
@@ -2407,7 +2420,7 @@ If online ingame or discord
 
 ---
 
-## \#isPowered
+## \#isPowered - [boolean](arguments#boolean)
 `This command is public`
 
 Are any cities powered
@@ -2417,7 +2430,7 @@ Are any cities powered
 
 ---
 
-## \#isReroll
+## \#isReroll - [int](arguments#int)
 `This command is public`
 
 Returns self nation ID if the nation is a reroll, otherwise 0
@@ -2427,7 +2440,7 @@ Returns self nation ID if the nation is a reroll, otherwise 0
 
 ---
 
-## \#isTaxable
+## \#isTaxable - [boolean](arguments#boolean)
 `This command is public`
 
 If the nation is taxable
@@ -2437,7 +2450,7 @@ If the nation is taxable
 
 ---
 
-## \#isVerified
+## \#isVerified - [boolean](arguments#boolean)
 `This command is public`
 
 If registered with Locutus
@@ -2447,7 +2460,7 @@ If registered with Locutus
 
 ---
 
-## \#lastBankDeposit
+## \#lastBankDeposit - [long](arguments#long)
 `This command is public`
 
 Unix timestamp when last deposited in a bank
@@ -2457,7 +2470,7 @@ Unix timestamp when last deposited in a bank
 
 ---
 
-## \#login_daychange
+## \#login_daychange - [double](arguments#double)
 `This command is public`
 
 Decimal pct of times they login during UTC daychange
@@ -2467,7 +2480,7 @@ Decimal pct of times they login during UTC daychange
 
 ---
 
-## \#lootModifier
+## \#lootModifier - [double](arguments#double)
 `This command is public`
 
 The modifier for loot given when they are defeated in war
@@ -2477,7 +2490,7 @@ The modifier for loot given when they are defeated in war
 
 ---
 
-## \#lootTotal
+## \#lootTotal - [double](arguments#double)
 `This command is public`
 
 Estimated loot value including aliance bank loot when defeated in a raid war based on last war loss or espionage
@@ -2487,7 +2500,7 @@ Estimated loot value including aliance bank loot when defeated in a raid war bas
 
 ---
 
-## \#looterModifier
+## \#looterModifier - [double](arguments#double)
 `This command is public`
 
 The modifier for loot given when they defeat an enemy in war
@@ -2499,7 +2512,7 @@ The modifier for loot given when they defeat an enemy in war
 
 ---
 
-## \#lostInactiveWar
+## \#lostInactiveWar - [boolean](arguments#boolean)
 `This command is public`
 
 If this nation is not daily active and lost their most recent war
@@ -2509,7 +2522,7 @@ If this nation is not daily active and lost their most recent war
 
 ---
 
-## \#maxBountyValue
+## \#maxBountyValue - [double](arguments#double)
 `This command is public`
 
 Maximum total bounty placed on them of any type
@@ -2519,7 +2532,7 @@ Maximum total bounty placed on them of any type
 
 ---
 
-## \#maxCityInfra
+## \#maxCityInfra - [double](arguments#double)
 `This command is public`
 
 The infra level of their highest city
@@ -2529,7 +2542,7 @@ The infra level of their highest city
 
 ---
 
-## \#maxWarBountyValue
+## \#maxWarBountyValue - [double](arguments#double)
 `This command is public`
 
 Maximum total bounty placed on them of any war type
@@ -2539,7 +2552,7 @@ Maximum total bounty placed on them of any war type
 
 ---
 
-## \#militaryValue
+## \#militaryValue - [double](arguments#double)
 `This command is public`
 
 Total monetary value of military units
@@ -2549,7 +2562,7 @@ Total monetary value of military units
 
 ---
 
-## \#minWarResistance
+## \#minWarResistance - [int](arguments#int)
 `This command is public`
 
 Minimum resistance of self in current active wars
@@ -2559,7 +2572,7 @@ Minimum resistance of self in current active wars
 
 ---
 
-## \#minWarResistancePlusMap
+## \#minWarResistancePlusMap - [int](arguments#int)
 `This command is public`
 
 Minimum resistance of self in current active wars, assuming the enemy translates their MAP into ground/naval with guaranteed IT
@@ -2569,7 +2582,7 @@ Minimum resistance of self in current active wars, assuming the enemy translates
 
 ---
 
-## \#nukeBountyValue
+## \#nukeBountyValue - [double](arguments#double)
 `This command is public`
 
 Sum of all nuke bounties placed on them
@@ -2579,7 +2592,7 @@ Sum of all nuke bounties placed on them
 
 ---
 
-## \#ordinaryBountyValue
+## \#ordinaryBountyValue - [double](arguments#double)
 `This command is public`
 
 Sum of all ordinary bounties placed on them
@@ -2589,7 +2602,7 @@ Sum of all ordinary bounties placed on them
 
 ---
 
-## \#projectSlots
+## \#projectSlots - [int](arguments#int)
 `This command is public`
 
 Total project slots (used + unused)
@@ -2599,7 +2612,7 @@ Total project slots (used + unused)
 
 ---
 
-## \#raidBountyValue
+## \#raidBountyValue - [double](arguments#double)
 `This command is public`
 
 Sum of all raid bounties placed on them
@@ -2609,7 +2622,7 @@ Sum of all raid bounties placed on them
 
 ---
 
-## \#treasureDays
+## \#treasureDays - [long](arguments#long)
 `This command is public`
 
 How many days the treasure is in said nation

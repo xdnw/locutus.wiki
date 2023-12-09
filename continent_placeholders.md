@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#canBuild
+## \#canBuild - [boolean](arguments#boolean)
 `This command is public`
 
 If the given building can be built on this continent
@@ -40,7 +40,7 @@ If the given building can be built on this continent
 
 ---
 
-## \#getAverage
+## \#getAverage - [double](arguments#double)
 `This command is public`
 
 Returns the total value of the given attribute per nation
@@ -60,7 +60,7 @@ Returns the total value of the given attribute per nation
 
 ---
 
-## \#getAveragePer
+## \#getAveragePer - [double](arguments#double)
 `This command is public`
 
 Returns the average value of the given attribute per another attribute (such as cities)
@@ -82,7 +82,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getBuildings
+## \#getBuildings - [Set<Building>](arguments#Set<Building>)
 `This command is public`
 
 Returns the buildings that are available on this continent
@@ -92,7 +92,7 @@ Returns the buildings that are available on this continent
 
 ---
 
-## \#getFoodRatio
+## \#getFoodRatio - [double](arguments#double)
 `This command is public`
 
 Returns the food production ratio for this continent (0.0 - 1.0)
@@ -102,7 +102,7 @@ Returns the food production ratio for this continent (0.0 - 1.0)
 
 ---
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 Returns the name of the continent
@@ -112,7 +112,7 @@ Returns the name of the continent
 
 ---
 
-## \#getNumNations
+## \#getNumNations - [int](arguments#int)
 `This command is public`
 
 Number of nations on this continent
@@ -126,7 +126,7 @@ Number of nations on this continent
 
 ---
 
-## \#getRadIndex
+## \#getRadIndex - [double](arguments#double)
 `This command is public`
 
 Returns the radiation index for this continent
@@ -136,7 +136,7 @@ Returns the radiation index for this continent
 
 ---
 
-## \#getResources
+## \#getResources - [List<ResourceType>](arguments#List<ResourceType>)
 `This command is public`
 
 The resources that are available on this continent
@@ -146,7 +146,7 @@ The resources that are available on this continent
 
 ---
 
-## \#getSeasonModifier
+## \#getSeasonModifier - [double](arguments#double)
 `This command is public`
 
 Returns the season modifier for this continent
@@ -156,7 +156,7 @@ Returns the season modifier for this continent
 
 ---
 
-## \#getSeasonModifierDate
+## \#getSeasonModifierDate - [double](arguments#double)
 `This command is public`
 
 Returns the season modifier for this continent at the given date
@@ -170,7 +170,7 @@ Returns the season modifier for this continent at the given date
 
 ---
 
-## \#getTotal
+## \#getTotal - [double](arguments#double)
 `This command is public`
 
 Returns the total value of the given attribute for the nations
@@ -190,7 +190,7 @@ Returns the total value of the given attribute for the nations
 
 ---
 
-## \#hasResource
+## \#hasResource - [boolean](arguments#boolean)
 `This command is public`
 
 If this continent has the given resource
@@ -204,7 +204,7 @@ If this continent has the given resource
 
 ---
 
-## \#isNorth
+## \#isNorth - [boolean](arguments#boolean)
 `This command is public`
 
 If this continent is in the northern hemisphere

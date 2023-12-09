@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getMapUsed
+## \#getMapUsed - [int](arguments#int)
 `This command is public`
 
 The Military Action Points (MAP) used for this attack type
@@ -36,7 +36,7 @@ The Military Action Points (MAP) used for this attack type
 
 ---
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 The name of this attack type
@@ -46,7 +46,7 @@ The name of this attack type
 
 ---
 
-## \#getResistance
+## \#getResistance - [int](arguments#int)
 `This command is public`
 
 Resistance points dealt for an attack with the given success types
@@ -60,7 +60,7 @@ Resistance points dealt for an attack with the given success types
 
 ---
 
-## \#getResistanceIT
+## \#getResistanceIT - [int](arguments#int)
 `This command is public`
 
 Resistance points dealt for a successful attack
@@ -70,7 +70,7 @@ Resistance points dealt for a successful attack
 
 ---
 
-## \#isVictory
+## \#isVictory - [boolean](arguments#boolean)
 `This command is public`
 
 If this attack type is a victory

@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getAmount
+## \#getAmount - [long](arguments#long)
 `This command is public`
 
 The amount of the bounty
@@ -36,7 +36,7 @@ The amount of the bounty
 
 ---
 
-## \#getDate
+## \#getDate - [long](arguments#long)
 `This command is public`
 
 Get the date this bounty was posted (epoch milliseconds)
@@ -46,7 +46,7 @@ Get the date this bounty was posted (epoch milliseconds)
 
 ---
 
-## \#getId
+## \#getId - [int](arguments#int)
 `This command is public`
 
 Get the id of this bounty
@@ -56,7 +56,7 @@ Get the id of this bounty
 
 ---
 
-## \#getNationId
+## \#getNationId - [int](arguments#int)
 `This command is public`
 
 Get the nation id of the bounty
@@ -66,7 +66,7 @@ Get the nation id of the bounty
 
 ---
 
-## \#getPostedBy
+## \#getPostedBy - [int](arguments#int)
 `This command is public`
 
 The nation id posting the bounty (if any)
@@ -76,7 +76,7 @@ The nation id posting the bounty (if any)
 
 ---
 
-## \#getType
+## \#getType - [WarType](arguments#WarType)
 `This command is public`
 
 The type of bounty

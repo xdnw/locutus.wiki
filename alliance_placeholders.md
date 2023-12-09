@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#countNations
+## \#countNations - [int](arguments#int)
 `This command is public`
 
 Count of nations in alliance matching a filter
@@ -40,7 +40,7 @@ Count of nations in alliance matching a filter
 
 ---
 
-## \#exponentialCityStrength
+## \#exponentialCityStrength - [double](arguments#double)
 `This command is public`
 
 `No description provided`
@@ -54,7 +54,7 @@ Count of nations in alliance matching a filter
 
 ---
 
-## \#getAcronym
+## \#getAcronym - [String](arguments#String)
 `This command is public`
 
 `No description provided`
@@ -64,7 +64,7 @@ Count of nations in alliance matching a filter
 
 ---
 
-## \#getAlliance_id
+## \#getAlliance_id - [int](arguments#int)
 `This command is public`
 
 `No description provided`
@@ -74,7 +74,7 @@ Count of nations in alliance matching a filter
 
 ---
 
-## \#getAverage
+## \#getAverage - [double](arguments#double)
 `This command is public`
 
 Average of nation attribute for specific nations in alliance
@@ -94,7 +94,7 @@ Average of nation attribute for specific nations in alliance
 
 ---
 
-## \#getAveragePer
+## \#getAveragePer - [double](arguments#double)
 `This command is public`
 
 Returns the average value of the given attribute per another attribute (such as cities)
@@ -116,7 +116,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getColor
+## \#getColor - [NationColor](arguments#NationColor)
 `This command is public`
 
 `No description provided`
@@ -126,7 +126,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getDateCreated
+## \#getDateCreated - [long](arguments#long)
 `This command is public`
 
 `No description provided`
@@ -136,7 +136,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getDiscord_link
+## \#getDiscord_link - [String](arguments#String)
 `This command is public`
 
 `No description provided`
@@ -146,7 +146,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getFlag
+## \#getFlag - [String](arguments#String)
 `This command is public`
 
 `No description provided`
@@ -156,7 +156,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getForum_link
+## \#getForum_link - [String](arguments#String)
 `This command is public`
 
 `No description provided`
@@ -166,7 +166,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getId
+## \#getId - [int](arguments#int)
 `This command is public`
 
 `No description provided`
@@ -176,7 +176,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 `No description provided`
@@ -186,7 +186,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getNumTreasures
+## \#getNumTreasures - [int](arguments#int)
 `This command is public`
 
 Number of treasures in the alliance
@@ -196,7 +196,7 @@ Number of treasures in the alliance
 
 ---
 
-## \#getNumWarsSince
+## \#getNumWarsSince - [int](arguments#int)
 `This command is public`
 
 Number of offensive and defensive wars since date
@@ -210,7 +210,7 @@ Number of offensive and defensive wars since date
 
 ---
 
-## \#getRank
+## \#getRank - [int](arguments#int)
 `This command is public`
 
 Rank by score
@@ -224,7 +224,7 @@ Rank by score
 
 ---
 
-## \#getResource
+## \#getResource - [double](arguments#double)
 `This command is public`
 
 Gets a resource amount from a map of resources
@@ -242,7 +242,7 @@ Gets a resource amount from a map of resources
 
 ---
 
-## \#getResourceValue
+## \#getResourceValue - [double](arguments#double)
 `This command is public`
 
 Gets the total resource value for a map of resources
@@ -256,7 +256,7 @@ Gets the total resource value for a map of resources
 
 ---
 
-## \#getRevenue
+## \#getRevenue - [Map<ResourceType, Double>](arguments#Map<ResourceType, Double>)
 `This command is public`
 
 Revenue of taxable alliance members
@@ -266,7 +266,7 @@ Revenue of taxable alliance members
 
 ---
 
-## \#getScore
+## \#getScore - [double](arguments#double)
 `This command is public`
 
 `No description provided`
@@ -280,7 +280,7 @@ Revenue of taxable alliance members
 
 ---
 
-## \#getTotal
+## \#getTotal - [double](arguments#double)
 `This command is public`
 
 Sum of nation attribute for specific nations in alliance
@@ -300,7 +300,7 @@ Sum of nation attribute for specific nations in alliance
 
 ---
 
-## \#getTreasureBonus
+## \#getTreasureBonus - [double](arguments#double)
 `This command is public`
 
 Treasure bonus (decimal percent between 0-1)
@@ -310,7 +310,7 @@ Treasure bonus (decimal percent between 0-1)
 
 ---
 
-## \#getTreatiedAllies
+## \#getTreatiedAllies - [Set<DBAlliance>](arguments#Set<DBAlliance>)
 `This command is public`
 
 `No description provided`
@@ -320,7 +320,7 @@ Treasure bonus (decimal percent between 0-1)
 
 ---
 
-## \#getTreatyOrdinal
+## \#getTreatyOrdinal - [int](arguments#int)
 `This command is public`
 
 Get the treaty level number with another alliance
@@ -335,7 +335,7 @@ Get the treaty level number with another alliance
 
 ---
 
-## \#getTreatyType
+## \#getTreatyType - [TreatyType](arguments#TreatyType)
 `This command is public`
 
 Get the treaty type with another alliance
@@ -349,7 +349,7 @@ Get the treaty type with another alliance
 
 ---
 
-## \#getWiki_link
+## \#getWiki_link - [String](arguments#String)
 `This command is public`
 
 `No description provided`
@@ -359,7 +359,7 @@ Get the treaty type with another alliance
 
 ---
 
-## \#hasDefensiveTreaty
+## \#hasDefensiveTreaty - [boolean](arguments#boolean)
 `This command is public`
 
 Is allied with another alliance

@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getBuffer
+## \#getBuffer - [int\[\]](arguments#int\[\])
 `This command is public`
 
 Get the emoji for this unit
@@ -36,7 +36,7 @@ Get the emoji for this unit
 
 ---
 
-## \#getMaxPerDay
+## \#getMaxPerDay - [int](arguments#int)
 `This command is public`
 
 Get the max unit buys per day for a number of cities

@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getDate
+## \#getDate - [long](arguments#long)
 `This command is public`
 
 Date of ban
@@ -36,7 +36,7 @@ Date of ban
 
 ---
 
-## \#getDiscordId
+## \#getDiscordId - [long](arguments#long)
 `This command is public`
 
 Discord ID banned
@@ -46,7 +46,7 @@ Discord ID banned
 
 ---
 
-## \#getEndDate
+## \#getEndDate - [long](arguments#long)
 `This command is public`
 
 Get the date this ban expires (epoch milliseconds)
@@ -56,7 +56,7 @@ Get the date this ban expires (epoch milliseconds)
 
 ---
 
-## \#getExistingNation
+## \#getExistingNation - [DBNation](arguments#DBNation)
 `This command is public`
 
 The existing nation (if any) that corresponds to this ban
@@ -68,7 +68,7 @@ The existing nation (if any) that corresponds to this ban
 
 ---
 
-## \#getNation_id
+## \#getNation_id - [int](arguments#int)
 `This command is public`
 
 Nation ID banned
@@ -78,7 +78,7 @@ Nation ID banned
 
 ---
 
-## \#getReason
+## \#getReason - [String](arguments#String)
 `This command is public`
 
 Reason for ban
@@ -88,7 +88,7 @@ Reason for ban
 
 ---
 
-## \#getTimeRemaining
+## \#getTimeRemaining - [long](arguments#long)
 `This command is public`
 
 Get time remaining on this ban (in milliseconds)
@@ -98,7 +98,7 @@ Get time remaining on this ban (in milliseconds)
 
 ---
 
-## \#hasExistingNation
+## \#hasExistingNation - [boolean](arguments#boolean)
 `This command is public`
 
 Nation or discord corresponds to existing nation
@@ -108,7 +108,7 @@ Nation or discord corresponds to existing nation
 
 ---
 
-## \#isExpired
+## \#isExpired - [boolean](arguments#boolean)
 `This command is public`
 
 Is this ban expired

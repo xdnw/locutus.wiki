@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#canProduceInAny
+## \#canProduceInAny - [boolean](arguments#boolean)
 `This command is public`
 
 If this resource is on the given continent
@@ -40,7 +40,7 @@ If this resource is on the given continent
 
 ---
 
-## \#getBaseInput
+## \#getBaseInput - [int](arguments#int)
 `This command is public`
 
 The base input for this resource (if manufactured)
@@ -50,7 +50,7 @@ The base input for this resource (if manufactured)
 
 ---
 
-## \#getBoostFactor
+## \#getBoostFactor - [double](arguments#double)
 `This command is public`
 
 The project boost factor for this resource's production (if any)
@@ -60,7 +60,7 @@ The project boost factor for this resource's production (if any)
 
 ---
 
-## \#getBuilding
+## \#getBuilding - [Building](arguments#Building)
 `This command is public`
 
 The building corresponding to this resource (if any)
@@ -70,7 +70,7 @@ The building corresponding to this resource (if any)
 
 ---
 
-## \#getCap
+## \#getCap - [int](arguments#int)
 `This command is public`
 
 The building cap for this resource's production
@@ -80,7 +80,7 @@ The building cap for this resource's production
 
 ---
 
-## \#getContinents
+## \#getContinents - [Set<Continent>](arguments#Set<Continent>)
 `This command is public`
 
 Continents of this resource (if any)
@@ -90,7 +90,7 @@ Continents of this resource (if any)
 
 ---
 
-## \#getGraphId
+## \#getGraphId - [int](arguments#int)
 `This command is public`
 
 The id of this resource on the graph
@@ -100,7 +100,7 @@ The id of this resource on the graph
 
 ---
 
-## \#getInputList
+## \#getInputList - [List<ResourceType>](arguments#List<ResourceType>)
 `This command is public`
 
 The input resources for this resource (if manufactured)
@@ -110,7 +110,7 @@ The input resources for this resource (if manufactured)
 
 ---
 
-## \#getManufacturingMultiplier
+## \#getManufacturingMultiplier - [double](arguments#double)
 `This command is public`
 
 The input output ratio for this resource (if manufactured)
@@ -120,7 +120,7 @@ The input output ratio for this resource (if manufactured)
 
 ---
 
-## \#getMarketValue
+## \#getMarketValue - [double](arguments#double)
 `This command is public`
 
 The market value of this resource (weekly average)
@@ -130,7 +130,7 @@ The market value of this resource (weekly average)
 
 ---
 
-## \#getName
+## \#getName - [String](arguments#String)
 `This command is public`
 
 The name of this resource
@@ -140,7 +140,7 @@ The name of this resource
 
 ---
 
-## \#getPollution
+## \#getPollution - [int](arguments#int)
 `This command is public`
 
 The pollution modifier for this resource's production
@@ -150,7 +150,7 @@ The pollution modifier for this resource's production
 
 ---
 
-## \#getProduction
+## \#getProduction - [Map<ResourceType, Double>](arguments#Map<ResourceType, Double>)
 `This command is public`
 
 The total production of resources for nations
@@ -166,7 +166,7 @@ The total production of resources for nations
 
 ---
 
-## \#getProject
+## \#getProject - [Project](arguments#Project)
 `This command is public`
 
 The project required to boost this resource's production (if any)
@@ -176,7 +176,7 @@ The project required to boost this resource's production (if any)
 
 ---
 
-## \#getUpkeep
+## \#getUpkeep - [int](arguments#int)
 `This command is public`
 
 The upkeep modifier for this resource's production
@@ -186,7 +186,7 @@ The upkeep modifier for this resource's production
 
 ---
 
-## \#hasBuilding
+## \#hasBuilding - [boolean](arguments#boolean)
 `This command is public`
 
 If this resource has a corresponding building
@@ -196,7 +196,7 @@ If this resource has a corresponding building
 
 ---
 
-## \#isManufactured
+## \#isManufactured - [boolean](arguments#boolean)
 `This command is public`
 
 If this is a manufactured resource
@@ -206,7 +206,7 @@ If this is a manufactured resource
 
 ---
 
-## \#isRaw
+## \#isRaw - [boolean](arguments#boolean)
 `This command is public`
 
 If this is a raw resource
