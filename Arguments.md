@@ -358,6 +358,12 @@ Examples:
 `No examples provided`
 
 ---
+## `Class\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `Class\[PlaceholderType\]`
 An entity type for a placeholder
 Used for sheets or formatted messages
@@ -483,6 +489,12 @@ Options:
 ## `CustomSheet`
 A custom sheet name that has been created in this guild
 Custom sheets have named tabs comprised of template-selection pairs
+
+`No examples provided`
+
+---
+## `CustomSheet\[Autocomplete\]`
+`No description provided`
 
 `No examples provided`
 
@@ -1387,6 +1399,12 @@ Options:
 - **ADMINISTRATOR**
 - **UNKNOWN**
 ---
+## `PlaceholderType\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `Predicate<[AttackType](#AttackType)>`
 TODO CM REF
 
@@ -1745,6 +1763,12 @@ A selection alias is used to reference a list of nations or other entities that 
 `No examples provided`
 
 ---
+## `SelectionAlias\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `Set<[AllianceMetric](#AllianceMetric)>`
 A comma separated list of alliance metrics
 
@@ -2016,6 +2040,123 @@ A comma separated list of war declaration types
 Examples:
 - ATTRITION,RAID
 ---
+## `SheetKey`
+The name of a premade sheet
+Premade sheet commands assign a google sheet to a key, so subsequent commands use the same sheet
+
+Options:
+- **FA_CONTACT_SHEET**
+- **TRANSFER_SHEET**
+- **BANK_TRANSACTION_SHEET**
+- **NOTE_SHEET**
+- **IA_SHEET**
+- **WAR_BUILDUP_SHEET**
+- **GRANT_SHEET**
+- **COALITION_SHEET**
+- **NATION_SHEET**
+- **DESERTER_SHEET**
+- **MAIL_RESPONSES_SHEET**
+- **ALLIANCES_SHEET**
+- **ROI_SHEET**
+- **TAX_SHEET**
+- **TAX_RECORD_SHEET**
+- **TAX_GRAPH_SHEET**
+- **WAR_SHEET**
+- **ACTIVE_COMBATANT_SHEET**
+- **COUNTER_SHEET**
+- **MMR_SHEET**
+- **SPYOP_SHEET**
+- **TAX_BRACKET_SHEET**
+- **STOCKPILE_SHEET**
+- **WAR_COST_SHEET**
+- **CURRENT_LOOT_SHEET**
+- **WAR_COST_BY_ALLIANCE_SHEET**
+- **WAR_COST_BY_RESOURCE_SHEET**
+- **ACTIVITY_SHEET**
+- **CITY_GRAPH_SHEET**
+- **WAR_COST_BY_CITY_SHEET**
+- **MILITARY_GRAPH_SHEET**
+- **REVENUE_SHEET**
+- **PROJECT_SHEET**
+- **INTERVIEW_SHEET**
+- **NATION_META_SHEET**
+- **TRADE_PROFIT_SHEET**
+- **TRADE_VOLUME_SHEET**
+- **MMR_BY_SCORE_SHEET**
+- **WARCHEST_SHEET**
+- **ENEMY_SHEET**
+- **PRIORITY_ENEMY_SHEET**
+- **ALLY_SHEET**
+- **UNDERUTILIZED_ALLY_SHEET**
+- **DEPOSIT_SHEET**
+- **ANSWER_SHEET**
+- **ESCROW_SHEET**
+- **REPORTS_SHEET**
+- **LOANS_SHEET**
+- **RENAME_CHANNELS**
+- **OFFSHORE_DEPOSITS**
+- **NEWSLETTER**
+- **CONTINENT_SHEET**
+- **RAID_SHEET**
+---
+## `SheetKey\[Autocomplete\]`
+`No description provided`
+
+Options:
+- **FA_CONTACT_SHEET**
+- **TRANSFER_SHEET**
+- **BANK_TRANSACTION_SHEET**
+- **NOTE_SHEET**
+- **IA_SHEET**
+- **WAR_BUILDUP_SHEET**
+- **GRANT_SHEET**
+- **COALITION_SHEET**
+- **NATION_SHEET**
+- **DESERTER_SHEET**
+- **MAIL_RESPONSES_SHEET**
+- **ALLIANCES_SHEET**
+- **ROI_SHEET**
+- **TAX_SHEET**
+- **TAX_RECORD_SHEET**
+- **TAX_GRAPH_SHEET**
+- **WAR_SHEET**
+- **ACTIVE_COMBATANT_SHEET**
+- **COUNTER_SHEET**
+- **MMR_SHEET**
+- **SPYOP_SHEET**
+- **TAX_BRACKET_SHEET**
+- **STOCKPILE_SHEET**
+- **WAR_COST_SHEET**
+- **CURRENT_LOOT_SHEET**
+- **WAR_COST_BY_ALLIANCE_SHEET**
+- **WAR_COST_BY_RESOURCE_SHEET**
+- **ACTIVITY_SHEET**
+- **CITY_GRAPH_SHEET**
+- **WAR_COST_BY_CITY_SHEET**
+- **MILITARY_GRAPH_SHEET**
+- **REVENUE_SHEET**
+- **PROJECT_SHEET**
+- **INTERVIEW_SHEET**
+- **NATION_META_SHEET**
+- **TRADE_PROFIT_SHEET**
+- **TRADE_VOLUME_SHEET**
+- **MMR_BY_SCORE_SHEET**
+- **WARCHEST_SHEET**
+- **ENEMY_SHEET**
+- **PRIORITY_ENEMY_SHEET**
+- **ALLY_SHEET**
+- **UNDERUTILIZED_ALLY_SHEET**
+- **DEPOSIT_SHEET**
+- **ANSWER_SHEET**
+- **ESCROW_SHEET**
+- **REPORTS_SHEET**
+- **LOANS_SHEET**
+- **RENAME_CHANNELS**
+- **OFFSHORE_DEPOSITS**
+- **NEWSLETTER**
+- **CONTINENT_SHEET**
+- **RAID_SHEET**
+---
 ## `SheetTemplate`
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
@@ -2024,8 +2165,15 @@ Templates, each with a selection can be used to generate multi-tabbed spreadshee
 `No examples provided`
 
 ---
+## `SheetTemplate\[Autocomplete\]`
+`No description provided`
+
+`No examples provided`
+
+---
 ## `SpreadSheet`
 A google spreadsheet id or url
+For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 Examples:
 - sheet:1X2Y3Z4

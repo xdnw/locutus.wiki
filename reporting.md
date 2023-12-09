@@ -111,7 +111,7 @@ The following are reportable offenses:
 | :books:  Generate a sheet of all the community reports for players |
 |-|
 
-<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
@@ -196,7 +196,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Import the legacy sheet of reports from a google sheet... |
 |-|
 
-<details><summary><bold><kbd>/report upload legacy_reports</kbd><br></bold></summary><p>Import the legacy sheet of reports from a google sheet<br>Expects the columns: <code>Discord ID</code>, <code>Nation ID</code>, <code>Reason</code>, <code>Reporting Entity</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/report upload legacy_reports</kbd><br></bold></summary><p>Import the legacy sheet of reports from a google sheet<br>Expects the columns: <code>Discord ID</code>, <code>Nation ID</code>, <code>Reason</code>, <code>Reporting Entity</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
@@ -205,7 +205,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Generate a sheet of all the community reports for players |
 |-|
 
-<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 

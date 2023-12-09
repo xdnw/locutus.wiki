@@ -44,7 +44,7 @@ Register your alliance id and api key
 | :books:  Get a sheet of a nation tax deposits over a period |
 |-|
 
-<details><summary><bold><kbd>/tax records</kbd><br></bold></summary><p>Get a sheet of a nation tax deposits over a period</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[startDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>[endDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/tax records</kbd><br></bold></summary><p>Get a sheet of a nation tax deposits over a period</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[startDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>[endDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
@@ -53,7 +53,7 @@ Register your alliance id and api key
 | :books:  Get a sheet of a nation tax deposits over a period... |
 |-|
 
-<details><summary><bold><kbd>/tax deposits</kbd><br></bold></summary><p>Get a sheet of a nation tax deposits over a period<br>If a tax base is set for the nation or alliance then only the portion within member holdings are included by default</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[baseTaxRate]</code> - <a href="https://t.ly/maKT#taxrate">TaxRate</a></p><blockquote>Set to 0/0 to include all taxes<br>(A tax rate in the form of `money/rss`)<br></blockquote><p><code>[startDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>[endDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/tax deposits</kbd><br></bold></summary><p>Get a sheet of a nation tax deposits over a period<br>If a tax base is set for the nation or alliance then only the portion within member holdings are included by default</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[baseTaxRate]</code> - <a href="https://t.ly/maKT#taxrate">TaxRate</a></p><blockquote>Set to 0/0 to include all taxes<br>(A tax rate in the form of `money/rss`)<br></blockquote><p><code>[startDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>[endDate]</code> - <a href="https://t.ly/maKT#longtimestamp">Long[Timestamp]</a></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
@@ -64,7 +64,7 @@ Register your alliance id and api key
 | :books:  Generate a google sheet of tax revenue for a list of nations |
 |-|
 
-<details><summary><bold><kbd>/sheets_econ taxrevenue</kbd><br></bold></summary><p>Generate a google sheet of tax revenue for a list of nations</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote><p><code>[-f forceUpdate]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-u includeUntaxable]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Include the potential revenue of untaxable nations<br>Assumes 100/100)<br></blockquote>
+<details><summary><bold><kbd>/sheets_econ taxrevenue</kbd><br></bold></summary><p>Generate a google sheet of tax revenue for a list of nations</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-f forceUpdate]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><p><code>[-u includeUntaxable]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Include the potential revenue of untaxable nations<br>Assumes 100/100)<br></blockquote>
 
 ---
 
@@ -186,7 +186,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set... |
 |-|
 
-<details><summary><bold><kbd>/tax listbracketauto</kbd><br></bold></summary><p>List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set<br>Note: this command does set nations brackets. See: <code>/tax setNationBracketAuto</code> and <code>/nation set taxinternalAuto</code> </p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/tax listbracketauto</kbd><br></bold></summary><p>List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set<br>Note: this command does set nations brackets. See: <code>/tax setNationBracketAuto</code> and <code>/nation set taxinternalAuto</code> </p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
@@ -215,7 +215,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set... |
 |-|
 
-<details><summary><bold><kbd>/tax listbracketauto</kbd><br></bold></summary><p>List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set<br>Note: this command does set nations brackets. See: <code>/tax setNationBracketAuto</code> and <code>/nation set taxinternalAuto</code> </p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/tax listbracketauto</kbd><br></bold></summary><p>List the assigned taxrate if REQUIRED_TAX_BRACKET or REQUIRED_INTERNAL_TAXRATE are set<br>Note: this command does set nations brackets. See: <code>/tax setNationBracketAuto</code> and <code>/nation set taxinternalAuto</code> </p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 

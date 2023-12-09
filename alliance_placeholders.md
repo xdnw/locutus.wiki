@@ -45,7 +45,11 @@ Count of nations in alliance matching a filter
 
 `No description provided`
 
-`This command has no arguments`
+**Arguments:**
+
+`[power]` - [Double](https://t.ly/maKT#double)
+
+> A decimal number
 
 
 ---

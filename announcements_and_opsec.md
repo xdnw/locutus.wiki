@@ -57,7 +57,7 @@ Set a role for who can use the mail commands
 | :books:  Bulk send the result of a bot command to a list of nations in your alliance... |
 |-|
 
-<details><summary><bold><kbd>/mail command</kbd><br></bold></summary><p>Bulk send the result of a bot command to a list of nations in your alliance<br>The command will run as each user<br>Nations which are not registered or lack permission to use a command will result in an error<br>It is recommended to review the output sheet before confirming and sending the results</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>Nations to mail command results to<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>&lt;subject&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;command&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>The locutus command to run<br>(A single line of text)<br></blockquote><p><code>&lt;body&gt;</code> - <a href="https://t.ly/maKT#stringtextarea">String[TextArea]</a></p><blockquote>Message to send along with the command result<br>(A single line of text)<br></blockquote><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/mail command</kbd><br></bold></summary><p>Bulk send the result of a bot command to a list of nations in your alliance<br>The command will run as each user<br>Nations which are not registered or lack permission to use a command will result in an error<br>It is recommended to review the output sheet before confirming and sending the results</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>Nations to mail command results to<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>&lt;subject&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;command&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>The locutus command to run<br>(A single line of text)<br></blockquote><p><code>&lt;body&gt;</code> - <a href="https://t.ly/maKT#stringtextarea">String[TextArea]</a></p><blockquote>Message to send along with the command result<br>(A single line of text)<br></blockquote><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
@@ -68,7 +68,7 @@ Set a role for who can use the mail commands
 | :books:  Bulk send in-game mail from a google sheet... |
 |-|
 
-<details><summary><bold><kbd>/mail sheet</kbd><br></bold></summary><p>Bulk send in-game mail from a google sheet<br>Columns: <code>nation</code>, <code>subject</code>, <code>body</code><br>Other bulk mail commands forward to this command</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote><p><code>[-f confirm]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+<details><summary><bold><kbd>/mail sheet</kbd><br></bold></summary><p>Bulk send in-game mail from a google sheet<br>Columns: <code>nation</code>, <code>subject</code>, <code>body</code><br>Other bulk mail commands forward to this command</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-f confirm]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
 
 ---
 
@@ -124,6 +124,7 @@ How to use this script:
 - Add your questions to the `questions` tab. See the `Set Example Questions` from the `Poll` menu. Refresh the page if you dont see the menu.
 - Press the `Create Polls` button from the `Poll` menu
 - View the created polls in the `nations` tab
+- To send the polls via in-game mail, see the `/mail sheet` command
 
 Note: Polls will not be created if one already exists in the `nations` tab
 

@@ -25,7 +25,7 @@ Overview:
 | :books:  Create a google sheet of escrowed resources amounts for a set of nations |
 |-|
 
-<details><summary><bold><kbd>/escrow view_sheet</kbd><br></bold></summary><p>Create a google sheet of escrowed resources amounts for a set of nations</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-p includePastDepositors]</code> - <a href="https://t.ly/maKT#setinteger">Set</a></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/escrow view_sheet</kbd><br></bold></summary><p>Create a google sheet of escrowed resources amounts for a set of nations</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-p includePastDepositors]</code> - <a href="https://t.ly/maKT#setinteger">Set</a></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 

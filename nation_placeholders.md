@@ -31,13 +31,9 @@ Days since joining the alliance
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -46,13 +42,9 @@ Milliseconds since joining the alliance
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -160,6 +152,7 @@ Sheet lookup
 `<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `<tabName>` - [String](https://t.ly/maKT#string)
 
@@ -171,13 +164,9 @@ Sheet lookup
 
 `<search>` - [String](https://t.ly/maKT#string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -214,13 +203,9 @@ If on the correct MMR for their alliance (if one is set)
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -332,6 +317,26 @@ Days since last defensive war
 
 ---
 
+## \#daysSinceLastMissileBuy
+`This command is public`
+
+Days since last missile purchase
+
+`This command has no arguments`
+
+
+---
+
+## \#daysSinceLastNukeBuy
+`This command is public`
+
+Days since last ship purchase
+
+`This command has no arguments`
+
+
+---
+
 ## \#daysSinceLastOffensive
 `This command is public`
 
@@ -397,13 +402,9 @@ The alliance tax rate necessary to break even when distributing raw resources
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -462,13 +463,9 @@ All time defensive wars involved in
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -477,13 +474,9 @@ All time defensive wars involved in
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -492,13 +485,9 @@ All time offensive wars involved in
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -507,13 +496,9 @@ All time wars involved in
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -522,13 +507,9 @@ Net nation deposits with their alliance guild
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -537,13 +518,9 @@ Net nation deposits with their alliance guild divided by their city count
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -722,9 +699,9 @@ Total stockpile value based on last war loss or espionage
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -1152,13 +1129,9 @@ Get unix timestamp of when a unit was purchased last
 
 > Military unit name
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -1253,13 +1226,19 @@ Total money looted
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
+
+---
+
+## \#getName
+`This command is public`
+
+The nation name
+
+`This command has no arguments`
+
 
 ---
 
@@ -1507,13 +1486,9 @@ Set of projects this nation has
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -1796,7 +1771,9 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
@@ -1804,17 +1781,6 @@ Get units at a specific date
 
 > Military unit name
 
-`<date>` - [long](https://t.ly/maKT#long)
-
-> A whole number
-
-**Required Permissions:**
-
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
 
 ---
 

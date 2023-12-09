@@ -307,21 +307,18 @@ For example, the `ALLIANCE_ID` settings
 
 Used in commands to filter a selection, or as placeholders for sheets or messages
 
+- [alliance_placeholders](../wiki/alliance_placeholders)
 - [attacktype_placeholders](../wiki/attacktype_placeholders)
 - [audittype_placeholders](../wiki/audittype_placeholders)
-- [building_placeholders](../wiki/building_placeholders)
-- [continent_placeholders](../wiki/continent_placeholders)
-- [alliance_placeholders](../wiki/alliance_placeholders)
 - [ban_placeholders](../wiki/ban_placeholders)
 - [bounty_placeholders](../wiki/bounty_placeholders)
+- [building_placeholders](../wiki/building_placeholders)
 - [city_placeholders](../wiki/city_placeholders)
-- [nation_placeholders](../wiki/nation_placeholders)
-- [trade_placeholders](../wiki/trade_placeholders)
-- [treasure_placeholders](../wiki/treasure_placeholders)
-- [war_placeholders](../wiki/war_placeholders)
+- [continent_placeholders](../wiki/continent_placeholders)
 - [guild_placeholders](../wiki/guild_placeholders)
 - [iattack_placeholders](../wiki/iattack_placeholders)
 - [militaryunit_placeholders](../wiki/militaryunit_placeholders)
+- [nation_placeholders](../wiki/nation_placeholders)
 - [nationcolor_placeholders](../wiki/nationcolor_placeholders)
 - [nationlist_placeholders](../wiki/nationlist_placeholders)
 - [nationoralliance_placeholders](../wiki/nationoralliance_placeholders)
@@ -329,7 +326,19 @@ Used in commands to filter a selection, or as placeholders for sheets or message
 - [resourcetype_placeholders](../wiki/resourcetype_placeholders)
 - [taxbracket_placeholders](../wiki/taxbracket_placeholders)
 - [taxdeposit_placeholders](../wiki/taxdeposit_placeholders)
+- [trade_placeholders](../wiki/trade_placeholders)
 - [transaction_placeholders](../wiki/transaction_placeholders)
+- [treasure_placeholders](../wiki/treasure_placeholders)
 - [treaty_placeholders](../wiki/treaty_placeholders)
 - [treatytype_placeholders](../wiki/treatytype_placeholders)
 - [user_placeholders](../wiki/user_placeholders)
+- [war_placeholders](../wiki/war_placeholders)
+
+
+# Permissions
+
+Some commands and placeholders may require certain permissions to use.
+This page lists the types of permissions used.
+See each respective command or placeholder page for more details.
+
+[Permissions](../wiki/Permissions)

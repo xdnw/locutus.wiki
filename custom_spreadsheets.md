@@ -19,6 +19,26 @@ To be added. NOT currently working with custom sheet templates. For now: See the
 
 <details><summary>General sheets</summary><p><code>/nation sheet nationsheet</code><br><code>/sheets_ia alliancesheet</code><br><code>/alliance stats alliancenationssheet</code><br><code>/report sheet generate</code><br><code>/report loan sheet</code></p></details>
 
+## List and configure
+
+| :books:  List the sheet keys in use |
+|-|
+
+<details><summary><bold><kbd>/settings_sheet list</kbd><br></bold></summary><p>List the sheet keys in use</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
+
+| :books:  Set the url used for a sheet key |
+|-|
+
+<details><summary><bold><kbd>/settings_sheet set</kbd><br></bold></summary><p>Set the url used for a sheet key</p><p><strong>Arguments:</strong></p><p><code>&lt;key&gt;</code> - <a href="https://t.ly/maKT#sheetkey">SheetKey</a></p><blockquote>The name of a premade sheet<br>Premade sheet commands assign a google sheet to a key, so subsequent commands use the same sheet<br></blockquote><p><code>&lt;sheetId&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>[tab]</code> - <a href="https://t.ly/maKT#string">String</a></p>
+
+---
+
+</details>
+
 # Statistic sheets
 
 Add `attachCsv: True` for any graph command to attach a csv file of the selected data
@@ -156,10 +176,10 @@ To reference your named selection, use e.g. `$myAlias` or `select:myAlias`
 
 ### List or remove aliases
 
-| :books:  List custom selections |
+| :books:  List selection aliases for this guild |
 |-|
 
-<details><summary><bold><kbd>/selection_alias list</kbd><br></bold></summary><p>List custom selections</p><p><strong>Arguments:</strong></p><p><code>[type]</code> - <a href="https://t.ly/maKT#classplaceholdertype">Class[PlaceholderType]</a></p><blockquote>An entity type for a placeholder<br>Used for sheets or formatted messages<br></blockquote>
+<details><summary><bold><kbd>/selection_alias list</kbd><br></bold></summary><p>List selection aliases for this guild</p><p><strong>Arguments:</strong></p><p><code>[type]</code> - <a href="https://t.ly/maKT#classplaceholdertype">Class[PlaceholderType]</a></p><blockquote>An entity type for a placeholder<br>Used for sheets or formatted messages<br></blockquote>
 
 ---
 
@@ -278,37 +298,37 @@ Use the add command multiple times to add more than 25 columns
 
 ### View, list, remove or modify a template
 
-| :books:  View a custom sheet |
+| :books:  View a sheet template |
 |-|
 
-<details><summary><bold><kbd>/sheet_template view</kbd><br></bold></summary><p>View a custom sheet</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote>
+<details><summary><bold><kbd>/sheet_template view</kbd><br></bold></summary><p>View a sheet template</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote>
 
 ---
 
 </details>
 
-| :books:  List custom sheets |
+| :books:  List sheet templates for this guild |
 |-|
 
-<details><summary><bold><kbd>/sheet_template list</kbd><br></bold></summary><p>List custom sheets</p><p><strong>Arguments:</strong></p><p><code>[type]</code> - <a href="https://t.ly/maKT#classplaceholdertype">Class[PlaceholderType]</a></p><blockquote>An entity type for a placeholder<br>Used for sheets or formatted messages<br></blockquote>
+<details><summary><bold><kbd>/sheet_template list</kbd><br></bold></summary><p>List sheet templates for this guild</p><p><strong>Arguments:</strong></p><p><code>[type]</code> - <a href="https://t.ly/maKT#classplaceholdertype">Class[PlaceholderType]</a></p><blockquote>An entity type for a placeholder<br>Used for sheets or formatted messages<br></blockquote>
 
 ---
 
 </details>
 
-| :books:  Delete a custom spreadsheet |
+| :books:  Delete a sheet template |
 |-|
 
-<details><summary><bold><kbd>/sheet_template remove</kbd><br></bold></summary><p>Delete a custom spreadsheet</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote>
+<details><summary><bold><kbd>/sheet_template remove</kbd><br></bold></summary><p>Delete a sheet template</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote>
 
 ---
 
 </details>
 
-| :books:  Delete columns in a custom sheet |
+| :books:  Remove columns in a sheet template |
 |-|
 
-<details><summary><bold><kbd>/sheet_template remove_column</kbd><br></bold></summary><p>Delete columns in a custom sheet</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>&lt;columns&gt;</code> - <a href="https://t.ly/maKT#listinteger">List</a></p><blockquote>A list of whole numbers (comma separated)<br></blockquote>
+<details><summary><bold><kbd>/sheet_template remove_column</kbd><br></bold></summary><p>Remove columns in a sheet template</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>&lt;columns&gt;</code> - <a href="https://t.ly/maKT#listinteger">List</a></p><blockquote>A list of whole numbers (comma separated)<br></blockquote>
 
 ---
 
@@ -316,13 +336,19 @@ Use the add command multiple times to add more than 25 columns
 
 # Creating tabbed sheet
 
-<details><summary><bold><kbd>/sheet_custom add_tab</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote><p><code>&lt;tabName&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;alias&gt;</code> - <a href="https://t.ly/maKT#selectionalias">SelectionAlias</a></p><blockquote>A selection alias name that has been created in this guild<br>A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets<br></blockquote><p><code>&lt;template&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+| :books:  Add a tab to a custom sheet... |
+|-|
+
+<details><summary><bold><kbd>/sheet_custom add_tab</kbd><br></bold></summary><p>Add a tab to a custom sheet<br>Tabs are named and are comprised of a selection alias (rows) and a sheet template (columns)<br>You must create a selection alias and sheet template first<br>Sheets must be generated/updated with the update command</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote><p><code>&lt;tabName&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote><p><code>&lt;select&gt;</code> - <a href="https://t.ly/maKT#selectionalias">SelectionAlias</a></p><blockquote>A selection alias name that has been created in this guild<br>A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets<br></blockquote><p><code>&lt;columns&gt;</code> - <a href="https://t.ly/maKT#sheettemplate">SheetTemplate</a></p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>[-f force]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
 
 ---
 
 </details>
 
-<details><summary><bold><kbd>/sheet_custom update</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote>
+| :books:  Update the tabs in a custom sheet and return the url... |
+|-|
+
+<details><summary><bold><kbd>/sheet_custom update</kbd><br></bold></summary><p>Update the tabs in a custom sheet and return the url<br>A sheet update may produce errors if a selection is no longer valid<br>Tabs in the google sheet which aren&apos;t registered will be ignored</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote>
 
 ---
 
@@ -330,16 +356,19 @@ Use the add command multiple times to add more than 25 columns
 
 ## List and view custom sheets
 
-| :books:  List custom sheets |
+| :books:  List custom sheets for this guild |
 |-|
 
-<details><summary><bold><kbd>/sheet_custom list</kbd><br></bold></summary><p>List custom sheets</p><p><code>This command has no arguments</code></p>
+<details><summary><bold><kbd>/sheet_custom list</kbd><br></bold></summary><p>List custom sheets for this guild</p><p><code>This command has no arguments</code></p>
 
 ---
 
 </details>
 
-<details><summary><bold><kbd>/sheet_custom view</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote>
+| :books:  Get the google sheet url and view the tabs for a custom sheet, and their respective selection alias (rows) and sheet template (columns) |
+|-|
+
+<details><summary><bold><kbd>/sheet_custom view</kbd><br></bold></summary><p>Get the google sheet url and view the tabs for a custom sheet, and their respective selection alias (rows) and sheet template (columns)</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote>
 
 ---
 
@@ -347,7 +376,10 @@ Use the add command multiple times to add more than 25 columns
 
 ## Remove a tab from a sheet
 
-<details><summary><bold><kbd>/sheet_custom remove_tab</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote><p><code>&lt;tabName&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote>
+| :books:  Unregister a tab from a custom sheet... |
+|-|
+
+<details><summary><bold><kbd>/sheet_custom remove_tab</kbd><br></bold></summary><p>Unregister a tab from a custom sheet<br>The tab wont be deleted from the google sheet, but it will no longer be updated. You may manually delete it from the google sheet</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - <a href="https://t.ly/maKT#customsheet">CustomSheet</a></p><blockquote>A custom sheet name that has been created in this guild<br>Custom sheets have named tabs comprised of template-selection pairs<br></blockquote><p><code>&lt;tabName&gt;</code> - <a href="https://t.ly/maKT#string">String</a></p><blockquote>A single line of text<br></blockquote>
 
 ---
 

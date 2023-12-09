@@ -36,13 +36,9 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 
 > One of the default Locutus coalition names
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -55,13 +51,9 @@ Import all emojis from another guild
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -78,13 +70,9 @@ Import all emojis from another guild
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -106,6 +94,7 @@ Generate a sheet of recorded login times for a set of nations within a time rang
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 
 ---
@@ -123,13 +112,9 @@ View a list of reactions on a message sent by or mentioning the bot
 
 > List the ids of users who reacted
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -138,13 +123,9 @@ Force an update of all interview channels and print the results
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
 
 ---
 
@@ -153,13 +134,9 @@ Opt out of audit alerts
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -182,15 +159,11 @@ Set a reminder for when a nation leaves beige or VM
 
 > Allow targets this much ns below your score range
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)`: Must be run in a guild added to a coalition by the bot developer
-- `Role(BEIGE_ALERT)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Whitelist()](../permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
+- [Role(BEIGE_ALERT)](../permissions/role)
 
 ---
 
@@ -203,15 +176,11 @@ Set the types of nations to receive automatic beige alerts for
 
 > A mode for receiving alerts when a nation leaves beige
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Role(BEIGE_ALERT/BEIGE_ALERT_OPT_OUT, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)`: Must be run in a guild added to a coalition by the bot developer
+- [Whitelist()](../permissions/whitelist)
+- [Role(BEIGE_ALERT/BEIGE_ALERT_OPT_OUT, any)](../permissions/role)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
 
 ---
 
@@ -220,13 +189,9 @@ Opt out of beige alerts
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -242,10 +207,10 @@ Defaults to $15m
 > Resources are valued at weekly market average prices
 > (A decimal number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)`: Must be run in a guild added to a coalition by the bot developer
+- [Whitelist()](../permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
 
 ---
 
@@ -259,10 +224,10 @@ Note: You will still receive alerts for targets you have subscribed to via `/ale
 
 > A discord status for receiving alerts when a nation leaves beige
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)`: Must be run in a guild added to a coalition by the bot developer
+- [Whitelist()](../permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
 
 ---
 
@@ -271,10 +236,10 @@ List your current beige reminders
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)`: Must be run in a guild added to a coalition by the bot developer
+- [Whitelist()](../permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
 
 ---
 
@@ -301,10 +266,10 @@ Allow receiving automatic beige alerts a certain nation score below your current
 
 > A decimal number
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)`: Must be run in a guild added to a coalition by the bot developer
+- [Whitelist()](../permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
 
 ---
 
@@ -358,14 +323,10 @@ Create an alert for specific differences between buy and sell prices for in-game
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(MEMBER)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -392,14 +353,10 @@ Create an alert when an in-game trade for a resource is past the top price point
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(MEMBER)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -417,14 +374,10 @@ Create an alert when there are no standing offers for resources in-game
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(MEMBER)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -453,14 +406,10 @@ Create an alert when an in-game trade for a resource at an absolute price point
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(TRADE_ALERT)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(TRADE_ALERT)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -482,14 +431,10 @@ Create an alert when a top offer you have in-game is undercut by another nation
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(MEMBER)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -566,13 +511,9 @@ Run the command without arguments to get a list of attributes
 
 `[value]` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -585,9 +526,9 @@ List all in-game alliance members
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -626,6 +567,14 @@ Get the revenue of nations or alliances
 
 > Exclude the new nation bonus
 
+`[-r rads]` - [Double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`[-w forceAtWar]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-p forceAtPeace]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -649,15 +598,12 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -681,14 +627,10 @@ List all nations in the alliance and their in-game resource stockpile
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_STAFF/ECON, any)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -729,14 +671,10 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -816,6 +754,7 @@ Prefix a column with `total:` to force a total
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-t useTotal]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -825,13 +764,9 @@ Prefix a column with `total:` to force a total
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -844,13 +779,9 @@ View the percent times an alliance counters in-game wars
 
 > An alliance name id or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -940,14 +871,10 @@ View the resources in a nation or alliance
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -961,14 +888,10 @@ Approve a pending treaty from an alliance
 > Alliance that sent the treaty
 > (A comma separated list of alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
 
 ---
 
@@ -982,14 +905,10 @@ Cancel a treaty in-game
 > The other alliance the treaty is with
 > (A comma separated list of alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -1030,14 +949,10 @@ Send a treaty to an alliance
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
 
 ---
 
@@ -1052,13 +967,9 @@ Set the archive status of the bot's announcement
 
 `[archive]` - [Boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/MILCOM/ADMIN/FOREIGN_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/MILCOM/ADMIN/FOREIGN_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -1123,14 +1034,10 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `HasApi()`: Must be used in a guild with a valid API_KEY configured
+- [Role(ADMIN)](../permissions/role)
+- [HasApi()](../permissions/hasapi)
 
 ---
 
@@ -1153,13 +1060,9 @@ Create an embed to view a google document for multiple nations, with random vari
 > Add multiple lines for each replacement you want
 > (A single line of text)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -1176,13 +1079,9 @@ Find the announcement closest matching a message
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -1195,13 +1094,9 @@ Find the announcement for the closest matching invite
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -1246,13 +1141,9 @@ If `allowCreation` is not enabled, only a single invite will be created per nati
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -1282,13 +1173,9 @@ Mark an announcement by the bot as read/unread
 
 `[markRead]` - [Boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -1307,13 +1194,9 @@ View an announcement you have access to
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -1326,14 +1209,10 @@ Returns the audit excerpt and lists nations who have not bought spies
 
 > A comma separated list of nations, alliances and filters
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -1368,14 +1247,10 @@ Generate an audit report of a list of nations
 
 > Skip updating nation info from the game
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -1415,15 +1290,12 @@ Run audits on member nations and generate a google sheet of the results
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(INTERNAL_AFFAIRS_STAFF/MENTOR/INTERVIEWER, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(INTERNAL_AFFAIRS_STAFF/MENTOR/INTERVIEWER, any)](../permissions/role)
 
 ---
 
@@ -1508,14 +1380,10 @@ If multiple keep modes are set the largest values will be used
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -1532,13 +1400,9 @@ Set the withdrawal limit (per interval) of a banker
 
 > A decimal number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -1562,16 +1426,13 @@ Get a sheet of a nation or alliances transactions (excluding taxes)
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-o onlyOffshoreTransfers]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -1638,13 +1499,9 @@ Only locks from game bans persist across restarts
 
 > A nation or alliance name, url or id, or a guild id
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -1757,13 +1614,9 @@ Add a build to a category with the specified city ranges
 
 > City build json or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -1784,13 +1637,9 @@ Have the bot provide a pre set build based on city count
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -1807,13 +1656,9 @@ Delete a build registered in a specific category with the provided min-cities
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -1826,13 +1671,9 @@ Print the current city builds being used by a nation
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -1841,13 +1682,9 @@ List the currently set build categories
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -1874,13 +1711,9 @@ List members who can see a discord channel
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ADMIN, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ADMIN, any)](../permissions/role)
 
 ---
 
@@ -1891,13 +1724,9 @@ Close a war room, interview or embassy discord channel
 
 `[-f forceDelete]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/MILCOM/ECON/ECON_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/MILCOM/ECON/ECON_STAFF, any)](../permissions/role)
 
 ---
 
@@ -1917,13 +1746,9 @@ Close inactive channels in a category
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)](../permissions/role)
 
 ---
 
@@ -1932,13 +1757,9 @@ list channels
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -1983,13 +1804,9 @@ Delete a discord channel
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2006,13 +1823,9 @@ Purge a category's channels older than the time specified
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2025,13 +1838,9 @@ List discord channels a member has access to
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ADMIN, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ADMIN, any)](../permissions/role)
 
 ---
 
@@ -2040,13 +1849,9 @@ List all guild channels and what members have access to each
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN, any)](../permissions/role)
 
 ---
 
@@ -2055,13 +1860,9 @@ Move a discord channel down 1 position
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2070,13 +1871,9 @@ Move a discord channel up 1 position
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2089,13 +1886,9 @@ Move an interview channel from the `interview-archive` category
 
 > A discord category name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -2130,13 +1923,9 @@ Modify the permissions for a list of nations in a channel.
 
 `[-p pingAddedUsers]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2150,6 +1939,7 @@ If you do not provide a sheet, emojis and descriptions will be generated from th
 `[sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-e excludeCategories]` - [Set&lt;Category&gt;](https://t.ly/maKT#setcategory)
 
@@ -2161,13 +1951,9 @@ If you do not provide a sheet, emojis and descriptions will be generated from th
 
 `[-j popCultureQuotes]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2180,13 +1966,9 @@ Set the category for a discord channel
 
 > A discord category name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2199,13 +1981,9 @@ Delete a conversion task for a google document to a chat dataset
 
 > The name of an data set
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2219,13 +1997,9 @@ Datasets are a list of information that can be used to generate chat responses
 
 `[-a showOtherGuilds]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2239,13 +2013,9 @@ Conversion can be resumed later
 
 > The name of an data set
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2258,13 +2028,9 @@ Resume conversion for a google document to a chat dataset
 
 > The name of an data set
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2280,13 +2046,9 @@ Default datasets cannot be deleted, and if a custom dataset is deleted, tasks wi
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2300,6 +2062,7 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 `<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `<document_name>` - [String](https://t.ly/maKT#string)
 
@@ -2307,13 +2070,9 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2327,13 +2086,9 @@ To view a specific dataset see: /chat embedding view
 
 `[-r listRoot]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(AI_COMMAND_ACCESS)](../permissions/role)
 
 ---
 
@@ -2353,14 +2108,11 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2376,13 +2128,9 @@ Refer to API docs for details: <https://platform.openai.com/docs/api-reference/c
 
 `<options>` - [Map&lt;String, String&gt;](https://t.ly/maKT#mapstring-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(AI_COMMAND_ACCESS)](../permissions/role)
 
 ---
 
@@ -2392,13 +2140,9 @@ This includes status, rate limits, execution time, model, permissions, options.
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(AI_COMMAND_ACCESS)](../permissions/role)
 
 ---
 
@@ -2412,13 +2156,9 @@ Providers may be resumed.
 
 `<provider>` - [GPTProvider](https://t.ly/maKT#gptprovider)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2430,13 +2170,9 @@ Check provider status with list command.
 
 `<provider>` - [GPTProvider](https://t.ly/maKT#gptprovider)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -2451,13 +2187,9 @@ Use provider list command to view types.
 
 > A comma separated list of provider types
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(AI_COMMAND_ACCESS)](../permissions/role)
 
 ---
 
@@ -2618,13 +2350,9 @@ Note: Use `/coalition create` to use a nonstandard coalition
 
 > A name for a default or custom Locutus coalition
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -2641,13 +2369,9 @@ Create a new coalition with the provided alliances
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(FOREIGN_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2660,13 +2384,9 @@ Delete an entire coalition
 
 > A name for a default or custom Locutus coalition
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(FOREIGN_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2688,13 +2408,9 @@ Generate a named coalition by the treaty web of an alliance
 > Include only the top alliances
 > (A whole number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(FOREIGN_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -2716,13 +2432,9 @@ List the bot coalitions
 
 > Ignore deleted alliances
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -2740,13 +2452,9 @@ Note: Use `/coalition delete` to delete an entire coalition
 
 > A name for a default or custom Locutus coalition
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -2835,13 +2543,9 @@ Save or paste a stored message
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -2878,10 +2582,9 @@ Login to allow the bot to run scripts through your account
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Rank(officer)`: Must be registered to a nation with an in-game rank equal to or above the provided rank
-Default: MEMBER
+- [Rank(officer)](../permissions/rank)
 
 ---
 
@@ -2916,13 +2619,9 @@ Use `#expire=30d` to have the amount expire after X days
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -2935,6 +2634,7 @@ The google sheet must have a column for nation (name, id or url) and a column na
 `<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `<note>` - [String](https://t.ly/maKT#string)
 
@@ -2947,13 +2647,9 @@ The google sheet must have a column for nation (name, id or url) and a column na
 
 > Subtract the amounts instead of add
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -3007,13 +2703,9 @@ Balance info includes deposits, loans, grants, taxes and escrow
 
 > Hide the escrow balance 
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -3050,19 +2742,16 @@ Adjust nation's holdings by converting negative resource values of a specific no
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-n note]` - [String](https://t.ly/maKT#string)
 
 > The transfer note to use for the adjustment
 > (A single line of text)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -3079,13 +2768,9 @@ Check the flow for a specific transaction note, showing the net by internal addb
 
 > A note to use for a bank transfer
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON_STAFF)](../permissions/role)
 
 ---
 
@@ -3108,13 +2793,9 @@ Add or subtract interest to a nation's balance based on their current balance
 > A percent (out of 100) to apply to NEGATIVE resources counts in their account balance
 > (A decimal number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -3149,13 +2830,9 @@ Resets a nations deposits to net zero (of the specific note categories)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -3222,13 +2899,9 @@ Add `-f` to force an update
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -3256,13 +2929,9 @@ Bulk shift resources in a nations holdings to another note category
 > Only transfers after this timeframe
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -3297,13 +2966,9 @@ Does not change overall or note balance unless it is shifted to `#ignore`
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -3356,13 +3021,9 @@ Add a button to a discord embed from this bot which runs a command
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3404,13 +3065,9 @@ Add a modal button to a discord embed from this bot, which creates a prompt for 
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3441,13 +3098,9 @@ Unlike `embed add button`, this does not parse and validate command input.
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3476,13 +3129,9 @@ Example:
 > Multiple words or text separated by spaces
 > Use quotes for multi-word arguments
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3497,13 +3146,9 @@ Create a simple embed with a title and description
 
 `<description>` - [String](https://t.ly/maKT#string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3520,13 +3165,9 @@ Set the description of an embed from this bot
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3544,13 +3185,9 @@ Show the title, description and commands for a bot embed
 > Show commands to update`copyToMessage` with the info from the `embedMessage`
 > (A discord message url)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3569,13 +3206,9 @@ Remove a button from an embed from this bot
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3594,6 +3227,7 @@ Generates sheets for a coalition war:- All enemies
 `[allEnemiesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[priorityEnemiesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -3601,13 +3235,9 @@ Generates sheets for a coalition war:- All enemies
 
 `[underutilizedAlliesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3625,14 +3255,10 @@ Discord embed for checking deposits, withdrawing funds, viewing your stockpile, 
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [HasOffshore()](../permissions/hasoffshore)
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3653,14 +3279,10 @@ Discord embed for Econ Staff to view deposits, stockpiles, revenue, tax brackets
 
 > Include past depositors in deposits sheet
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ADMIN)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -3674,13 +3296,9 @@ To find contestable range, see: strengthTierGraph
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3693,14 +3311,10 @@ Discord embed for Internal Affairs Staff to auto-assign roles and view member ac
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ADMIN)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -3715,13 +3329,9 @@ Econ panel for members
 
 `[-d showDepositsInDms]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3734,13 +3344,9 @@ Makes a raid panel, which is a discord embed with buttons for different options 
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3757,13 +3363,9 @@ Enemy espionage finder discord embed template
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3783,14 +3385,11 @@ Discord embed for sheet to update ally and enemy spy counts, generate and send s
 `[spySheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3803,13 +3402,9 @@ Blockader Target & Requests discord embed template
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3835,13 +3430,9 @@ To find contestable range, see: strengthTierGraph
 
 `[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3858,13 +3449,9 @@ To find contestable range, see: strengthTierGraph
 
 `[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -3881,13 +3468,9 @@ Set the title of an embed from this bot
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3910,13 +3493,9 @@ Update a bot embed
 
 `[-d desc]` - [String](https://t.ly/maKT#string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -3972,15 +3551,11 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
+- [HasOffshore()](../permissions/hasoffshore)
 
 ---
 
@@ -4036,15 +3611,11 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
+- [HasOffshore()](../permissions/hasoffshore)
 
 ---
 
@@ -4066,15 +3637,11 @@ Use the deposits sheet command to get a spreadsheet of the current escrow balanc
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
+- [HasOffshore()](../permissions/hasoffshore)
 
 ---
 
@@ -4092,14 +3659,11 @@ Create a google sheet of escrowed resources amounts for a set of nations
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4118,14 +3682,10 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `Role(ECON_STAFF/ECON/ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [HasOffshore()](../permissions/hasoffshore)
+- [Role(ECON_STAFF/ECON/ECON_WITHDRAW_SELF, any)](../permissions/role)
 
 ---
 
@@ -4315,13 +3875,9 @@ Create a new build grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4417,13 +3973,9 @@ Create a new city grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4532,13 +4084,9 @@ Create a new infra grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4637,13 +4185,9 @@ Create a new land grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4734,13 +4278,9 @@ Create a new project grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4841,13 +4381,9 @@ Create a new raws grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4958,13 +4494,9 @@ Create a new warchest grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -4979,13 +4511,9 @@ Delete a grant template
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -5000,13 +4528,9 @@ Set an active grant template as disabled
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -5019,13 +4543,9 @@ Set a disabled grant template as enabled
 
 > The name of a created grant template
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -5058,13 +4578,9 @@ Full information about a grant template
 > Show the command used to create this template
 > i.e. If you want to copy or recreate the template
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -5083,13 +4599,9 @@ List all grant templates for the specified category
 
 > List the disabled grant templates
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -5122,13 +4634,9 @@ List all grant templates for the specified category
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -5178,13 +4686,9 @@ Use keywords for relevant results, or ask a question.
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(AI_COMMAND_ACCESS)](../permissions/role)
 
 ---
 
@@ -5206,13 +4710,9 @@ Use keywords for relevant results, or ask a question.
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(AI_COMMAND_ACCESS)](../permissions/role)
 
 ---
 
@@ -5234,13 +4734,9 @@ Use keywords for relevant results, or ask a question.
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(AI_COMMAND_ACCESS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(AI_COMMAND_ACCESS)](../permissions/role)
 
 ---
 
@@ -5339,13 +4835,9 @@ Ranking of nations by how many advertisements they have registered (WIP)
 
 `[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -5372,13 +4864,9 @@ Set the discord category for an interview channel
 
 > A discord category name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
 
 ---
 
@@ -5396,13 +4884,9 @@ List the interview channels, by category + activity
 > Highlight channels inactive for longer than the time specified
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
 
 ---
 
@@ -5416,13 +4900,9 @@ Settings: `REWARD_MENTOR` and `REWARD_REFERRAL`
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -5441,13 +4921,9 @@ Send a message to the interview channels of the nations specified
 
 `[-p pingMentee]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -5479,13 +4955,9 @@ List mentors, grouped by their respective mentees
 
 > List mentors without any active mentees
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -5500,13 +4972,9 @@ Assign yourself as someone's mentor
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF)](../permissions/role)
 
 ---
 
@@ -5523,13 +4991,9 @@ Assign a mentor to a mentee
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -5547,13 +5011,9 @@ List mentees, grouped by their respective mentors
 > Activity requirements for mentors
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -5588,13 +5048,9 @@ Set yourself as the referrer for a user
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/INTERVIEWER/MENTOR/RECRUITER, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/INTERVIEWER/MENTOR/RECRUITER, any)](../permissions/role)
 
 ---
 
@@ -5609,13 +5065,9 @@ Allowed categories: `INACTIVE,ENTRY,RAIDS,BANK,SPIES,BUILD,COUNTERS,TEST,ARCHIVE
 
 > Sort channels already in a category
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
 
 ---
 
@@ -5624,13 +5076,9 @@ Force an update of all interview channels and print the results
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
 
 ---
 
@@ -5643,13 +5091,9 @@ Unassign a mentee from all mentors
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF)](../permissions/role)
 
 ---
 
@@ -5719,15 +5163,12 @@ It is recommended to review the output sheet before confirming and sending the r
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ADMIN)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -5736,13 +5177,9 @@ Test your alliance recruitment message by sending it to the bot creator's nation
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -5773,14 +5210,10 @@ See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > Must be the same account that received the mail
 > (nation id, name or url)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MAIL)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MAIL)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -5830,17 +5263,14 @@ Other bulk mail commands forward to this command
 `<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `HasApi()`: Must be used in a guild with a valid API_KEY configured
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [HasApi()](../permissions/hasapi)
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -5852,12 +5282,14 @@ Send spy or war blitz sheets to individual nations
 `[blitzSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > Url of the war blitz sheet to send
-> (A google spreadsheet id or url)
+> (A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
 `[spySheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > Url of the spy sheet to send
-> (A google spreadsheet id or url)
+> (A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
 `[allowedNations=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
 
@@ -5888,13 +5320,9 @@ Send spy or war blitz sheets to individual nations
 
 > Send instructions as direct message on discord
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -5975,13 +5403,9 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 > Defaults to your own nation
 > (nation id, name or url)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -6121,13 +5545,9 @@ Shows how much you will receive if you defeat a nation
 > Loot with pirate war policy
 > Else: Uses your war policy
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -6190,6 +5610,14 @@ Get the revenue of nations or alliances
 
 > Exclude the new nation bonus
 
+`[-r rads]` - [Double](https://t.ly/maKT#double)
+
+> A decimal number
+
+`[-w forceAtWar]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-p forceAtPeace]` - [boolean](https://t.ly/maKT#boolean)
+
 
 ---
 
@@ -6205,15 +5633,12 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF/ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_STAFF/ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -6276,14 +5701,10 @@ Set the in-game position of a player in the alliance.
 
 > Do NOT add/remove the corresponding locutus role
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -6308,14 +5729,10 @@ Notes:
 
 > A tax rate in the form of `money/rss`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -6334,14 +5751,10 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 > Ping users if their brackets are modified
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF)](../permissions/role)
 
 ---
 
@@ -6359,14 +5772,10 @@ See also: `/nation set taxbracket` and `/settings key:TAX_BASE`
 
 > A tax rate in the form of `money/rss`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -6385,14 +5794,10 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 
 > Ping users if their rates are modified
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF)](../permissions/role)
 
 ---
 
@@ -6419,14 +5824,11 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -6466,13 +5868,9 @@ If `spies-used` is provided, it will cap the odds at using that number of spies
 > Show odds for at least this safety level
 > (Spy safety level)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -6561,14 +5959,10 @@ View the resources in a nation or alliance
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -6658,6 +6052,182 @@ e.g. `/who @borg`
 
 ---
 
+## /newsletter auto
+`No description provided`
+
+**Arguments:**
+
+`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`<interval>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[pingRole]` - [Role](https://t.ly/maKT#role)
+
+> A discord role name or mention
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter channel add
+`No description provided`
+
+**Arguments:**
+
+`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
+
+> A discord guild channel name or mention
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter channel remove
+`No description provided`
+
+**Arguments:**
+
+`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
+
+> A discord guild channel name or mention
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter create
+`No description provided`
+
+**Arguments:**
+
+`<name>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter delete
+`No description provided`
+
+**Arguments:**
+
+`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter info
+`No description provided`
+
+**Arguments:**
+
+`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`[-u listNations]` - [boolean](https://t.ly/maKT#boolean)
+
+**Permission:**
+
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter list
+`No description provided`
+
+`This command has no arguments`
+
+**Permission:**
+
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter send
+`No description provided`
+
+**Arguments:**
+
+`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`[sendSince]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+
+> A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+`[-d document]` - [GoogleDoc](https://t.ly/maKT#googledoc)
+
+> A google document id or url
+
+`[-e endDate]` - [Long](https://t.ly/maKT#long)
+
+> A whole number
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS/MAIL)](../permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter subscribe
+`No description provided`
+
+**Arguments:**
+
+`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+**Permission:**
+
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
+## /newsletter unsubscribe
+`No description provided`
+
+**Arguments:**
+
+`[newsletter]` - [Newsletter](https://t.ly/maKT#newsletter)
+
+`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+**Permission:**
+
+- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+
+---
+
 ## /offshore accountSheet
 Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds
 
@@ -6666,15 +6236,12 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -6690,13 +6257,9 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -6716,13 +6279,9 @@ If allies are specified, only offshores that are not allied with any of the alli
 
 `[alliesList]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/MILCOM, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/MILCOM, any)](../permissions/role)
 
 ---
 
@@ -6739,13 +6298,9 @@ Find potential offshores used by an alliance
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -6786,15 +6341,11 @@ Optionally specify warchest and offshoring account
 > The account to offshore with (defaults to the sender alliance)
 > (A nation or alliance name, url or id, or a guild id)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER/ECON/ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](../permissions/role)
+- [HasOffshore()](../permissions/hasoffshore)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -6809,13 +6360,9 @@ Only locks from game bans persist across restarts
 
 > A nation or alliance name, url or id, or a guild id
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -6859,14 +6406,11 @@ Sheet of projects each nation has
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7028,13 +6572,9 @@ Add a loan for a nation or alliance
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -7050,13 +6590,9 @@ Delete all loan information
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -7070,13 +6606,9 @@ Note: To delete all loans use the loan purge command
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -7094,18 +6626,15 @@ If no loan status is provided, all loans are returned
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-l loanStatus]` - [Set&lt;Status&gt;](https://t.ly/maKT#setstatus)
 
 > A comma separated list of the status of a nation's loan
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)](../permissions/role)
 
 ---
 
@@ -7131,13 +6660,9 @@ If no other arguments are provided, only the last updated date will be set
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -7153,13 +6678,9 @@ It is useful for loan reporting to remain accurate
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -7173,6 +6694,7 @@ This is not affect member balances and is solely for sharing information with th
 `<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[defaultStatus]` - [Status](https://t.ly/maKT#status)
 
@@ -7184,13 +6706,9 @@ This is not affect member balances and is solely for sharing information with th
 
 `[-a addLoans]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -7236,14 +6754,11 @@ Generate a sheet of all the community reports for players
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)](../permissions/role)
 
 ---
 
@@ -7268,13 +6783,9 @@ Add a discord role to all users in a server
 
 > A discord role name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7285,13 +6796,9 @@ Add or remove the configured auto roles to all users in this discord guild
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -7321,13 +6828,9 @@ Clear the bot managed roles on discord
 > What role types do you want to remove
 > (Types of users to clear roles of)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7340,13 +6843,9 @@ Clear all nicknames on discord
 
 > Undo the last recent use of this command
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7363,13 +6862,9 @@ Lists the shared servers where a user has a role.
 
 > A discord role name, mention or id
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -7393,13 +6888,9 @@ Add or remove a role from a set of members on discord
 > If the role should be added or removed from all other members
 > If `value` is true, the role will be removed, else added
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7416,6 +6907,7 @@ Columns:
 `<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-u removeRoles]` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
 
@@ -7433,13 +6925,9 @@ Columns:
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7469,13 +6957,9 @@ Remove a role from adding/removing specified roles
 
 > A comma separated list of discord role names or mentions
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7501,13 +6985,9 @@ Set the discord roles the bot uses for command permissions
 
 > Remove the existing mapping instead of setting it
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7525,13 +7005,9 @@ Remove a discord role the bot uses for command permissions
 > Only remove a role mapping for this alliance
 > (An alliance name id or url)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -7548,13 +7024,9 @@ Add an alias for a selection of alliances
 
 > A comma separated list of alliances
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7571,13 +7043,9 @@ Add an alias for a selection of attack types
 
 > A comma separated list of attack types
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7594,13 +7062,9 @@ Add an alias for a selection of Audit Types
 
 > A comma separated list of audit types
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7617,13 +7081,9 @@ Add an alias for a selection of bans
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7640,13 +7100,9 @@ Add an alias for a selection of bounties
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7663,13 +7119,9 @@ Add an alias for a selection of Buildings
 
 > A comma separated list of building types
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7686,13 +7138,9 @@ Add an alias for a selection of cities
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7709,13 +7157,9 @@ Add an alias for a selection of continents
 
 > A comma separated list of continents, or `*`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7732,13 +7176,9 @@ Add an alias for a selection of guilds
 
 > TODO CM Ref
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7755,13 +7195,9 @@ Add an alias for a selection of Military Units
 
 > A comma separated list of military units
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7778,13 +7214,9 @@ Add an alias for a selection of Nations
 
 > A comma separated list of nations, alliances and filters
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7801,13 +7233,9 @@ Add an alias for a selection of Nation Colors
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7824,13 +7252,9 @@ Add an alias for a selection of nationlists
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7847,13 +7271,9 @@ Add an alias for a selection of NationOrAlliances
 
 > A comma separated list of nations and alliances
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7870,13 +7290,9 @@ Add an alias for a selection of Projects
 
 > A comma separated list of nation projects
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7893,13 +7309,9 @@ Add an alias for a selection of resources
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7916,13 +7328,9 @@ Add an alias for a selection of tax brackets
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7939,13 +7347,9 @@ Add an alias for a selection of Treasures
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7962,13 +7366,9 @@ Add an alias for a selection of treaties
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -7985,13 +7385,9 @@ Add an alias for a selection of Treaty Types
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -8008,20 +7404,16 @@ Add an alias for a selection of users
 
 > TODO CM REF
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /selection_alias list
 `This command is public`
 
-List custom selections
+List selection aliases for this guild
 
 **Arguments:**
 
@@ -8043,13 +7435,9 @@ View a custom sheet
 > A selection alias name that has been created in this guild
 > A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -8086,13 +7474,9 @@ Allow a role to add/remove roles from users
 
 > A comma separated list of discord role names or mentions
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8120,13 +7504,9 @@ See: `/self list`
 
 > A discord role name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)](../permissions/role)
 
 ---
 
@@ -8139,13 +7519,9 @@ Delete an alliance or guild setting
 
 > Locutus guild settings
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -8166,13 +7542,9 @@ Configure any alliance or guild settings
 
 `[-a listAll]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -8181,13 +7553,9 @@ View set or delete alliance or guild google sheets
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -8200,13 +7568,9 @@ This is an alternative to an open ai key
 
 `<value>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8226,13 +7590,9 @@ Used to limit costs incurred from excessive usageUsage is only tracked per sessi
 
 `<guildDayLimit>` - [int](https://t.ly/maKT#int)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8247,13 +7607,9 @@ Get a key from: <https://platform.openai.com/account/api-keys>
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8267,13 +7623,9 @@ A comma separated list of audit types to ignore:
 
 > A comma separated list of auto audit types
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8286,13 +7638,9 @@ The #channel to ping members about audits
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8305,13 +7653,9 @@ The channel to receive alerts when a member leaves
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8324,13 +7668,9 @@ The channel to receive alerts when a member buys infra
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8354,13 +7694,9 @@ Use `*` as the filter to match all nations.
 > All nation filters are supported (e.g. roles)
 > Priority is first to last (so put defaults at the bottom)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8373,13 +7709,9 @@ Amount of warchest to recommend per city in form `{steel=1234,aluminum=5678,gaso
 
 > A comma separated list of resources and their amounts
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8405,13 +7737,9 @@ Use `*` as the filter to match all nations.
 > An string matching for a nation's military buildings (MMR)
 > In the form `505X` where `X` is any military building
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8424,13 +7752,9 @@ The daily withdraw limit (from the offshore) of non admins
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8443,13 +7767,9 @@ The time period the withdraw limit applies to (defaults to 1 day)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8462,13 +7782,9 @@ The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8479,13 +7795,9 @@ Whether members can use </offshore send:1015168434847363132> (true/false)
 
 `<value>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8496,13 +7808,9 @@ Whether members can use </transfer resources:1015168434776051740> or !grant` to 
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8513,13 +7821,9 @@ Whether members can withdraw during wartime (true/false)
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8530,13 +7834,9 @@ Whether nations which are not a member of the alliance ingame can use any config
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8547,13 +7847,9 @@ Public offshores allow other alliances to see and register to use this alliance 
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8566,13 +7862,9 @@ Use `#cash` as the note when depositing or transferring funds
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8583,13 +7875,9 @@ If true, all transfers from the offshore will send via the alliance bank
 
 `<value>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8600,13 +7888,9 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8626,13 +7910,9 @@ The highest value for each resource will be usedFormat: `role_id:resource1,resou
 
 > A decimal number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8650,13 +7930,9 @@ Do not specify an alliance to set the default withdraw channel
 
 > An alliance name id or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8675,13 +7951,9 @@ alliance1:#channel
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8694,13 +7966,9 @@ The id of the member you want to add to the blacklist
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -8713,13 +7981,9 @@ The #channel to receive alerts when there is a large tranfer in the game or a na
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8732,13 +7996,9 @@ The #channel to receive alerts e.g. for custom `!BankAlerts`
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8751,13 +8011,9 @@ The #channel to receive alerts when a nation makes a deposit (this will no longe
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8768,13 +8024,9 @@ Display deposits in a condensed format
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8785,13 +8037,9 @@ Whether members's deposits are displayed by default with a breakdown of each cat
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8804,13 +8052,9 @@ The #channel for users to request grants in
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8823,13 +8067,9 @@ The #channel to receive alerts when a nation requests a transfer
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8843,13 +8083,9 @@ The #channel to receive alerts when a raid target leaves beige.
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8861,13 +8097,9 @@ Default: True
 
 `<value>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8880,13 +8112,9 @@ The #channel to receive alerts when an enemy nation leaves beige
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8903,13 +8131,9 @@ Options:
 
 > An alert mode for the ENEMY_ALERT_CHANNEL when enemies leave beige
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8923,13 +8147,9 @@ Defaults to `#active_m<7200` (active in the past 5 days)
 
 > A comma separated list of filters (can include nations and alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8942,13 +8162,9 @@ The #channel to receive alerts when an enemy gets beiged
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -8961,13 +8177,9 @@ The #channel to receive alerts when an enemy gets beiged (without reason)
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9015,13 +8227,9 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 > A comma separated list of beige reasons for defeating an enemy in war
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9065,13 +8273,9 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 > A range of city counts (inclusive)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9116,13 +8320,9 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 > A map of city ranges to a list of beige reasons for defeating an enemy in war
 > Priority is first to last (so put defaults at the bottom)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9135,13 +8335,9 @@ The channel to receive alerts when a bounty is placed
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9154,13 +8350,9 @@ The channel to receive alerts when a treasure moves to another nation or is abou
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9173,13 +8365,9 @@ The guild to delegate unset settings to
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9192,13 +8380,9 @@ Your alliance id
 
 > A comma separated list of alliances
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9215,13 +8399,9 @@ Needed for alliance functions and information access, such as calculating resour
 > Multiple words or text separated by spaces
 > Use quotes for multi-word arguments
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9234,13 +8414,9 @@ Your alliance id
 
 > A comma separated list of alliances
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9253,13 +8429,9 @@ The #channel to receive alerts for alliance creation
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9275,13 +8447,9 @@ Defaults to `0`
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9294,13 +8462,9 @@ The name or id of the CATEGORY you would like embassy channels created in (for <
 
 > A discord category name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9313,13 +8477,9 @@ The guild to defer coalitions to
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9332,13 +8492,9 @@ The #channel to receive alerts for treaty changes
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9351,13 +8507,9 @@ The name or id of the CATEGORY you would like </channel close current:1015168434
 
 > A discord category name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9370,13 +8522,9 @@ The channel to receive info spam about expired interview channels
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9389,13 +8537,9 @@ The channel to receive alerts when a member requests an interview
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9408,13 +8552,9 @@ Only do alliance ground unit alerts for the top X alliances (by active member sc
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9428,13 +8568,9 @@ See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9447,13 +8583,9 @@ The #channel to receive alerts for activity (e.g. pre blitz)
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9466,13 +8598,9 @@ The rank threshold to post exodus alerts for
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9485,13 +8613,9 @@ The channel to receive alerts when any nation in the game is banned)
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9504,13 +8628,9 @@ The channel to receive alerts when any nation in the game deletes
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9523,13 +8643,9 @@ The #channel to receive alerts for war escalation alerts in orbis
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9543,13 +8659,9 @@ See also: </settings_orbis_alerts alliance_exodus_top_x:1104571317719670894>
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9562,13 +8674,9 @@ The #channel to receive alerts when a nation is promoted to leader in an allianc
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9581,13 +8689,9 @@ The #channel to receive alerts when officers leave an alliance  (top 50)
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9600,13 +8704,9 @@ The #channel to receive alerts when gov members increase MMR (top 80)
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9620,13 +8720,9 @@ See </report add:1141362798606176256>
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9639,13 +8735,9 @@ The #channel to receive alerts for nation rerolls
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9659,13 +8751,9 @@ Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9678,13 +8766,9 @@ The amount of time to delay recruitment messages by
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9697,13 +8781,9 @@ The #channel to receive recruitment message output
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9717,13 +8797,9 @@ Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9736,13 +8812,9 @@ The reward (resources) for mentoring a nation in the form `{food=1,money=3.2}`
 
 > A comma separated list of resources and their amounts
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9755,13 +8827,9 @@ The reward (resources) for referring a nation in the form `{food=1,money=3.2}`
 
 > A comma separated list of resources and their amounts
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9774,13 +8842,9 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 > A map of a discord role to a set of roles (comma separated)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9794,13 +8858,9 @@ See also: </role clearnicks:1015168434847363134>
 
 > Mode for automatically giving discord nicknames
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9819,13 +8879,9 @@ See also:
 
 > Mode for automatically giving discord roles
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9840,13 +8896,9 @@ Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE
 
 > One of the default in-game position levels
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9857,13 +8909,9 @@ Whether to give gov/member roles to allies (this is intended for coalition serve
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9877,13 +8925,9 @@ List of roles to autorole from ally servers
 
 > A comma separated list of bot Roles
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9896,13 +8940,9 @@ Cannot be used in conjuction with `AUTOROLE_ALLY_GOV`
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9916,13 +8956,9 @@ Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role a
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9954,13 +8990,9 @@ Use </role autoassign:1015168434847363134> to auto assign
 > Use `*` as the filter to match all nations.
 > Only alliance members can be given role
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -9977,13 +9009,9 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 > A comma separated list of discord role names or mentions
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10010,13 +9038,42 @@ Use </role autoassign:1015168434847363134> to auto assign
 
 > A discord role name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
+
+---
+
+## /settings_sheet list
+List the sheet keys in use
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(ADMIN)](../permissions/role)
+
+---
+
+## /settings_sheet set
+Set the url used for a sheet key
+
+**Arguments:**
+
+`<key>` - [SheetKey](https://t.ly/maKT#sheetkey)
+
+> The name of a premade sheet
+> Premade sheet commands assign a google sheet to a key, so subsequent commands use the same sheet
+
+`<sheetId>` - [String](https://t.ly/maKT#string)
+
+> A single line of text
+
+`[tab]` - [String](https://t.ly/maKT#string)
+
+**Permission:**
+
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10027,13 +9084,9 @@ Whether members can use </nation set taxbracket:1015168434776051733>
 
 `<value>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10058,13 +9111,9 @@ Priority is first to last (so put defaults at the bottom)
 > All nation filters are supported (e.g. roles)
 > Priority is first to last (so put defaults at the bottom)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10088,13 +9137,9 @@ Priority is first to last (so put defaults at the bottom)
 > All nation filters are supported (e.g. roles)
 > Priority is first to last (so put defaults at the bottom)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10109,13 +9154,9 @@ Setting is retroactive. See also: </nation set taxinternal:1015168434776051733>
 
 > A tax rate in the form of `money/rss`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10141,13 +9182,9 @@ Priority is first to last (so put defaults at the bottom)
 
 > A tax id or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10174,13 +9211,9 @@ Priority is first to last (so put defaults at the bottom)
 
 > A tax rate in the form of `money/rss`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10193,13 +9226,9 @@ The #channel to receive alerts for trades
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10212,13 +9241,9 @@ The #channel to receive alerts for blockades
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10233,13 +9258,9 @@ To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: 
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10252,13 +9273,9 @@ The #channel to receive alerts when a member in `enemies` coalitions changes MMR
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10271,13 +9288,9 @@ The channel to get alerts when a member has their units spied successfully
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10288,13 +9301,9 @@ Whether to hide war alerts for applicants
 
 `<value>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10307,13 +9316,9 @@ The #channel to post wars when our side loses a war
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10326,13 +9331,9 @@ A nation filter to apply to limit what wars milcom gets pinged for.
 
 > A comma separated list of filters (can include nations and alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10348,13 +9349,9 @@ Wars against inactive nones do not create alerts
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10365,13 +9362,9 @@ Whether to show defensive war alerts for allies (true/false)
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10382,13 +9375,9 @@ Whether to show offensive war alerts for allies (true/false)
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10401,13 +9390,9 @@ The #channel to receive alerts for unblockades
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10420,13 +9405,9 @@ The #channel to receive alerts for unblockade requests
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10437,13 +9418,9 @@ Whether to do war alerts for offshore alliances
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10456,13 +9433,9 @@ The #channel to receive alerts for changes to any war peace offers
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10477,13 +9450,9 @@ War rooms are only created and maintained when attacker and defender match this 
 
 > A comma separated list of filters (can include nations and alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10496,13 +9465,9 @@ The #channel to post wars when our side wins a war (only includes actives)
 
 > A discord channel name or mention
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10514,13 +9479,9 @@ Note: Defensive war channels must be enabled to have auto war room creation
 
 `<enabled>` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -10533,18 +9494,17 @@ The guild to defer war rooms to
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
 ## /sheet_custom add_tab
-`No description provided`
+Add a tab to a custom sheet
+Tabs are named and are comprised of a selection alias (rows) and a sheet template (columns)
+You must create a selection alias and sheet template first
+Sheets must be generated/updated with the update command
 
 **Arguments:**
 
@@ -10557,12 +9517,12 @@ The guild to defer war rooms to
 
 > A single line of text
 
-`<alias>` - [SelectionAlias](https://t.ly/maKT#selectionalias)
+`<select>` - [SelectionAlias](https://t.ly/maKT#selectionalias)
 
 > A selection alias name that has been created in this guild
 > A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
 
-`<template>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`<columns>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
@@ -10570,33 +9530,46 @@ The guild to defer war rooms to
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+
+---
+
+## /sheet_custom auto
+Generate or update a spreadsheet from a url
+Each tab must be a valid selection, prefixed by the type e.g. `nation:*`
+The first row must have placeholders in each column, such as `{nation}` `{cities}` `{score}`
+
+**Arguments:**
+
+`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
+
+`[-s saveSheet]` - [boolean](https://t.ly/maKT#boolean)
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /sheet_custom list
-List custom sheets
+List custom sheets for this guild
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /sheet_custom remove_tab
-`No description provided`
+Unregister a tab from a custom sheet
+The tab wont be deleted from the google sheet, but it will no longer be updated. You may manually delete it from the google sheet
 
 **Arguments:**
 
@@ -10609,18 +9582,16 @@ List custom sheets
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /sheet_custom update
-`No description provided`
+Update the tabs in a custom sheet and return the url
+A sheet update may produce errors if a selection is no longer valid
+Tabs in the google sheet which aren't registered will be ignored
 
 **Arguments:**
 
@@ -10629,18 +9600,14 @@ List custom sheets
 > A custom sheet name that has been created in this guild
 > Custom sheets have named tabs comprised of template-selection pairs
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /sheet_custom view
-`No description provided`
+Get the google sheet url and view the tabs for a custom sheet, and their respective selection alias (rows) and sheet template (columns)
 
 **Arguments:**
 
@@ -10649,13 +9616,9 @@ List custom sheets
 > A custom sheet name that has been created in this guild
 > Custom sheets have named tabs comprised of template-selection pairs
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -10720,13 +9683,9 @@ Add columns to a Alliance sheet
 
 `[column24]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -10791,13 +9750,9 @@ Add columns to a AttackType sheet
 
 `[x]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -10862,13 +9817,9 @@ Add columns to a Audit Type sheet
 
 `[x]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -10933,13 +9884,9 @@ Add columns to a Ban sheet
 
 `[x]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11004,13 +9951,9 @@ Add columns to a bounty sheet
 
 `[x]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11075,13 +10018,9 @@ Add columns to a Building sheet
 
 `[x]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11146,13 +10085,9 @@ Add columns to a City sheet
 
 `[x]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11217,13 +10152,9 @@ Add columns to a Continent sheet
 
 `[x]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11288,13 +10219,9 @@ Add columns to a Guild sheet
 
 `[x]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11359,13 +10286,9 @@ Add columns to a Military Unit sheet
 
 `[x]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11430,13 +10353,9 @@ Add columns to a Nation sheet
 
 `[column24]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11501,13 +10420,9 @@ Add columns to a Nation Color sheet
 
 `[x]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11572,13 +10487,9 @@ Add columns to a NationList sheet
 
 `[x]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11643,13 +10554,9 @@ Add columns to a NationOrAlliance sheet
 
 `[x]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11714,13 +10621,9 @@ Add columns to a Project sheet
 
 `[x]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11785,13 +10688,9 @@ Add columns to a Resource sheet
 
 `[x]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11856,13 +10755,9 @@ Add columns to a TaxBracket sheet
 
 `[x]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11927,13 +10822,9 @@ Add columns to a treasure sheet
 
 `[x]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -11998,13 +10889,9 @@ Add columns to a Treaty sheet
 
 `[x]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -12069,13 +10956,9 @@ Add columns to a TreatyType sheet
 
 `[x]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -12140,18 +11023,14 @@ Add columns to a User sheet
 
 `[x]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /sheet_template list
-List custom sheets
+List sheet templates for this guild
 
 **Arguments:**
 
@@ -12160,18 +11039,14 @@ List custom sheets
 > An entity type for a placeholder
 > Used for sheets or formatted messages
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /sheet_template remove
-Delete a custom spreadsheet
+Delete a sheet template
 
 **Arguments:**
 
@@ -12181,18 +11056,14 @@ Delete a custom spreadsheet
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
 ## /sheet_template remove_column
-Delete columns in a custom sheet
+Remove columns in a sheet template
 
 **Arguments:**
 
@@ -12206,18 +11077,14 @@ Delete columns in a custom sheet
 
 > A list of whole numbers (comma separated)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
-## /sheet_template view
-View a custom sheet
+## /sheet_template rename
+Rename a sheet template
 
 **Arguments:**
 
@@ -12227,13 +11094,30 @@ View a custom sheet
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-**Required Permissions:**
+`<name>` - [String](https://t.ly/maKT#string)
 
-- `Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+> A single line of text
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+
+---
+
+## /sheet_template view
+View a sheet template
+
+**Arguments:**
+
+`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+
+> A sheet template name that has been created in this guild
+> Sheet templates are column formats for a sheet
+> Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -12253,14 +11137,11 @@ Get a sheet of ingame transfers for nations, filtered by the receiver
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -12280,14 +11161,11 @@ Get a sheet of ingame transfers for nations, filtered by the sender
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -12303,14 +11181,11 @@ Sheet of projects each nation has
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -12333,14 +11208,11 @@ Get a sheet of in-game transfers for nations
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -12360,14 +11232,11 @@ Get a sheet of internal transfers for nations
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -12393,15 +11262,12 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF/ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_STAFF/ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -12425,14 +11291,10 @@ List all nations in the alliance and their in-game resource stockpile
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_STAFF/ECON, any)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -12446,13 +11308,9 @@ Generate a sheet of member tax brackets and internal tax rates
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/ECON_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/ECON_STAFF, any)](../permissions/role)
 
 ---
 
@@ -12474,15 +11332,12 @@ Get a sheet of a nation tax deposits over a period
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -12498,6 +11353,7 @@ Generate a google sheet of tax revenue for a list of nations
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -12506,14 +11362,10 @@ Generate a google sheet of tax revenue for a list of nations
 > Include the potential revenue of untaxable nations
 > Assumes 100/100)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -12542,13 +11394,9 @@ Filters out wars where nations did not perform actions
 
 > If wars with no actions by the defender should NOT be reimbursed
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -12589,14 +11437,10 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -12619,14 +11463,11 @@ Numbers represent the % of that turn a nation logs in
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -12650,14 +11491,11 @@ Numbers represent the % of that turn a nation logs in
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -12681,15 +11519,12 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -12716,14 +11551,11 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -12740,15 +11572,12 @@ Nations not in an alliance registered to this guild can only show the public day
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(INTERNAL_AFFAIRS_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(INTERNAL_AFFAIRS_STAFF)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -12783,13 +11612,9 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 > Ignore nations that are member in an alliance
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -12830,14 +11655,11 @@ e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -12853,6 +11675,7 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -12860,13 +11683,9 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 > List the military building count of each city instead of each nation
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
 
 ---
 
@@ -12901,6 +11720,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-d maxDef=3]` - [Integer](https://t.ly/maKT#integer)
 
@@ -12912,13 +11732,9 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 > Prioritize defenders in these alliances
 > (A comma separated list of alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -12944,13 +11760,9 @@ Damage columns:
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -12997,14 +11809,11 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13040,14 +11849,11 @@ War cost (for each nation) broken down by war type
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13066,13 +11872,9 @@ Generate a sheet of nations and their military units relative to the nations the
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13084,6 +11886,7 @@ Convert hidude's spy sheet format to the bot's format
 `<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -13093,13 +11896,9 @@ Convert hidude's spy sheet format to the bot's format
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13111,6 +11910,7 @@ Convert TKR's spy sheet format to the bot's format
 `<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -13120,13 +11920,9 @@ Convert TKR's spy sheet format to the bot's format
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13138,6 +11934,7 @@ Convert dtc's spy sheet format to the bot's format
 `<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -13147,13 +11944,9 @@ Convert dtc's spy sheet format to the bot's format
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13165,7 +11958,8 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 `<spySheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > The current spy sheet
-> (A google spreadsheet id or url)
+> (A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
 
@@ -13187,19 +11981,16 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > Sheet to put the subset in
-> (A google spreadsheet id or url)
+> (A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
 `[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
 
 > Group the spy operations (left column) by attacker
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13216,14 +12007,11 @@ e.g. `/sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAl
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13237,6 +12025,7 @@ Add `true` for the day-change argument to double the offensive op limit
 `[sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[dayChange=false]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -13247,13 +12036,9 @@ Add `true` for the day-change argument to double the offensive op limit
 > Only allow attacking these nations
 > (A comma separated list of nations, alliances and filters)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13280,13 +12065,9 @@ Add `-i` to list concluded wars
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13327,14 +12108,10 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -13513,13 +12290,9 @@ Use `success>80` to specify a cutoff for spyop success
 > Required success rate for the spy op
 > (A whole number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -13540,14 +12313,10 @@ See who was online at the time of a spy op (UTC)
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
+- [Role(MEMBER)](../permissions/role)
+- [Whitelist()](../permissions/whitelist)
 
 ---
 
@@ -13575,13 +12344,9 @@ Find nations to gather intel on (sorted by infra * days since last intel)
 > The score range of the nation gathering intel
 > (A decimal number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -13624,13 +12389,9 @@ e.g. `/spy find target targets:enemies operations:spies`
 > Defaults to your nation
 > (nation id, name or url)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -13642,6 +12403,7 @@ Convert hidude's spy sheet format to the bot's format
 `<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -13651,13 +12413,9 @@ Convert hidude's spy sheet format to the bot's format
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13669,6 +12427,7 @@ Convert TKR's spy sheet format to the bot's format
 `<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -13678,13 +12437,9 @@ Convert TKR's spy sheet format to the bot's format
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13696,6 +12451,7 @@ Convert dtc's spy sheet format to the bot's format
 `<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
@@ -13705,13 +12461,9 @@ Convert dtc's spy sheet format to the bot's format
 
 `[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13723,7 +12475,8 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 `<spySheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > The current spy sheet
-> (A google spreadsheet id or url)
+> (A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
 `<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
 
@@ -13745,19 +12498,16 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 `[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > Sheet to put the subset in
-> (A google spreadsheet id or url)
+> (A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
 `[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
 
 > Group the spy operations (left column) by attacker
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13794,11 +12544,12 @@ Useful for finding who can participate in a spy blitz
 `[-sheet sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `HasApi()`: Must be used in a guild with a valid API_KEY configured
+- [IsAlliance()](../permissions/isalliance)
+- [HasApi()](../permissions/hasapi)
 
 ---
 
@@ -13833,6 +12584,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-d maxDef=3]` - [Integer](https://t.ly/maKT#integer)
 
@@ -13844,13 +12596,9 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 > Prioritize defenders in these alliances
 > (A comma separated list of alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13891,14 +12639,11 @@ e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -13912,6 +12657,7 @@ Add `true` for the day-change argument to double the offensive op limit
 `[sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[dayChange=false]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -13922,13 +12668,9 @@ Add `true` for the day-change argument to double the offensive op limit
 > Only allow attacking these nations
 > (A comma separated list of nations, alliances and filters)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -14039,6 +12781,7 @@ Prefix a column with `total:` to force a total
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-t useTotal]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -14048,13 +12791,9 @@ Prefix a column with `total:` to force a total
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](../permissions/role)
 
 ---
 
@@ -14223,13 +12962,9 @@ Generate a graph of average buy and sell trade price by day
 
 `[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -14310,6 +13045,7 @@ Generate a graph of nation military levels by city count between two coalitions
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[-b buildings]` - [boolean](https://t.ly/maKT#boolean)
 
@@ -14426,13 +13162,9 @@ View the percent times an alliance counters in-game wars
 
 > An alliance name id or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -14773,13 +13505,9 @@ Generate a sheet of member tax brackets and internal tax rates
 
 `[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/ECON_STAFF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/ECON_STAFF, any)](../permissions/role)
 
 ---
 
@@ -14807,15 +13535,12 @@ If a tax base is set for the nation or alliance then only the portion within mem
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -14828,9 +13553,9 @@ View a nation's taxability, in-game tax rate, and internal tax-rate
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -14843,15 +13568,12 @@ Note: this command does set nations brackets. See: `/tax setNationBracketAuto` a
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF)](../permissions/role)
 
 ---
 
@@ -14873,15 +13595,12 @@ Get a sheet of a nation tax deposits over a period
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -14900,14 +13619,10 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 > Ping users if their brackets are modified
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(ECON_STAFF)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF)](../permissions/role)
 
 ---
 
@@ -14917,6 +13632,22 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 Dummy command. No output
 
 `This command has no arguments`
+
+
+---
+
+## /test filters
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<colors>` - [Set&lt;NationColor&gt;](https://t.ly/maKT#setnationcolor)
+
+> TODO CM REF
+
+`<filter>` - [Predicate&lt;NationColor&gt;](https://t.ly/maKT#predicatenationcolor)
 
 
 ---
@@ -14940,13 +13671,9 @@ Only resources sold for $0 or food bought for cash are accepted
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -14984,13 +13711,9 @@ Generate a graph comparing market values of two resource amounts by day
 
 `[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -15068,13 +13791,9 @@ List nations who have bought and sold the most of a resource over a period
 
 > Include trades done outside of standard market prices
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -15109,13 +13828,9 @@ Generate a graph of average trade buy and sell margin by day
 
 `[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -15190,14 +13905,10 @@ Create a bot trade offer on discord for buying a resource
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [HasOffshore()](../permissions/hasoffshore)
 
 ---
 
@@ -15226,13 +13937,9 @@ List the bot offers nations have on discord for you buying a given resource
 > Sort the offers by the lowest maximum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
 
 ---
 
@@ -15256,13 +13963,9 @@ Delete one of your bot trade offers on discord
 > The offer id you want to delete
 > (A whole number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
 
 ---
 
@@ -15276,13 +13979,9 @@ View the details of a bot trade offer on discord
 > The id of a trade offer
 > (A whole number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
 
 ---
 
@@ -15291,13 +13990,9 @@ List the bot trade offers you have on discord
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
 
 ---
 
@@ -15346,14 +14041,10 @@ Create a bot trade offer on discord for selling a resource
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [HasOffshore()](../permissions/hasoffshore)
 
 ---
 
@@ -15382,13 +14073,9 @@ List the bot offers nations have on discord for you selling a given resource
 > Sort the offers by the lowest maximum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
 
 ---
 
@@ -15438,14 +14125,10 @@ Update one of your bot trade offers on discord
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER, guild: 672217848311054346)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
+- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [HasOffshore()](../permissions/hasoffshore)
 
 ---
 
@@ -15476,13 +14159,9 @@ Generate a graph of average buy and sell trade price by day
 
 `[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -15547,13 +14226,9 @@ Generate a graph of average trade buy and sell total by day
 
 > A comma separated list of resource types
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -15568,13 +14243,9 @@ Credits are grouped by 10,000, food by 10, everything else is actual price
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -15636,13 +14307,9 @@ Generate a graph of average trade buy and sell volume by day
 
 > A comma separated list of resource types
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -15710,13 +14377,9 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 > Universally Unique IDentifier
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_WITHDRAW_SELF/ECON, any, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](../permissions/role)
 
 ---
 
@@ -15759,13 +14422,9 @@ Send from your alliance offshore account to another account (internal transfer)
 
 `[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -15802,13 +14461,9 @@ Send from your nation's deposits) to another account (internal transfer
 
 `[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON)](../permissions/role)
 
 ---
 
@@ -15833,15 +14488,11 @@ Optionally specify warchest and offshoring account
 > The account to offshore with (defaults to the sender alliance)
 > (A nation or alliance name, url or id, or a guild id)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER/ECON/ECON_STAFF, any, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](../permissions/role)
+- [HasOffshore()](../permissions/hasoffshore)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -15919,14 +14570,10 @@ Disburse raw resources needed to operate cities
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_WITHDRAW_SELF/ECON, any, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](../permissions/role)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -16001,13 +14648,9 @@ Transfer from the alliance bank (alliance deposits)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON/ECON_WITHDRAW_SELF, any)](../permissions/role)
 
 ---
 
@@ -16078,13 +14721,9 @@ Withdraw from the alliance bank (your deposits)
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON_WITHDRAW_SELF/ECON, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ECON_WITHDRAW_SELF/ECON, any)](../permissions/role)
 
 ---
 
@@ -16160,15 +14799,11 @@ Transfer the missing resource amounts per city to a list of nations
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ECON/ECON_WITHDRAW_SELF, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
-- `HasOffshore()`: Must be used in a Guild with a valid Locutus managed offshore setup
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
+- [Role(ECON/ECON_WITHDRAW_SELF, any)](../permissions/role)
+- [HasOffshore()](../permissions/hasoffshore)
+- [IsAlliance()](../permissions/isalliance)
 
 ---
 
@@ -16182,14 +14817,10 @@ Approve a pending treaty from an alliance
 > Alliance that sent the treaty
 > (A comma separated list of alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
 
 ---
 
@@ -16203,14 +14834,10 @@ Cancel a treaty in-game
 > The other alliance the treaty is with
 > (A comma separated list of alliances)
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS)](../permissions/role)
 
 ---
 
@@ -16251,14 +14878,10 @@ Send a treaty to an alliance
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `IsAlliance()`: Must be used in a guild registered to a valid in-game alliance
-- `Role(FOREIGN_AFFAIRS, alliance)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [IsAlliance()](../permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
 
 ---
 
@@ -16323,13 +14946,9 @@ Cancel your requests to have your blockades broken
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16360,13 +14979,9 @@ Allies with requests to have their blockade lifted are prioritized
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16386,13 +15001,9 @@ e.g. `/war blockade request diff:4day note:i am low on warchest`
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16408,13 +15019,9 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 > Defaults to your own nation
 > (nation id, name or url)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16467,13 +15074,9 @@ Add `-m` to send standard counter messages
 
 > Send counter message ingame to the nations countering
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -16520,13 +15123,9 @@ Add `-a` to only list active nations (past hour)
 
 > Include counters from the same alliance as the defender
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -16566,13 +15165,9 @@ Add `-e` to include enemies not attacking
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -16585,13 +15180,9 @@ View the percent times an alliance counters in-game wars
 
 > An alliance name id or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16638,13 +15229,9 @@ Add `-a` to only list active nations (past hour)
 
 > Include counters from the same alliance as the defender
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -16677,13 +15264,9 @@ Target alliances are sorted by free war slots
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -16708,13 +15291,9 @@ Find nations with high bounties within your war range
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16772,13 +15351,9 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 > i.e. `1.0` would be nations with ships equal or less than yours
 > (A decimal number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16837,13 +15412,9 @@ Defaults to `enemies` coalition
 > Include nations much stronger than you in the search
 > Defaults to false
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16884,13 +15455,9 @@ Defaults to 7d inactive
 
 `[-c ignoreCityRevenue]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER/APPLICANT, any)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER/APPLICANT, any)](../permissions/role)
 
 ---
 
@@ -16911,13 +15478,9 @@ Find nations in war range that have a treasure
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -16948,13 +15511,9 @@ Allies with requests to have their blockade lifted are prioritized
 
 > A whole number
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -17004,13 +15563,9 @@ Not suitable if you have no military
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -17079,13 +15634,9 @@ Add `-m` to send standard counter messages
 
 > Send counter message ingame to the nations countering
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17097,6 +15648,7 @@ Create war rooms from a blitz sheet
 `<blitzSheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[customMessage]` - [String](https://t.ly/maKT#string)
 
@@ -17129,13 +15681,9 @@ Create war rooms from a blitz sheet
 
 `[-f force]` - [boolean](https://t.ly/maKT#boolean)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17144,13 +15692,9 @@ Update the pin in the current war room channel
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MEMBER)](../permissions/role)
 
 ---
 
@@ -17165,13 +15709,9 @@ Run this command in a war room to assign it to a category
 > The category to move this channel to
 > (A discord category name or mention)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17181,13 +15721,9 @@ e.g. `warcat-c1-10`
 
 `This command has no arguments`
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17216,13 +15752,9 @@ Filters out wars where nations did not perform actions
 
 > If wars with no actions by the defender should NOT be reimbursed
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(ADMIN)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(ADMIN)](../permissions/role)
 
 ---
 
@@ -17311,14 +15843,11 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17365,14 +15894,11 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17408,14 +15934,39 @@ War cost (for each nation) broken down by war type
 `[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
+
+---
+
+## /war sheet raid
+Generate a sheet of raid targets
+
+**Arguments:**
+
+`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+> A comma separated list of nations, alliances and filters
+
+`<targets>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+
+`[-i includeInactiveAttackers]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-a includeApplicantAttackers]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-b includeBeigeAttackers]` - [boolean](https://t.ly/maKT#boolean)
+
+`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+
+> A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
+
+**Permission:**
+
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17429,6 +15980,7 @@ Sheet columns: `nation`, `att1`, `att1`, `att3`
 `<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
 
 > A google spreadsheet id or url
+> For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
 `[maxWars=3]` - [int](https://t.ly/maKT#int)
 
@@ -17446,13 +15998,9 @@ Sheet columns: `nation`, `att1`, `att1`, `att3`
 > Default: 1st row
 > (A whole number)
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17479,13 +16027,9 @@ Add `-i` to list concluded wars
 
 > A single line of text
 
-**Required Permissions:**
+**Permission:**
 
-- `Role(MILCOM)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Role(MILCOM)](../permissions/role)
 
 ---
 
@@ -17498,14 +16042,10 @@ Add `-i` to list concluded wars
 
 > nation id, name or url
 
-**Required Permissions:**
+**Permission:**
 
-- `Whitelist()`: Must be run in a guild whitelisted by the bot developer
-- `Role(MEMBER)`: Has the aliased roles on discord. 
-`any` = has any of the roles. 
-`root` = has role on bot's main guild. 
-`guild` = has role on that guild. 
-`alliance` = has role on alliance's guild.
+- [Whitelist()](../permissions/whitelist)
+- [Role(MEMBER)](../permissions/role)
 
 ---
 

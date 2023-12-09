@@ -218,7 +218,7 @@ Or get a spreadsheet and breakdown
 | :books:  Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds |
 |-|
 
-<details><summary><bold><kbd>/offshore accountsheet</kbd><br></bold></summary><p>Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br></blockquote>
+<details><summary><bold><kbd>/offshore accountsheet</kbd><br></bold></summary><p>Compare the stockpile in the offshore alliance in-game bank to the total account balances of all offshoring alliances/guilds</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - <a href="https://t.ly/maKT#spreadsheet">SpreadSheet</a></p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
