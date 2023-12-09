@@ -483,7 +483,7 @@ All time defensive wars involved in
 
 ---
 
-## \#getAllTimeOffDefWars - [Entry\<Integer, Integer\>](arguments#Entry\<Integer, Integer\>)
+## \#getAllTimeOffDefWars - [Entry\<Integer,Integer\>](arguments#Entry\<Integer,Integer\>)
 `No description provided`
 
 `This command has no arguments`
@@ -749,7 +749,7 @@ List of nation ids whuch are blockaded by this nation's navy ships in-game
 
 ---
 
-## \#getBountySums - [Map\<WarType, Long\>](arguments#Map\<WarType, Long\>)
+## \#getBountySums - [Map\<WarType,Long\>](arguments#Map\<WarType,Long\>)
 `This command is public`
 
 Get a map of each war type to the total value of bounties for that type that this nation has

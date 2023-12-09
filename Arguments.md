@@ -750,19 +750,19 @@ Examples:
 - 3*4-6/2
 - 50.3m
 ---
-## List\<Entry\<[String](#String), [String](#String)\>\>\[Autocomplete,GuildLoan\]
+## List\<Entry\<[String](#String),[String](#String)\>\>\[Autocomplete,GuildLoan\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List\<Entry\<[String](#String), [String](#String)\>\>\[Autocomplete,ReportPerms\]
+## List\<Entry\<[String](#String),[String](#String)\>\>\[Autocomplete,ReportPerms\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List\<Entry\<[String](#String), [String](#String)\>\>\[Autocomplete\]
+## List\<Entry\<[String](#String),[String](#String)\>\>\[Autocomplete\]
 `No description provided`
 
 `No examples provided`
@@ -874,7 +874,7 @@ In the form `505X` where `X` is any military building
 `No examples provided`
 
 ---
-## Map\<[CityRanges](#CityRanges), Set\<[BeigeReason](#BeigeReason)\>\>
+## Map\<[CityRanges](#CityRanges),Set\<[BeigeReason](#BeigeReason)\>\>
 A map of city ranges to a list of beige reasons for defeating an enemy in war
 Priority is first to last (so put defaults at the bottom)
 
@@ -882,13 +882,13 @@ Examples:
 - c1-9:*
 c10+:INACTIVE,VACATION_MODE,APPLICANT
 ---
-## Map\<[MilitaryUnit](#MilitaryUnit), [Long](#Long)\>
+## Map\<[MilitaryUnit](#MilitaryUnit),[Long](#Long)\>
 A comma separated list of units and their amounts
 
 Examples:
 - {soldiers=12,tanks=56}
 ---
-## Map\<[NationFilter](#NationFilter), [Integer](#Integer)\>
+## Map\<[NationFilter](#NationFilter),[Integer](#Integer)\>
 A map of nation filters to tax ids
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -897,7 +897,7 @@ Examples:
 - #cities<10:1
 #cities>=10:2
 ---
-## Map\<[NationFilter](#NationFilter), [MMRMatcher](#MMRMatcher)\>
+## Map\<[NationFilter](#NationFilter),[MMRMatcher](#MMRMatcher)\>
 A map of nation filters to MMR
 Use X for any military building
 All nation filters are supported (e.g. roles)
@@ -907,7 +907,7 @@ Examples:
 - #cities<10:505X
 #cities>=10:0250
 ---
-## Map\<[NationFilter](#NationFilter), [Role](#Role)\>
+## Map\<[NationFilter](#NationFilter),[Role](#Role)\>
 Auto assign roles based on conditions
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 Accepts a list of filters to a role.
@@ -922,7 +922,7 @@ Only alliance members can be given role
 `No examples provided`
 
 ---
-## Map\<[NationFilter](#NationFilter), [TaxRate](#TaxRate)\>
+## Map\<[NationFilter](#NationFilter),[TaxRate](#TaxRate)\>
 A map of nation filters to tax rates
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -931,7 +931,7 @@ Examples:
 - #cities<10:100/100
 #cities>=10:25/25
 ---
-## Map\<[ResourceType](#ResourceType), [Double](#Double)\>
+## Map\<[ResourceType](#ResourceType),[Double](#Double)\>
 A comma separated list of resources and their amounts
 
 Examples:
@@ -941,7 +941,7 @@ Examples:
 - $53
 - {food=1}*1.5
 ---
-## Map\<[ResourceType](#ResourceType), [Double](#Double)\>\[AllianceDepositLimit\]
+## Map\<[ResourceType](#ResourceType),[Double](#Double)\>\[AllianceDepositLimit\]
 A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
 Examples:
@@ -950,7 +950,7 @@ Examples:
 - 5f 3$ 10.5c
 - $53
 ---
-## Map\<[ResourceType](#ResourceType), [Double](#Double)\>\[NationDepositLimit\]
+## Map\<[ResourceType](#ResourceType),[Double](#Double)\>\[NationDepositLimit\]
 A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
 
 Examples:
@@ -959,14 +959,14 @@ Examples:
 - 5f 3$ 10.5c
 - $53
 ---
-## Map\<[Role](#Role), Set\<[Role](#Role)\>\>
+## Map\<[Role](#Role),Set\<[Role](#Role)\>\>
 A map of a discord role to a set of roles (comma separated)
 
 Examples:
 - @Role1=@Role2,@Role3
 @role4=@role5,@role6
 ---
-## Map\<[String](#String), [String](#String)\>
+## Map\<[String](#String),[String](#String)\>
 `No description provided`
 
 `No examples provided`
@@ -2309,157 +2309,157 @@ Options:
 - **NAP**
 - **NPT**
 ---
-## TypedFunction\<[AttackType](#AttackType), [String](#String)\>
+## TypedFunction\<[AttackType](#AttackType),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[AuditType](#AuditType), [String](#String)\>
+## TypedFunction\<[AuditType](#AuditType),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Building](#Building), [String](#String)\>
+## TypedFunction\<[Building](#Building),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Continent](#Continent), [String](#String)\>
+## TypedFunction\<[Continent](#Continent),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBAlliance](#DBAlliance), [String](#String)\>
+## TypedFunction\<[DBAlliance](#DBAlliance),[String](#String)\>
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBBan](#DBBan), [String](#String)\>
+## TypedFunction\<[DBBan](#DBBan),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBBounty](#DBBounty), [String](#String)\>
+## TypedFunction\<[DBBounty](#DBBounty),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBCity](#DBCity), [String](#String)\>
+## TypedFunction\<[DBCity](#DBCity),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBNation](#DBNation), [String](#String)\>
+## TypedFunction\<[DBNation](#DBNation),[String](#String)\>
 `/help find_nation_placeholder`
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBTrade](#DBTrade), [String](#String)\>
+## TypedFunction\<[DBTrade](#DBTrade),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBTreasure](#DBTreasure), [String](#String)\>
+## TypedFunction\<[DBTreasure](#DBTreasure),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBWar](#DBWar), [String](#String)\>
+## TypedFunction\<[DBWar](#DBWar),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[GuildDB](#GuildDB), [String](#String)\>
+## TypedFunction\<[GuildDB](#GuildDB),[String](#String)\>
 TODO CM Ref
 
 `No examples provided`
 
 ---
-## TypedFunction\<[IAttack](#IAttack), [String](#String)\>
+## TypedFunction\<[IAttack](#IAttack),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[MilitaryUnit](#MilitaryUnit), [String](#String)\>
+## TypedFunction\<[MilitaryUnit](#MilitaryUnit),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationColor](#NationColor), [String](#String)\>
+## TypedFunction\<[NationColor](#NationColor),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationList](#NationList), [String](#String)\>
+## TypedFunction\<[NationList](#NationList),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationOrAlliance](#NationOrAlliance), [String](#String)\>
+## TypedFunction\<[NationOrAlliance](#NationOrAlliance),[String](#String)\>
 TODO
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Project](#Project), [String](#String)\>
+## TypedFunction\<[Project](#Project),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[ResourceType](#ResourceType), [String](#String)\>
+## TypedFunction\<[ResourceType](#ResourceType),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TaxBracket](#TaxBracket), [String](#String)\>
+## TypedFunction\<[TaxBracket](#TaxBracket),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TaxDeposit](#TaxDeposit), [String](#String)\>
+## TypedFunction\<[TaxDeposit](#TaxDeposit),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Transaction2](#Transaction2), [String](#String)\>
+## TypedFunction\<[Transaction2](#Transaction2),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Treaty](#Treaty), [String](#String)\>
+## TypedFunction\<[Treaty](#Treaty),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TreatyType](#TreatyType), [String](#String)\>
+## TypedFunction\<[TreatyType](#TreatyType),[String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction\<[UserWrapper](#UserWrapper), [String](#String)\>
+## TypedFunction\<[UserWrapper](#UserWrapper),[String](#String)\>
 TODO CM REF
 
 `No examples provided`

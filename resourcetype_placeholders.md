@@ -150,7 +150,7 @@ The pollution modifier for this resource's production
 
 ---
 
-## \#getProduction - [Map\<ResourceType, Double\>](arguments#Map\<ResourceType, Double\>)
+## \#getProduction - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
 `This command is public`
 
 The total production of resources for nations
