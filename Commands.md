@@ -32,7 +32,7 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 
 **Arguments:**
 
-`<coalition>` - [Coalition](https://t.ly/maKT#coalition)
+`<coalition>` - [Coalition](arguments#coalition)
 
 > One of the default Locutus coalition names
 
@@ -47,7 +47,7 @@ Import all emojis from another guild
 
 **Arguments:**
 
-`<guild>` - [Guild](https://t.ly/maKT#guild)
+`<guild>` - [Guild](arguments#guild)
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
@@ -62,13 +62,13 @@ Import all emojis from another guild
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-e listExpired]` - [boolean](https://t.ly/maKT#boolean)
+`[-e listExpired]` - [boolean](arguments#boolean)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -83,15 +83,15 @@ Generate a sheet of recorded login times for a set of nations within a time rang
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -104,11 +104,11 @@ View a list of reactions on a message sent by or mentioning the bot
 
 **Arguments:**
 
-`<message>` - [Message](https://t.ly/maKT#message)
+`<message>` - [Message](arguments#message)
 
 > A discord message url
 
-`[-i useIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-i useIds]` - [boolean](arguments#boolean)
 
 > List the ids of users who reacted
 
@@ -145,17 +145,17 @@ Set a reminder for when a nation leaves beige or VM
 
 **Arguments:**
 
-`<targets>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<targets>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[requiredLoot]` - [Double](https://t.ly/maKT#double)
+`[requiredLoot]` - [Double](arguments#double)
 
 > Require targets to have at least this much loot
 > Resources are valued at weekly market average prices
 > (A decimal number)
 
-`[-s allowOutOfScore]` - [boolean](https://t.ly/maKT#boolean)
+`[-s allowOutOfScore]` - [boolean](arguments#boolean)
 
 > Allow targets this much ns below your score range
 
@@ -172,7 +172,7 @@ Set the types of nations to receive automatic beige alerts for
 
 **Arguments:**
 
-`<mode>` - [BeigeAlertMode](https://t.ly/maKT#beigealertmode)
+`<mode>` - [BeigeAlertMode](arguments#beigealertmode)
 
 > A mode for receiving alerts when a nation leaves beige
 
@@ -201,7 +201,7 @@ Defaults to $15m
 
 **Arguments:**
 
-`<requiredLoot>` - [double](https://t.ly/maKT#double)
+`<requiredLoot>` - [double](arguments#double)
 
 > Require the target to have at least this much estimated loot
 > Resources are valued at weekly market average prices
@@ -220,7 +220,7 @@ Note: You will still receive alerts for targets you have subscribed to via `/ale
 
 **Arguments:**
 
-`<status>` - [BeigeAlertRequiredStatus](https://t.ly/maKT#beigealertrequiredstatus)
+`<status>` - [BeigeAlertRequiredStatus](arguments#beigealertrequiredstatus)
 
 > A discord status for receiving alerts when a nation leaves beige
 
@@ -250,7 +250,7 @@ Remove your beige reminders
 
 **Arguments:**
 
-`<nationsToRemove>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nationsToRemove>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -262,7 +262,7 @@ Allow receiving automatic beige alerts a certain nation score below your current
 
 **Arguments:**
 
-`<scoreLeeway>` - [double](https://t.ly/maKT#double)
+`<scoreLeeway>` - [double](arguments#double)
 
 > A decimal number
 
@@ -291,11 +291,11 @@ Useful if you want to know when they might defeat you in war or perform an attac
 
 **Arguments:**
 
-`<target>` - [DBNation](https://t.ly/maKT#dbnation)
+`<target>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[-w doNotRequireWar]` - [boolean](https://t.ly/maKT#boolean)
+`[-w doNotRequireWar]` - [boolean](arguments#boolean)
 
 
 ---
@@ -305,20 +305,20 @@ Create an alert for specific differences between buy and sell prices for in-game
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
-`<aboveOrBelow>` - [String](https://t.ly/maKT#string)
+`<aboveOrBelow>` - [String](arguments#string)
 
 > A single line of text
 
-`<ppu>` - [int](https://t.ly/maKT#int)
+`<ppu>` - [int](arguments#int)
 
 > Price per unit
 > (A whole number)
 
-`<duration>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<duration>` - [long\[Timediff\]](arguments#longtimediff)
 
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
@@ -335,20 +335,20 @@ Create an alert when an in-game trade for a resource is past the top price point
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
-`<aboveOrBelow>` - [String](https://t.ly/maKT#string)
+`<aboveOrBelow>` - [String](arguments#string)
 
 > A single line of text
 
-`<ppu>` - [int](https://t.ly/maKT#int)
+`<ppu>` - [int](arguments#int)
 
 > Price per unit
 > (A whole number)
 
-`<duration>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<duration>` - [long\[Timediff\]](arguments#longtimediff)
 
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
@@ -365,11 +365,11 @@ Create an alert when there are no standing offers for resources in-game
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
-`<duration>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<duration>` - [long\[Timediff\]](arguments#longtimediff)
 
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
@@ -386,22 +386,22 @@ Create an alert when an in-game trade for a resource at an absolute price point
 
 **Arguments:**
 
-`<resource>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<resource>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
-`<buyOrSell>` - [String](https://t.ly/maKT#string)
+`<buyOrSell>` - [String](arguments#string)
 
 > A single line of text
 
-`<aboveOrBelow>` - [String](https://t.ly/maKT#string)
+`<aboveOrBelow>` - [String](arguments#string)
 
-`<ppu>` - [int](https://t.ly/maKT#int)
+`<ppu>` - [int](arguments#int)
 
 > Price per unit
 > (A whole number)
 
-`<duration>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<duration>` - [long\[Timediff\]](arguments#longtimediff)
 
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
@@ -418,15 +418,15 @@ Create an alert when a top offer you have in-game is undercut by another nation
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
-`<buyOrSell>` - [String](https://t.ly/maKT#string)
+`<buyOrSell>` - [String](arguments#string)
 
 > A single line of text
 
-`<duration>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<duration>` - [long\[Timediff\]](arguments#longtimediff)
 
 > How long to subscribe for
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
@@ -445,11 +445,11 @@ Get the value of nations including their cities, projects and units
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-u update]` - [boolean](https://t.ly/maKT#boolean)
+`[-u update]` - [boolean](arguments#boolean)
 
 
 ---
@@ -461,33 +461,33 @@ List the alliance rank changes of a nation or alliance members
 
 **Arguments:**
 
-`<nationOrAlliance>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+`<nationOrAlliance>` - [NationOrAlliance](arguments#nationoralliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-`[time]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[time]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[filter]` - [NationList](https://t.ly/maKT#nationlist)
+`[filter]` - [NationList](arguments#nationlist)
 
 > Only include these nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-a ignoreInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-a ignoreInactives]` - [boolean](arguments#boolean)
 
 > Ignore inactive nations (7 days)
 
-`[-v ignoreVM]` - [boolean](https://t.ly/maKT#boolean)
+`[-v ignoreVM]` - [boolean](arguments#boolean)
 
 > Ignore nations in vacation mode
 
-`[-m ignoreMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-m ignoreMembers]` - [boolean](arguments#boolean)
 
 > Ignore nations currently a member of an alliance
 
-`[-i listIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-i listIds]` - [boolean](arguments#boolean)
 
 > Attach a list of all nation ids found
 
@@ -501,15 +501,15 @@ Run the command without arguments to get a list of attributes
 
 **Arguments:**
 
-`<alliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<alliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`[attribute]` - [String](https://t.ly/maKT#string)
+`[attribute]` - [String](arguments#string)
 
 > A single line of text
 
-`[value]` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`[value]` - [String\[TextArea\]](arguments#stringtextarea)
 
 **Permission:**
 
@@ -522,7 +522,7 @@ List all in-game alliance members
 
 **Arguments:**
 
-`<page>` - [int](https://t.ly/maKT#int)
+`<page>` - [int](arguments#int)
 
 > A whole number
 
@@ -539,11 +539,11 @@ Mark an alliance as the offshore of another
 
 **Arguments:**
 
-`<offshore>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<offshore>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`<parent>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<parent>` - [DBAlliance](arguments#dballiance)
 
 
 ---
@@ -555,25 +555,25 @@ Get the revenue of nations or alliances
 
 **Arguments:**
 
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+`<nations>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`[-t includeUntaxable]` - [boolean](https://t.ly/maKT#boolean)
+`[-t includeUntaxable]` - [boolean](arguments#boolean)
 
 > Include the revenue of nations unable to be taxed
 
-`[-b excludeNationBonus]` - [boolean](https://t.ly/maKT#boolean)
+`[-b excludeNationBonus]` - [boolean](arguments#boolean)
 
 > Exclude the new nation bonus
 
-`[-r rads]` - [Double](https://t.ly/maKT#double)
+`[-r rads]` - [Double](arguments#double)
 
 > A decimal number
 
-`[-w forceAtWar]` - [boolean](https://t.ly/maKT#boolean)
+`[-w forceAtWar]` - [boolean](arguments#boolean)
 
-`[-p forceAtPeace]` - [boolean](https://t.ly/maKT#boolean)
+`[-p forceAtPeace]` - [boolean](arguments#boolean)
 
 
 ---
@@ -584,18 +584,18 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to include in each alliance
 > (A comma separated list of nations, alliances and filters)
 
-`<columns>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > The columns to use in the sheet
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -612,20 +612,20 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Arguments:**
 
-`[nationFilter]` - [NationList](https://t.ly/maKT#nationlist)
+`[nationFilter]` - [NationList](arguments#nationlist)
 
 > Only include stockpiles from these nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-n normalize]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalize]` - [boolean](arguments#boolean)
 
 > Divide stockpiles by city count
 
-`[-e onlyShowExcess]` - [boolean](https://t.ly/maKT#boolean)
+`[-e onlyShowExcess]` - [boolean](arguments#boolean)
 
 > Only show the resources well above warchest and city operation requirements
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -639,37 +639,37 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The required warchest per city. Else uses the guild default
 > (A comma separated list of resources and their amounts)
 
-`[-g includeGrants]` - [boolean](https://t.ly/maKT#boolean)
+`[-g includeGrants]` - [boolean](arguments#boolean)
 
 > Count current grants against warchest totals
 
-`[-n doNotNormalizeDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-n doNotNormalizeDeposits]` - [boolean](arguments#boolean)
 
 > If negative deposits are NOT normalized (to ignore negatives)
 
-`[-d ignoreDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDeposits]` - [boolean](arguments#boolean)
 
 > If deposits are NOT included in warchest totals
 
-`[-e ignoreStockpileInExcess]` - [boolean](https://t.ly/maKT#boolean)
+`[-e ignoreStockpileInExcess]` - [boolean](arguments#boolean)
 
 > Do not count resources above the required amount toward total warchest value
 
-`[-r includeRevenueDays]` - [Integer](https://t.ly/maKT#integer)
+`[-r includeRevenueDays]` - [Integer](arguments#integer)
 
 > Include days of potential revenue toward warchest resources
 > (A whole number)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -685,24 +685,24 @@ Graph an alliance metric over time for two coalitions
 
 **Arguments:**
 
-`<metric>` - [AllianceMetric](https://t.ly/maKT#alliancemetric)
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
 
 > A locutus metric for alliances
 
-`<coalition1>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<coalition1>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<coalition2>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<coalition2>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -714,22 +714,22 @@ Compare the metric over time between multiple alliances
 
 **Arguments:**
 
-`<metric>` - [AllianceMetric](https://t.ly/maKT#alliancemetric)
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
 
 > A locutus metric for alliances
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -741,28 +741,28 @@ Prefix a column with `total:` to force a total
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > The columns to have. See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-t useTotal]` - [boolean](https://t.ly/maKT#boolean)
+`[-t useTotal]` - [boolean](arguments#boolean)
 
 > Use the sum of each nation's attributes instead of the average
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -775,7 +775,7 @@ View the percent times an alliance counters in-game wars
 
 **Arguments:**
 
-`<alliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<alliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
@@ -792,22 +792,22 @@ Graph the metric over time for a coalition
 
 **Arguments:**
 
-`<metric>` - [AllianceMetric](https://t.ly/maKT#alliancemetric)
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
 
 > A locutus metric for alliances
 
-`<coalition>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<coalition>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -819,17 +819,17 @@ Rank alliances by a metric
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<metric>` - [AllianceMetric](https://t.ly/maKT#alliancemetric)
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
 
 > A locutus metric for alliances
 
-`[-r reverseOrder]` - [boolean](https://t.ly/maKT#boolean)
+`[-r reverseOrder]` - [boolean](arguments#boolean)
 
-`[-f uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-f uploadFile]` - [boolean](arguments#boolean)
 
 
 ---
@@ -841,23 +841,23 @@ Rank alliances by a metric over a specified time period
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<metric>` - [AllianceMetric](https://t.ly/maKT#alliancemetric)
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
 
 > A locutus metric for alliances
 
-`<timeStart>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<timeStart>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<timeEnd>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<timeEnd>` - [long\[Timestamp\]](arguments#longtimestamp)
 
-`[-r reverseOrder]` - [boolean](https://t.ly/maKT#boolean)
+`[-r reverseOrder]` - [boolean](arguments#boolean)
 
-`[-f uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-f uploadFile]` - [boolean](arguments#boolean)
 
 
 ---
@@ -867,7 +867,7 @@ View the resources in a nation or alliance
 
 **Arguments:**
 
-`<nationOrAlliance>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+`<nationOrAlliance>` - [NationOrAlliance](arguments#nationoralliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
@@ -883,7 +883,7 @@ Approve a pending treaty from an alliance
 
 **Arguments:**
 
-`<senders>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > Alliance that sent the treaty
 > (A comma separated list of alliances)
@@ -900,7 +900,7 @@ Cancel a treaty in-game
 
 **Arguments:**
 
-`<senders>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The other alliance the treaty is with
 > (A comma separated list of alliances)
@@ -920,7 +920,7 @@ Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of 
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
@@ -932,20 +932,20 @@ Send a treaty to an alliance
 
 **Arguments:**
 
-`<receiver>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<receiver>` - [DBAlliance](arguments#dballiance)
 
 > Alliance to send treaty to
 > (An alliance name id or url)
 
-`<type>` - [TreatyType](https://t.ly/maKT#treatytype)
+`<type>` - [TreatyType](arguments#treatytype)
 
 > An in-game treaty type
 
-`<days>` - [int](https://t.ly/maKT#int)
+`<days>` - [int](arguments#int)
 
 > A whole number
 
-`[message]` - [String](https://t.ly/maKT#string)
+`[message]` - [String](arguments#string)
 
 > A single line of text
 
@@ -961,11 +961,11 @@ Set the archive status of the bot's announcement
 
 **Arguments:**
 
-`<announcementId>` - [int](https://t.ly/maKT#int)
+`<announcementId>` - [int](arguments#int)
 
 > A whole number
 
-`[archive]` - [Boolean](https://t.ly/maKT#boolean)
+`[archive]` - [Boolean](arguments#boolean)
 
 **Permission:**
 
@@ -979,60 +979,60 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 **Arguments:**
 
-`<sendTo>` - [NationList](https://t.ly/maKT#nationlist)
+`<sendTo>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<subject>` - [String](https://t.ly/maKT#string)
+`<subject>` - [String](arguments#string)
 
 > The subject used for sending an in-game mail if a discord direct message fails
 > (A single line of text)
 
-`<announcement>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<announcement>` - [String\[TextArea\]](arguments#stringtextarea)
 
 > The message you want to send
 > (A single line of text)
 
-`<replacements>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<replacements>` - [String\[TextArea\]](arguments#stringtextarea)
 
 > Lines of replacement words or phrases, separated by `|` for each variation
 > Add multiple lines for each replacement you want
 > (A single line of text)
 
-`[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[-c channel]` - [MessageChannel](arguments#messagechannel)
 
 > The channel to post the announcement to (must be same server)
 > (A discord channel name or mention)
 
-`[-b bottomText]` - [String](https://t.ly/maKT#string)
+`[-b bottomText]` - [String](arguments#string)
 
 > The text to post in the channel below the hidden announcement (e.g. mentions)
 > (A single line of text)
 
-`[-v requiredVariation=0]` - [Integer](https://t.ly/maKT#integer)
+`[-v requiredVariation=0]` - [Integer](arguments#integer)
 
 > The required number of differences between each message
 > (A whole number)
 
-`[-r requiredDepth=0]` - [Integer](https://t.ly/maKT#integer)
+`[-r requiredDepth=0]` - [Integer](arguments#integer)
 
 > The required depth of changes from the original message
 > (A whole number)
 
-`[-s seed]` - [Long](https://t.ly/maKT#long)
+`[-s seed]` - [Long](arguments#long)
 
 > Variation seed. The same seed will produce the same variations, otherwise results are random
 > (A whole number)
 
-`[-m sendMail]` - [boolean](https://t.ly/maKT#boolean)
+`[-m sendMail]` - [boolean](arguments#boolean)
 
 > If messages are sent in-game
 
-`[-d sendDM]` - [boolean](https://t.ly/maKT#boolean)
+`[-d sendDM]` - [boolean](arguments#boolean)
 
 > If messages are sent via discord direct message
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1046,15 +1046,15 @@ Create an embed to view a google document for multiple nations, with random vari
 
 **Arguments:**
 
-`<original>` - [GoogleDoc](https://t.ly/maKT#googledoc)
+`<original>` - [GoogleDoc](arguments#googledoc)
 
 > A google document id or url
 
-`<sendTo>` - [NationList](https://t.ly/maKT#nationlist)
+`<sendTo>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<replacements>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<replacements>` - [String\[TextArea\]](arguments#stringtextarea)
 
 > Lines of replacement words or phrases, separated by `|` for each variation
 > Add multiple lines for each replacement you want
@@ -1071,11 +1071,11 @@ Find the announcement closest matching a message
 
 **Arguments:**
 
-`<announcementId>` - [int](https://t.ly/maKT#int)
+`<announcementId>` - [int](arguments#int)
 
 > A whole number
 
-`<message>` - [String](https://t.ly/maKT#string)
+`<message>` - [String](arguments#string)
 
 > A single line of text
 
@@ -1090,7 +1090,7 @@ Find the announcement for the closest matching invite
 
 **Arguments:**
 
-`<invite>` - [String](https://t.ly/maKT#string)
+`<invite>` - [String](arguments#string)
 
 > A single line of text
 
@@ -1107,39 +1107,39 @@ If `allowCreation` is not enabled, only a single invite will be created per nati
 
 **Arguments:**
 
-`<message>` - [String](https://t.ly/maKT#string)
+`<message>` - [String](arguments#string)
 
 > A single line of text
 
-`<inviteTo>` - [Guild](https://t.ly/maKT#guild)
+`<inviteTo>` - [Guild](arguments#guild)
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
-`[sendTo]` - [NationList](https://t.ly/maKT#nationlist)
+`[sendTo]` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-u maxUsesEach]` - [Integer](https://t.ly/maKT#integer)
+`[-u maxUsesEach]` - [Integer](arguments#integer)
 
 > A whole number
 
-`[-d sendDM]` - [boolean](https://t.ly/maKT#boolean)
+`[-d sendDM]` - [boolean](arguments#boolean)
 
 > Send the invite via discord direct message
 
-`[-m sendMail]` - [boolean](https://t.ly/maKT#boolean)
+`[-m sendMail]` - [boolean](arguments#boolean)
 
-`[-c allowCreation]` - [boolean](https://t.ly/maKT#boolean)
+`[-c allowCreation]` - [boolean](arguments#boolean)
 
 > Allow creating an invite when any nation matches `sendTo`, when they don't already have an invite, or theirs has expired
 > Invites can be created by using viewing the announcement embed or running the announcement view command
 > Defaults to false
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1155,7 +1155,7 @@ It is recommended to crop the image first
 
 **Arguments:**
 
-`<discordImageUrl>` - [String](https://t.ly/maKT#string)
+`<discordImageUrl>` - [String](arguments#string)
 
 > A single line of text
 
@@ -1167,11 +1167,11 @@ Mark an announcement by the bot as read/unread
 
 **Arguments:**
 
-`<ann_id>` - [int](https://t.ly/maKT#int)
+`<ann_id>` - [int](arguments#int)
 
 > A whole number
 
-`[markRead]` - [Boolean](https://t.ly/maKT#boolean)
+`[markRead]` - [Boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1184,13 +1184,13 @@ View an announcement you have access to
 
 **Arguments:**
 
-`<ann_id>` - [int](https://t.ly/maKT#int)
+`<ann_id>` - [int](arguments#int)
 
 > A whole number
 
-`[-d document]` - [boolean](https://t.ly/maKT#boolean)
+`[-d document]` - [boolean](arguments#boolean)
 
-`[-n nation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n nation]` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -1205,7 +1205,7 @@ Returns the audit excerpt and lists nations who have not bought spies
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -1221,29 +1221,29 @@ Generate an audit report of a list of nations
 
 **Arguments:**
 
-`<nationList>` - [NationList](https://t.ly/maKT#nationlist)
+`<nationList>` - [NationList](arguments#nationlist)
 
 > Nations to audit
 > (A comma separated list of nations, alliances and filters)
 
-`[audits]` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+`[audits]` - [Set&lt;AuditType&gt;](arguments#setaudittype)
 
 > Only perform these audits (default: all)
 > (A comma separated list of audit types)
 
-`[-u pingUser]` - [boolean](https://t.ly/maKT#boolean)
+`[-u pingUser]` - [boolean](arguments#boolean)
 
 > Ping the user on discord with their audit
 
-`[-m mailResults]` - [boolean](https://t.ly/maKT#boolean)
+`[-m mailResults]` - [boolean](arguments#boolean)
 
 > Mail the audit to each nation in-game
 
-`[-c postInInterviewChannels]` - [boolean](https://t.ly/maKT#boolean)
+`[-c postInInterviewChannels]` - [boolean](arguments#boolean)
 
 > Post the audit in the interview channels (if exists)
 
-`[-s skipUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-s skipUpdate]` - [boolean](arguments#boolean)
 
 > Skip updating nation info from the game
 
@@ -1259,35 +1259,35 @@ Run audits on member nations and generate a google sheet of the results
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to audit
 > Must be in your alliance
 > (A comma separated list of nations, alliances and filters)
 
-`[-i includeAudits]` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+`[-i includeAudits]` - [Set&lt;AuditType&gt;](arguments#setaudittype)
 
 > The audits to include in the sheet
 > Defaults to all audits
 > (A comma separated list of audit types)
 
-`[-e excludeAudits]` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+`[-e excludeAudits]` - [Set&lt;AuditType&gt;](arguments#setaudittype)
 
 > The audits to exclude from the sheet
 > Defaults to none
 > (A comma separated list of audit types)
 
-`[-u forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-u forceUpdate]` - [boolean](arguments#boolean)
 
 > Update nation information before running the audit
 > Otherwise the audit will be run on the last fetched info
 
-`[-v verbose]` - [boolean](https://t.ly/maKT#boolean)
+`[-v verbose]` - [boolean](arguments#boolean)
 
 > Include full descriptions in the audit sheet results
 > Otherwise only raw data will be included
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -1305,80 +1305,80 @@ If multiple keep modes are set the largest values will be used
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheetAmounts]` - [TransferSheet](https://t.ly/maKT#transfersheet)
+`[-s sheetAmounts]` - [TransferSheet](arguments#transfersheet)
 
 > A spreadsheet of nations and amounts to deposit
 > Columns must be named after the resource names
 > (A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource)
 
-`[-a amount]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-a amount]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > Exact amount of resources to deposit (capped at resources on nation). Throws error if any of the other deposit modes are set
 > (A comma separated list of resources and their amounts)
 
-`[-r rawsDays]` - [Double](https://t.ly/maKT#double)
+`[-r rawsDays]` - [Double](arguments#double)
 
 > Number of days of city raw resource consumption to keep
 > Recommended value: 5
 > (A decimal number)
 
-`[-d rawsNoDailyCash]` - [boolean](https://t.ly/maKT#boolean)
+`[-d rawsNoDailyCash]` - [boolean](arguments#boolean)
 
 > Do not keep money above the daily login bonus
 
-`[-c rawsNoCash]` - [boolean](https://t.ly/maKT#boolean)
+`[-c rawsNoCash]` - [boolean](arguments#boolean)
 
 > Do not keep any money
 
-`[-wcf keepWarchestFactor]` - [Double](https://t.ly/maKT#double)
+`[-wcf keepWarchestFactor]` - [Double](arguments#double)
 
 > Number of default warchests to keep per city
 > Recommended value: 1
 > Default warchest is is set via the settings command
 > (A decimal number)
 
-`[-pc keepPerCity]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-pc keepPerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > Amount of resources to keep per city
 > (A comma separated list of resources and their amounts)
 
-`[-kt keepTotal]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-kt keepTotal]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > Amount of resources to keep in total
 > (A comma separated list of resources and their amounts)
 
-`[-ur unitResources]` - [Map&lt;MilitaryUnit, Long&gt;](https://t.ly/maKT#mapmilitaryunit-long)
+`[-ur unitResources]` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
 
 > Keep resources for purchasing specific units
 > (A comma separated list of units and their amounts)
 
-`[-n note]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+`[-n note]` - [DepositTypeInfo](arguments#deposittypeinfo)
 
 > Note to add to the deposit
 > (A DepositType optionally with a value and a city tag)
 
-`[-cm customMessage]` - [String](https://t.ly/maKT#string)
+`[-cm customMessage]` - [String](arguments#string)
 
 > The message to append to the mail or dm message
 > (A single line of text)
 
-`[-m mailResults]` - [boolean](https://t.ly/maKT#boolean)
+`[-m mailResults]` - [boolean](arguments#boolean)
 
 > Send deposit urls to nations via in-game mail
 
-`[-dm dm]` - [boolean](https://t.ly/maKT#boolean)
+`[-dm dm]` - [boolean](arguments#boolean)
 
 > Send deposit urls to nations in discord direct messages (dm)
 
-`[-u useApi]` - [boolean](https://t.ly/maKT#boolean)
+`[-u useApi]` - [boolean](arguments#boolean)
 
 > Deposit via the api
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1392,11 +1392,11 @@ Set the withdrawal limit (per interval) of a banker
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<limit>` - [double](https://t.ly/maKT#double)
+`<limit>` - [double](arguments#double)
 
 > A decimal number
 
@@ -1411,24 +1411,24 @@ Get a sheet of a nation or alliances transactions (excluding taxes)
 
 **Arguments:**
 
-`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)
 
 > A nation or alliance name, url or id, or a guild id
 
-`[timeframe=%epoch%]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeframe=%epoch%]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[useTaxBase=false]` - [boolean](https://t.ly/maKT#boolean)
+`[useTaxBase=false]` - [boolean](arguments#boolean)
 
-`[useOffset=true]` - [boolean](https://t.ly/maKT#boolean)
+`[useOffset=true]` - [boolean](arguments#boolean)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-o onlyOffshoreTransfers]` - [boolean](https://t.ly/maKT#boolean)
+`[-o onlyOffshoreTransfers]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1443,20 +1443,20 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 **Arguments:**
 
-`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<cutoffMs>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoffMs>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-i hideInflows]` - [boolean](https://t.ly/maKT#boolean)
+`[-i hideInflows]` - [boolean](arguments#boolean)
 
 > Do not show inflows
 
-`[-o hideOutflows]` - [boolean](https://t.ly/maKT#boolean)
+`[-o hideOutflows]` - [boolean](arguments#boolean)
 
 > Do not show outflows
 
@@ -1470,17 +1470,17 @@ Calculate weekly interest payments for a loan
 
 **Arguments:**
 
-`<amount>` - [double](https://t.ly/maKT#double)
+`<amount>` - [double](arguments#double)
 
 > Principle amount
 > (A decimal number)
 
-`<pct>` - [double](https://t.ly/maKT#double)
+`<pct>` - [double](arguments#double)
 
 > Percent weekly interest
 > (A decimal number)
 
-`<weeks>` - [int](https://t.ly/maKT#int)
+`<weeks>` - [int](arguments#int)
 
 > Number of weeks to loan for
 > (A whole number)
@@ -1495,7 +1495,7 @@ Only locks from game bans persist across restarts
 
 **Arguments:**
 
-`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)
 
 > A nation or alliance name, url or id, or a guild id
 
@@ -1512,15 +1512,15 @@ List the baseball wager inflows for a nation id
 
 **Arguments:**
 
-`<nationId>` - [int](https://t.ly/maKT#int)
+`<nationId>` - [int](arguments#int)
 
 > A whole number
 
-`[dateSince=timestamp:0]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[dateSince=timestamp:0]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-u uploadFile]` - [boolean](arguments#boolean)
 
 
 ---
@@ -1532,9 +1532,9 @@ Rank of nations by challenge baseball challenge earnings
 
 **Arguments:**
 
-`[-f uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-f uploadFile]` - [boolean](arguments#boolean)
 
-`[-a byAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a byAlliance]` - [boolean](arguments#boolean)
 
 > Group the rankings by alliance instead of nations
 
@@ -1548,9 +1548,9 @@ Rank of nations by number of challenge baseball games
 
 **Arguments:**
 
-`[-f uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-f uploadFile]` - [boolean](arguments#boolean)
 
-`[-a byAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a byAlliance]` - [boolean](arguments#boolean)
 
 > Group the rankings by alliance instead of nations
 
@@ -1564,14 +1564,14 @@ Rank of nations by challenge baseball game earnings
 
 **Arguments:**
 
-`<date>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<date>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-f uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-f uploadFile]` - [boolean](arguments#boolean)
 
-`[-a byAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a byAlliance]` - [boolean](arguments#boolean)
 
 > Group the rankings by alliance instead of nations
 
@@ -1585,14 +1585,14 @@ Rank of nations by number of challenge baseball games from a specified date
 
 **Arguments:**
 
-`<date>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<date>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-f uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-f uploadFile]` - [boolean](arguments#boolean)
 
-`[-a byAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a byAlliance]` - [boolean](arguments#boolean)
 
 
 ---
@@ -1602,15 +1602,15 @@ Add a build to a category with the specified city ranges
 
 **Arguments:**
 
-`<category>` - [String](https://t.ly/maKT#string)
+`<category>` - [String](arguments#string)
 
 > A single line of text
 
-`<ranges>` - [CityRanges](https://t.ly/maKT#cityranges)
+`<ranges>` - [CityRanges](arguments#cityranges)
 
 > A range of city counts (inclusive)
 
-`<build>` - [CityBuild](https://t.ly/maKT#citybuild)
+`<build>` - [CityBuild](arguments#citybuild)
 
 > City build json or url
 
@@ -1625,15 +1625,15 @@ Have the bot provide a pre set build based on city count
 
 **Arguments:**
 
-`<category>` - [String](https://t.ly/maKT#string)
+`<category>` - [String](arguments#string)
 
 > A single line of text
 
-`[nation=%user%]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation=%user%]` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[cities]` - [Integer](https://t.ly/maKT#integer)
+`[cities]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -1648,11 +1648,11 @@ Delete a build registered in a specific category with the provided min-cities
 
 **Arguments:**
 
-`<category>` - [String](https://t.ly/maKT#string)
+`<category>` - [String](arguments#string)
 
 > A single line of text
 
-`<minCities>` - [int](https://t.ly/maKT#int)
+`<minCities>` - [int](arguments#int)
 
 > A whole number
 
@@ -1667,7 +1667,7 @@ Print the current city builds being used by a nation
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -1695,7 +1695,7 @@ Get the cost a specific amount of buildings
 
 **Arguments:**
 
-`<build>` - [CityBuild](https://t.ly/maKT#citybuild)
+`<build>` - [CityBuild](arguments#citybuild)
 
 > City build json or url
 
@@ -1707,7 +1707,7 @@ List members who can see a discord channel
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -1722,7 +1722,7 @@ Close a war room, interview or embassy discord channel
 
 **Arguments:**
 
-`[-f forceDelete]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceDelete]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1735,16 +1735,16 @@ Close inactive channels in a category
 
 **Arguments:**
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > A discord category name or mention
 
-`<age>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<age>` - [long\[Timediff\]](arguments#longtimediff)
 
 > Close channels older than age
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1770,27 +1770,27 @@ Create a channel with name in a specified category and ping the specified roles 
 
 **Arguments:**
 
-`<channelName>` - [String](https://t.ly/maKT#string)
+`<channelName>` - [String](arguments#string)
 
 > A single line of text
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > A discord category name or mention
 
-`[copypasta]` - [String](https://t.ly/maKT#string)
+`[copypasta]` - [String](arguments#string)
 
-`[-i addInternalAffairsRole]` - [boolean](https://t.ly/maKT#boolean)
+`[-i addInternalAffairsRole]` - [boolean](arguments#boolean)
 
-`[-m addMilcom]` - [boolean](https://t.ly/maKT#boolean)
+`[-m addMilcom]` - [boolean](arguments#boolean)
 
-`[-f addForeignAffairs]` - [boolean](https://t.ly/maKT#boolean)
+`[-f addForeignAffairs]` - [boolean](arguments#boolean)
 
-`[-e addEcon]` - [boolean](https://t.ly/maKT#boolean)
+`[-e addEcon]` - [boolean](arguments#boolean)
 
-`[-p pingRoles]` - [boolean](https://t.ly/maKT#boolean)
+`[-p pingRoles]` - [boolean](arguments#boolean)
 
-`[-a pingAuthor]` - [boolean](https://t.ly/maKT#boolean)
+`[-a pingAuthor]` - [boolean](arguments#boolean)
 
 
 ---
@@ -1800,7 +1800,7 @@ Delete a discord channel
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -1815,11 +1815,11 @@ Purge a category's channels older than the time specified
 
 **Arguments:**
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > A discord category name or mention
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -1834,7 +1834,7 @@ List discord channels a member has access to
 
 **Arguments:**
 
-`<member>` - [Member](https://t.ly/maKT#member)
+`<member>` - [Member](arguments#member)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
@@ -1882,7 +1882,7 @@ Move an interview channel from the `interview-archive` category
 
 **Arguments:**
 
-`[category]` - [Category](https://t.ly/maKT#category)
+`[category]` - [Category](arguments#category)
 
 > A discord category name or mention
 
@@ -1897,31 +1897,31 @@ Modify the permissions for a list of nations in a channel.
 
 **Arguments:**
 
-`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
+`<channel>` - [TextChannel](arguments#textchannel)
 
 > A discord guild channel name or mention
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<permission>` - [Permission](https://t.ly/maKT#permission)
+`<permission>` - [Permission](arguments#permission)
 
 > A discord role permission
 
-`[-n negate]` - [boolean](https://t.ly/maKT#boolean)
+`[-n negate]` - [boolean](arguments#boolean)
 
 > Negate the permission
 
-`[-r removeOthers]` - [boolean](https://t.ly/maKT#boolean)
+`[-r removeOthers]` - [boolean](arguments#boolean)
 
 > Remove the permission from all other users
 
-`[-l listChanges]` - [boolean](https://t.ly/maKT#boolean)
+`[-l listChanges]` - [boolean](arguments#boolean)
 
 > Log the changes to user permissions that are made
 
-`[-p pingAddedUsers]` - [boolean](https://t.ly/maKT#boolean)
+`[-p pingAddedUsers]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1936,20 +1936,20 @@ If you do not provide a sheet, emojis and descriptions will be generated from th
 
 **Arguments:**
 
-`[sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-e excludeCategories]` - [Set&lt;Category&gt;](https://t.ly/maKT#setcategory)
+`[-e excludeCategories]` - [Set&lt;Category&gt;](arguments#setcategory)
 
 > A comma separated list of discord categories
 
-`[-c includeCategories]` - [Set&lt;Category&gt;](https://t.ly/maKT#setcategory)
+`[-c includeCategories]` - [Set&lt;Category&gt;](arguments#setcategory)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-j popCultureQuotes]` - [boolean](https://t.ly/maKT#boolean)
+`[-j popCultureQuotes]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -1962,7 +1962,7 @@ Set the category for a discord channel
 
 **Arguments:**
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > A discord category name or mention
 
@@ -1977,7 +1977,7 @@ Delete a conversion task for a google document to a chat dataset
 
 **Arguments:**
 
-`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+`<source>` - [EmbeddingSource](arguments#embeddingsource)
 
 > The name of an data set
 
@@ -1993,9 +1993,9 @@ Datasets are a list of information that can be used to generate chat responses
 
 **Arguments:**
 
-`[-r showRoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-r showRoot]` - [boolean](arguments#boolean)
 
-`[-a showOtherGuilds]` - [boolean](https://t.ly/maKT#boolean)
+`[-a showOtherGuilds]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2009,7 +2009,7 @@ Conversion can be resumed later
 
 **Arguments:**
 
-`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+`<source>` - [EmbeddingSource](arguments#embeddingsource)
 
 > The name of an data set
 
@@ -2024,7 +2024,7 @@ Resume conversion for a google document to a chat dataset
 
 **Arguments:**
 
-`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+`<source>` - [EmbeddingSource](arguments#embeddingsource)
 
 > The name of an data set
 
@@ -2040,11 +2040,11 @@ Default datasets cannot be deleted, and if a custom dataset is deleted, tasks wi
 
 **Arguments:**
 
-`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+`<source>` - [EmbeddingSource](arguments#embeddingsource)
 
 > The name of an data set
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2059,16 +2059,16 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`<document_name>` - [String](https://t.ly/maKT#string)
+`<document_name>` - [String](arguments#string)
 
 > A single line of text
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2084,7 +2084,7 @@ To view a specific dataset see: /chat embedding view
 
 **Arguments:**
 
-`[-r listRoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-r listRoot]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2099,13 +2099,13 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 **Arguments:**
 
-`<source>` - [EmbeddingSource](https://t.ly/maKT#embeddingsource)
+`<source>` - [EmbeddingSource](arguments#embeddingsource)
 
 > The name of an data set
 
-`[-a getAnswers]` - [boolean](https://t.ly/maKT#boolean)
+`[-a getAnswers]` - [boolean](arguments#boolean)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -2124,9 +2124,9 @@ Refer to API docs for details: <https://platform.openai.com/docs/api-reference/c
 
 **Arguments:**
 
-`<provider>` - [GPTProvider](https://t.ly/maKT#gptprovider)
+`<provider>` - [GPTProvider](arguments#gptprovider)
 
-`<options>` - [Map&lt;String, String&gt;](https://t.ly/maKT#mapstring-string)
+`<options>` - [Map&lt;String, String&gt;](arguments#mapstring-string)
 
 **Permission:**
 
@@ -2154,7 +2154,7 @@ Providers may be resumed.
 
 **Arguments:**
 
-`<provider>` - [GPTProvider](https://t.ly/maKT#gptprovider)
+`<provider>` - [GPTProvider](arguments#gptprovider)
 
 **Permission:**
 
@@ -2168,7 +2168,7 @@ Check provider status with list command.
 
 **Arguments:**
 
-`<provider>` - [GPTProvider](https://t.ly/maKT#gptprovider)
+`<provider>` - [GPTProvider](arguments#gptprovider)
 
 **Permission:**
 
@@ -2183,7 +2183,7 @@ Use provider list command to view types.
 
 **Arguments:**
 
-`<providerTypes>` - [Set&lt;ProviderType&gt;](https://t.ly/maKT#setprovidertype)
+`<providerTypes>` - [Set&lt;ProviderType&gt;](arguments#setprovidertype)
 
 > A comma separated list of provider types
 
@@ -2200,21 +2200,21 @@ Calculate the costs of purchasing cities (from current to max)
 
 **Arguments:**
 
-`<currentCity>` - [int](https://t.ly/maKT#int)
+`<currentCity>` - [int](arguments#int)
 
 > A whole number
 
-`<maxCity>` - [int](https://t.ly/maKT#int)
+`<maxCity>` - [int](arguments#int)
 
-`[manifestDestiny=false]` - [boolean](https://t.ly/maKT#boolean)
+`[manifestDestiny=false]` - [boolean](arguments#boolean)
 
-`[urbanPlanning=false]` - [boolean](https://t.ly/maKT#boolean)
+`[urbanPlanning=false]` - [boolean](arguments#boolean)
 
-`[advancedUrbanPlanning=false]` - [boolean](https://t.ly/maKT#boolean)
+`[advancedUrbanPlanning=false]` - [boolean](arguments#boolean)
 
-`[metropolitanPlanning=false]` - [boolean](https://t.ly/maKT#boolean)
+`[metropolitanPlanning=false]` - [boolean](arguments#boolean)
 
-`[governmentSupportAgency=false]` - [boolean](https://t.ly/maKT#boolean)
+`[governmentSupportAgency=false]` - [boolean](arguments#boolean)
 
 
 ---
@@ -2226,84 +2226,84 @@ Generate an optimal build json for a city
 
 **Arguments:**
 
-`<build>` - [CityBuild](https://t.ly/maKT#citybuild)
+`<build>` - [CityBuild](arguments#citybuild)
 
 > A city url or build json to optimize
 > (City build json or url)
 
-`[days]` - [Integer](https://t.ly/maKT#integer)
+`[days]` - [Integer](arguments#integer)
 
 > Set the days the build is expected to last before replacement (or destruction)
 > (A whole number)
 
-`[-x buildMMR]` - [String](https://t.ly/maKT#string)
+`[-x buildMMR]` - [String](arguments#string)
 
 > Set the MMR (military building counts) of the city to optimize
 > (A single line of text)
 
-`[-a age]` - [Integer](https://t.ly/maKT#integer)
+`[-a age]` - [Integer](arguments#integer)
 
 > Set the age of the city to optimize
 > (A whole number)
 
-`[-i infra]` - [Integer](https://t.ly/maKT#integer)
+`[-i infra]` - [Integer](arguments#integer)
 
 > Set the infrastructure level of buildings in the city to optimize
 > (A whole number)
 
-`[-b baseReducedInfra]` - [Integer](https://t.ly/maKT#integer)
+`[-b baseReducedInfra]` - [Integer](arguments#integer)
 
 > Set the damaged infrastructure level of the city to optimize
 > (A whole number)
 
-`[-l land]` - [Integer](https://t.ly/maKT#integer)
+`[-l land]` - [Integer](arguments#integer)
 
 > Set the land level of the city to optimize
 > (A whole number)
 
-`[-d diseaseCap]` - [Double](https://t.ly/maKT#double)
+`[-d diseaseCap]` - [Double](arguments#double)
 
 > Set the maximum disease allowed
 > (A decimal number)
 
-`[-c crimeCap]` - [Double](https://t.ly/maKT#double)
+`[-c crimeCap]` - [Double](arguments#double)
 
 > Set the maximum crime allowed
 > (A decimal number)
 
-`[-p minPopulation]` - [Double](https://t.ly/maKT#double)
+`[-p minPopulation]` - [Double](arguments#double)
 
 > Set the minimum population allowed
 > (A decimal number)
 
-`[-r radiation]` - [Double](https://t.ly/maKT#double)
+`[-r radiation]` - [Double](arguments#double)
 
 > Set the radiation level
 > (A decimal number)
 
-`[-t taxRate]` - [TaxRate](https://t.ly/maKT#taxrate)
+`[-t taxRate]` - [TaxRate](arguments#taxrate)
 
 > Maximize untaxed revenue for a tax rate
 > (A tax rate in the form of `money/rss`)
 
-`[-u useRawsForManu]` - [boolean](https://t.ly/maKT#boolean)
+`[-u useRawsForManu]` - [boolean](arguments#boolean)
 
 > Require the city to produce all raw resources it uses for manufacturing
 
-`[-w writePlaintext]` - [boolean](https://t.ly/maKT#boolean)
+`[-w writePlaintext]` - [boolean](arguments#boolean)
 
 > Return a result on discord in plain text
 
-`[-n nationalProjects]` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+`[-n nationalProjects]` - [Set&lt;Project&gt;](arguments#setproject)
 
 > Set the projects a city has access to
 > (A comma separated list of nation projects)
 
-`[-m moneyPositive]` - [boolean](https://t.ly/maKT#boolean)
+`[-m moneyPositive]` - [boolean](arguments#boolean)
 
 > Require the city build to be cash positive
 
-`[-g geographicContinent]` - [Continent](https://t.ly/maKT#continent)
+`[-g geographicContinent]` - [Continent](arguments#continent)
 
 > Set the continent the city is in
 > (Continent name)
@@ -2318,18 +2318,18 @@ Get the revenue of a city or build json
 
 **Arguments:**
 
-`<city>` - [CityBuild](https://t.ly/maKT#citybuild)
+`<city>` - [CityBuild](arguments#citybuild)
 
 > The city url or build json
 > (City build json or url)
 
-`[nation=%user%]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation=%user%]` - [DBNation](arguments#dbnation)
 
 > The nation to calculate the revenue for
 > i.e. Projects, radiation, continent
 > (nation id, name or url)
 
-`[-b excludeNationBonus]` - [boolean](https://t.ly/maKT#boolean)
+`[-b excludeNationBonus]` - [boolean](arguments#boolean)
 
 > Exclude the new nation bonus
 
@@ -2342,11 +2342,11 @@ Note: Use `/coalition create` to use a nonstandard coalition
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://t.ly/maKT#setnationorallianceorguild)
+`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](arguments#setnationorallianceorguild)
 
 > A comma separated list of nations, alliances and guild ids
 
-`<coalitionName>` - [String\[GuildCoalition\]](https://t.ly/maKT#stringguildcoalition)
+`<coalitionName>` - [String\[GuildCoalition\]](arguments#stringguildcoalition)
 
 > A name for a default or custom Locutus coalition
 
@@ -2361,11 +2361,11 @@ Create a new coalition with the provided alliances
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://t.ly/maKT#setnationorallianceorguild)
+`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](arguments#setnationorallianceorguild)
 
 > A comma separated list of nations, alliances and guild ids
 
-`<coalitionName>` - [String](https://t.ly/maKT#string)
+`<coalitionName>` - [String](arguments#string)
 
 > A single line of text
 
@@ -2380,7 +2380,7 @@ Delete an entire coalition
 
 **Arguments:**
 
-`<coalitionName>` - [String\[GuildCoalition\]](https://t.ly/maKT#stringguildcoalition)
+`<coalitionName>` - [String\[GuildCoalition\]](arguments#stringguildcoalition)
 
 > A name for a default or custom Locutus coalition
 
@@ -2395,15 +2395,15 @@ Generate a named coalition by the treaty web of an alliance
 
 **Arguments:**
 
-`<coalition>` - [String](https://t.ly/maKT#string)
+`<coalition>` - [String](arguments#string)
 
 > A single line of text
 
-`<rootAlliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<rootAlliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`[topX=80]` - [int](https://t.ly/maKT#int)
+`[topX=80]` - [int](arguments#int)
 
 > Include only the top alliances
 > (A whole number)
@@ -2419,16 +2419,16 @@ List the bot coalitions
 
 **Arguments:**
 
-`[filter]` - [String](https://t.ly/maKT#string)
+`[filter]` - [String](arguments#string)
 
 > Only list alliances or guilds containing this filter
 > (A single line of text)
 
-`[-i listIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-i listIds]` - [boolean](arguments#boolean)
 
 > List the alliance and guild ids instead of names
 
-`[-d ignoreDeleted]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDeleted]` - [boolean](arguments#boolean)
 
 > Ignore deleted alliances
 
@@ -2444,11 +2444,11 @@ Note: Use `/coalition delete` to delete an entire coalition
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](https://t.ly/maKT#setnationorallianceorguild)
+`<alliances>` - [Set&lt;NationOrAllianceOrGuild&gt;](arguments#setnationorallianceorguild)
 
 > A comma separated list of nations, alliances and guild ids
 
-`<coalitionName>` - [String\[GuildCoalition\]](https://t.ly/maKT#stringguildcoalition)
+`<coalitionName>` - [String\[GuildCoalition\]](arguments#stringguildcoalition)
 
 > A name for a default or custom Locutus coalition
 
@@ -2465,37 +2465,37 @@ List the color blocs
 
 **Arguments:**
 
-`[forceAqua]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceAqua]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[forceBlack]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceBlack]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceBlue]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceBlue]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceBrown]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceBrown]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceGreen]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceGreen]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceLime]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceLime]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceMaroon]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceMaroon]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceOlive]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceOlive]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceOrange]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceOrange]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forcePink]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forcePink]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forcePurple]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forcePurple]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceRed]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceRed]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceWhite]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceWhite]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceYellow]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceYellow]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[forceGrayOrBeige]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[forceGrayOrBeige]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 
 ---
@@ -2525,21 +2525,21 @@ Save or paste a stored message
 
 **Arguments:**
 
-`[key]` - [String](https://t.ly/maKT#string)
+`[key]` - [String](arguments#string)
 
 > What to name the saved message
 > (A single line of text)
 
-`[message]` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`[message]` - [String\[TextArea\]](arguments#stringtextarea)
 
 > A single line of text
 
-`[requiredRolesAny]` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+`[requiredRolesAny]` - [Set&lt;Role&gt;](arguments#setrole)
 
 > Require roles to paste the message
 > (A comma separated list of discord role names or mentions)
 
-`[-n formatNation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n formatNation]` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -2558,11 +2558,11 @@ See: <https://forms.gle/KbszjAfPVVz3DX9A7> and DM <@258298021266063360> to get a
 
 **Arguments:**
 
-`<apiKey>` - [String](https://t.ly/maKT#string)
+`<apiKey>` - [String](arguments#string)
 
 > A single line of text
 
-`[verifiedBotKey]` - [String](https://t.ly/maKT#string)
+`[verifiedBotKey]` - [String](arguments#string)
 
 
 ---
@@ -2573,12 +2573,12 @@ Login to allow the bot to run scripts through your account
 
 **Arguments:**
 
-`<username>` - [String](https://t.ly/maKT#string)
+`<username>` - [String](arguments#string)
 
 > Your username (i.e. email) for Politics And War
 > (A single line of text)
 
-`<password>` - [String](https://t.ly/maKT#string)
+`<password>` - [String](arguments#string)
 
 > A single line of text
 
@@ -2605,19 +2605,19 @@ Use `#expire=30d` to have the amount expire after X days
 
 **Arguments:**
 
-`<accounts>` - [Set&lt;NationOrAllianceOrGuildOrTaxid&gt;](https://t.ly/maKT#setnationorallianceorguildortaxid)
+`<accounts>` - [Set&lt;NationOrAllianceOrGuildOrTaxid&gt;](arguments#setnationorallianceorguildortaxid)
 
 > A comma separated list of nations, alliances, guild ids and tax ids or urls
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`<note>` - [String](https://t.ly/maKT#string)
+`<note>` - [String](arguments#string)
 
 > A single line of text
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2631,19 +2631,19 @@ The google sheet must have a column for nation (name, id or url) and a column na
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`<note>` - [String](https://t.ly/maKT#string)
+`<note>` - [String](arguments#string)
 
 > The transaction note to use
 > (A single line of text)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-n negative]` - [boolean](https://t.ly/maKT#boolean)
+`[-n negative]` - [boolean](arguments#boolean)
 
 > Subtract the amounts instead of add
 
@@ -2659,47 +2659,47 @@ Balance info includes deposits, loans, grants, taxes and escrow
 
 **Arguments:**
 
-`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuildOrTaxid](https://t.ly/maKT#nationorallianceorguildortaxid)
+`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuildOrTaxid](arguments#nationorallianceorguildortaxid)
 
 > Account to check holdings for
 > (A nation or alliance name, url or id, or a guild id, or a tax id or url)
 
-`[-a offshores]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`[-a offshores]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The alliances to check transfers from
 > Otherwise the guild configured ones will be used
 > (A comma separated list of alliances)
 
-`[-c timeCutoff]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[-c timeCutoff]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > Only include transfers after this time
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-b includeBaseTaxes]` - [boolean](https://t.ly/maKT#boolean)
+`[-b includeBaseTaxes]` - [boolean](arguments#boolean)
 
 > Include all taxes in account balance
 
-`[-o ignoreInternalOffsets]` - [boolean](https://t.ly/maKT#boolean)
+`[-o ignoreInternalOffsets]` - [boolean](arguments#boolean)
 
 > Do NOT include manual offsets in account balance
 
-`[-t showCategories]` - [Boolean](https://t.ly/maKT#boolean)
+`[-t showCategories]` - [Boolean](arguments#boolean)
 
 > Show separate sections for taxes and deposits
 
-`[-d replyInDMs]` - [boolean](https://t.ly/maKT#boolean)
+`[-d replyInDMs]` - [boolean](arguments#boolean)
 
-`[-e includeExpired]` - [boolean](https://t.ly/maKT#boolean)
+`[-e includeExpired]` - [boolean](arguments#boolean)
 
 > Include expired transfers
 
-`[-i includeIgnored]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeIgnored]` - [boolean](arguments#boolean)
 
 > Include transfers marked as ignore
 
-`[-z allowCheckDeleted]` - [boolean](https://t.ly/maKT#boolean)
+`[-z allowCheckDeleted]` - [boolean](arguments#boolean)
 
-`[-h hideEscrowed]` - [boolean](https://t.ly/maKT#boolean)
+`[-h hideEscrowed]` - [boolean](arguments#boolean)
 
 > Hide the escrow balance 
 
@@ -2714,37 +2714,37 @@ Adjust nation's holdings by converting negative resource values of a specific no
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[negativeResources=manu,raws,food]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`[negativeResources=manu,raws,food]` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
-`[convertTo=money]` - [ResourceType](https://t.ly/maKT#resourcetype)
+`[convertTo=money]` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
-`[-g includeGrants]` - [boolean](https://t.ly/maKT#boolean)
+`[-g includeGrants]` - [boolean](arguments#boolean)
 
-`[-t depositType]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+`[-t depositType]` - [DepositTypeInfo](arguments#deposittypeinfo)
 
 > Convert transfers of this note category
 > (A DepositType optionally with a value and a city tag)
 
-`[-f conversionFactor]` - [Double](https://t.ly/maKT#double)
+`[-f conversionFactor]` - [Double](arguments#double)
 
 > What factor to multiple the converted resources by
 > e.g. Use a value below 1.0 to incur a fee
 > (A decimal number)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-n note]` - [String](https://t.ly/maKT#string)
+`[-n note]` - [String](arguments#string)
 
 > The transfer note to use for the adjustment
 > (A single line of text)
@@ -2760,11 +2760,11 @@ Check the flow for a specific transaction note, showing the net by internal addb
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<note>` - [DepositType](https://t.ly/maKT#deposittype)
+`<note>` - [DepositType](arguments#deposittype)
 
 > A note to use for a bank transfer
 
@@ -2779,16 +2779,16 @@ Add or subtract interest to a nation's balance based on their current balance
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<interestPositivePercent>` - [double](https://t.ly/maKT#double)
+`<interestPositivePercent>` - [double](arguments#double)
 
 > A percent (out of 100) to apply to POSITIVE resources counts in their account balance
 > (A decimal number)
 
-`<interestNegativePercent>` - [double](https://t.ly/maKT#double)
+`<interestNegativePercent>` - [double](arguments#double)
 
 > A percent (out of 100) to apply to NEGATIVE resources counts in their account balance
 > (A decimal number)
@@ -2804,31 +2804,31 @@ Resets a nations deposits to net zero (of the specific note categories)
 
 **Arguments:**
 
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+`<nations>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`[-g ignoreGrants]` - [boolean](https://t.ly/maKT#boolean)
+`[-g ignoreGrants]` - [boolean](arguments#boolean)
 
 > Do NOT reset grants
 
-`[-l ignoreLoans]` - [boolean](https://t.ly/maKT#boolean)
+`[-l ignoreLoans]` - [boolean](arguments#boolean)
 
 > Do NOT reset loans
 
-`[-t ignoreTaxes]` - [boolean](https://t.ly/maKT#boolean)
+`[-t ignoreTaxes]` - [boolean](arguments#boolean)
 
 > Do NOT reset taxes
 
-`[-d ignoreBankDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreBankDeposits]` - [boolean](arguments#boolean)
 
 > Do NOT reset deposits
 
-`[-e ignoreEscrow]` - [boolean](https://t.ly/maKT#boolean)
+`[-e ignoreEscrow]` - [boolean](arguments#boolean)
 
 > Do NOT reset escrow
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2849,55 +2849,55 @@ Add `-f` to force an update
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[offshores]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`[offshores]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The alliances to track transfers from
 > (A comma separated list of alliances)
 
-`[-b ignoreTaxBase]` - [boolean](https://t.ly/maKT#boolean)
+`[-b ignoreTaxBase]` - [boolean](arguments#boolean)
 
 > use 0/0 as the tax base
 
-`[-o ignoreOffsets]` - [boolean](https://t.ly/maKT#boolean)
+`[-o ignoreOffsets]` - [boolean](arguments#boolean)
 
 > Do NOT include any manual deposit offesets
 
-`[-t noTaxes]` - [boolean](https://t.ly/maKT#boolean)
+`[-t noTaxes]` - [boolean](arguments#boolean)
 
 > Do NOT include taxes
 
-`[-l noLoans]` - [boolean](https://t.ly/maKT#boolean)
+`[-l noLoans]` - [boolean](arguments#boolean)
 
 > Do NOT include loans
 
-`[-g noGrants]` - [boolean](https://t.ly/maKT#boolean)
+`[-g noGrants]` - [boolean](arguments#boolean)
 
 > Do NOT include grants
 
-`[-d noDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-d noDeposits]` - [boolean](arguments#boolean)
 
 > Do NOT include deposits
 
-`[-p includePastDepositors]` - [Set&lt;Integer&gt;](https://t.ly/maKT#setinteger)
+`[-p includePastDepositors]` - [Set&lt;Integer&gt;](arguments#setinteger)
 
 > Include past depositors
 
-`[-e noEscrowSheet]` - [boolean](https://t.ly/maKT#boolean)
+`[-e noEscrowSheet]` - [boolean](arguments#boolean)
 
 > Do NOT include escrow sheet
 
-`[-n useFlowNote]` - [DepositType](https://t.ly/maKT#deposittype)
+`[-n useFlowNote]` - [DepositType](arguments#deposittype)
 
 > Only show the flow for this note
 > i.e. To only see funds marked as #TRADE
 > This is for transfer flow breakdown internal, withdrawal, and deposit
 > (A note to use for a bank transfer)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2910,21 +2910,21 @@ Bulk shift resources in a nations holdings to another note category
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<from>` - [DepositType](https://t.ly/maKT#deposittype)
+`<from>` - [DepositType](arguments#deposittype)
 
 > The note to change FROM
 > (A note to use for a bank transfer)
 
-`<to>` - [DepositType](https://t.ly/maKT#deposittype)
+`<to>` - [DepositType](arguments#deposittype)
 
 > The new note to use
 > (A note to use for a bank transfer)
 
-`[timediff]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timediff]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > Only transfers after this timeframe
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
@@ -2942,29 +2942,29 @@ Does not change overall or note balance unless it is shifted to `#ignore`
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<noteFrom>` - [DepositType](https://t.ly/maKT#deposittype)
+`<noteFrom>` - [DepositType](arguments#deposittype)
 
 > A note to use for a bank transfer
 
-`<flowType>` - [FlowType](https://t.ly/maKT#flowtype)
+`<flowType>` - [FlowType](arguments#flowtype)
 
 > Bank transaction flow type (internal, withdrawal, depost)
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`[noteTo]` - [DepositType](https://t.ly/maKT#deposittype)
+`[noteTo]` - [DepositType](arguments#deposittype)
 
-`[-a alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-a alliance]` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -2979,7 +2979,7 @@ Create an embassy channel in the embassy category
 
 **Arguments:**
 
-`[nation=%user%]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation=%user%]` - [DBNation](arguments#dbnation)
 
 > The nation to create an embassy for
 > (nation id, name or url)
@@ -2992,34 +2992,34 @@ Add a button to a discord embed from this bot which runs a command
 
 **Arguments:**
 
-`<message>` - [Message](https://t.ly/maKT#message)
+`<message>` - [Message](arguments#message)
 
 > A discord message url
 
-`<label>` - [String](https://t.ly/maKT#string)
+`<label>` - [String](arguments#string)
 
 > A single line of text
 
-`<behavior>` - [CommandBehavior](https://t.ly/maKT#commandbehavior)
+`<behavior>` - [CommandBehavior](arguments#commandbehavior)
 
 > The behavior for a command button
 
-`<command>` - [ICommand](https://t.ly/maKT#icommand)
+`<command>` - [ICommand](arguments#icommand)
 
 > A discord slash command reference for the bot
 
-`[arguments]` - [String](https://t.ly/maKT#string)
+`[arguments]` - [String](arguments#string)
 
 > The arguments and values you want to submit to the command
 > Example: `myarg1:myvalue1 myarg2:myvalue2`
 > For placeholders: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A single line of text)
 
-`[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[-c channel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3032,36 +3032,36 @@ Add a modal button to a discord embed from this bot, which creates a prompt for 
 
 **Arguments:**
 
-`<message>` - [Message](https://t.ly/maKT#message)
+`<message>` - [Message](arguments#message)
 
 > A discord message url
 
-`<label>` - [String](https://t.ly/maKT#string)
+`<label>` - [String](arguments#string)
 
 > A single line of text
 
-`<behavior>` - [CommandBehavior](https://t.ly/maKT#commandbehavior)
+`<behavior>` - [CommandBehavior](arguments#commandbehavior)
 
 > The behavior for a command button
 
-`<command>` - [ICommand](https://t.ly/maKT#icommand)
+`<command>` - [ICommand](arguments#icommand)
 
 > A discord slash command reference for the bot
 
-`<arguments>` - [String](https://t.ly/maKT#string)
+`<arguments>` - [String](arguments#string)
 
 > A comma separated list of the command arguments to prompt for
 > Arguments can be one of the named arguments for the command, or the name of any `{placeholder}` you have for `defaults`
 > (A single line of text)
 
-`[defaults]` - [String](https://t.ly/maKT#string)
+`[defaults]` - [String](arguments#string)
 
 > The default arguments and values you want to submit to the command
 > Example: `myarg1:myvalue1 myarg2:myvalue2`
 > For placeholders: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A single line of text)
 
-`[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[-c channel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -3078,25 +3078,25 @@ Unlike `embed add button`, this does not parse and validate command input.
 
 **Arguments:**
 
-`<message>` - [Message](https://t.ly/maKT#message)
+`<message>` - [Message](arguments#message)
 
 > A discord message url
 
-`<label>` - [String](https://t.ly/maKT#string)
+`<label>` - [String](arguments#string)
 
 > A single line of text
 
-`<behavior>` - [CommandBehavior](https://t.ly/maKT#commandbehavior)
+`<behavior>` - [CommandBehavior](arguments#commandbehavior)
 
 > The behavior for a command button
 
-`<command>` - [String](https://t.ly/maKT#string)
+`<command>` - [String](arguments#string)
 
-`[-c channel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[-c channel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3118,13 +3118,13 @@ Example:
 
 **Arguments:**
 
-`<title>` - [String](https://t.ly/maKT#string)
+`<title>` - [String](arguments#string)
 
 > A single line of text
 
-`<body>` - [String](https://t.ly/maKT#string)
+`<body>` - [String](arguments#string)
 
-`<commands>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<commands>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > Multiple words or text separated by spaces
 > Use quotes for multi-word arguments
@@ -3140,11 +3140,11 @@ Create a simple embed with a title and description
 
 **Arguments:**
 
-`<title>` - [String](https://t.ly/maKT#string)
+`<title>` - [String](arguments#string)
 
 > A single line of text
 
-`<description>` - [String](https://t.ly/maKT#string)
+`<description>` - [String](arguments#string)
 
 **Permission:**
 
@@ -3157,11 +3157,11 @@ Set the description of an embed from this bot
 
 **Arguments:**
 
-`<discMessage>` - [Message](https://t.ly/maKT#message)
+`<discMessage>` - [Message](arguments#message)
 
 > A discord message url
 
-`<description>` - [String](https://t.ly/maKT#string)
+`<description>` - [String](arguments#string)
 
 > A single line of text
 
@@ -3176,11 +3176,11 @@ Show the title, description and commands for a bot embed
 
 **Arguments:**
 
-`<embedMessage>` - [Message](https://t.ly/maKT#message)
+`<embedMessage>` - [Message](arguments#message)
 
 > A discord message url
 
-`[copyToMessage]` - [Message](https://t.ly/maKT#message)
+`[copyToMessage]` - [Message](arguments#message)
 
 > Show commands to update`copyToMessage` with the info from the `embedMessage`
 > (A discord message url)
@@ -3196,11 +3196,11 @@ Remove a button from an embed from this bot
 
 **Arguments:**
 
-`<message>` - [Message](https://t.ly/maKT#message)
+`<message>` - [Message](arguments#message)
 
 > A discord message url
 
-`<labels>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<labels>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > A comma separated list of button labels
 > (Multiple words or text separated by spaces
@@ -3220,20 +3220,20 @@ Generates sheets for a coalition war:- All enemies
 
 **Arguments:**
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[allEnemiesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[allEnemiesSheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[priorityEnemiesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[priorityEnemiesSheet]` - [SpreadSheet](arguments#spreadsheet)
 
-`[allAlliesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[allAlliesSheet]` - [SpreadSheet](arguments#spreadsheet)
 
-`[underutilizedAlliesSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[underutilizedAlliesSheet]` - [SpreadSheet](arguments#spreadsheet)
 
 **Permission:**
 
@@ -3246,12 +3246,12 @@ Discord embed for checking deposits, withdrawing funds, viewing your stockpile, 
 
 **Arguments:**
 
-`[bankerNation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[bankerNation]` - [DBNation](arguments#dbnation)
 
 > Only applicable to corporate servers. The nation accepting trades for bank deposits. Defaults to the bot owner's nation
 > (nation id, name or url)
 
-`[-c outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[-c outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -3267,15 +3267,15 @@ Discord embed for Econ Staff to view deposits, stockpiles, revenue, tax brackets
 
 **Arguments:**
 
-`[-c outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[-c outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[-n useFlowNote]` - [DepositType](https://t.ly/maKT#deposittype)
+`[-n useFlowNote]` - [DepositType](arguments#deposittype)
 
 > A note to use for a bank transfer
 
-`[-p includePastDepositors]` - [Set&lt;Integer&gt;](https://t.ly/maKT#setinteger)
+`[-p includePastDepositors]` - [Set&lt;Integer&gt;](arguments#setinteger)
 
 > Include past depositors in deposits sheet
 
@@ -3292,7 +3292,7 @@ To find contestable range, see: strengthTierGraph
 
 **Arguments:**
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -3307,7 +3307,7 @@ Discord embed for Internal Affairs Staff to auto-assign roles and view member ac
 
 **Arguments:**
 
-`[-c outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[-c outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -3323,11 +3323,11 @@ Econ panel for members
 
 **Arguments:**
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[-d showDepositsInDms]` - [boolean](https://t.ly/maKT#boolean)
+`[-d showDepositsInDms]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3340,7 +3340,7 @@ Makes a raid panel, which is a discord embed with buttons for different options 
 
 **Arguments:**
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -3355,11 +3355,11 @@ Enemy espionage finder discord embed template
 
 **Arguments:**
 
-`[coalition]` - [String\[GuildCoalition\]](https://t.ly/maKT#stringguildcoalition)
+`[coalition]` - [String\[GuildCoalition\]](arguments#stringguildcoalition)
 
 > A name for a default or custom Locutus coalition
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -3374,15 +3374,15 @@ Discord embed for sheet to update ally and enemy spy counts, generate and send s
 
 **Arguments:**
 
-`[allies=spyops]` - [String\[GuildCoalition\]](https://t.ly/maKT#stringguildcoalition)
+`[allies=spyops]` - [String\[GuildCoalition\]](arguments#stringguildcoalition)
 
 > A name for a default or custom Locutus coalition
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[spySheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[spySheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -3398,7 +3398,7 @@ Blockader Target & Requests discord embed template
 
 **Arguments:**
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -3414,21 +3414,21 @@ To find contestable range, see: strengthTierGraph
 
 **Arguments:**
 
-`<greaterOrLess>` - [Operation](https://t.ly/maKT#operation)
+`<greaterOrLess>` - [Operation](arguments#operation)
 
 > If the cutoff is greater or less than the score
 > (Math comparison operation)
 
-`<score>` - [double](https://t.ly/maKT#double)
+`<score>` - [double](arguments#double)
 
 > The score at which the conflict is not contestable
 > (A decimal number)
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
+`[-d resultsInDm]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3443,11 +3443,11 @@ To find contestable range, see: strengthTierGraph
 
 **Arguments:**
 
-`[outputChannel]` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`[outputChannel]` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
+`[-d resultsInDm]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3460,11 +3460,11 @@ Set the title of an embed from this bot
 
 **Arguments:**
 
-`<discMessage>` - [Message](https://t.ly/maKT#message)
+`<discMessage>` - [Message](arguments#message)
 
 > A discord message url
 
-`<title>` - [String](https://t.ly/maKT#string)
+`<title>` - [String](arguments#string)
 
 > A single line of text
 
@@ -3479,19 +3479,19 @@ Update a bot embed
 
 **Arguments:**
 
-`[-r requiredRole]` - [Roles](https://t.ly/maKT#roles)
+`[-r requiredRole]` - [Roles](arguments#roles)
 
 > A discord role name, mention or id
 
-`[-c color]` - [Color](https://t.ly/maKT#color)
+`[-c color]` - [Color](arguments#color)
 
 > A color name or hex code
 
-`[-t title]` - [String](https://t.ly/maKT#string)
+`[-t title]` - [String](arguments#string)
 
 > A single line of text
 
-`[-d desc]` - [String](https://t.ly/maKT#string)
+`[-d desc]` - [String](arguments#string)
 
 **Permission:**
 
@@ -3506,50 +3506,50 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 **Arguments:**
 
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+`<nations>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`[-b amountBase]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-b amountBase]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The base amount of resources to escrow
 > If per city is set, the highest value of each resource is chosen
 > (A comma separated list of resources and their amounts)
 
-`[-p amountPerCity]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-p amountPerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > Amount of resources to escrow for each city the receiver has
 > If base is set, the highest value of each resource is chosen
 > This uses the city count now, not when the funds are withdrawn later
 > (A comma separated list of resources and their amounts)
 
-`[-e amountExtra]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-e amountExtra]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > Additional resources to escrow
 > If a base or per city are set, this adds to what is calculated for that
 > (A comma separated list of resources and their amounts)
 
-`[-s subtractStockpile]` - [boolean](https://t.ly/maKT#boolean)
+`[-s subtractStockpile]` - [boolean](arguments#boolean)
 
 > Don't add escrow resources that the nation has in their stockpile
 
-`[-m subtractNationsUnits]` - [Set&lt;MilitaryUnit&gt;](https://t.ly/maKT#setmilitaryunit)
+`[-m subtractNationsUnits]` - [Set&lt;MilitaryUnit&gt;](arguments#setmilitaryunit)
 
 > When the nation has these units, don't add the resources equivalent to their cost
 > Useful to only give resources to those missing units
 > (A comma separated list of military units)
 
-`[-d subtractDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-d subtractDeposits]` - [boolean](arguments#boolean)
 
 > Do not add escrow resources that the nation has in their deposits
 
-`[expireAfter]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[expireAfter]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Delete all receiver escrow after a time period
 > Recommended: 5d
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3566,50 +3566,50 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 **Arguments:**
 
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+`<nations>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`[-b amountBase]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-b amountBase]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The base amount of resources to escrow
 > If per city is set, the highest value of each resource is chosen
 > (A comma separated list of resources and their amounts)
 
-`[-p amountPerCity]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-p amountPerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > Amount of resources to escrow for each city the receiver has
 > If base is set, the highest value of each resource is chosen
 > This uses the city count now, not when the funds are withdrawn later
 > (A comma separated list of resources and their amounts)
 
-`[-e amountExtra]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-e amountExtra]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > Additional resources to escrow
 > If a base or per city are set, this adds to what is calculated for that
 > (A comma separated list of resources and their amounts)
 
-`[-s subtractStockpile]` - [boolean](https://t.ly/maKT#boolean)
+`[-s subtractStockpile]` - [boolean](arguments#boolean)
 
 > Don't add escrow resources that the nation has in their stockpile
 
-`[-m subtractNationsUnits]` - [Set&lt;MilitaryUnit&gt;](https://t.ly/maKT#setmilitaryunit)
+`[-m subtractNationsUnits]` - [Set&lt;MilitaryUnit&gt;](arguments#setmilitaryunit)
 
 > When the nation has these units, don't add the resources equivalent to their cost
 > Useful to only give resources to those missing units
 > (A comma separated list of military units)
 
-`[-d subtractDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-d subtractDeposits]` - [boolean](arguments#boolean)
 
 > Do not add escrow resources that the nation has in their deposits
 
-`[expireAfter]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[expireAfter]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Delete all receiver escrow after a time period
 > Recommended: 5d
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3627,15 +3627,15 @@ Use the deposits sheet command to get a spreadsheet of the current escrow balanc
 
 **Arguments:**
 
-`<sheet>` - [TransferSheet](https://t.ly/maKT#transfersheet)
+`<sheet>` - [TransferSheet](arguments#transfersheet)
 
 > A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource
 
-`[expireAfter]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[expireAfter]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3650,13 +3650,13 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-p includePastDepositors]` - [Set&lt;Integer&gt;](https://t.ly/maKT#setinteger)
+`[-p includePastDepositors]` - [Set&lt;Integer&gt;](arguments#setinteger)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -3672,15 +3672,15 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 **Arguments:**
 
-`<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
+`<receiver>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3696,7 +3696,7 @@ We are the borg
 
 **Arguments:**
 
-`[msg]` - [String](https://t.ly/maKT#string)
+`[msg]` - [String](arguments#string)
 
 > A single line of text
 
@@ -3730,7 +3730,7 @@ Have the bot say the provided message, with placeholders replaced.
 
 **Arguments:**
 
-`<msg>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<msg>` - [String\[TextArea\]](arguments#stringtextarea)
 
 > A single line of text
 
@@ -3752,74 +3752,74 @@ Create a new build grant template
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > The name of the template
 > Alphanumerical
 > (A single line of text)
 
-`<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<allowedRecipients>` - [NationFilter](arguments#nationfilter)
 
 > A filter for nations allowed to receive this grant
 > Use your alliance link for all nations
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A comma separated list of filters (can include nations and alliances))
 
-`[-c build]` - [CityBuild](https://t.ly/maKT#citybuild)
+`[-c build]` - [CityBuild](arguments#citybuild)
 
 > Only grant this specific city build
 > Defaults to allow any city build
 > (City build json or url)
 
-`[-m mmr]` - [MMRInt](https://t.ly/maKT#mmrint)
+`[-m mmr]` - [MMRInt](arguments#mmrint)
 
 > The MMR required for grants via this template
 > (4 whole numbers representing barracks,factory,hangar,drydock)
 
-`[-o only_new_cities]` - [boolean](https://t.ly/maKT#boolean)
+`[-o only_new_cities]` - [boolean](arguments#boolean)
 
 > Only allow granting builds for new cities
 > (Past 10 days)
 
-`[-t allow_after_days]` - [Integer](https://t.ly/maKT#integer)
+`[-t allow_after_days]` - [Integer](arguments#integer)
 
 > Allow grants to cities that have not received a build in the past X days
 > Defaults to no limit
 > (A whole number)
 
-`[-a allow_after_offensive]` - [boolean](https://t.ly/maKT#boolean)
+`[-a allow_after_offensive]` - [boolean](arguments#boolean)
 
 > Allow sending to cities after the receiver has had an offensive war
 > e.g. For for switching builds after a counter
 > Defaults to False
 
-`[-i allow_after_infra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i allow_after_infra]` - [boolean](arguments#boolean)
 
 > Allow sending to cities where infrastructure has been damaged
 > Defaults to False
 
-`[-aa allow_all]` - [boolean](https://t.ly/maKT#boolean)
+`[-aa allow_all]` - [boolean](arguments#boolean)
 
 > Always allow granting (even if they have received another city build grant)
 
-`[-lp allow_after_land_or_project]` - [boolean](https://t.ly/maKT#boolean)
+`[-lp allow_after_land_or_project]` - [boolean](arguments#boolean)
 
 > Allow granting after purchasing land or a project
 > Defaults to False
 
-`[-e econRole]` - [Role](https://t.ly/maKT#role)
+`[-e econRole]` - [Role](arguments#role)
 
 > The role that can grant this template to others
 > Defaults to the ECON role (see `{prefix}role setalias`)
 > (A discord role name or mention)
 
-`[-s selfRole]` - [Role](https://t.ly/maKT#role)
+`[-s selfRole]` - [Role](arguments#role)
 
 > The role that can grant this template to itself
 > Defaults to disabled
 > (A discord role name or mention)
 
-`[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-b bracket]` - [TaxBracket](arguments#taxbracket)
 
 > The tax bracket account to use for withdrawals
 > e.g. For a growth circle
@@ -3827,53 +3827,53 @@ Create a new build grant template
 > See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
 > (A tax id or url)
 
-`[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
+`[-r useReceiverBracket]` - [boolean](arguments#boolean)
 
 > If the receiver's tax bracket is used as the tax bracket account
 > Defaults to false
 > Alternative to `bracket`
 
-`[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mt maxTotal]` - [Integer](arguments#integer)
 
 > Global grants allowed for this template
 > Defaults to unlimited
 > (A whole number)
 
-`[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
+`[-md maxDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+`[-mgd maxGranterDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mgt maxGranterTotal]` - [Integer](arguments#integer)
 
 > Grants allowed for this template by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-expire allowExpire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Add a default expiry time to grants sent via this template
 > e.g. 60d
 > The granter can specify an expiry shorter than this value
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+`[-ignore allowIgnore]` - [boolean](arguments#boolean)
 
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+`[-repeat repeatable]` - [boolean](arguments#boolean)
 
 > If the template can be sent to the same receiver multiple times
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3886,42 +3886,42 @@ Create a new city grant template
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > The name of the template
 > Alphanumerical
 > (A single line of text)
 
-`<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<allowedRecipients>` - [NationFilter](arguments#nationfilter)
 
 > A filter for nations allowed to receive this grant
 > Use your alliance link for all nations
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A comma separated list of filters (can include nations and alliances))
 
-`<minCity>` - [Integer](https://t.ly/maKT#integer)
+`<minCity>` - [Integer](arguments#integer)
 
 > The minimum city range allowed to receive grants
 > (A whole number)
 
-`<maxCity>` - [Integer](https://t.ly/maKT#integer)
+`<maxCity>` - [Integer](arguments#integer)
 
 > The maximum city allowed to grant up to
 > (A whole number)
 
-`[-e econRole]` - [Role](https://t.ly/maKT#role)
+`[-e econRole]` - [Role](arguments#role)
 
 > The role that can grant this template to others
 > Defaults to the ECON role (see `{prefix}role setalias`)
 > (A discord role name or mention)
 
-`[-s selfRole]` - [Role](https://t.ly/maKT#role)
+`[-s selfRole]` - [Role](arguments#role)
 
 > The role that can grant this template to itself
 > Defaults to disabled
 > (A discord role name or mention)
 
-`[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-b bracket]` - [TaxBracket](arguments#taxbracket)
 
 > The tax bracket account to use for withdrawals
 > e.g. For a growth circle
@@ -3929,49 +3929,49 @@ Create a new city grant template
 > See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
 > (A tax id or url)
 
-`[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
+`[-r useReceiverBracket]` - [boolean](arguments#boolean)
 
 > If the receiver's tax bracket is used as the tax bracket account
 > Defaults to false
 > Alternative to `bracket`
 
-`[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mt maxTotal]` - [Integer](arguments#integer)
 
 > Global grants allowed for this template
 > Defaults to unlimited
 > (A whole number)
 
-`[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
+`[-md maxDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+`[-mgd maxGranterDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mgt maxGranterTotal]` - [Integer](arguments#integer)
 
 > Grants allowed for this template by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-expire allowExpire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Add a default expiry time to grants sent via this template
 > e.g. 60d
 > The granter can specify an expiry shorter than this value
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+`[-ignore allowIgnore]` - [boolean](arguments#boolean)
 
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -3984,51 +3984,51 @@ Create a new infra grant template
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > The name of the template
 > Alphanumerical
 > (A single line of text)
 
-`<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<allowedRecipients>` - [NationFilter](arguments#nationfilter)
 
 > A filter for nations allowed to receive this grant
 > Use your alliance link for all nations
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A comma separated list of filters (can include nations and alliances))
 
-`<level>` - [Integer](https://t.ly/maKT#integer)
+`<level>` - [Integer](arguments#integer)
 
 > The infra level allowed to grant to
 > (A whole number)
 
-`[-n onlyNewCities]` - [boolean](https://t.ly/maKT#boolean)
+`[-n onlyNewCities]` - [boolean](arguments#boolean)
 
 > Only allow grants to new cities (past 10 days)
 > Defaults to false
 
-`[-o requireNOffensives]` - [Integer](https://t.ly/maKT#integer)
+`[-o requireNOffensives]` - [Integer](arguments#integer)
 
 > Require N offensive wars before allowing infra grants
 > (A whole number)
 
-`[-a allowRebuild]` - [boolean](https://t.ly/maKT#boolean)
+`[-a allowRebuild]` - [boolean](arguments#boolean)
 
 > Allow granting infra to cities that have received a grant in the past provided it has received damage
 
-`[-e econRole]` - [Role](https://t.ly/maKT#role)
+`[-e econRole]` - [Role](arguments#role)
 
 > The role that can grant this template to others
 > Defaults to the ECON role (see `{prefix}role setalias`)
 > (A discord role name or mention)
 
-`[-s selfRole]` - [Role](https://t.ly/maKT#role)
+`[-s selfRole]` - [Role](arguments#role)
 
 > The role that can grant this template to itself
 > Defaults to disabled
 > (A discord role name or mention)
 
-`[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-b bracket]` - [TaxBracket](arguments#taxbracket)
 
 > The tax bracket account to use for withdrawals
 > e.g. For a growth circle
@@ -4036,53 +4036,53 @@ Create a new infra grant template
 > See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
 > (A tax id or url)
 
-`[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
+`[-r useReceiverBracket]` - [boolean](arguments#boolean)
 
 > If the receiver's tax bracket is used as the tax bracket account
 > Defaults to false
 > Alternative to `bracket`
 
-`[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mt maxTotal]` - [Integer](arguments#integer)
 
 > Global grants allowed for this template
 > Defaults to unlimited
 > (A whole number)
 
-`[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
+`[-md maxDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+`[-mgd maxGranterDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mgt maxGranterTotal]` - [Integer](arguments#integer)
 
 > Grants allowed for this template by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-expire allowExpire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Add a default expiry time to grants sent via this template
 > e.g. 60d
 > The granter can specify an expiry shorter than this value
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+`[-ignore allowIgnore]` - [boolean](arguments#boolean)
 
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+`[-repeat repeatable]` - [boolean](arguments#boolean)
 
 > If the template can be sent to the same receiver multiple times
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4095,41 +4095,41 @@ Create a new land grant template
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > The name of the template
 > Alphanumerical
 > (A single line of text)
 
-`<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<allowedRecipients>` - [NationFilter](arguments#nationfilter)
 
 > A filter for nations allowed to receive this grant
 > Use your alliance link for all nations
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A comma separated list of filters (can include nations and alliances))
 
-`<level>` - [Integer](https://t.ly/maKT#integer)
+`<level>` - [Integer](arguments#integer)
 
 > The land level to grant up to (inclusive)
 > (A whole number)
 
-`[-n onlyNewCities]` - [boolean](https://t.ly/maKT#boolean)
+`[-n onlyNewCities]` - [boolean](arguments#boolean)
 
 > Only allow grants to new cities (past 10 days)
 
-`[-e econRole]` - [Role](https://t.ly/maKT#role)
+`[-e econRole]` - [Role](arguments#role)
 
 > The role that can grant this template to others
 > Defaults to the ECON role (see `{prefix}role setalias`)
 > (A discord role name or mention)
 
-`[-s selfRole]` - [Role](https://t.ly/maKT#role)
+`[-s selfRole]` - [Role](arguments#role)
 
 > The role that can grant this template to itself
 > Defaults to disabled
 > (A discord role name or mention)
 
-`[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-b bracket]` - [TaxBracket](arguments#taxbracket)
 
 > The tax bracket account to use for withdrawals
 > e.g. For a growth circle
@@ -4137,53 +4137,53 @@ Create a new land grant template
 > See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
 > (A tax id or url)
 
-`[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
+`[-r useReceiverBracket]` - [boolean](arguments#boolean)
 
 > If the receiver's tax bracket is used as the tax bracket account
 > Defaults to false
 > Alternative to `bracket`
 
-`[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mt maxTotal]` - [Integer](arguments#integer)
 
 > Global grants allowed for this template
 > Defaults to unlimited
 > (A whole number)
 
-`[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
+`[-md maxDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+`[-mgd maxGranterDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mgt maxGranterTotal]` - [Integer](arguments#integer)
 
 > Grants allowed for this template by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-expire allowExpire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Add a default expiry time to grants sent via this template
 > e.g. 60d
 > The granter can specify an expiry shorter than this value
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+`[-ignore allowIgnore]` - [boolean](arguments#boolean)
 
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-repeat repeatable]` - [boolean](https://t.ly/maKT#boolean)
+`[-repeat repeatable]` - [boolean](arguments#boolean)
 
 > If the template can be sent to the same receiver multiple times
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4196,37 +4196,37 @@ Create a new project grant template
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > The name of the template
 > Alphanumerical
 > (A single line of text)
 
-`<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<allowedRecipients>` - [NationFilter](arguments#nationfilter)
 
 > A filter for nations allowed to receive this grant
 > Use your alliance link for all nations
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A comma separated list of filters (can include nations and alliances))
 
-`<project>` - [Project](https://t.ly/maKT#project)
+`<project>` - [Project](arguments#project)
 
 > The project to grant
 > (A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>)
 
-`[-e econRole]` - [Role](https://t.ly/maKT#role)
+`[-e econRole]` - [Role](arguments#role)
 
 > The role that can grant this template to others
 > Defaults to the ECON role (see `{prefix}role setalias`)
 > (A discord role name or mention)
 
-`[-s selfRole]` - [Role](https://t.ly/maKT#role)
+`[-s selfRole]` - [Role](arguments#role)
 
 > The role that can grant this template to itself
 > Defaults to disabled
 > (A discord role name or mention)
 
-`[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-b bracket]` - [TaxBracket](arguments#taxbracket)
 
 > The tax bracket account to use for withdrawals
 > e.g. For a growth circle
@@ -4234,49 +4234,49 @@ Create a new project grant template
 > See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
 > (A tax id or url)
 
-`[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
+`[-r useReceiverBracket]` - [boolean](arguments#boolean)
 
 > If the receiver's tax bracket is used as the tax bracket account
 > Defaults to false
 > Alternative to `bracket`
 
-`[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mt maxTotal]` - [Integer](arguments#integer)
 
 > Global grants allowed for this template
 > Defaults to unlimited
 > (A whole number)
 
-`[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
+`[-md maxDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+`[-mgd maxGranterDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mgt maxGranterTotal]` - [Integer](arguments#integer)
 
 > Grants allowed for this template by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-expire allowExpire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Add a default expiry time to grants sent via this template
 > e.g. 60d
 > The granter can specify an expiry shorter than this value
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+`[-ignore allowIgnore]` - [boolean](arguments#boolean)
 
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4289,43 +4289,43 @@ Create a new raws grant template
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > The name of the template
 > Alphanumerical
 > (A single line of text)
 
-`<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<allowedRecipients>` - [NationFilter](arguments#nationfilter)
 
 > A filter for nations allowed to receive this grant
 > Use your alliance link for all nations
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A comma separated list of filters (can include nations and alliances))
 
-`<days>` - [long](https://t.ly/maKT#long)
+`<days>` - [long](arguments#long)
 
 > Allow disbursing raw resources to run cities for up to a number of days
 > (A whole number)
 
-`[-o overdrawPercent]` - [Long](https://t.ly/maKT#long)
+`[-o overdrawPercent]` - [Long](arguments#long)
 
 > Allow oversupply of resources by a certain percent
 > Defaults to: 20 (percent)
 > (A whole number)
 
-`[-e econRole]` - [Role](https://t.ly/maKT#role)
+`[-e econRole]` - [Role](arguments#role)
 
 > The role that can grant this template to others
 > Defaults to the ECON role (see `{prefix}role setalias`)
 > (A discord role name or mention)
 
-`[-s selfRole]` - [Role](https://t.ly/maKT#role)
+`[-s selfRole]` - [Role](arguments#role)
 
 > The role that can grant this template to itself
 > Defaults to disabled
 > (A discord role name or mention)
 
-`[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-b bracket]` - [TaxBracket](arguments#taxbracket)
 
 > The tax bracket account to use for withdrawals
 > e.g. For a growth circle
@@ -4333,53 +4333,53 @@ Create a new raws grant template
 > See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
 > (A tax id or url)
 
-`[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
+`[-r useReceiverBracket]` - [boolean](arguments#boolean)
 
 > If the receiver's tax bracket is used as the tax bracket account
 > Defaults to false
 > Alternative to `bracket`
 
-`[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mt maxTotal]` - [Integer](arguments#integer)
 
 > Global grants allowed for this template
 > Defaults to unlimited
 > (A whole number)
 
-`[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
+`[-md maxDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+`[-mgd maxGranterDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mgt maxGranterTotal]` - [Integer](arguments#integer)
 
 > Grants allowed for this template by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-expire allowExpire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Add a default expiry time to grants sent via this template
 > e.g. 60d
 > The granter can specify an expiry shorter than this value
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+`[-ignore allowIgnore]` - [boolean](arguments#boolean)
 
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-repeat nonRepeatable]` - [boolean](https://t.ly/maKT#boolean)
+`[-repeat nonRepeatable]` - [boolean](arguments#boolean)
 
 > If the template can only sent to the same receiver once
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4392,53 +4392,53 @@ Create a new warchest grant template
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > The name of the template
 > Alphanumerical
 > (A single line of text)
 
-`<allowedRecipients>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<allowedRecipients>` - [NationFilter](arguments#nationfilter)
 
 > A filter for nations allowed to receive this grant
 > Use your alliance link for all nations
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (A comma separated list of filters (can include nations and alliances))
 
-`[-a allowancePerCity]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-a allowancePerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The warchest allowed to grant (per city)
 > Defaults to the guild setting: `WARCHEST_PER_CITY`
 > (A comma separated list of resources and their amounts)
 
-`[-t trackDays]` - [long](https://t.ly/maKT#long)
+`[-t trackDays]` - [long](arguments#long)
 
 > Allow granting warchest if they have not received it in the past number of days
 > (A whole number)
 
-`[-c subtractExpenditure]` - [boolean](https://t.ly/maKT#boolean)
+`[-c subtractExpenditure]` - [boolean](arguments#boolean)
 
 > Allow granting warchest that has been consumed in war
 
-`[-o overdrawPercent]` - [long](https://t.ly/maKT#long)
+`[-o overdrawPercent]` - [long](arguments#long)
 
 > Allow granting a certain percent above the allowance to account for unintended losses (e.g. looting)
 > Defaults to 0 (percent)
 > (A whole number)
 
-`[-e econRole]` - [Role](https://t.ly/maKT#role)
+`[-e econRole]` - [Role](arguments#role)
 
 > The role that can grant this template to others
 > Defaults to the ECON role (see `{prefix}role setalias`)
 > (A discord role name or mention)
 
-`[-s selfRole]` - [Role](https://t.ly/maKT#role)
+`[-s selfRole]` - [Role](arguments#role)
 
 > The role that can grant this template to itself
 > Defaults to disabled
 > (A discord role name or mention)
 
-`[-b bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-b bracket]` - [TaxBracket](arguments#taxbracket)
 
 > The tax bracket account to use for withdrawals
 > e.g. For a growth circle
@@ -4446,53 +4446,53 @@ Create a new warchest grant template
 > See: <https://github.com/xdnw/locutus/wiki/tax_automation#tax-bracket-accounts>
 > (A tax id or url)
 
-`[-r useReceiverBracket]` - [boolean](https://t.ly/maKT#boolean)
+`[-r useReceiverBracket]` - [boolean](arguments#boolean)
 
 > If the receiver's tax bracket is used as the tax bracket account
 > Defaults to false
 > Alternative to `bracket`
 
-`[-mt maxTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mt maxTotal]` - [Integer](arguments#integer)
 
 > Global grants allowed for this template
 > Defaults to unlimited
 > (A whole number)
 
-`[-md maxDay]` - [Integer](https://t.ly/maKT#integer)
+`[-md maxDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgd maxGranterDay]` - [Integer](https://t.ly/maKT#integer)
+`[-mgd maxGranterDay]` - [Integer](arguments#integer)
 
 > Grants allowed for this template per day by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-mgt maxGranterTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-mgt maxGranterTotal]` - [Integer](arguments#integer)
 
 > Grants allowed for this template by the same sender
 > Defaults to unlimited
 > (A whole number)
 
-`[-expire allowExpire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-expire allowExpire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Add a default expiry time to grants sent via this template
 > e.g. 60d
 > The granter can specify an expiry shorter than this value
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-ignore allowIgnore]` - [boolean](https://t.ly/maKT#boolean)
+`[-ignore allowIgnore]` - [boolean](arguments#boolean)
 
 > Do not include grants in member balances by default
 > Defaults to false
 
-`[-repeat nonRepeatable]` - [boolean](https://t.ly/maKT#boolean)
+`[-repeat nonRepeatable]` - [boolean](arguments#boolean)
 
 > If the template can be sent to the same receiver multiple times
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4505,11 +4505,11 @@ Delete a grant template
 
 **Arguments:**
 
-`<template>` - [AGrantTemplate](https://t.ly/maKT#agranttemplate)
+`<template>` - [AGrantTemplate](arguments#agranttemplate)
 
 > The name of a created grant template
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4522,11 +4522,11 @@ Set an active grant template as disabled
 
 **Arguments:**
 
-`<template>` - [AGrantTemplate](https://t.ly/maKT#agranttemplate)
+`<template>` - [AGrantTemplate](arguments#agranttemplate)
 
 > The name of a created grant template
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4539,7 +4539,7 @@ Set a disabled grant template as enabled
 
 **Arguments:**
 
-`<template>` - [AGrantTemplate](https://t.ly/maKT#agranttemplate)
+`<template>` - [AGrantTemplate](arguments#agranttemplate)
 
 > The name of a created grant template
 
@@ -4554,17 +4554,17 @@ Full information about a grant template
 
 **Arguments:**
 
-`<template>` - [AGrantTemplate](https://t.ly/maKT#agranttemplate)
+`<template>` - [AGrantTemplate](arguments#agranttemplate)
 
 > The name of a created grant template
 
-`[receiver]` - [DBNation](https://t.ly/maKT#dbnation)
+`[receiver]` - [DBNation](arguments#dbnation)
 
 > View additional info related to granting the template to this nation
 > Such as cost/eligability
 > (nation id, name or url)
 
-`[value]` - [String](https://t.ly/maKT#string)
+`[value]` - [String](arguments#string)
 
 > The value to provide to the grant template
 > Such as:
@@ -4573,7 +4573,7 @@ Full information about a grant template
 > - Resources (warchest)
 > (A single line of text)
 
-`[-e show_command]` - [boolean](https://t.ly/maKT#boolean)
+`[-e show_command]` - [boolean](arguments#boolean)
 
 > Show the command used to create this template
 > i.e. If you want to copy or recreate the template
@@ -4589,13 +4589,13 @@ List all grant templates for the specified category
 
 **Arguments:**
 
-`[category]` - [TemplateTypes](https://t.ly/maKT#templatetypes)
+`[category]` - [TemplateTypes](arguments#templatetypes)
 
 > The category of templates to list
 > Defaults to all categories
 > (A category for a grant template)
 
-`[-d listDisabled]` - [boolean](https://t.ly/maKT#boolean)
+`[-d listDisabled]` - [boolean](arguments#boolean)
 
 > List the disabled grant templates
 
@@ -4610,29 +4610,29 @@ List all grant templates for the specified category
 
 **Arguments:**
 
-`<template>` - [AGrantTemplate](https://t.ly/maKT#agranttemplate)
+`<template>` - [AGrantTemplate](arguments#agranttemplate)
 
 > The name of a created grant template
 
-`<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
+`<receiver>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-i ignore]` - [Boolean](https://t.ly/maKT#boolean)
+`[-i ignore]` - [Boolean](arguments#boolean)
 
-`[-p customValue]` - [String](https://t.ly/maKT#string)
+`[-p customValue]` - [String](arguments#string)
 
 > A single line of text
 
-`[-em escrowMode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+`[-em escrowMode]` - [EscrowMode](arguments#escrowmode)
 
 > The mode for escrowing funds for a transfer, such as when a receiver is blockaded
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4647,9 +4647,9 @@ List all grant templates for the specified category
 
 **Arguments:**
 
-`<argument>` - [Parser](https://t.ly/maKT#parser)
+`<argument>` - [Parser](arguments#parser)
 
-`[-s skipOptionalArgs]` - [boolean](https://t.ly/maKT#boolean)
+`[-s skipOptionalArgs]` - [boolean](arguments#boolean)
 
 
 ---
@@ -4661,7 +4661,7 @@ Show the description, usage information and permissions for a command
 
 **Arguments:**
 
-`<command>` - [ICommand](https://t.ly/maKT#icommand)
+`<command>` - [ICommand](arguments#icommand)
 
 > A discord slash command reference for the bot
 
@@ -4674,15 +4674,15 @@ Use keywords for relevant results, or ask a question.
 
 **Arguments:**
 
-`<search>` - [String](https://t.ly/maKT#string)
+`<search>` - [String](arguments#string)
 
 > A single line of text
 
-`[instructions]` - [String](https://t.ly/maKT#string)
+`[instructions]` - [String](arguments#string)
 
-`[-g useGPT]` - [boolean](https://t.ly/maKT#boolean)
+`[-g useGPT]` - [boolean](arguments#boolean)
 
-`[-n numResults]` - [Integer](https://t.ly/maKT#integer)
+`[-n numResults]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -4698,15 +4698,15 @@ Use keywords for relevant results, or ask a question.
 
 **Arguments:**
 
-`<search>` - [String](https://t.ly/maKT#string)
+`<search>` - [String](arguments#string)
 
 > A single line of text
 
-`[instructions]` - [String](https://t.ly/maKT#string)
+`[instructions]` - [String](arguments#string)
 
-`[-g useGPT]` - [boolean](https://t.ly/maKT#boolean)
+`[-g useGPT]` - [boolean](arguments#boolean)
 
-`[-n numResults]` - [Integer](https://t.ly/maKT#integer)
+`[-n numResults]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -4722,15 +4722,15 @@ Use keywords for relevant results, or ask a question.
 
 **Arguments:**
 
-`<search>` - [String](https://t.ly/maKT#string)
+`<search>` - [String](arguments#string)
 
 > A single line of text
 
-`[instructions]` - [String](https://t.ly/maKT#string)
+`[instructions]` - [String](arguments#string)
 
-`[-g useGPT]` - [boolean](https://t.ly/maKT#boolean)
+`[-g useGPT]` - [boolean](arguments#boolean)
 
-`[-n numResults]` - [Integer](https://t.ly/maKT#integer)
+`[-n numResults]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -4748,11 +4748,11 @@ Use keywords for relevant results, or ask a question.
 
 **Arguments:**
 
-`<query>` - [String](https://t.ly/maKT#string)
+`<query>` - [String](arguments#string)
 
 > A single line of text
 
-`[num_results=5]` - [int](https://t.ly/maKT#int)
+`[num_results=5]` - [int](arguments#int)
 
 > A whole number
 
@@ -4766,7 +4766,7 @@ Use keywords for relevant results, or ask a question.
 
 **Arguments:**
 
-`<input>` - [String](https://t.ly/maKT#string)
+`<input>` - [String](arguments#string)
 
 > A single line of text
 
@@ -4780,7 +4780,7 @@ Show the description, usage information and permissions for a nation placeholder
 
 **Arguments:**
 
-`<command>` - [ParametricCallable\[NationAttributeCallable\]](https://t.ly/maKT#parametriccallablenationattributecallable)
+`<command>` - [ParametricCallable\[NationAttributeCallable\]](arguments#parametriccallablenationattributecallable)
 
 > The name of a nation attribute
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
@@ -4795,7 +4795,7 @@ Show the description, usage information and permissions for a nation placeholder
 
 **Arguments:**
 
-`<input>` - [String](https://t.ly/maKT#string)
+`<input>` - [String](arguments#string)
 
 > A single line of text
 
@@ -4809,21 +4809,21 @@ Calculate the costs of purchasing infra (from current to max)
 
 **Arguments:**
 
-`<currentInfra>` - [int](https://t.ly/maKT#int)
+`<currentInfra>` - [int](arguments#int)
 
 > A whole number
 
-`<maxInfra>` - [int](https://t.ly/maKT#int)
+`<maxInfra>` - [int](arguments#int)
 
-`[urbanization=false]` - [boolean](https://t.ly/maKT#boolean)
+`[urbanization=false]` - [boolean](arguments#boolean)
 
-`[center_for_civil_engineering=false]` - [boolean](https://t.ly/maKT#boolean)
+`[center_for_civil_engineering=false]` - [boolean](arguments#boolean)
 
-`[advanced_engineering_corps=false]` - [boolean](https://t.ly/maKT#boolean)
+`[advanced_engineering_corps=false]` - [boolean](arguments#boolean)
 
-`[government_support_agency=false]` - [boolean](https://t.ly/maKT#boolean)
+`[government_support_agency=false]` - [boolean](arguments#boolean)
 
-`[-c cities=1]` - [int](https://t.ly/maKT#int)
+`[-c cities=1]` - [int](arguments#int)
 
 
 ---
@@ -4833,7 +4833,7 @@ Ranking of nations by how many advertisements they have registered (WIP)
 
 **Arguments:**
 
-`[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-u uploadFile]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4848,7 +4848,7 @@ Create an interview channel
 
 **Arguments:**
 
-`[user=%user%]` - [User](https://t.ly/maKT#user)
+`[user=%user%]` - [User](arguments#user)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
@@ -4860,7 +4860,7 @@ Set the discord category for an interview channel
 
 **Arguments:**
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > A discord category name or mention
 
@@ -4875,11 +4875,11 @@ List the interview channels, by category + activity
 
 **Arguments:**
 
-`<filter>` - [String](https://t.ly/maKT#string)
+`<filter>` - [String](arguments#string)
 
 > A single line of text
 
-`[time=1d]` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[time=1d]` - [long\[Timediff\]](arguments#longtimediff)
 
 > Highlight channels inactive for longer than the time specified
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
@@ -4896,7 +4896,7 @@ Settings: `REWARD_MENTOR` and `REWARD_REFERRAL`
 
 **Arguments:**
 
-`<timestamp>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<timestamp>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -4911,15 +4911,15 @@ Send a message to the interview channels of the nations specified
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<message>` - [String](https://t.ly/maKT#string)
+`<message>` - [String](arguments#string)
 
 > A single line of text
 
-`[-p pingMentee]` - [boolean](https://t.ly/maKT#boolean)
+`[-p pingMentee]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4932,26 +4932,26 @@ List mentors, grouped by their respective mentees
 
 **Arguments:**
 
-`[mentors=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[mentors=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[mentees=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[mentees=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[timediff=2w]` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[timediff=2w]` - [long\[Timediff\]](arguments#longtimediff)
 
 > Activity requirements for mentors
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-a includeAudit]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeAudit]` - [boolean](arguments#boolean)
 
 > Include an audit summary with the list
 
-`[-u ignoreUnallocatedMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-u ignoreUnallocatedMembers]` - [boolean](arguments#boolean)
 
 > Do NOT list members without a mentor
 
-`[-i listIdleMentors]` - [boolean](https://t.ly/maKT#boolean)
+`[-i listIdleMentors]` - [boolean](arguments#boolean)
 
 > List mentors without any active mentees
 
@@ -4966,11 +4966,11 @@ Assign yourself as someone's mentor
 
 **Arguments:**
 
-`<mentee>` - [DBNation](https://t.ly/maKT#dbnation)
+`<mentee>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -4983,13 +4983,13 @@ Assign a mentor to a mentee
 
 **Arguments:**
 
-`<mentor>` - [DBNation](https://t.ly/maKT#dbnation)
+`<mentor>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<mentee>` - [DBNation](https://t.ly/maKT#dbnation)
+`<mentee>` - [DBNation](arguments#dbnation)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -5002,11 +5002,11 @@ List mentees, grouped by their respective mentors
 
 **Arguments:**
 
-`[mentees=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[mentees=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[timediff=2w]` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[timediff=2w]` - [long\[Timediff\]](arguments#longtimediff)
 
 > Activity requirements for mentors
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
@@ -5024,17 +5024,17 @@ Rank alliances by their new members over a timeframe
 
 **Arguments:**
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[topX=80]` - [int](https://t.ly/maKT#int)
+`[topX=80]` - [int](arguments#int)
 
 > Top X alliances to show in the ranking
 > (A whole number)
 
-`[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-u uploadFile]` - [boolean](arguments#boolean)
 
 
 ---
@@ -5044,7 +5044,7 @@ Set yourself as the referrer for a user
 
 **Arguments:**
 
-`<user>` - [User](https://t.ly/maKT#user)
+`<user>` - [User](arguments#user)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
@@ -5061,7 +5061,7 @@ Allowed categories: `INACTIVE,ENTRY,RAIDS,BANK,SPIES,BUILD,COUNTERS,TEST,ARCHIVE
 
 **Arguments:**
 
-`[sortCategorized=true]` - [boolean](https://t.ly/maKT#boolean)
+`[sortCategorized=true]` - [boolean](arguments#boolean)
 
 > Sort channels already in a category
 
@@ -5087,7 +5087,7 @@ Unassign a mentee from all mentors
 
 **Arguments:**
 
-`<mentee>` - [DBNation](https://t.ly/maKT#dbnation)
+`<mentee>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -5114,21 +5114,21 @@ Calculate the costs of purchasing land (from current to max)
 
 **Arguments:**
 
-`<currentLand>` - [int](https://t.ly/maKT#int)
+`<currentLand>` - [int](arguments#int)
 
 > A whole number
 
-`<maxLand>` - [int](https://t.ly/maKT#int)
+`<maxLand>` - [int](arguments#int)
 
-`[rapidExpansion=false]` - [boolean](https://t.ly/maKT#boolean)
+`[rapidExpansion=false]` - [boolean](arguments#boolean)
 
-`[arable_land_agency=false]` - [boolean](https://t.ly/maKT#boolean)
+`[arable_land_agency=false]` - [boolean](arguments#boolean)
 
-`[advanced_engineering_corps=false]` - [boolean](https://t.ly/maKT#boolean)
+`[advanced_engineering_corps=false]` - [boolean](arguments#boolean)
 
-`[government_support_agency=false]` - [boolean](https://t.ly/maKT#boolean)
+`[government_support_agency=false]` - [boolean](arguments#boolean)
 
-`[-c cities=1]` - [int](https://t.ly/maKT#int)
+`[-c cities=1]` - [int](arguments#int)
 
 
 ---
@@ -5141,26 +5141,26 @@ It is recommended to review the output sheet before confirming and sending the r
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Nations to mail command results to
 > (A comma separated list of nations, alliances and filters)
 
-`<subject>` - [String](https://t.ly/maKT#string)
+`<subject>` - [String](arguments#string)
 
 > A single line of text
 
-`<command>` - [String](https://t.ly/maKT#string)
+`<command>` - [String](arguments#string)
 
 > The locutus command to run
 > (A single line of text)
 
-`<body>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<body>` - [String\[TextArea\]](arguments#stringtextarea)
 
 > Message to send along with the command result
 > (A single line of text)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -5190,21 +5190,21 @@ See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
 **Arguments:**
 
-`<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
+`<receiver>` - [DBNation](arguments#dbnation)
 
 > The nation you are replying to
 > (nation id, name or url)
 
-`<url>` - [String](https://t.ly/maKT#string)
+`<url>` - [String](arguments#string)
 
 > The url of the mail
 > (A single line of text)
 
-`<message>` - [String](https://t.ly/maKT#string)
+`<message>` - [String](arguments#string)
 
 > A single line of text
 
-`[-s sender]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-s sender]` - [DBNation](arguments#dbnation)
 
 > The account to reply with
 > Must be the same account that received the mail
@@ -5229,23 +5229,23 @@ Append the channel id to the subject to direct responses there:
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<subject>` - [String](https://t.ly/maKT#string)
+`<subject>` - [String](arguments#string)
 
 > A single line of text
 
-`<message>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<message>` - [String\[TextArea\]](arguments#stringtextarea)
 
-`[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
+`[-f confirm]` - [boolean](arguments#boolean)
 
-`[-l sendFromGuildAccount]` - [boolean](https://t.ly/maKT#boolean)
+`[-l sendFromGuildAccount]` - [boolean](arguments#boolean)
 
 > Send from the api key registered to the guild
 
-`[-a apiKey]` - [String](https://t.ly/maKT#string)
+`[-a apiKey]` - [String](arguments#string)
 
 > The api key to use to send the mail
 > (A single line of text)
@@ -5260,12 +5260,12 @@ Other bulk mail commands forward to this command
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
+`[-f confirm]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -5279,44 +5279,44 @@ Send spy or war blitz sheets to individual nations
 
 **Arguments:**
 
-`[blitzSheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[blitzSheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > Url of the war blitz sheet to send
 > (A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
-`[spySheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[spySheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > Url of the spy sheet to send
 > (A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
-`[allowedNations=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[allowedNations=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > What nations to send to
 > (A comma separated list of nations, alliances and filters)
 
-`[header=]` - [String](https://t.ly/maKT#string)
+`[header=]` - [String](arguments#string)
 
 > Text to prepend to the target instructions being sent
 > (A single line of text)
 
-`[-l sendFromGuildAccount]` - [boolean](https://t.ly/maKT#boolean)
+`[-l sendFromGuildAccount]` - [boolean](arguments#boolean)
 
 > Send from the api key registered to the guild
 
-`[-a apiKey]` - [String](https://t.ly/maKT#string)
+`[-a apiKey]` - [String](arguments#string)
 
 > The api key to use to send the mail
 > (A single line of text)
 
-`[-b hideDefaultBlurb]` - [boolean](https://t.ly/maKT#boolean)
+`[-b hideDefaultBlurb]` - [boolean](arguments#boolean)
 
 > Hide the default blurb from the message
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-d dm]` - [boolean](https://t.ly/maKT#boolean)
+`[-d dm]` - [boolean](arguments#boolean)
 
 > Send instructions as direct message on discord
 
@@ -5345,16 +5345,16 @@ Note: This is intended to be used in conjuction with the card command
 
 **Arguments:**
 
-`<command>` - [ICommand](https://t.ly/maKT#icommand)
+`<command>` - [ICommand](arguments#icommand)
 
 > A discord slash command reference for the bot
 
-`<arguments>` - [String](https://t.ly/maKT#string)
+`<arguments>` - [String](arguments#string)
 
 > A comma separated list of the command arguments to prompt for
 > (A single line of text)
 
-`[defaults]` - [String](https://t.ly/maKT#string)
+`[defaults]` - [String](arguments#string)
 
 > The default arguments and values you want to submit to the command
 > Example: `myarg1:myvalue1 myarg2:myvalue2`
@@ -5370,7 +5370,7 @@ Check how many turns are left in the city/project timer
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -5384,7 +5384,7 @@ Return number of turns a nation has left of beige color bloc
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -5397,7 +5397,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 **Arguments:**
 
-`[nation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation]` - [DBNation](arguments#dbnation)
 
 > The nation which is beiging
 > Defaults to your own nation
@@ -5416,33 +5416,33 @@ List the alliance rank changes of a nation or alliance members
 
 **Arguments:**
 
-`<nationOrAlliance>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+`<nationOrAlliance>` - [NationOrAlliance](arguments#nationoralliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-`[time]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[time]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[filter]` - [NationList](https://t.ly/maKT#nationlist)
+`[filter]` - [NationList](arguments#nationlist)
 
 > Only include these nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-a ignoreInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-a ignoreInactives]` - [boolean](arguments#boolean)
 
 > Ignore inactive nations (7 days)
 
-`[-v ignoreVM]` - [boolean](https://t.ly/maKT#boolean)
+`[-v ignoreVM]` - [boolean](arguments#boolean)
 
 > Ignore nations in vacation mode
 
-`[-m ignoreMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-m ignoreMembers]` - [boolean](arguments#boolean)
 
 > Ignore nations currently a member of an alliance
 
-`[-i listIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-i listIds]` - [boolean](arguments#boolean)
 
 > Attach a list of all nation ids found
 
@@ -5456,7 +5456,7 @@ View the list of bans for a nation id
 
 **Arguments:**
 
-`<nationId>` - [int](https://t.ly/maKT#int)
+`<nationId>` - [int](arguments#int)
 
 > A whole number
 
@@ -5470,20 +5470,20 @@ Get the top inactive players
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[days=7]` - [int](https://t.ly/maKT#int)
+`[days=7]` - [int](arguments#int)
 
 > Required days inactive
 > (A whole number)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
-`[-v includeVacationMode]` - [boolean](https://t.ly/maKT#boolean)
+`[-v includeVacationMode]` - [boolean](arguments#boolean)
 
-`[-p page]` - [int](https://t.ly/maKT#int)
+`[-p page]` - [int](arguments#int)
 
 > A whole number
 
@@ -5503,7 +5503,7 @@ See: https://politicsandwar.com/rules/
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -5517,7 +5517,7 @@ Estimate a nation's rebuy time based on unit purchase history
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -5530,17 +5530,17 @@ Shows how much you will receive if you defeat a nation
 
 **Arguments:**
 
-`<nationOrAlliance>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+`<nationOrAlliance>` - [NationOrAlliance](arguments#nationoralliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-`[nationScore]` - [Double](https://t.ly/maKT#double)
+`[nationScore]` - [Double](arguments#double)
 
 > Score of the defeated nation
 > i.e. For determining bank loot percent
 > (A decimal number)
 
-`[-p pirate]` - [boolean](https://t.ly/maKT#boolean)
+`[-p pirate]` - [boolean](arguments#boolean)
 
 > Loot with pirate war policy
 > Else: Uses your war policy
@@ -5559,18 +5559,18 @@ Money trades are selling resources for close to $0 or buying for very large mone
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
-`[-a addBalance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a addBalance]` - [boolean](arguments#boolean)
 
 > Return a deposits add command for each grouping
 
@@ -5584,7 +5584,7 @@ Check if a nation is a reroll and print their reroll date
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -5598,25 +5598,25 @@ Get the revenue of nations or alliances
 
 **Arguments:**
 
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+`<nations>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`[-t includeUntaxable]` - [boolean](https://t.ly/maKT#boolean)
+`[-t includeUntaxable]` - [boolean](arguments#boolean)
 
 > Include the revenue of nations unable to be taxed
 
-`[-b excludeNationBonus]` - [boolean](https://t.ly/maKT#boolean)
+`[-b excludeNationBonus]` - [boolean](arguments#boolean)
 
 > Exclude the new nation bonus
 
-`[-r rads]` - [Double](https://t.ly/maKT#double)
+`[-r rads]` - [Double](arguments#double)
 
 > A decimal number
 
-`[-w forceAtWar]` - [boolean](https://t.ly/maKT#boolean)
+`[-w forceAtWar]` - [boolean](arguments#boolean)
 
-`[-p forceAtPeace]` - [boolean](https://t.ly/maKT#boolean)
+`[-p forceAtPeace]` - [boolean](arguments#boolean)
 
 
 ---
@@ -5626,11 +5626,11 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -5649,33 +5649,33 @@ Calculate the score of various things. Each argument is option, and can go in an
 
 **Arguments:**
 
-`[nation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation]` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[-c cities]` - [Integer](https://t.ly/maKT#integer)
+`[-c cities]` - [Integer](arguments#integer)
 
 > A whole number
 
-`[-b soldiers]` - [Integer](https://t.ly/maKT#integer)
+`[-b soldiers]` - [Integer](arguments#integer)
 
-`[-f tanks]` - [Integer](https://t.ly/maKT#integer)
+`[-f tanks]` - [Integer](arguments#integer)
 
-`[-h aircraft]` - [Integer](https://t.ly/maKT#integer)
+`[-h aircraft]` - [Integer](arguments#integer)
 
-`[-d ships]` - [Integer](https://t.ly/maKT#integer)
+`[-d ships]` - [Integer](arguments#integer)
 
-`[-m missiles]` - [Integer](https://t.ly/maKT#integer)
+`[-m missiles]` - [Integer](arguments#integer)
 
-`[-n nukes]` - [Integer](https://t.ly/maKT#integer)
+`[-n nukes]` - [Integer](arguments#integer)
 
-`[-p projects]` - [Integer](https://t.ly/maKT#integer)
+`[-p projects]` - [Integer](arguments#integer)
 
-`[-a avg_infra]` - [Integer](https://t.ly/maKT#integer)
+`[-a avg_infra]` - [Integer](arguments#integer)
 
-`[-i infraTotal]` - [Integer](https://t.ly/maKT#integer)
+`[-i infraTotal]` - [Integer](arguments#integer)
 
-`[-mmr builtMMR]` - [MMRDouble](https://t.ly/maKT#mmrdouble)
+`[-mmr builtMMR]` - [MMRDouble](arguments#mmrdouble)
 
 > 4 decimal numbers representing barracks, factory, hangar, drydock
 
@@ -5687,17 +5687,17 @@ Set the in-game position of a player in the alliance.
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<position>` - [DBAlliancePosition](https://t.ly/maKT#dballianceposition)
+`<position>` - [DBAlliancePosition](arguments#dballianceposition)
 
 > An in-game position
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-d doNotUpdateDiscord]` - [boolean](https://t.ly/maKT#boolean)
+`[-d doNotUpdateDiscord]` - [boolean](arguments#boolean)
 
 > Do NOT add/remove the corresponding locutus role
 
@@ -5717,15 +5717,15 @@ Notes:
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[bracket]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[bracket]` - [TaxBracket](arguments#taxbracket)
 
 > A tax id or url
 
-`[internalTaxRate]` - [TaxRate](https://t.ly/maKT#taxrate)
+`[internalTaxRate]` - [TaxRate](arguments#taxrate)
 
 > A tax rate in the form of `money/rss`
 
@@ -5741,13 +5741,13 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to set tax brackets for
 > If not specified, all nations in the alliance will be used
 > (A comma separated list of nations, alliances and filters)
 
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
+`[-p ping]` - [boolean](arguments#boolean)
 
 > Ping users if their brackets are modified
 
@@ -5764,11 +5764,11 @@ See also: `/nation set taxbracket` and `/settings key:TAX_BASE`
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<taxRate>` - [TaxRate](https://t.ly/maKT#taxrate)
+`<taxRate>` - [TaxRate](arguments#taxrate)
 
 > A tax rate in the form of `money/rss`
 
@@ -5784,13 +5784,13 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to set internal taxrates for
 > If not specified, all nations in the alliance will be used
 > (A comma separated list of nations, alliances and filters)
 
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
+`[-p ping]` - [boolean](arguments#boolean)
 
 > Ping users if their rates are modified
 
@@ -5807,11 +5807,11 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > A space separated list of columns to use in the sheet
 > Can include NationAttribute as placeholders in columns
@@ -5819,9 +5819,9 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-`[-e updateSpies]` - [boolean](https://t.ly/maKT#boolean)
+`[-e updateSpies]` - [boolean](arguments#boolean)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -5839,7 +5839,7 @@ Check how many projects slots a nation has
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -5854,16 +5854,16 @@ If `spies-used` is provided, it will cap the odds at using that number of spies
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[spiesUsed=60]` - [int](https://t.ly/maKT#int)
+`[spiesUsed=60]` - [int](arguments#int)
 
 > Show odds for this spy count
 > (A whole number)
 
-`[requiredSafety]` - [Safety](https://t.ly/maKT#safety)
+`[requiredSafety]` - [Safety](arguments#safety)
 
 > Show odds for at least this safety level
 > (Spy safety level)
@@ -5881,20 +5881,20 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 **Arguments:**
 
-`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<cutoffMs>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoffMs>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-i hideInflows]` - [boolean](https://t.ly/maKT#boolean)
+`[-i hideInflows]` - [boolean](arguments#boolean)
 
 > Do not show inflows
 
-`[-o hideOutflows]` - [boolean](https://t.ly/maKT#boolean)
+`[-o hideOutflows]` - [boolean](arguments#boolean)
 
 > Do not show outflows
 
@@ -5908,21 +5908,21 @@ Rank nations by an attribute
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`[-a groupByAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAlliance]` - [boolean](arguments#boolean)
 
-`[-r reverseOrder]` - [boolean](https://t.ly/maKT#boolean)
+`[-r reverseOrder]` - [boolean](arguments#boolean)
 
-`[-t total]` - [boolean](https://t.ly/maKT#boolean)
+`[-t total]` - [boolean](arguments#boolean)
 
 > Total value instead of average per nation
 
@@ -5936,13 +5936,13 @@ Generate ranking of war status by Nation
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<defenders>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
@@ -5955,7 +5955,7 @@ View the resources in a nation or alliance
 
 **Arguments:**
 
-`<nationOrAlliance>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+`<nationOrAlliance>` - [NationOrAlliance](arguments#nationoralliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
@@ -5973,15 +5973,15 @@ Get the military unit count history (dates/times) for a nation
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
 
 > Military unit name
 
-`[-p page]` - [Integer](https://t.ly/maKT#integer)
+`[-p page]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -5995,7 +5995,7 @@ Show war info for a nation
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -6011,41 +6011,41 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > The nations to get info about
 > (A comma separated list of nations and alliances)
 
-`[sortBy]` - [NationPlaceholder](https://t.ly/maKT#nationplaceholder)
+`[sortBy]` - [NationPlaceholder](arguments#nationplaceholder)
 
 > Sort any listed nations by this attribute
 > (See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>)
 
-`[-l list]` - [boolean](https://t.ly/maKT#boolean)
+`[-l list]` - [boolean](arguments#boolean)
 
 > List the nations instead of just providing a summary
 
-`[-a listAlliances]` - [boolean](https://t.ly/maKT#boolean)
+`[-a listAlliances]` - [boolean](arguments#boolean)
 
 > List the alliances of the provided nation
 
-`[-r listRawUserIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-r listRawUserIds]` - [boolean](arguments#boolean)
 
 > List the discord user ids of each nation
 
-`[-m listMentions]` - [boolean](https://t.ly/maKT#boolean)
+`[-m listMentions]` - [boolean](arguments#boolean)
 
 > List the discord user mentions of each nation
 
-`[-i listInfo]` - [boolean](https://t.ly/maKT#boolean)
+`[-i listInfo]` - [boolean](arguments#boolean)
 
 > List paginated info of each nation
 
-`[-c listChannels]` - [boolean](https://t.ly/maKT#boolean)
+`[-c listChannels]` - [boolean](arguments#boolean)
 
 > List all interview channels of each nation
 
-`[-p page]` - [Integer](https://t.ly/maKT#integer)
+`[-p page]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -6057,13 +6057,13 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+`<newsletter>` - [Newsletter](arguments#newsletter)
 
-`<interval>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<interval>` - [long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[pingRole]` - [Role](https://t.ly/maKT#role)
+`[pingRole]` - [Role](arguments#role)
 
 > A discord role name or mention
 
@@ -6079,9 +6079,9 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+`<newsletter>` - [Newsletter](arguments#newsletter)
 
-`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
+`<channel>` - [TextChannel](arguments#textchannel)
 
 > A discord guild channel name or mention
 
@@ -6097,9 +6097,9 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+`<newsletter>` - [Newsletter](arguments#newsletter)
 
-`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
+`<channel>` - [TextChannel](arguments#textchannel)
 
 > A discord guild channel name or mention
 
@@ -6115,7 +6115,7 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
@@ -6131,9 +6131,9 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+`<newsletter>` - [Newsletter](arguments#newsletter)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6147,9 +6147,9 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+`<newsletter>` - [Newsletter](arguments#newsletter)
 
-`[-u listNations]` - [boolean](https://t.ly/maKT#boolean)
+`[-u listNations]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6173,17 +6173,17 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+`<newsletter>` - [Newsletter](arguments#newsletter)
 
-`[sendSince]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[sendSince]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-d document]` - [GoogleDoc](https://t.ly/maKT#googledoc)
+`[-d document]` - [GoogleDoc](arguments#googledoc)
 
 > A google document id or url
 
-`[-e endDate]` - [Long](https://t.ly/maKT#long)
+`[-e endDate]` - [Long](arguments#long)
 
 > A whole number
 
@@ -6199,9 +6199,9 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<newsletter>` - [Newsletter](https://t.ly/maKT#newsletter)
+`<newsletter>` - [Newsletter](arguments#newsletter)
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6216,9 +6216,9 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`[newsletter]` - [Newsletter](https://t.ly/maKT#newsletter)
+`[newsletter]` - [Newsletter](arguments#newsletter)
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -6233,7 +6233,7 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 
 **Arguments:**
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -6251,11 +6251,11 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 **Arguments:**
 
-`<offshoreAlliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<offshoreAlliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6269,15 +6269,15 @@ If allies are specified, only offshores that are not allied with any of the alli
 
 **Arguments:**
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<enemiesList>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<enemiesList>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`[alliesList]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`[alliesList]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 **Permission:**
 
@@ -6290,11 +6290,11 @@ Find potential offshores used by an alliance
 
 **Arguments:**
 
-`<alliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<alliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`[cutoffMs]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[cutoffMs]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -6311,11 +6311,11 @@ Mark an alliance as the offshore of another
 
 **Arguments:**
 
-`<offshore>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<offshore>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`<parent>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<parent>` - [DBAlliance](arguments#dballiance)
 
 
 ---
@@ -6326,17 +6326,17 @@ Optionally specify warchest and offshoring account
 
 **Arguments:**
 
-`[to]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[to]` - [DBAlliance](arguments#dballiance)
 
 > Offshore alliance to send funds to
 > (An alliance name id or url)
 
-`[warchest={}]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[warchest={}]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The amount of resources to keep in the bank
 > (A comma separated list of resources and their amounts)
 
-`[account]` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`[account]` - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)
 
 > The account to offshore with (defaults to the sender alliance)
 > (A nation or alliance name, url or id, or a guild id)
@@ -6356,7 +6356,7 @@ Only locks from game bans persist across restarts
 
 **Arguments:**
 
-`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`<nationOrAllianceOrGuild>` - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)
 
 > A nation or alliance name, url or id, or a guild id
 
@@ -6373,13 +6373,13 @@ Shows the cost of a project
 
 **Arguments:**
 
-`<projects>` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+`<projects>` - [Set&lt;Project&gt;](arguments#setproject)
 
 > A comma separated list of nation projects
 
-`[technologicalAdvancement=false]` - [boolean](https://t.ly/maKT#boolean)
+`[technologicalAdvancement=false]` - [boolean](arguments#boolean)
 
-`[governmentSupportAgency=false]` - [boolean](https://t.ly/maKT#boolean)
+`[governmentSupportAgency=false]` - [boolean](arguments#boolean)
 
 
 ---
@@ -6399,11 +6399,11 @@ Sheet of projects each nation has
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -6421,7 +6421,7 @@ Check how many projects slots a nation has
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -6435,7 +6435,7 @@ Register your discord user with your Politics And War nation.
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -6450,41 +6450,41 @@ Note: Submitting spam or maliciously false reports may result in being locked ou
 
 **Arguments:**
 
-`<type>` - [ReportType](https://t.ly/maKT#reporttype)
+`<type>` - [ReportType](arguments#reporttype)
 
-`<message>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<message>` - [String\[TextArea\]](arguments#stringtextarea)
 
 > Description of report
 > (A single line of text)
 
-`[nation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation]` - [DBNation](arguments#dbnation)
 
 > Nation to report
 > (nation id, name or url)
 
-`[discord_user_id]` - [Long](https://t.ly/maKT#long)
+`[discord_user_id]` - [Long](arguments#long)
 
 > Discord user to report
 > (A whole number)
 
-`[-i imageEvidenceUrl]` - [String](https://t.ly/maKT#string)
+`[-i imageEvidenceUrl]` - [String](arguments#string)
 
 > Image evidence of report
 > (A single line of text)
 
-`[-p forum_post]` - [String](https://t.ly/maKT#string)
+`[-p forum_post]` - [String](arguments#string)
 
 > Link to relevant forum post
 > (A single line of text)
 
-`[-m news_post]` - [String](https://t.ly/maKT#string)
+`[-m news_post]` - [String](arguments#string)
 
 > Link to relevant news post
 > (A single line of text)
 
-`[-u updateReport]` - [Report](https://t.ly/maKT#report)
+`[-u updateReport]` - [Report](arguments#report)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 
 ---
@@ -6496,7 +6496,7 @@ Show an analysis of a nation's risk factors including: Reports, loans, discord &
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -6510,13 +6510,13 @@ Add a short comment to a report
 
 **Arguments:**
 
-`<report>` - [Report](https://t.ly/maKT#report)
+`<report>` - [Report](arguments#report)
 
-`<comment>` - [String](https://t.ly/maKT#string)
+`<comment>` - [String](arguments#string)
 
 > A single line of text
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 
 ---
@@ -6528,13 +6528,13 @@ Remove a comment on a report
 
 **Arguments:**
 
-`<report>` - [Report\[ReportPerms\]](https://t.ly/maKT#reportreportperms)
+`<report>` - [Report\[ReportPerms\]](arguments#reportreportperms)
 
-`[nationCommenting]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nationCommenting]` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 
 ---
@@ -6544,33 +6544,33 @@ Add a loan for a nation or alliance
 
 **Arguments:**
 
-`<receiver>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+`<receiver>` - [NationOrAlliance](arguments#nationoralliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-`[status]` - [Status](https://t.ly/maKT#status)
+`[status]` - [Status](arguments#status)
 
 > The status of a nation's loan
 
-`[-o overwriteLoan]` - [DBLoan\[GuildLoan\]](https://t.ly/maKT#dbloanguildloan)
+`[-o overwriteLoan]` - [DBLoan\[GuildLoan\]](arguments#dbloanguildloan)
 
-`[-p principal]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-p principal]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
-`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
-`[-d dueDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[-d dueDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-a allianceLending]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-a allianceLending]` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6583,12 +6583,12 @@ Delete all loan information
 
 **Arguments:**
 
-`[guildOrAllianceId]` - [Long](https://t.ly/maKT#long)
+`[guildOrAllianceId]` - [Long](arguments#long)
 
 > Purge all loans created by this guild or alliance id
 > (A whole number)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6602,9 +6602,9 @@ Note: To delete all loans use the loan purge command
 
 **Arguments:**
 
-`<loan>` - [DBLoan\[GuildLoan\]](https://t.ly/maKT#dbloanguildloan)
+`<loan>` - [DBLoan\[GuildLoan\]](arguments#dbloanguildloan)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6619,16 +6619,16 @@ If no loan status is provided, all loans are returned
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-l loanStatus]` - [Set&lt;Status&gt;](https://t.ly/maKT#setstatus)
+`[-l loanStatus]` - [Set&lt;Status&gt;](arguments#setstatus)
 
 > A comma separated list of the status of a nation's loan
 
@@ -6644,21 +6644,21 @@ If no other arguments are provided, only the last updated date will be set
 
 **Arguments:**
 
-`<loan>` - [DBLoan\[GuildLoan\]](https://t.ly/maKT#dbloanguildloan)
+`<loan>` - [DBLoan\[GuildLoan\]](arguments#dbloanguildloan)
 
-`[-p principal]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-p principal]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
-`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
-`[-d dueDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[-d dueDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6672,11 +6672,11 @@ It is useful for loan reporting to remain accurate
 
 **Arguments:**
 
-`[loanStatus]` - [Set&lt;Status&gt;](https://t.ly/maKT#setstatus)
+`[loanStatus]` - [Set&lt;Status&gt;](arguments#setstatus)
 
 > A comma separated list of the status of a nation's loan
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6691,20 +6691,20 @@ This is not affect member balances and is solely for sharing information with th
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[defaultStatus]` - [Status](https://t.ly/maKT#status)
+`[defaultStatus]` - [Status](arguments#status)
 
 > The status of a nation's loan
 
-`[-o overwriteLoans]` - [boolean](https://t.ly/maKT#boolean)
+`[-o overwriteLoans]` - [boolean](arguments#boolean)
 
-`[-m overwriteSameNation]` - [boolean](https://t.ly/maKT#boolean)
+`[-m overwriteSameNation]` - [boolean](arguments#boolean)
 
-`[-a addLoans]` - [boolean](https://t.ly/maKT#boolean)
+`[-a addLoans]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6719,9 +6719,9 @@ Remove a report of a nation or user
 
 **Arguments:**
 
-`<report>` - [Report\[ReportPerms\]](https://t.ly/maKT#reportreportperms)
+`<report>` - [Report\[ReportPerms\]](arguments#reportreportperms)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 
 ---
@@ -6733,15 +6733,15 @@ List all reports about or submitted by a nation or user
 
 **Arguments:**
 
-`[-n nationIdReported]` - [Integer](https://t.ly/maKT#integer)
+`[-n nationIdReported]` - [Integer](arguments#integer)
 
 > A whole number
 
-`[-d userIdReported]` - [Long](https://t.ly/maKT#long)
+`[-d userIdReported]` - [Long](arguments#long)
 
-`[-i reportingNation]` - [Integer](https://t.ly/maKT#integer)
+`[-i reportingNation]` - [Integer](arguments#integer)
 
-`[-u reportingUser]` - [Long](https://t.ly/maKT#long)
+`[-u reportingUser]` - [Long](arguments#long)
 
 
 ---
@@ -6751,7 +6751,7 @@ Generate a sheet of all the community reports for players
 
 **Arguments:**
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -6769,7 +6769,7 @@ View a report and its comments
 
 **Arguments:**
 
-`<report>` - [Report](https://t.ly/maKT#report)
+`<report>` - [Report](arguments#report)
 
 
 ---
@@ -6779,7 +6779,7 @@ Add a discord role to all users in a server
 
 **Arguments:**
 
-`<role>` - [Role](https://t.ly/maKT#role)
+`<role>` - [Role](arguments#role)
 
 > A discord role name or mention
 
@@ -6794,7 +6794,7 @@ Add or remove the configured auto roles to all users in this discord guild
 
 **Arguments:**
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6809,11 +6809,11 @@ Give the configured bot auto roles to a user on discord
 
 **Arguments:**
 
-`<member>` - [Member](https://t.ly/maKT#member)
+`<member>` - [Member](arguments#member)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 
 ---
@@ -6823,7 +6823,7 @@ Clear the bot managed roles on discord
 
 **Arguments:**
 
-`<type>` - [ClearRolesEnum](https://t.ly/maKT#clearrolesenum)
+`<type>` - [ClearRolesEnum](arguments#clearrolesenum)
 
 > What role types do you want to remove
 > (Types of users to clear roles of)
@@ -6839,7 +6839,7 @@ Clear all nicknames on discord
 
 **Arguments:**
 
-`[undo]` - [Boolean](https://t.ly/maKT#boolean)
+`[undo]` - [Boolean](arguments#boolean)
 
 > Undo the last recent use of this command
 
@@ -6854,11 +6854,11 @@ Lists the shared servers where a user has a role.
 
 **Arguments:**
 
-`<user>` - [User](https://t.ly/maKT#user)
+`<user>` - [User](arguments#user)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-`<role>` - [Roles](https://t.ly/maKT#roles)
+`<role>` - [Roles](arguments#roles)
 
 > A discord role name, mention or id
 
@@ -6873,17 +6873,17 @@ Add or remove a role from a set of members on discord
 
 **Arguments:**
 
-`<members>` - [Set&lt;Member&gt;](https://t.ly/maKT#setmember)
+`<members>` - [Set&lt;Member&gt;](arguments#setmember)
 
 > A comma separated list of discord user mentions, or if a nation name, id or url if they are registered
 
-`<role>` - [Role](https://t.ly/maKT#role)
+`<role>` - [Role](arguments#role)
 
 > A discord role name or mention
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
+`<value>` - [boolean](arguments#boolean)
 
-`[-r toggleMaskFromOthers]` - [boolean](https://t.ly/maKT#boolean)
+`[-r toggleMaskFromOthers]` - [boolean](arguments#boolean)
 
 > If the role should be added or removed from all other members
 > If `value` is true, the role will be removed, else added
@@ -6904,26 +6904,26 @@ Columns:
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-u removeRoles]` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+`[-u removeRoles]` - [Set&lt;Role&gt;](arguments#setrole)
 
 > Remove these roles from users not assigned the role in the sheet
 > (A comma separated list of discord role names or mentions)
 
-`[-ra removeAll]` - [boolean](https://t.ly/maKT#boolean)
+`[-ra removeAll]` - [boolean](arguments#boolean)
 
 > Remove all roles mentioned in the sheet
 
-`[-ln listMissing]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[-ln listMissing]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > List nations that are not assigned a role in the sheet
 > (A comma separated list of nations, alliances and filters)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -6938,7 +6938,7 @@ Opt out of war room relays and ia channel logging
 
 **Arguments:**
 
-`[optOut=true]` - [boolean](https://t.ly/maKT#boolean)
+`[optOut=true]` - [boolean](arguments#boolean)
 
 
 ---
@@ -6949,11 +6949,11 @@ Remove a role from adding/removing specified roles
 
 **Arguments:**
 
-`<requireRole>` - [Role](https://t.ly/maKT#role)
+`<requireRole>` - [Role](arguments#role)
 
 > A discord role name or mention
 
-`<assignableRoles>` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+`<assignableRoles>` - [Set&lt;Role&gt;](arguments#setrole)
 
 > A comma separated list of discord role names or mentions
 
@@ -6968,20 +6968,20 @@ Set the discord roles the bot uses for command permissions
 
 **Arguments:**
 
-`[locutusRole]` - [Roles](https://t.ly/maKT#roles)
+`[locutusRole]` - [Roles](arguments#roles)
 
 > A discord role name, mention or id
 
-`[discordRole]` - [Role](https://t.ly/maKT#role)
+`[discordRole]` - [Role](arguments#role)
 
 > A discord role name or mention
 
-`[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[alliance]` - [DBAlliance](arguments#dballiance)
 
 > If the role mapping is only for a specific alliance (WIP)
 > (An alliance name id or url)
 
-`[-r removeRole]` - [boolean](https://t.ly/maKT#boolean)
+`[-r removeRole]` - [boolean](arguments#boolean)
 
 > Remove the existing mapping instead of setting it
 
@@ -6996,11 +6996,11 @@ Remove a discord role the bot uses for command permissions
 
 **Arguments:**
 
-`<locutusRole>` - [Roles](https://t.ly/maKT#roles)
+`<locutusRole>` - [Roles](arguments#roles)
 
 > A discord role name, mention or id
 
-`[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[alliance]` - [DBAlliance](arguments#dballiance)
 
 > Only remove a role mapping for this alliance
 > (An alliance name id or url)
@@ -7016,11 +7016,11 @@ Add an alias for a selection of alliances
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
@@ -7035,11 +7035,11 @@ Add an alias for a selection of attack types
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<attack_types>` - [Set&lt;AttackType&gt;](https://t.ly/maKT#setattacktype)
+`<attack_types>` - [Set&lt;AttackType&gt;](arguments#setattacktype)
 
 > A comma separated list of attack types
 
@@ -7054,11 +7054,11 @@ Add an alias for a selection of Audit Types
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<audit_types>` - [Set&lt;AuditType&gt;](https://t.ly/maKT#setaudittype)
+`<audit_types>` - [Set&lt;AuditType&gt;](arguments#setaudittype)
 
 > A comma separated list of audit types
 
@@ -7073,11 +7073,11 @@ Add an alias for a selection of bans
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<bans>` - [Set&lt;DBBan&gt;](https://t.ly/maKT#setdbban)
+`<bans>` - [Set&lt;DBBan&gt;](arguments#setdbban)
 
 > TODO CM REF
 
@@ -7092,11 +7092,11 @@ Add an alias for a selection of bounties
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<bounties>` - [Set&lt;DBBounty&gt;](https://t.ly/maKT#setdbbounty)
+`<bounties>` - [Set&lt;DBBounty&gt;](arguments#setdbbounty)
 
 > TODO CM REF
 
@@ -7111,11 +7111,11 @@ Add an alias for a selection of Buildings
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<Buildings>` - [Set&lt;Building&gt;](https://t.ly/maKT#setbuilding)
+`<Buildings>` - [Set&lt;Building&gt;](arguments#setbuilding)
 
 > A comma separated list of building types
 
@@ -7130,11 +7130,11 @@ Add an alias for a selection of cities
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<cities>` - [Set&lt;DBCity&gt;](https://t.ly/maKT#setdbcity)
+`<cities>` - [Set&lt;DBCity&gt;](arguments#setdbcity)
 
 > TODO CM REF
 
@@ -7149,11 +7149,11 @@ Add an alias for a selection of continents
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<continents>` - [Set&lt;Continent&gt;](https://t.ly/maKT#setcontinent)
+`<continents>` - [Set&lt;Continent&gt;](arguments#setcontinent)
 
 > A comma separated list of continents, or `*`
 
@@ -7168,11 +7168,11 @@ Add an alias for a selection of guilds
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<guilds>` - [Set&lt;GuildDB&gt;](https://t.ly/maKT#setguilddb)
+`<guilds>` - [Set&lt;GuildDB&gt;](arguments#setguilddb)
 
 > TODO CM Ref
 
@@ -7187,11 +7187,11 @@ Add an alias for a selection of Military Units
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<military_units>` - [Set&lt;MilitaryUnit&gt;](https://t.ly/maKT#setmilitaryunit)
+`<military_units>` - [Set&lt;MilitaryUnit&gt;](arguments#setmilitaryunit)
 
 > A comma separated list of military units
 
@@ -7206,11 +7206,11 @@ Add an alias for a selection of Nations
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -7225,11 +7225,11 @@ Add an alias for a selection of Nation Colors
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<colors>` - [Set&lt;NationColor&gt;](https://t.ly/maKT#setnationcolor)
+`<colors>` - [Set&lt;NationColor&gt;](arguments#setnationcolor)
 
 > TODO CM REF
 
@@ -7244,11 +7244,11 @@ Add an alias for a selection of nationlists
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<nationlists>` - [Set&lt;NationList&gt;](https://t.ly/maKT#setnationlist)
+`<nationlists>` - [Set&lt;NationList&gt;](arguments#setnationlist)
 
 > TODO CM REF
 
@@ -7263,11 +7263,11 @@ Add an alias for a selection of NationOrAlliances
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<nationoralliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<nationoralliances>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
@@ -7282,11 +7282,11 @@ Add an alias for a selection of Projects
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<projects>` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+`<projects>` - [Set&lt;Project&gt;](arguments#setproject)
 
 > A comma separated list of nation projects
 
@@ -7301,11 +7301,11 @@ Add an alias for a selection of resources
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<resources>` - [Set&lt;ResourceType&gt;](https://t.ly/maKT#setresourcetype)
+`<resources>` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
 
 > TODO CM REF
 
@@ -7320,11 +7320,11 @@ Add an alias for a selection of tax brackets
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<taxbrackets>` - [Set&lt;TaxBracket&gt;](https://t.ly/maKT#settaxbracket)
+`<taxbrackets>` - [Set&lt;TaxBracket&gt;](arguments#settaxbracket)
 
 > TODO CM REF
 
@@ -7339,11 +7339,11 @@ Add an alias for a selection of Treasures
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<treasures>` - [Set&lt;DBTreasure&gt;](https://t.ly/maKT#setdbtreasure)
+`<treasures>` - [Set&lt;DBTreasure&gt;](arguments#setdbtreasure)
 
 > TODO CM REF
 
@@ -7358,11 +7358,11 @@ Add an alias for a selection of treaties
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<treaties>` - [Set&lt;Treaty&gt;](https://t.ly/maKT#settreaty)
+`<treaties>` - [Set&lt;Treaty&gt;](arguments#settreaty)
 
 > TODO CM REF
 
@@ -7377,11 +7377,11 @@ Add an alias for a selection of Treaty Types
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<treaty_types>` - [Set&lt;TreatyType&gt;](https://t.ly/maKT#settreatytype)
+`<treaty_types>` - [Set&lt;TreatyType&gt;](arguments#settreatytype)
 
 > TODO CM REF
 
@@ -7396,11 +7396,11 @@ Add an alias for a selection of users
 
 **Arguments:**
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
-`<users>` - [Set&lt;UserWrapper&gt;](https://t.ly/maKT#setuserwrapper)
+`<users>` - [Set&lt;UserWrapper&gt;](arguments#setuserwrapper)
 
 > TODO CM REF
 
@@ -7417,7 +7417,7 @@ List selection aliases for this guild
 
 **Arguments:**
 
-`[type]` - [Class\[PlaceholderType\]](https://t.ly/maKT#classplaceholdertype)
+`[type]` - [Class\[PlaceholderType\]](arguments#classplaceholdertype)
 
 > An entity type for a placeholder
 > Used for sheets or formatted messages
@@ -7430,7 +7430,7 @@ View a custom sheet
 
 **Arguments:**
 
-`<selection>` - [SelectionAlias](https://t.ly/maKT#selectionalias)
+`<selection>` - [SelectionAlias](arguments#selectionalias)
 
 > A selection alias name that has been created in this guild
 > A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
@@ -7449,11 +7449,11 @@ See: `/self list`
 
 **Arguments:**
 
-`<member>` - [Member](https://t.ly/maKT#member)
+`<member>` - [Member](arguments#member)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-`<addRole>` - [Role](https://t.ly/maKT#role)
+`<addRole>` - [Role](arguments#role)
 
 > A discord role name or mention
 
@@ -7465,12 +7465,12 @@ Allow a role to add/remove roles from users
 
 **Arguments:**
 
-`<requireRole>` - [Role](https://t.ly/maKT#role)
+`<requireRole>` - [Role](arguments#role)
 
 > Require this role in order to use the specified self roles
 > (A discord role name or mention)
 
-`<assignableRoles>` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+`<assignableRoles>` - [Set&lt;Role&gt;](arguments#setrole)
 
 > A comma separated list of discord role names or mentions
 
@@ -7496,11 +7496,11 @@ See: `/self list`
 
 **Arguments:**
 
-`<member>` - [Member](https://t.ly/maKT#member)
+`<member>` - [Member](arguments#member)
 
 > A discord user mention, or if a nation name, id or url if they are registered
 
-`<addRole>` - [Role](https://t.ly/maKT#role)
+`<addRole>` - [Role](arguments#role)
 
 > A discord role name or mention
 
@@ -7515,7 +7515,7 @@ Delete an alliance or guild setting
 
 **Arguments:**
 
-`[key]` - [GuildSetting](https://t.ly/maKT#guildsetting)
+`[key]` - [GuildSetting](arguments#guildsetting)
 
 > Locutus guild settings
 
@@ -7530,17 +7530,17 @@ Configure any alliance or guild settings
 
 **Arguments:**
 
-`[key]` - [GuildSetting](https://t.ly/maKT#guildsetting)
+`[key]` - [GuildSetting](arguments#guildsetting)
 
 > The setting to change or view
 > (Locutus guild settings)
 
-`[value]` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`[value]` - [String\[TextArea\]](arguments#stringtextarea)
 
 > The value to set the setting to
 > (A single line of text)
 
-`[-a listAll]` - [boolean](https://t.ly/maKT#boolean)
+`[-a listAll]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7566,7 +7566,7 @@ This is an alternative to an open ai key
 
 **Arguments:**
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
+`<value>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7580,15 +7580,15 @@ Used to limit costs incurred from excessive usageUsage is only tracked per sessi
 
 **Arguments:**
 
-`<userTurnLimit>` - [int](https://t.ly/maKT#int)
+`<userTurnLimit>` - [int](arguments#int)
 
 > A whole number
 
-`<userDayLimit>` - [int](https://t.ly/maKT#int)
+`<userDayLimit>` - [int](arguments#int)
 
-`<guildTurnLimit>` - [int](https://t.ly/maKT#int)
+`<guildTurnLimit>` - [int](arguments#int)
 
-`<guildDayLimit>` - [int](https://t.ly/maKT#int)
+`<guildDayLimit>` - [int](arguments#int)
 
 **Permission:**
 
@@ -7603,7 +7603,7 @@ Get a key from: <https://platform.openai.com/account/api-keys>
 
 **Arguments:**
 
-`<apiKey>` - [String](https://t.ly/maKT#string)
+`<apiKey>` - [String](arguments#string)
 
 > A single line of text
 
@@ -7619,7 +7619,7 @@ A comma separated list of audit types to ignore:
 
 **Arguments:**
 
-`<audits>` - [Set&lt;AutoAuditType&gt;](https://t.ly/maKT#setautoaudittype)
+`<audits>` - [Set&lt;AutoAuditType&gt;](arguments#setautoaudittype)
 
 > A comma separated list of auto audit types
 
@@ -7634,7 +7634,7 @@ The #channel to ping members about audits
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -7649,7 +7649,7 @@ The channel to receive alerts when a member leaves
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -7664,7 +7664,7 @@ The channel to receive alerts when a member buys infra
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -7687,7 +7687,7 @@ Use `*` as the filter to match all nations.
 
 **Arguments:**
 
-`<mmrMap>` - [Map&lt;NationFilter, MMRMatcher&gt;](https://t.ly/maKT#mapnationfilter-mmrmatcher)
+`<mmrMap>` - [Map&lt;NationFilter, MMRMatcher&gt;](arguments#mapnationfilter-mmrmatcher)
 
 > A map of nation filters to MMR
 > Use X for any military building
@@ -7705,7 +7705,7 @@ Amount of warchest to recommend per city in form `{steel=1234,aluminum=5678,gaso
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
@@ -7728,11 +7728,11 @@ Use `*` as the filter to match all nations.
 
 **Arguments:**
 
-`<filter>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<filter>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
-`<mmr>` - [MMRMatcher](https://t.ly/maKT#mmrmatcher)
+`<mmr>` - [MMRMatcher](arguments#mmrmatcher)
 
 > An string matching for a nation's military buildings (MMR)
 > In the form `505X` where `X` is any military building
@@ -7748,7 +7748,7 @@ The daily withdraw limit (from the offshore) of non admins
 
 **Arguments:**
 
-`<amount>` - [long](https://t.ly/maKT#long)
+`<amount>` - [long](arguments#long)
 
 > A whole number
 
@@ -7763,7 +7763,7 @@ The time period the withdraw limit applies to (defaults to 1 day)
 
 **Arguments:**
 
-`<timediff>` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<timediff>` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
@@ -7778,7 +7778,7 @@ The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a
 
 **Arguments:**
 
-`<timediff>` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<timediff>` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
@@ -7793,7 +7793,7 @@ Whether members can use </offshore send:1015168434847363132> (true/false)
 
 **Arguments:**
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
+`<value>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7806,7 +7806,7 @@ Whether members can use </transfer resources:1015168434776051740> or !grant` to 
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7819,7 +7819,7 @@ Whether members can withdraw during wartime (true/false)
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7832,7 +7832,7 @@ Whether nations which are not a member of the alliance ingame can use any config
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7845,7 +7845,7 @@ Public offshores allow other alliances to see and register to use this alliance 
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7860,7 +7860,7 @@ Use `#cash` as the note when depositing or transferring funds
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7873,7 +7873,7 @@ If true, all transfers from the offshore will send via the alliance bank
 
 **Arguments:**
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
+`<value>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7886,7 +7886,7 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -7902,11 +7902,11 @@ The highest value for each resource will be usedFormat: `role_id:resource1,resou
 
 **Arguments:**
 
-`<role>` - [Role](https://t.ly/maKT#role)
+`<role>` - [Role](arguments#role)
 
 > A discord role name or mention
 
-`<marketValue>` - [Double](https://t.ly/maKT#double)
+`<marketValue>` - [Double](arguments#double)
 
 > A decimal number
 
@@ -7922,11 +7922,11 @@ Do not specify an alliance to set the default withdraw channel
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
-`[alliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[alliance]` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
@@ -7947,7 +7947,7 @@ alliance1:#channel
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -7962,7 +7962,7 @@ The id of the member you want to add to the blacklist
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -7977,7 +7977,7 @@ The #channel to receive alerts when there is a large tranfer in the game or a na
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -7992,7 +7992,7 @@ The #channel to receive alerts e.g. for custom `!BankAlerts`
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8007,7 +8007,7 @@ The #channel to receive alerts when a nation makes a deposit (this will no longe
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8022,7 +8022,7 @@ Display deposits in a condensed format
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -8035,7 +8035,7 @@ Whether members's deposits are displayed by default with a breakdown of each cat
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -8048,7 +8048,7 @@ The #channel for users to request grants in
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8063,7 +8063,7 @@ The #channel to receive alerts when a nation requests a transfer
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8079,7 +8079,7 @@ The #channel to receive alerts when a raid target leaves beige.
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8095,7 +8095,7 @@ Default: True
 
 **Arguments:**
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
+`<value>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -8108,7 +8108,7 @@ The #channel to receive alerts when an enemy nation leaves beige
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8127,7 +8127,7 @@ Options:
 
 **Arguments:**
 
-`<mode>` - [EnemyAlertChannelMode](https://t.ly/maKT#enemyalertchannelmode)
+`<mode>` - [EnemyAlertChannelMode](arguments#enemyalertchannelmode)
 
 > An alert mode for the ENEMY_ALERT_CHANNEL when enemies leave beige
 
@@ -8143,7 +8143,7 @@ Defaults to `#active_m<7200` (active in the past 5 days)
 
 **Arguments:**
 
-`<filter>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<filter>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -8158,7 +8158,7 @@ The #channel to receive alerts when an enemy gets beiged
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8173,7 +8173,7 @@ The #channel to receive alerts when an enemy gets beiged (without reason)
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8219,11 +8219,11 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Arguments:**
 
-`<range>` - [CityRanges](https://t.ly/maKT#cityranges)
+`<range>` - [CityRanges](arguments#cityranges)
 
 > A range of city counts (inclusive)
 
-`<reasons>` - [Set&lt;BeigeReason&gt;](https://t.ly/maKT#setbeigereason)
+`<reasons>` - [Set&lt;BeigeReason&gt;](arguments#setbeigereason)
 
 > A comma separated list of beige reasons for defeating an enemy in war
 
@@ -8269,7 +8269,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Arguments:**
 
-`<range>` - [CityRanges](https://t.ly/maKT#cityranges)
+`<range>` - [CityRanges](arguments#cityranges)
 
 > A range of city counts (inclusive)
 
@@ -8315,7 +8315,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Arguments:**
 
-`<reasons>` - [Map&lt;CityRanges, Set&lt;BeigeReason&gt;&gt;](https://t.ly/maKT#mapcityranges-setbeigereason)
+`<reasons>` - [Map&lt;CityRanges, Set&lt;BeigeReason&gt;&gt;](arguments#mapcityranges-setbeigereason)
 
 > A map of city ranges to a list of beige reasons for defeating an enemy in war
 > Priority is first to last (so put defaults at the bottom)
@@ -8331,7 +8331,7 @@ The channel to receive alerts when a bounty is placed
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8346,7 +8346,7 @@ The channel to receive alerts when a treasure moves to another nation or is abou
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8361,7 +8361,7 @@ The guild to delegate unset settings to
 
 **Arguments:**
 
-`<guild>` - [Guild](https://t.ly/maKT#guild)
+`<guild>` - [Guild](arguments#guild)
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
@@ -8376,7 +8376,7 @@ Your alliance id
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
@@ -8394,7 +8394,7 @@ Needed for alliance functions and information access, such as calculating resour
 
 **Arguments:**
 
-`<apiKeys>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<apiKeys>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > Multiple words or text separated by spaces
 > Use quotes for multi-word arguments
@@ -8410,7 +8410,7 @@ Your alliance id
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
@@ -8425,7 +8425,7 @@ The #channel to receive alerts for alliance creation
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8443,7 +8443,7 @@ Defaults to `0`
 
 **Arguments:**
 
-`<topAllianceScore>` - [Integer](https://t.ly/maKT#integer)
+`<topAllianceScore>` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -8458,7 +8458,7 @@ The name or id of the CATEGORY you would like embassy channels created in (for <
 
 **Arguments:**
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > A discord category name or mention
 
@@ -8473,7 +8473,7 @@ The guild to defer coalitions to
 
 **Arguments:**
 
-`<guild>` - [Guild](https://t.ly/maKT#guild)
+`<guild>` - [Guild](arguments#guild)
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
@@ -8488,7 +8488,7 @@ The #channel to receive alerts for treaty changes
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8503,7 +8503,7 @@ The name or id of the CATEGORY you would like </channel close current:1015168434
 
 **Arguments:**
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > A discord category name or mention
 
@@ -8518,7 +8518,7 @@ The channel to receive info spam about expired interview channels
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8533,7 +8533,7 @@ The channel to receive alerts when a member requests an interview
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8548,7 +8548,7 @@ Only do alliance ground unit alerts for the top X alliances (by active member sc
 
 **Arguments:**
 
-`<topX>` - [int](https://t.ly/maKT#int)
+`<topX>` - [int](arguments#int)
 
 > A whole number
 
@@ -8564,7 +8564,7 @@ See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8579,7 +8579,7 @@ The #channel to receive alerts for activity (e.g. pre blitz)
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8594,7 +8594,7 @@ The rank threshold to post exodus alerts for
 
 **Arguments:**
 
-`<rank>` - [int](https://t.ly/maKT#int)
+`<rank>` - [int](arguments#int)
 
 > A whole number
 
@@ -8609,7 +8609,7 @@ The channel to receive alerts when any nation in the game is banned)
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8624,7 +8624,7 @@ The channel to receive alerts when any nation in the game deletes
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8639,7 +8639,7 @@ The #channel to receive alerts for war escalation alerts in orbis
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8655,7 +8655,7 @@ See also: </settings_orbis_alerts alliance_exodus_top_x:1104571317719670894>
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8670,7 +8670,7 @@ The #channel to receive alerts when a nation is promoted to leader in an allianc
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8685,7 +8685,7 @@ The #channel to receive alerts when officers leave an alliance  (top 50)
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8700,7 +8700,7 @@ The #channel to receive alerts when gov members increase MMR (top 80)
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8716,7 +8716,7 @@ See </report add:1141362798606176256>
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8731,7 +8731,7 @@ The #channel to receive alerts for nation rerolls
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8747,7 +8747,7 @@ Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 **Arguments:**
 
-`<message>` - [String](https://t.ly/maKT#string)
+`<message>` - [String](arguments#string)
 
 > A single line of text
 
@@ -8762,7 +8762,7 @@ The amount of time to delay recruitment messages by
 
 **Arguments:**
 
-`<timediff>` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<timediff>` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
@@ -8777,7 +8777,7 @@ The #channel to receive recruitment message output
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -8793,7 +8793,7 @@ Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 **Arguments:**
 
-`<value>` - [String](https://t.ly/maKT#string)
+`<value>` - [String](arguments#string)
 
 > A single line of text
 
@@ -8808,7 +8808,7 @@ The reward (resources) for mentoring a nation in the form `{food=1,money=3.2}`
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
@@ -8823,7 +8823,7 @@ The reward (resources) for referring a nation in the form `{food=1,money=3.2}`
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
@@ -8838,7 +8838,7 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 **Arguments:**
 
-`<value>` - [Map&lt;Role, Set&lt;Role&gt;&gt;](https://t.ly/maKT#maprole-setrole)
+`<value>` - [Map&lt;Role, Set&lt;Role&gt;&gt;](arguments#maprole-setrole)
 
 > A map of a discord role to a set of roles (comma separated)
 
@@ -8854,7 +8854,7 @@ See also: </role clearnicks:1015168434847363134>
 
 **Arguments:**
 
-`<mode>` - [AutoNickOption](https://t.ly/maKT#autonickoption)
+`<mode>` - [AutoNickOption](arguments#autonickoption)
 
 > Mode for automatically giving discord nicknames
 
@@ -8875,7 +8875,7 @@ See also:
 
 **Arguments:**
 
-`<mode>` - [AutoRoleOption](https://t.ly/maKT#autoroleoption)
+`<mode>` - [AutoRoleOption](arguments#autoroleoption)
 
 > Mode for automatically giving discord roles
 
@@ -8892,7 +8892,7 @@ Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE
 
 **Arguments:**
 
-`<allianceRank>` - [Rank](https://t.ly/maKT#rank)
+`<allianceRank>` - [Rank](arguments#rank)
 
 > One of the default in-game position levels
 
@@ -8907,7 +8907,7 @@ Whether to give gov/member roles to allies (this is intended for coalition serve
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -8921,7 +8921,7 @@ List of roles to autorole from ally servers
 
 **Arguments:**
 
-`<roles>` - [Set&lt;Roles&gt;](https://t.ly/maKT#setroles)
+`<roles>` - [Set&lt;Roles&gt;](arguments#setroles)
 
 > A comma separated list of bot Roles
 
@@ -8938,7 +8938,7 @@ Cannot be used in conjuction with `AUTOROLE_ALLY_GOV`
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -8952,7 +8952,7 @@ Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role a
 
 **Arguments:**
 
-`<topScoreRank>` - [Integer](https://t.ly/maKT#integer)
+`<topScoreRank>` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -8977,7 +8977,7 @@ Use </role autoassign:1015168434847363134> to auto assign
 
 **Arguments:**
 
-`<roleMap>` - [Map&lt;NationFilter, Role&gt;](https://t.ly/maKT#mapnationfilter-role)
+`<roleMap>` - [Map&lt;NationFilter, Role&gt;](arguments#mapnationfilter-role)
 
 > Auto assign roles based on conditions
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
@@ -9001,11 +9001,11 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 **Arguments:**
 
-`<role>` - [Role](https://t.ly/maKT#role)
+`<role>` - [Role](arguments#role)
 
 > A discord role name or mention
 
-`<roles>` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+`<roles>` - [Set&lt;Role&gt;](arguments#setrole)
 
 > A comma separated list of discord role names or mentions
 
@@ -9030,11 +9030,11 @@ Use </role autoassign:1015168434847363134> to auto assign
 
 **Arguments:**
 
-`<filter>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<filter>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
-`<role>` - [Role](https://t.ly/maKT#role)
+`<role>` - [Role](arguments#role)
 
 > A discord role name or mention
 
@@ -9060,16 +9060,16 @@ Set the url used for a sheet key
 
 **Arguments:**
 
-`<key>` - [SheetKey](https://t.ly/maKT#sheetkey)
+`<key>` - [SheetKey](arguments#sheetkey)
 
 > The name of a premade sheet
 > Premade sheet commands assign a google sheet to a key, so subsequent commands use the same sheet
 
-`<sheetId>` - [String](https://t.ly/maKT#string)
+`<sheetId>` - [String](arguments#string)
 
 > A single line of text
 
-`[tab]` - [String](https://t.ly/maKT#string)
+`[tab]` - [String](arguments#string)
 
 **Permission:**
 
@@ -9082,7 +9082,7 @@ Whether members can use </nation set taxbracket:1015168434776051733>
 
 **Arguments:**
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
+`<value>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9105,7 +9105,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Arguments:**
 
-`<value>` - [Map&lt;NationFilter, TaxRate&gt;](https://t.ly/maKT#mapnationfilter-taxrate)
+`<value>` - [Map&lt;NationFilter, TaxRate&gt;](arguments#mapnationfilter-taxrate)
 
 > A map of nation filters to tax rates
 > All nation filters are supported (e.g. roles)
@@ -9131,7 +9131,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Arguments:**
 
-`<brackets>` - [Map&lt;NationFilter, Integer&gt;](https://t.ly/maKT#mapnationfilter-integer)
+`<brackets>` - [Map&lt;NationFilter, Integer&gt;](arguments#mapnationfilter-integer)
 
 > A map of nation filters to tax ids
 > All nation filters are supported (e.g. roles)
@@ -9150,7 +9150,7 @@ Setting is retroactive. See also: </nation set taxinternal:1015168434776051733>
 
 **Arguments:**
 
-`<taxRate>` - [TaxRate](https://t.ly/maKT#taxrate)
+`<taxRate>` - [TaxRate](arguments#taxrate)
 
 > A tax rate in the form of `money/rss`
 
@@ -9174,11 +9174,11 @@ Priority is first to last (so put defaults at the bottom)
 
 **Arguments:**
 
-`<filter>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<filter>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
-`<bracket>` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`<bracket>` - [TaxBracket](arguments#taxbracket)
 
 > A tax id or url
 
@@ -9203,11 +9203,11 @@ Priority is first to last (so put defaults at the bottom)
 
 **Arguments:**
 
-`<filter>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<filter>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
-`<bracket>` - [TaxRate](https://t.ly/maKT#taxrate)
+`<bracket>` - [TaxRate](arguments#taxrate)
 
 > A tax rate in the form of `money/rss`
 
@@ -9222,7 +9222,7 @@ The #channel to receive alerts for trades
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9237,7 +9237,7 @@ The #channel to receive alerts for blockades
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9254,7 +9254,7 @@ To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: 
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9269,7 +9269,7 @@ The #channel to receive alerts when a member in `enemies` coalitions changes MMR
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9284,7 +9284,7 @@ The channel to get alerts when a member has their units spied successfully
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9299,7 +9299,7 @@ Whether to hide war alerts for applicants
 
 **Arguments:**
 
-`<value>` - [boolean](https://t.ly/maKT#boolean)
+`<value>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9312,7 +9312,7 @@ The #channel to post wars when our side loses a war
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9327,7 +9327,7 @@ A nation filter to apply to limit what wars milcom gets pinged for.
 
 **Arguments:**
 
-`<value>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<value>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -9345,7 +9345,7 @@ Wars against inactive nones do not create alerts
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9360,7 +9360,7 @@ Whether to show defensive war alerts for allies (true/false)
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9373,7 +9373,7 @@ Whether to show offensive war alerts for allies (true/false)
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9386,7 +9386,7 @@ The #channel to receive alerts for unblockades
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9401,7 +9401,7 @@ The #channel to receive alerts for unblockade requests
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9416,7 +9416,7 @@ Whether to do war alerts for offshore alliances
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9429,7 +9429,7 @@ The #channel to receive alerts for changes to any war peace offers
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9446,7 +9446,7 @@ War rooms are only created and maintained when attacker and defender match this 
 
 **Arguments:**
 
-`<value>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<value>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -9461,7 +9461,7 @@ The #channel to post wars when our side wins a war (only includes actives)
 
 **Arguments:**
 
-`<channel>` - [MessageChannel](https://t.ly/maKT#messagechannel)
+`<channel>` - [MessageChannel](arguments#messagechannel)
 
 > A discord channel name or mention
 
@@ -9477,7 +9477,7 @@ Note: Defensive war channels must be enabled to have auto war room creation
 
 **Arguments:**
 
-`<enabled>` - [boolean](https://t.ly/maKT#boolean)
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9490,7 +9490,7 @@ The guild to defer war rooms to
 
 **Arguments:**
 
-`<guild>` - [Guild](https://t.ly/maKT#guild)
+`<guild>` - [Guild](arguments#guild)
 
 > A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
@@ -9508,27 +9508,27 @@ Sheets must be generated/updated with the update command
 
 **Arguments:**
 
-`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+`<sheet>` - [CustomSheet](arguments#customsheet)
 
 > A custom sheet name that has been created in this guild
 > Custom sheets have named tabs comprised of template-selection pairs
 
-`<tabName>` - [String](https://t.ly/maKT#string)
+`<tabName>` - [String](arguments#string)
 
 > A single line of text
 
-`<select>` - [SelectionAlias](https://t.ly/maKT#selectionalias)
+`<select>` - [SelectionAlias](arguments#selectionalias)
 
 > A selection alias name that has been created in this guild
 > A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
 
-`<columns>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`<columns>` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9543,12 +9543,12 @@ The first row must have placeholders in each column, such as `{nation}` `{cities
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-s saveSheet]` - [boolean](https://t.ly/maKT#boolean)
+`[-s saveSheet]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -9573,12 +9573,12 @@ The tab wont be deleted from the google sheet, but it will no longer be updated.
 
 **Arguments:**
 
-`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+`<sheet>` - [CustomSheet](arguments#customsheet)
 
 > A custom sheet name that has been created in this guild
 > Custom sheets have named tabs comprised of template-selection pairs
 
-`<tabName>` - [String](https://t.ly/maKT#string)
+`<tabName>` - [String](arguments#string)
 
 > A single line of text
 
@@ -9595,7 +9595,7 @@ Tabs in the google sheet which aren't registered will be ignored
 
 **Arguments:**
 
-`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+`<sheet>` - [CustomSheet](arguments#customsheet)
 
 > A custom sheet name that has been created in this guild
 > Custom sheets have named tabs comprised of template-selection pairs
@@ -9611,7 +9611,7 @@ Get the google sheet url and view the tabs for a custom sheet, and their respect
 
 **Arguments:**
 
-`<sheet>` - [CustomSheet](https://t.ly/maKT#customsheet)
+`<sheet>` - [CustomSheet](arguments#customsheet)
 
 > A custom sheet name that has been created in this guild
 > Custom sheets have named tabs comprised of template-selection pairs
@@ -9627,61 +9627,61 @@ Add columns to a Alliance sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[column1]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column1]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
 > <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
-`[column2]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column2]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column3]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column3]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column4]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column4]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column5]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column5]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column6]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column6]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column7]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column7]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column8]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column8]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column9]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column9]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column10]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column10]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column11]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column11]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column12]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column12]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column13]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column13]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column14]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column14]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column15]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column15]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column16]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column16]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column17]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column17]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column18]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column18]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column19]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column19]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column20]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column20]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column21]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column21]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column22]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column22]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column23]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column23]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
-`[column24]` - [TypedFunction&lt;DBAlliance, String&gt;](https://t.ly/maKT#typedfunctiondballiance-string)
+`[column24]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 
 **Permission:**
 
@@ -9694,61 +9694,61 @@ Add columns to a AttackType sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[a]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[b]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[c]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[c]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[d]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[d]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[e]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[e]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[f]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[f]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[g]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[g]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[h]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[h]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[i]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[i]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[j]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[j]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[k]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[k]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[l]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[l]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[m]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[m]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[n]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[n]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[o]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[o]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[p]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[p]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[q]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[q]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[r]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[r]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[s]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[s]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[t]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[t]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[u]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[u]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[v]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[v]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[w]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[w]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
-`[x]` - [TypedFunction&lt;AttackType, String&gt;](https://t.ly/maKT#typedfunctionattacktype-string)
+`[x]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 
 **Permission:**
 
@@ -9761,61 +9761,61 @@ Add columns to a Audit Type sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[a]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[b]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[c]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[c]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[d]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[d]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[e]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[e]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[f]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[f]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[g]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[g]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[h]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[h]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[i]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[i]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[j]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[j]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[k]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[k]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[l]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[l]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[m]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[m]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[n]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[n]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[o]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[o]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[p]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[p]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[q]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[q]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[r]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[r]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[s]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[s]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[t]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[t]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[u]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[u]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[v]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[v]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[w]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[w]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
-`[x]` - [TypedFunction&lt;AuditType, String&gt;](https://t.ly/maKT#typedfunctionaudittype-string)
+`[x]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 
 **Permission:**
 
@@ -9828,61 +9828,61 @@ Add columns to a Ban sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[a]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[b]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[c]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[c]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[d]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[d]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[e]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[e]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[f]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[f]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[g]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[g]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[h]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[h]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[i]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[i]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[j]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[j]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[k]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[k]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[l]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[l]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[m]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[m]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[n]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[n]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[o]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[o]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[p]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[p]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[q]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[q]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[r]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[r]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[s]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[s]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[t]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[t]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[u]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[u]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[v]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[v]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[w]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[w]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
-`[x]` - [TypedFunction&lt;DBBan, String&gt;](https://t.ly/maKT#typedfunctiondbban-string)
+`[x]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 
 **Permission:**
 
@@ -9895,61 +9895,61 @@ Add columns to a bounty sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[a]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[b]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[c]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[c]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[d]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[d]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[e]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[e]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[f]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[f]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[g]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[g]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[h]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[h]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[i]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[i]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[j]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[j]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[k]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[k]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[l]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[l]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[m]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[m]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[n]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[n]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[o]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[o]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[p]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[p]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[q]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[q]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[r]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[r]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[s]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[s]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[t]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[t]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[u]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[u]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[v]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[v]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[w]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[w]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
-`[x]` - [TypedFunction&lt;DBBounty, String&gt;](https://t.ly/maKT#typedfunctiondbbounty-string)
+`[x]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 
 **Permission:**
 
@@ -9962,61 +9962,61 @@ Add columns to a Building sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[a]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[b]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[c]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[c]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[d]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[d]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[e]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[e]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[f]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[f]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[g]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[g]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[h]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[h]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[i]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[i]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[j]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[j]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[k]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[k]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[l]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[l]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[m]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[m]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[n]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[n]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[o]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[o]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[p]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[p]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[q]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[q]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[r]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[r]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[s]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[s]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[t]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[t]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[u]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[u]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[v]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[v]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[w]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[w]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
-`[x]` - [TypedFunction&lt;Building, String&gt;](https://t.ly/maKT#typedfunctionbuilding-string)
+`[x]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 
 **Permission:**
 
@@ -10029,61 +10029,61 @@ Add columns to a City sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[a]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[b]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[c]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[c]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[d]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[d]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[e]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[e]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[f]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[f]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[g]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[g]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[h]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[h]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[i]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[i]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[j]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[j]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[k]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[k]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[l]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[l]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[m]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[m]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[n]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[n]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[o]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[o]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[p]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[p]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[q]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[q]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[r]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[r]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[s]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[s]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[t]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[t]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[u]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[u]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[v]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[v]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[w]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[w]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
-`[x]` - [TypedFunction&lt;DBCity, String&gt;](https://t.ly/maKT#typedfunctiondbcity-string)
+`[x]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 
 **Permission:**
 
@@ -10096,61 +10096,61 @@ Add columns to a Continent sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[a]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[b]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[c]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[c]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[d]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[d]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[e]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[e]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[f]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[f]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[g]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[g]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[h]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[h]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[i]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[i]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[j]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[j]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[k]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[k]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[l]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[l]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[m]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[m]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[n]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[n]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[o]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[o]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[p]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[p]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[q]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[q]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[r]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[r]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[s]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[s]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[t]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[t]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[u]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[u]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[v]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[v]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[w]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[w]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
-`[x]` - [TypedFunction&lt;Continent, String&gt;](https://t.ly/maKT#typedfunctioncontinent-string)
+`[x]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 
 **Permission:**
 
@@ -10163,61 +10163,61 @@ Add columns to a Guild sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[a]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
 > TODO CM Ref
 
-`[b]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[b]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[c]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[c]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[d]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[d]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[e]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[e]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[f]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[f]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[g]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[g]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[h]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[h]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[i]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[i]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[j]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[j]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[k]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[k]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[l]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[l]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[m]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[m]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[n]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[n]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[o]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[o]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[p]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[p]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[q]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[q]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[r]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[r]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[s]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[s]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[t]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[t]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[u]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[u]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[v]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[v]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[w]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[w]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
-`[x]` - [TypedFunction&lt;GuildDB, String&gt;](https://t.ly/maKT#typedfunctionguilddb-string)
+`[x]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 
 **Permission:**
 
@@ -10230,61 +10230,61 @@ Add columns to a Military Unit sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[a]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[b]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[c]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[c]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[d]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[d]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[e]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[e]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[f]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[f]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[g]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[g]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[h]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[h]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[i]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[i]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[j]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[j]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[k]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[k]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[l]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[l]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[m]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[m]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[n]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[n]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[o]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[o]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[p]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[p]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[q]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[q]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[r]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[r]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[s]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[s]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[t]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[t]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[u]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[u]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[v]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[v]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[w]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[w]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
-`[x]` - [TypedFunction&lt;MilitaryUnit, String&gt;](https://t.ly/maKT#typedfunctionmilitaryunit-string)
+`[x]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 
 **Permission:**
 
@@ -10297,61 +10297,61 @@ Add columns to a Nation sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[column1]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column1]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
 > `/help find_nation_placeholder`
 
-`[column2]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column2]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column3]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column3]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column4]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column4]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column5]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column5]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column6]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column6]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column7]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column7]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column8]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column8]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column9]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column9]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column10]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column10]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column11]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column11]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column12]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column12]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column13]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column13]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column14]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column14]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column15]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column15]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column16]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column16]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column17]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column17]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column18]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column18]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column19]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column19]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column20]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column20]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column21]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column21]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column22]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column22]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column23]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column23]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
-`[column24]` - [TypedFunction&lt;DBNation, String&gt;](https://t.ly/maKT#typedfunctiondbnation-string)
+`[column24]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 
 **Permission:**
 
@@ -10364,61 +10364,61 @@ Add columns to a Nation Color sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[a]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[b]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[c]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[c]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[d]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[d]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[e]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[e]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[f]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[f]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[g]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[g]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[h]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[h]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[i]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[i]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[j]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[j]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[k]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[k]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[l]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[l]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[m]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[m]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[n]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[n]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[o]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[o]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[p]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[p]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[q]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[q]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[r]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[r]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[s]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[s]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[t]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[t]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[u]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[u]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[v]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[v]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[w]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[w]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
-`[x]` - [TypedFunction&lt;NationColor, String&gt;](https://t.ly/maKT#typedfunctionnationcolor-string)
+`[x]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 
 **Permission:**
 
@@ -10431,61 +10431,61 @@ Add columns to a NationList sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[a]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[b]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[c]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[c]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[d]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[d]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[e]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[e]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[f]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[f]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[g]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[g]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[h]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[h]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[i]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[i]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[j]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[j]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[k]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[k]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[l]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[l]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[m]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[m]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[n]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[n]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[o]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[o]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[p]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[p]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[q]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[q]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[r]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[r]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[s]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[s]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[t]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[t]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[u]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[u]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[v]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[v]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[w]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[w]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
-`[x]` - [TypedFunction&lt;NationList, String&gt;](https://t.ly/maKT#typedfunctionnationlist-string)
+`[x]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 
 **Permission:**
 
@@ -10498,61 +10498,61 @@ Add columns to a NationOrAlliance sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[a]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
 > TODO
 
-`[b]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[b]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[c]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[c]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[d]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[d]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[e]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[e]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[f]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[f]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[g]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[g]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[h]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[h]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[i]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[i]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[j]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[j]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[k]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[k]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[l]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[l]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[m]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[m]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[n]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[n]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[o]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[o]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[p]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[p]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[q]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[q]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[r]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[r]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[s]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[s]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[t]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[t]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[u]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[u]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[v]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[v]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[w]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[w]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
-`[x]` - [TypedFunction&lt;NationOrAlliance, String&gt;](https://t.ly/maKT#typedfunctionnationoralliance-string)
+`[x]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 
 **Permission:**
 
@@ -10565,61 +10565,61 @@ Add columns to a Project sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[a]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[b]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[c]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[c]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[d]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[d]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[e]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[e]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[f]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[f]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[g]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[g]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[h]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[h]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[i]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[i]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[j]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[j]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[k]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[k]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[l]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[l]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[m]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[m]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[n]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[n]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[o]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[o]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[p]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[p]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[q]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[q]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[r]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[r]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[s]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[s]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[t]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[t]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[u]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[u]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[v]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[v]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[w]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[w]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
-`[x]` - [TypedFunction&lt;Project, String&gt;](https://t.ly/maKT#typedfunctionproject-string)
+`[x]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 
 **Permission:**
 
@@ -10632,61 +10632,61 @@ Add columns to a Resource sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[a]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[b]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[c]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[c]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[d]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[d]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[e]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[e]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[f]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[f]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[g]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[g]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[h]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[h]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[i]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[i]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[j]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[j]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[k]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[k]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[l]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[l]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[m]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[m]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[n]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[n]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[o]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[o]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[p]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[p]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[q]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[q]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[r]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[r]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[s]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[s]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[t]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[t]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[u]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[u]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[v]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[v]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[w]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[w]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
-`[x]` - [TypedFunction&lt;ResourceType, String&gt;](https://t.ly/maKT#typedfunctionresourcetype-string)
+`[x]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 
 **Permission:**
 
@@ -10699,61 +10699,61 @@ Add columns to a TaxBracket sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[a]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[b]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[c]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[c]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[d]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[d]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[e]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[e]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[f]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[f]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[g]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[g]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[h]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[h]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[i]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[i]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[j]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[j]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[k]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[k]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[l]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[l]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[m]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[m]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[n]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[n]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[o]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[o]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[p]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[p]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[q]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[q]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[r]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[r]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[s]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[s]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[t]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[t]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[u]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[u]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[v]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[v]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[w]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[w]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
-`[x]` - [TypedFunction&lt;TaxBracket, String&gt;](https://t.ly/maKT#typedfunctiontaxbracket-string)
+`[x]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 
 **Permission:**
 
@@ -10766,61 +10766,61 @@ Add columns to a treasure sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[a]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[b]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[c]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[c]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[d]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[d]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[e]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[e]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[f]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[f]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[g]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[g]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[h]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[h]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[i]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[i]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[j]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[j]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[k]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[k]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[l]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[l]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[m]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[m]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[n]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[n]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[o]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[o]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[p]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[p]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[q]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[q]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[r]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[r]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[s]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[s]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[t]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[t]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[u]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[u]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[v]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[v]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[w]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[w]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
-`[x]` - [TypedFunction&lt;DBTreasure, String&gt;](https://t.ly/maKT#typedfunctiondbtreasure-string)
+`[x]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 
 **Permission:**
 
@@ -10833,61 +10833,61 @@ Add columns to a Treaty sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[a]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[b]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[c]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[c]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[d]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[d]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[e]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[e]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[f]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[f]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[g]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[g]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[h]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[h]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[i]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[i]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[j]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[j]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[k]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[k]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[l]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[l]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[m]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[m]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[n]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[n]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[o]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[o]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[p]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[p]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[q]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[q]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[r]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[r]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[s]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[s]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[t]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[t]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[u]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[u]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[v]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[v]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[w]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[w]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
-`[x]` - [TypedFunction&lt;Treaty, String&gt;](https://t.ly/maKT#typedfunctiontreaty-string)
+`[x]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 
 **Permission:**
 
@@ -10900,61 +10900,61 @@ Add columns to a TreatyType sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[a]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[b]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[c]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[c]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[d]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[d]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[e]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[e]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[f]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[f]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[g]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[g]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[h]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[h]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[i]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[i]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[j]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[j]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[k]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[k]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[l]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[l]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[m]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[m]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[n]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[n]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[o]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[o]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[p]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[p]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[q]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[q]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[r]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[r]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[s]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[s]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[t]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[t]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[u]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[u]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[v]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[v]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[w]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[w]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
-`[x]` - [TypedFunction&lt;TreatyType, String&gt;](https://t.ly/maKT#typedfunctiontreatytype-string)
+`[x]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 
 **Permission:**
 
@@ -10967,61 +10967,61 @@ Add columns to a User sheet
 
 **Arguments:**
 
-`[-s sheet]` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`[-s sheet]` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`[a]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[a]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
 > TODO CM REF
 
-`[b]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[b]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[c]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[c]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[d]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[d]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[e]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[e]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[f]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[f]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[g]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[g]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[h]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[h]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[i]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[i]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[j]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[j]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[k]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[k]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[l]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[l]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[m]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[m]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[n]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[n]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[o]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[o]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[p]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[p]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[q]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[q]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[r]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[r]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[s]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[s]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[t]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[t]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[u]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[u]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[v]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[v]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[w]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[w]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
-`[x]` - [TypedFunction&lt;UserWrapper, String&gt;](https://t.ly/maKT#typedfunctionuserwrapper-string)
+`[x]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 
 **Permission:**
 
@@ -11034,7 +11034,7 @@ List sheet templates for this guild
 
 **Arguments:**
 
-`[type]` - [Class\[PlaceholderType\]](https://t.ly/maKT#classplaceholdertype)
+`[type]` - [Class\[PlaceholderType\]](arguments#classplaceholdertype)
 
 > An entity type for a placeholder
 > Used for sheets or formatted messages
@@ -11050,7 +11050,7 @@ Delete a sheet template
 
 **Arguments:**
 
-`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`<sheet>` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
@@ -11067,13 +11067,13 @@ Remove columns in a sheet template
 
 **Arguments:**
 
-`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`<sheet>` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`<columns>` - [List&lt;Integer&gt;](https://t.ly/maKT#listinteger)
+`<columns>` - [List&lt;Integer&gt;](arguments#listinteger)
 
 > A list of whole numbers (comma separated)
 
@@ -11088,13 +11088,13 @@ Rename a sheet template
 
 **Arguments:**
 
-`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`<sheet>` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
 > Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 
-`<name>` - [String](https://t.ly/maKT#string)
+`<name>` - [String](arguments#string)
 
 > A single line of text
 
@@ -11109,7 +11109,7 @@ View a sheet template
 
 **Arguments:**
 
-`<sheet>` - [SheetTemplate](https://t.ly/maKT#sheettemplate)
+`<sheet>` - [SheetTemplate](arguments#sheettemplate)
 
 > A sheet template name that has been created in this guild
 > Sheet templates are column formats for a sheet
@@ -11126,15 +11126,15 @@ Get a sheet of ingame transfers for nations, filtered by the receiver
 
 **Arguments:**
 
-`<receivers>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<receivers>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`[timeframe=%epoch%]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeframe=%epoch%]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11150,15 +11150,15 @@ Get a sheet of ingame transfers for nations, filtered by the sender
 
 **Arguments:**
 
-`<senders>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<senders>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`[timeframe=%epoch%]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeframe=%epoch%]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11174,11 +11174,11 @@ Sheet of projects each nation has
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11194,18 +11194,18 @@ Get a sheet of in-game transfers for nations
 
 **Arguments:**
 
-`<senders>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<senders>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<receivers>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<receivers>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`[timeframe=%epoch%]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeframe=%epoch%]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Only transfers after timeframe
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11221,15 +11221,15 @@ Get a sheet of internal transfers for nations
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[timeframe=999d]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeframe=999d]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11255,11 +11255,11 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11276,20 +11276,20 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Arguments:**
 
-`[nationFilter]` - [NationList](https://t.ly/maKT#nationlist)
+`[nationFilter]` - [NationList](arguments#nationlist)
 
 > Only include stockpiles from these nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-n normalize]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalize]` - [boolean](arguments#boolean)
 
 > Divide stockpiles by city count
 
-`[-e onlyShowExcess]` - [boolean](https://t.ly/maKT#boolean)
+`[-e onlyShowExcess]` - [boolean](arguments#boolean)
 
 > Only show the resources well above warchest and city operation requirements
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11304,9 +11304,9 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Arguments:**
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11319,17 +11319,17 @@ Get a sheet of a nation tax deposits over a period
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[startDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[startDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[endDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[endDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11346,18 +11346,18 @@ Generate a google sheet of tax revenue for a list of nations
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
-`[-u includeUntaxable]` - [boolean](https://t.ly/maKT#boolean)
+`[-u includeUntaxable]` - [boolean](arguments#boolean)
 
 > Include the potential revenue of untaxable nations
 > Assumes 100/100)
@@ -11375,22 +11375,22 @@ Filters out wars where nations did not perform actions
 
 **Arguments:**
 
-`<allies>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<allies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The alliances with nations you want to reimburse
 > (A comma separated list of alliances)
 
-`<enemies>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<enemies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The enemies during the conflict
 > (A comma separated list of alliances)
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Starting time of the conflict
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`<removeWarsWithNoDefenderActions>` - [boolean](https://t.ly/maKT#boolean)
+`<removeWarsWithNoDefenderActions>` - [boolean](arguments#boolean)
 
 > If wars with no actions by the defender should NOT be reimbursed
 
@@ -11405,37 +11405,37 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The required warchest per city. Else uses the guild default
 > (A comma separated list of resources and their amounts)
 
-`[-g includeGrants]` - [boolean](https://t.ly/maKT#boolean)
+`[-g includeGrants]` - [boolean](arguments#boolean)
 
 > Count current grants against warchest totals
 
-`[-n doNotNormalizeDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-n doNotNormalizeDeposits]` - [boolean](arguments#boolean)
 
 > If negative deposits are NOT normalized (to ignore negatives)
 
-`[-d ignoreDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDeposits]` - [boolean](arguments#boolean)
 
 > If deposits are NOT included in warchest totals
 
-`[-e ignoreStockpileInExcess]` - [boolean](https://t.ly/maKT#boolean)
+`[-e ignoreStockpileInExcess]` - [boolean](arguments#boolean)
 
 > Do not count resources above the required amount toward total warchest value
 
-`[-r includeRevenueDays]` - [Integer](https://t.ly/maKT#integer)
+`[-r includeRevenueDays]` - [Integer](arguments#integer)
 
 > Include days of potential revenue toward warchest resources
 > (A whole number)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11451,16 +11451,16 @@ Numbers represent the % of that turn a nation logs in
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[trackTime=2w]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[trackTime=2w]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11479,16 +11479,16 @@ Numbers represent the % of that turn a nation logs in
 
 **Arguments:**
 
-`<nationId>` - [int](https://t.ly/maKT#int)
+`<nationId>` - [int](arguments#int)
 
 > A whole number
 
-`[trackTime=2w]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[trackTime=2w]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11505,18 +11505,18 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to include in each alliance
 > (A comma separated list of nations, alliances and filters)
 
-`<columns>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > The columns to use in the sheet
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11534,11 +11534,11 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > A space separated list of columns to use in the sheet
 > Can include NationAttribute as placeholders in columns
@@ -11546,9 +11546,9 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-`[-e updateSpies]` - [boolean](https://t.ly/maKT#boolean)
+`[-e updateSpies]` - [boolean](arguments#boolean)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11565,11 +11565,11 @@ Nations not in an alliance registered to this guild can only show the public day
 
 **Arguments:**
 
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+`<nations>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11586,29 +11586,29 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<cuttOff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cuttOff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[filter=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[filter=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Only check these nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-a ignoreInactive]` - [boolean](https://t.ly/maKT#boolean)
+`[-a ignoreInactive]` - [boolean](arguments#boolean)
 
 > Ignore inactive nations
 
-`[-v ignoreVM]` - [boolean](https://t.ly/maKT#boolean)
+`[-v ignoreVM]` - [boolean](arguments#boolean)
 
 > Ignore vacation mode nations
 
-`[-n ignoreMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-n ignoreMembers]` - [boolean](arguments#boolean)
 
 > Ignore nations that are member in an alliance
 
@@ -11631,28 +11631,28 @@ e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[dnrTopX]` - [Integer](https://t.ly/maKT#integer)
+`[dnrTopX]` - [Integer](arguments#integer)
 
 > Exclude nations in the top X alliances (or direct allies)
 > (A whole number)
 
-`[-l ignoreWithLootHistory]` - [boolean](https://t.ly/maKT#boolean)
+`[-l ignoreWithLootHistory]` - [boolean](arguments#boolean)
 
 > If nations with loot history are ignored
 
-`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](arguments#boolean)
 
 > If the alliance Do Not Raid settings are checked
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11668,18 +11668,18 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
-`[-c showCities]` - [boolean](https://t.ly/maKT#boolean)
+`[-c showCities]` - [boolean](arguments#boolean)
 
 > List the military building count of each city instead of each nation
 
@@ -11694,40 +11694,40 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<defenders>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](https://t.ly/maKT#setoperation)
+`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](arguments#setoperation)
 
 > Allowed spy operations
 > (A comma separated list of spy operation types)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 > Force an update of all participant spy count
 
-`[-e checkEspionageSlots]` - [boolean](https://t.ly/maKT#boolean)
+`[-e checkEspionageSlots]` - [boolean](arguments#boolean)
 
 > Check the defensive spy slots
 
-`[-k prioritizeKills]` - [boolean](https://t.ly/maKT#boolean)
+`[-k prioritizeKills]` - [boolean](arguments#boolean)
 
 > Prioritize unit kills instead of damage
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-d maxDef=3]` - [Integer](https://t.ly/maKT#integer)
+`[-d maxDef=3]` - [Integer](arguments#integer)
 
 > Max Attackers to assign per defender
 > (A whole number)
 
-`[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > Prioritize defenders in these alliances
 > (A comma separated list of alliances)
@@ -11748,17 +11748,17 @@ Damage columns:
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11772,41 +11772,41 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-c excludeConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c excludeConsumption]` - [boolean](arguments#boolean)
 
-`[-i excludeInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i excludeInfra]` - [boolean](arguments#boolean)
 
-`[-l excludeLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l excludeLoot]` - [boolean](arguments#boolean)
 
-`[-u excludeUnitCost]` - [boolean](https://t.ly/maKT#boolean)
+`[-u excludeUnitCost]` - [boolean](arguments#boolean)
 
-`[-g includeGray]` - [boolean](https://t.ly/maKT#boolean)
+`[-g includeGray]` - [boolean](arguments#boolean)
 
 > Include nations on the gray color bloc
 
-`[-d includeDefensives]` - [boolean](https://t.ly/maKT#boolean)
+`[-d includeDefensives]` - [boolean](arguments#boolean)
 
 > Include defensive wars
 
-`[-n normalizePerCity]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalizePerCity]` - [boolean](arguments#boolean)
 
 > Use the average cost per city
 
-`[-w normalizePerWar]` - [boolean](https://t.ly/maKT#boolean)
+`[-w normalizePerWar]` - [boolean](arguments#boolean)
 
 > Use the average cost per war
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11822,31 +11822,31 @@ War cost (for each nation) broken down by war type
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[endTime]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[endTime]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[-c excludeConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c excludeConsumption]` - [boolean](arguments#boolean)
 
-`[-i excludeInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i excludeInfra]` - [boolean](arguments#boolean)
 
-`[-l excludeLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l excludeLoot]` - [boolean](arguments#boolean)
 
-`[-u excludeUnitCost]` - [boolean](https://t.ly/maKT#boolean)
+`[-u excludeUnitCost]` - [boolean](arguments#boolean)
 
-`[-n normalizePerCity]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalizePerCity]` - [boolean](arguments#boolean)
 
 > Average the cost by the nation's city count
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11862,15 +11862,15 @@ Generate a sheet of nations and their military units relative to the nations the
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-i includeInactive]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactive]` - [boolean](arguments#boolean)
 
 > Include inactive nations (2 days)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11883,18 +11883,18 @@ Convert hidude's spy sheet format to the bot's format
 
 **Arguments:**
 
-`<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<input>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > If results (left column) are grouped by the attacker instead of the defender
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11907,18 +11907,18 @@ Convert TKR's spy sheet format to the bot's format
 
 **Arguments:**
 
-`<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<input>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > If results (left column) are grouped by the attacker instead of the defender
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11931,18 +11931,18 @@ Convert dtc's spy sheet format to the bot's format
 
 **Arguments:**
 
-`<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<input>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > If results (left column) are grouped by the attacker instead of the defender
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -11955,36 +11955,36 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 **Arguments:**
 
-`<spySheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<spySheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > The current spy sheet
 > (A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Which attackers to include
 > (A comma separated list of nations, alliances and filters)
 
-`[defenders=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[defenders=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Which defenders to include
 > Default: All
 > (A comma separated list of nations, alliances and filters)
 
-`[-h headerRow]` - [Integer](https://t.ly/maKT#integer)
+`[-h headerRow]` - [Integer](arguments#integer)
 
 > The row the header is on
 > Default: 1st row
 > (A whole number)
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
 > Sheet to put the subset in
 > (A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > Group the spy operations (left column) by attacker
 
@@ -12000,11 +12000,11 @@ e.g. `/sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAl
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -12022,16 +12022,16 @@ Add `true` for the day-change argument to double the offensive op limit
 
 **Arguments:**
 
-`[sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[dayChange=false]` - [boolean](https://t.ly/maKT#boolean)
+`[dayChange=false]` - [boolean](arguments#boolean)
 
 > If the sheet is for attacks at day change
 
-`[filter=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[filter=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Only allow attacking these nations
 > (A comma separated list of nations, alliances and filters)
@@ -12048,20 +12048,20 @@ Add `-i` to list concluded wars
 
 **Arguments:**
 
-`<allies>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<allies>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<enemies>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<enemies>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[cutoff=5d]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[cutoff=5d]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Cutoff date for wars (default 5 days ago)
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-i includeConcludedWars]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeConcludedWars]` - [boolean](arguments#boolean)
 
-`[-s sheetId]` - [String](https://t.ly/maKT#string)
+`[-s sheetId]` - [String](arguments#string)
 
 > A single line of text
 
@@ -12076,37 +12076,37 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The required warchest per city. Else uses the guild default
 > (A comma separated list of resources and their amounts)
 
-`[-g includeGrants]` - [boolean](https://t.ly/maKT#boolean)
+`[-g includeGrants]` - [boolean](arguments#boolean)
 
 > Count current grants against warchest totals
 
-`[-n doNotNormalizeDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-n doNotNormalizeDeposits]` - [boolean](arguments#boolean)
 
 > If negative deposits are NOT normalized (to ignore negatives)
 
-`[-d ignoreDeposits]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDeposits]` - [boolean](arguments#boolean)
 
 > If deposits are NOT included in warchest totals
 
-`[-e ignoreStockpileInExcess]` - [boolean](https://t.ly/maKT#boolean)
+`[-e ignoreStockpileInExcess]` - [boolean](arguments#boolean)
 
 > Do not count resources above the required amount toward total warchest value
 
-`[-r includeRevenueDays]` - [Integer](https://t.ly/maKT#integer)
+`[-r includeRevenueDays]` - [Integer](arguments#integer)
 
 > Include days of potential revenue toward warchest resources
 > (A whole number)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -12122,11 +12122,11 @@ Simulate an airstrike with the given attacker and defender aircraft
 
 **Arguments:**
 
-`<attAircraft>` - [int](https://t.ly/maKT#int)
+`<attAircraft>` - [int](arguments#int)
 
 > A whole number
 
-`<defAircraft>` - [int](https://t.ly/maKT#int)
+`<defAircraft>` - [int](arguments#int)
 
 
 ---
@@ -12138,49 +12138,49 @@ Simulate an attack between two nations and return the odds and casualties
 
 **Arguments:**
 
-`<attack>` - [AttackType](https://t.ly/maKT#attacktype)
+`<attack>` - [AttackType](arguments#attacktype)
 
 > An attack type
 
-`<warType>` - [WarType](https://t.ly/maKT#wartype)
+`<warType>` - [WarType](arguments#wartype)
 
 > A war declaration type
 
-`<enemy>` - [DBNation](https://t.ly/maKT#dbnation)
+`<enemy>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[me=%user%]` - [DBNation](https://t.ly/maKT#dbnation)
+`[me=%user%]` - [DBNation](arguments#dbnation)
 
-`[attackerMilitary]` - [Map&lt;MilitaryUnit, Long&gt;](https://t.ly/maKT#mapmilitaryunit-long)
+`[attackerMilitary]` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
 
 > A comma separated list of units and their amounts
 
-`[defenderMilitary]` - [Map&lt;MilitaryUnit, Long&gt;](https://t.ly/maKT#mapmilitaryunit-long)
+`[defenderMilitary]` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
 
-`[-att_policy attackerPolicy]` - [WarPolicy](https://t.ly/maKT#warpolicy)
+`[-att_policy attackerPolicy]` - [WarPolicy](arguments#warpolicy)
 
 > A war policy
 
-`[-def_policy defenderPolicy]` - [WarPolicy](https://t.ly/maKT#warpolicy)
+`[-def_policy defenderPolicy]` - [WarPolicy](arguments#warpolicy)
 
-`[-f defFortified]` - [boolean](https://t.ly/maKT#boolean)
+`[-f defFortified]` - [boolean](arguments#boolean)
 
-`[-ac attAirControl]` - [boolean](https://t.ly/maKT#boolean)
+`[-ac attAirControl]` - [boolean](arguments#boolean)
 
-`[-dac defAirControl]` - [boolean](https://t.ly/maKT#boolean)
+`[-dac defAirControl]` - [boolean](arguments#boolean)
 
-`[-s selfIsDefender]` - [boolean](https://t.ly/maKT#boolean)
+`[-s selfIsDefender]` - [boolean](arguments#boolean)
 
-`[-ua unequipAttackerSoldiers]` - [boolean](https://t.ly/maKT#boolean)
+`[-ua unequipAttackerSoldiers]` - [boolean](arguments#boolean)
 
-`[-ud unequipDefenderSoldiers]` - [boolean](https://t.ly/maKT#boolean)
+`[-ud unequipDefenderSoldiers]` - [boolean](arguments#boolean)
 
-`[-ap attackerProjects]` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+`[-ap attackerProjects]` - [Set&lt;Project&gt;](arguments#setproject)
 
 > A comma separated list of nation projects
 
-`[-dp defenderProjects]` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+`[-dp defenderProjects]` - [Set&lt;Project&gt;](arguments#setproject)
 
 
 ---
@@ -12192,27 +12192,27 @@ Return quickest attacks to beige an enemy at a resistance level
 
 **Arguments:**
 
-`<resistance>` - [int](https://t.ly/maKT#int)
+`<resistance>` - [int](arguments#int)
 
 > A whole number
 
-`[-g noGround]` - [boolean](https://t.ly/maKT#boolean)
+`[-g noGround]` - [boolean](arguments#boolean)
 
 > Don't allow ground attacks
 
-`[-s noShip]` - [boolean](https://t.ly/maKT#boolean)
+`[-s noShip]` - [boolean](arguments#boolean)
 
 > Don't allow naval attacks
 
-`[-a noAir]` - [boolean](https://t.ly/maKT#boolean)
+`[-a noAir]` - [boolean](arguments#boolean)
 
 > Don't allow aircraft attacks
 
-`[-m noMissile]` - [boolean](https://t.ly/maKT#boolean)
+`[-m noMissile]` - [boolean](arguments#boolean)
 
 > Don't allow missile attacks
 
-`[-n noNuke]` - [boolean](https://t.ly/maKT#boolean)
+`[-n noNuke]` - [boolean](arguments#boolean)
 
 > Don't allow nuclear attacks
 
@@ -12228,19 +12228,19 @@ Note: Use math via: `50/2`
 
 **Arguments:**
 
-`<attSoldiersUnarmed>` - [int](https://t.ly/maKT#int)
+`<attSoldiersUnarmed>` - [int](arguments#int)
 
 > A whole number
 
-`<attSoldiers>` - [int](https://t.ly/maKT#int)
+`<attSoldiers>` - [int](arguments#int)
 
-`<attTanks>` - [int](https://t.ly/maKT#int)
+`<attTanks>` - [int](arguments#int)
 
-`<defSoldiersUnarmed>` - [int](https://t.ly/maKT#int)
+`<defSoldiersUnarmed>` - [int](arguments#int)
 
-`<defSoldiers>` - [int](https://t.ly/maKT#int)
+`<defSoldiers>` - [int](arguments#int)
 
-`<defTanks>` - [int](https://t.ly/maKT#int)
+`<defTanks>` - [int](arguments#int)
 
 
 ---
@@ -12252,11 +12252,11 @@ Simulate a naval battle with the given attacker and defender ships
 
 **Arguments:**
 
-`<attShips>` - [int](https://t.ly/maKT#int)
+`<attShips>` - [int](arguments#int)
 
 > A whole number
 
-`<defShips>` - [int](https://t.ly/maKT#int)
+`<defShips>` - [int](arguments#int)
 
 
 ---
@@ -12269,23 +12269,23 @@ Use `success>80` to specify a cutoff for spyop success
 
 **Arguments:**
 
-`<enemy>` - [DBNation](https://t.ly/maKT#dbnation)
+`<enemy>` - [DBNation](arguments#dbnation)
 
 > The enemy to spy
 > (nation id, name or url)
 
-`<operations>` - [Set&lt;Operation&gt;](https://t.ly/maKT#setoperation)
+`<operations>` - [Set&lt;Operation&gt;](arguments#setoperation)
 
 > The allowed spy operations
 > (A comma separated list of spy operation types)
 
-`[counterWith]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[counterWith]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations doing the spy ops on the enemy
 > Defaults to nations in the alliance
 > (A comma separated list of nations, alliances and filters)
 
-`[-s minSuccess]` - [Integer](https://t.ly/maKT#integer)
+`[-s minSuccess]` - [Integer](arguments#integer)
 
 > Required success rate for the spy op
 > (A whole number)
@@ -12301,15 +12301,15 @@ See who was online at the time of a spy op (UTC)
 
 **Arguments:**
 
-`<times>` - [String](https://t.ly/maKT#string)
+`<times>` - [String](arguments#string)
 
 > A single line of text
 
-`<defenderSpies>` - [int](https://t.ly/maKT#int)
+`<defenderSpies>` - [int](arguments#int)
 
 > A whole number
 
-`[defender]` - [DBNation](https://t.ly/maKT#dbnation)
+`[defender]` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -12325,21 +12325,21 @@ Find nations to gather intel on (sorted by infra * days since last intel)
 
 **Arguments:**
 
-`[dnrTopX]` - [Integer](https://t.ly/maKT#integer)
+`[dnrTopX]` - [Integer](arguments#integer)
 
 > Exclude nations in the top X alliances (or direct allies)
 > (A whole number)
 
-`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](arguments#boolean)
 
 > If the alliance Do Not Raid settings are ignore
 
-`[-n attacker]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n attacker]` - [DBNation](arguments#dbnation)
 
 > The nation gathering intel
 > (nation id, name or url)
 
-`[-s score]` - [Double](https://t.ly/maKT#double)
+`[-s score]` - [Double](arguments#double)
 
 > The score range of the nation gathering intel
 > (A decimal number)
@@ -12360,30 +12360,30 @@ e.g. `/spy find target targets:enemies operations:spies`
 
 **Arguments:**
 
-`<targets>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<targets>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The allowed targets
 > (A comma separated list of nations, alliances and filters)
 
-`<operations>` - [Set&lt;Operation&gt;](https://t.ly/maKT#setoperation)
+`<operations>` - [Set&lt;Operation&gt;](arguments#setoperation)
 
 > The allowed operations
 > (A comma separated list of spy operation types)
 
-`[requiredSuccess=40]` - [int](https://t.ly/maKT#int)
+`[requiredSuccess=40]` - [int](arguments#int)
 
 > The required chance of success for an operation
 > (A whole number)
 
-`[-d directMesssage]` - [boolean](https://t.ly/maKT#boolean)
+`[-d directMesssage]` - [boolean](arguments#boolean)
 
 > Return results as a discord direct message
 
-`[-k prioritizeKills]` - [boolean](https://t.ly/maKT#boolean)
+`[-k prioritizeKills]` - [boolean](arguments#boolean)
 
 > Sort by unit kills instead of damage
 
-`[-n attacker]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n attacker]` - [DBNation](arguments#dbnation)
 
 > The nation doing the spy operation
 > Defaults to your nation
@@ -12400,18 +12400,18 @@ Convert hidude's spy sheet format to the bot's format
 
 **Arguments:**
 
-`<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<input>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > If results (left column) are grouped by the attacker instead of the defender
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -12424,18 +12424,18 @@ Convert TKR's spy sheet format to the bot's format
 
 **Arguments:**
 
-`<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<input>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > If results (left column) are grouped by the attacker instead of the defender
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -12448,18 +12448,18 @@ Convert dtc's spy sheet format to the bot's format
 
 **Arguments:**
 
-`<input>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<input>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > If results (left column) are grouped by the attacker instead of the defender
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -12472,36 +12472,36 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 **Arguments:**
 
-`<spySheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<spySheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > The current spy sheet
 > (A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Which attackers to include
 > (A comma separated list of nations, alliances and filters)
 
-`[defenders=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[defenders=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Which defenders to include
 > Default: All
 > (A comma separated list of nations, alliances and filters)
 
-`[-h headerRow]` - [Integer](https://t.ly/maKT#integer)
+`[-h headerRow]` - [Integer](arguments#integer)
 
 > The row the header is on
 > Default: 1st row
 > (A whole number)
 
-`[-s output]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s output]` - [SpreadSheet](arguments#spreadsheet)
 
 > Sheet to put the subset in
 > (A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use)
 
-`[-a groupByAttacker]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAttacker]` - [boolean](arguments#boolean)
 
 > Group the spy operations (left column) by attacker
 
@@ -12517,13 +12517,13 @@ Useful for finding who can participate in a spy blitz
 
 **Arguments:**
 
-`[nations]` - [NationList](https://t.ly/maKT#nationlist)
+`[nations]` - [NationList](arguments#nationlist)
 
 > Nations to list in the sheet
 > Defaults to the guild alliance
 > (A comma separated list of nations, alliances and filters)
 
-`[addColumns]` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`[addColumns]` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > A space separated list of columns to add to the sheet
 > Can include NationAttribute as placeholders in columns
@@ -12531,17 +12531,17 @@ Useful for finding who can participate in a spy blitz
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-`[-r requireXFreeOps]` - [Integer](https://t.ly/maKT#integer)
+`[-r requireXFreeOps]` - [Integer](arguments#integer)
 
 > Number of free espionage ops required
 > (A whole number)
 
-`[-s requireSpies]` - [Integer](https://t.ly/maKT#integer)
+`[-s requireSpies]` - [Integer](arguments#integer)
 
 > Number of spies required
 > (A whole number)
 
-`[-sheet sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-sheet sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -12558,40 +12558,40 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<defenders>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](https://t.ly/maKT#setoperation)
+`[allowedTypes=nuke,missile,ships,aircraft,tanks,spies]` - [Set&lt;Operation&gt;](arguments#setoperation)
 
 > Allowed spy operations
 > (A comma separated list of spy operation types)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
 > Force an update of all participant spy count
 
-`[-e checkEspionageSlots]` - [boolean](https://t.ly/maKT#boolean)
+`[-e checkEspionageSlots]` - [boolean](arguments#boolean)
 
 > Check the defensive spy slots
 
-`[-k prioritizeKills]` - [boolean](https://t.ly/maKT#boolean)
+`[-k prioritizeKills]` - [boolean](arguments#boolean)
 
 > Prioritize unit kills instead of damage
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-d maxDef=3]` - [Integer](https://t.ly/maKT#integer)
+`[-d maxDef=3]` - [Integer](arguments#integer)
 
 > Max Attackers to assign per defender
 > (A whole number)
 
-`[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`[-p prioritizeAlliances]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > Prioritize defenders in these alliances
 > (A comma separated list of alliances)
@@ -12615,28 +12615,28 @@ e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[dnrTopX]` - [Integer](https://t.ly/maKT#integer)
+`[dnrTopX]` - [Integer](arguments#integer)
 
 > Exclude nations in the top X alliances (or direct allies)
 > (A whole number)
 
-`[-l ignoreWithLootHistory]` - [boolean](https://t.ly/maKT#boolean)
+`[-l ignoreWithLootHistory]` - [boolean](arguments#boolean)
 
 > If nations with loot history are ignored
 
-`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](arguments#boolean)
 
 > If the alliance Do Not Raid settings are checked
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -12654,16 +12654,16 @@ Add `true` for the day-change argument to double the offensive op limit
 
 **Arguments:**
 
-`[sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[dayChange=false]` - [boolean](https://t.ly/maKT#boolean)
+`[dayChange=false]` - [boolean](arguments#boolean)
 
 > If the sheet is for attacks at day change
 
-`[filter=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[filter=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Only allow attacking these nations
 > (A comma separated list of nations, alliances and filters)
@@ -12682,25 +12682,25 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 **Arguments:**
 
-`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition1>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition2>` - [NationList](arguments#nationlist)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
-`[-t total]` - [boolean](https://t.ly/maKT#boolean)
+`[-t total]` - [boolean](arguments#boolean)
 
 > Graph the total spies instead of average per nation
 
-`[-b barGraph]` - [boolean](https://t.ly/maKT#boolean)
+`[-b barGraph]` - [boolean](arguments#boolean)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -12712,24 +12712,24 @@ Graph an alliance metric over time for two coalitions
 
 **Arguments:**
 
-`<metric>` - [AllianceMetric](https://t.ly/maKT#alliancemetric)
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
 
 > A locutus metric for alliances
 
-`<coalition1>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<coalition1>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<coalition2>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<coalition2>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -12741,22 +12741,22 @@ Compare the metric over time between multiple alliances
 
 **Arguments:**
 
-`<metric>` - [AllianceMetric](https://t.ly/maKT#alliancemetric)
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
 
 > A locutus metric for alliances
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -12768,28 +12768,28 @@ Prefix a column with `total:` to force a total
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<columns>` - [List&lt;String&gt;\[TextArea\]](https://t.ly/maKT#liststringtextarea)
+`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
 
 > The columns to have. See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 > (Multiple words or text separated by spaces
 > Use quotes for multi-word arguments)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-t useTotal]` - [boolean](https://t.ly/maKT#boolean)
+`[-t useTotal]` - [boolean](arguments#boolean)
 
 > Use the sum of each nation's attributes instead of the average
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -12804,41 +12804,41 @@ Get a ranking of alliances or nations by their resource production
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > The resources to rank production of
 > (A comma separated list of resource types)
 
-`[nationList]` - [NationList](https://t.ly/maKT#nationlist)
+`[nationList]` - [NationList](arguments#nationlist)
 
 > Nations to include in the ranking
 > (A comma separated list of nations, alliances and filters)
 
-`[-m ignoreMilitaryUpkeep]` - [boolean](https://t.ly/maKT#boolean)
+`[-m ignoreMilitaryUpkeep]` - [boolean](arguments#boolean)
 
-`[-t ignoreTradeBonus]` - [boolean](https://t.ly/maKT#boolean)
+`[-t ignoreTradeBonus]` - [boolean](arguments#boolean)
 
 > Exclude color trade bloc bonus
 
-`[-b ignoreNationBonus]` - [boolean](https://t.ly/maKT#boolean)
+`[-b ignoreNationBonus]` - [boolean](arguments#boolean)
 
 > Exclude the new nation bonus
 
-`[-n includeNegative]` - [boolean](https://t.ly/maKT#boolean)
+`[-n includeNegative]` - [boolean](arguments#boolean)
 
 > Include negative resource revenue
 
-`[-a listByNation]` - [boolean](https://t.ly/maKT#boolean)
+`[-a listByNation]` - [boolean](arguments#boolean)
 
 > Rank by nation instead of alliances
 
-`[-s listAverage]` - [boolean](https://t.ly/maKT#boolean)
+`[-s listAverage]` - [boolean](arguments#boolean)
 
 > Rank by average per nation instead of total per alliance
 
-`[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-u uploadFile]` - [boolean](arguments#boolean)
 
-`[-i includeInactive]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactive]` - [boolean](arguments#boolean)
 
 > Include inactive nations (2 days)
 
@@ -12852,20 +12852,20 @@ List the public resource imports or exports of a nation or alliance to other nat
 
 **Arguments:**
 
-`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<cutoffMs>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoffMs>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-i hideInflows]` - [boolean](https://t.ly/maKT#boolean)
+`[-i hideInflows]` - [boolean](arguments#boolean)
 
 > Do not show inflows
 
-`[-o hideOutflows]` - [boolean](https://t.ly/maKT#boolean)
+`[-o hideOutflows]` - [boolean](arguments#boolean)
 
 > Do not show outflows
 
@@ -12879,21 +12879,21 @@ Rank nations by an attribute
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`[-a groupByAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAlliance]` - [boolean](arguments#boolean)
 
-`[-r reverseOrder]` - [boolean](https://t.ly/maKT#boolean)
+`[-r reverseOrder]` - [boolean](arguments#boolean)
 
-`[-t total]` - [boolean](https://t.ly/maKT#boolean)
+`[-t total]` - [boolean](arguments#boolean)
 
 > Total value instead of average per nation
 
@@ -12907,18 +12907,18 @@ Create a graph of the radiation by turn
 
 **Arguments:**
 
-`<continents>` - [Set&lt;Continent&gt;](https://t.ly/maKT#setcontinent)
+`<continents>` - [Set&lt;Continent&gt;](arguments#setcontinent)
 
 > A comma separated list of continents, or `*`
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -12930,17 +12930,17 @@ Rank alliances by their new members over a timeframe
 
 **Arguments:**
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[topX=80]` - [int](https://t.ly/maKT#int)
+`[topX=80]` - [int](arguments#int)
 
 > Top X alliances to show in the ranking
 > (A whole number)
 
-`[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-u uploadFile]` - [boolean](arguments#boolean)
 
 
 ---
@@ -12950,17 +12950,17 @@ Generate a graph of average buy and sell trade price by day
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
-`<numDays>` - [int](https://t.ly/maKT#int)
+`<numDays>` - [int](arguments#int)
 
 > A whole number
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -12976,23 +12976,23 @@ e.g. How many nations, soldiers etc. are at each city
 
 **Arguments:**
 
-`<metric>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<metric>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition1>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition2>` - [NationList](arguments#nationlist)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
-`[-t total]` - [boolean](https://t.ly/maKT#boolean)
+`[-t total]` - [boolean](arguments#boolean)
 
 > Compare the sum of each nation's attribute in the coalition instead of average
 
@@ -13006,21 +13006,21 @@ Generate a bar char comparing the nation at each city count (tiering) between tw
 
 **Arguments:**
 
-`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition1>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition2>` - [NationList](arguments#nationlist)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-b barGraph]` - [boolean](https://t.ly/maKT#boolean)
+`[-b barGraph]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -13032,22 +13032,22 @@ Generate a graph of nation military levels by city count between two coalitions
 
 **Arguments:**
 
-`<coalition1>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition1>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<coalition2>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[-b buildings]` - [boolean](https://t.ly/maKT#boolean)
+`[-b buildings]` - [boolean](arguments#boolean)
 
 > Graph the average military buildings instead of units
 
@@ -13061,19 +13061,19 @@ Generate a graph of nation counts by score between two coalitions
 
 **Arguments:**
 
-`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition1>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition2>` - [NationList](arguments#nationlist)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -13086,25 +13086,25 @@ Nations which are applicants, in vacation mode or inactive (2 days) are excluded
 
 **Arguments:**
 
-`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition1>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition2>` - [NationList](arguments#nationlist)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
-`[-t total]` - [boolean](https://t.ly/maKT#boolean)
+`[-t total]` - [boolean](arguments#boolean)
 
 > Graph the total spies instead of average per nation
 
-`[-b barGraph]` - [boolean](https://t.ly/maKT#boolean)
+`[-b barGraph]` - [boolean](arguments#boolean)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -13116,39 +13116,39 @@ Generate a graph of nation military strength by score between two coalitions
 
 **Arguments:**
 
-`<coalition1>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition1>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<coalition2>` - [NationList](https://t.ly/maKT#nationlist)
+`<coalition2>` - [NationList](arguments#nationlist)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
-`[-n includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-n includeApplicants]` - [boolean](arguments#boolean)
 
-`[-a col1MMR]` - [MMRDouble](https://t.ly/maKT#mmrdouble)
+`[-a col1MMR]` - [MMRDouble](arguments#mmrdouble)
 
 > Use the score/strength of coalition 1 nations at specific military unit levels
 > (4 decimal numbers representing barracks, factory, hangar, drydock)
 
-`[-b col2MMR]` - [MMRDouble](https://t.ly/maKT#mmrdouble)
+`[-b col2MMR]` - [MMRDouble](arguments#mmrdouble)
 
 > Use the score/strength of coalition 2 nations at specific military unit levels
 > (4 decimal numbers representing barracks, factory, hangar, drydock)
 
-`[-c col1Infra]` - [Double](https://t.ly/maKT#double)
+`[-c col1Infra]` - [Double](arguments#double)
 
 > Use the score of coalition 1 nations at specific average infrastructure levels
 > (A decimal number)
 
-`[-d col2Infra]` - [Double](https://t.ly/maKT#double)
+`[-d col2Infra]` - [Double](arguments#double)
 
 > Use the score of coalition 2 nations at specific average infrastructure levels
 > (A decimal number)
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-v attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-v attachCsv]` - [boolean](arguments#boolean)
 
 
 ---
@@ -13158,7 +13158,7 @@ View the percent times an alliance counters in-game wars
 
 **Arguments:**
 
-`<alliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<alliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
@@ -13175,43 +13175,43 @@ War costs stats between two coalitions
 
 **Arguments:**
 
-`<coalition2>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<coalition2>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<timeStart>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<timeStart>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[timeEnd]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeEnd]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[-u ignoreUnits]` - [boolean](https://t.ly/maKT#boolean)
+`[-u ignoreUnits]` - [boolean](arguments#boolean)
 
-`[-i ignoreInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i ignoreInfra]` - [boolean](arguments#boolean)
 
-`[-c ignoreConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c ignoreConsumption]` - [boolean](arguments#boolean)
 
-`[-l ignoreLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l ignoreLoot]` - [boolean](arguments#boolean)
 
-`[-b ignoreBuildings]` - [boolean](https://t.ly/maKT#boolean)
+`[-b ignoreBuildings]` - [boolean](arguments#boolean)
 
-`[-id listWarIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-id listWarIds]` - [boolean](arguments#boolean)
 
 > Return a list of war ids
 
-`[-t showWarTypes]` - [boolean](https://t.ly/maKT#boolean)
+`[-t showWarTypes]` - [boolean](arguments#boolean)
 
 > Return a tally of war types
 
-`[-w allowedWarTypes]` - [Set&lt;WarType&gt;](https://t.ly/maKT#setwartype)
+`[-w allowedWarTypes]` - [Set&lt;WarType&gt;](arguments#setwartype)
 
 > A comma separated list of war declaration types
 
-`[-s allowedWarStatus]` - [Set&lt;WarStatus&gt;](https://t.ly/maKT#setwarstatus)
+`[-s allowedWarStatus]` - [Set&lt;WarStatus&gt;](arguments#setwarstatus)
 
 > A comma separated list of war statuses
 
-`[-a allowedAttackTypes]` - [Set&lt;AttackType&gt;](https://t.ly/maKT#setattacktype)
+`[-a allowedAttackTypes]` - [Set&lt;AttackType&gt;](arguments#setattacktype)
 
 > A comma separated list of attack types
 
@@ -13226,19 +13226,19 @@ War costs of a single war
 
 **Arguments:**
 
-`<war>` - [DBWar](https://t.ly/maKT#dbwar)
+`<war>` - [DBWar](arguments#dbwar)
 
 > A war id or url
 
-`[-u ignoreUnits]` - [boolean](https://t.ly/maKT#boolean)
+`[-u ignoreUnits]` - [boolean](arguments#boolean)
 
-`[-i ignoreInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i ignoreInfra]` - [boolean](arguments#boolean)
 
-`[-c ignoreConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c ignoreConsumption]` - [boolean](arguments#boolean)
 
-`[-l ignoreLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l ignoreLoot]` - [boolean](arguments#boolean)
 
-`[-b ignoreBuildings]` - [boolean](https://t.ly/maKT#boolean)
+`[-b ignoreBuildings]` - [boolean](arguments#boolean)
 
 
 ---
@@ -13250,82 +13250,82 @@ Rank war costs between two parties
 
 **Arguments:**
 
-`<timeStart>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<timeStart>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[timeEnd]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeEnd]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[coalition1=*]` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`[coalition1=*]` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`[coalition2]` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`[coalition2]` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`[-i excludeInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i excludeInfra]` - [boolean](arguments#boolean)
 
-`[-c excludeConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c excludeConsumption]` - [boolean](arguments#boolean)
 
-`[-l excludeLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l excludeLoot]` - [boolean](arguments#boolean)
 
-`[-b excludeBuildings]` - [boolean](https://t.ly/maKT#boolean)
+`[-b excludeBuildings]` - [boolean](arguments#boolean)
 
-`[-u excludeUnits]` - [boolean](https://t.ly/maKT#boolean)
+`[-u excludeUnits]` - [boolean](arguments#boolean)
 
-`[-t total]` - [boolean](https://t.ly/maKT#boolean)
+`[-t total]` - [boolean](arguments#boolean)
 
 > Return total war costs instead of average per war
 
-`[-p netProfit]` - [boolean](https://t.ly/maKT#boolean)
+`[-p netProfit]` - [boolean](arguments#boolean)
 
 > Rank by net profit
 
-`[-d damage]` - [boolean](https://t.ly/maKT#boolean)
+`[-d damage]` - [boolean](arguments#boolean)
 
 > Rank by damage
 
-`[-n netTotal]` - [boolean](https://t.ly/maKT#boolean)
+`[-n netTotal]` - [boolean](arguments#boolean)
 
 > Rank by net
 
-`[-g groupByAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-g groupByAlliance]` - [boolean](arguments#boolean)
 
 > Rank alliances
 
-`[-s scalePerCity]` - [boolean](https://t.ly/maKT#boolean)
+`[-s scalePerCity]` - [boolean](arguments#boolean)
 
 > Scale rankings by city count
 
-`[-kills unitKill]` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
+`[-kills unitKill]` - [MilitaryUnit](arguments#militaryunit)
 
 > Military unit name
 
-`[-deaths unitLoss]` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
+`[-deaths unitLoss]` - [MilitaryUnit](arguments#militaryunit)
 
-`[-attack attackType]` - [AttackType](https://t.ly/maKT#attacktype)
+`[-attack attackType]` - [AttackType](arguments#attacktype)
 
 > An attack type
 
-`[-wartype allowedWarTypes]` - [Set&lt;WarType&gt;](https://t.ly/maKT#setwartype)
+`[-wartype allowedWarTypes]` - [Set&lt;WarType&gt;](arguments#setwartype)
 
 > A comma separated list of war declaration types
 
-`[-status allowedWarStatuses]` - [Set&lt;WarStatus&gt;](https://t.ly/maKT#setwarstatus)
+`[-status allowedWarStatuses]` - [Set&lt;WarStatus&gt;](arguments#setwarstatus)
 
 > A comma separated list of war statuses
 
-`[-attacks allowedAttacks]` - [Set&lt;AttackType&gt;](https://t.ly/maKT#setattacktype)
+`[-attacks allowedAttacks]` - [Set&lt;AttackType&gt;](arguments#setattacktype)
 
 > A comma separated list of attack types
 
-`[-a onlyRankCoalition1]` - [boolean](https://t.ly/maKT#boolean)
+`[-a onlyRankCoalition1]` - [boolean](arguments#boolean)
 
-`[-r resource]` - [ResourceType](https://t.ly/maKT#resourcetype)
+`[-r resource]` - [ResourceType](arguments#resourcetype)
 
 > Rank the specific resource costs
 > (The name of a resource)
 
-`[-f uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-f uploadFile]` - [boolean](arguments#boolean)
 
 
 ---
@@ -13338,42 +13338,42 @@ Defaults to alliance ranking
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`[-o onlyOffensives]` - [boolean](https://t.ly/maKT#boolean)
+`[-o onlyOffensives]` - [boolean](arguments#boolean)
 
 > Only include offensive wars in the ranking
 
-`[-d onlyDefensives]` - [boolean](https://t.ly/maKT#boolean)
+`[-d onlyDefensives]` - [boolean](arguments#boolean)
 
 > Only include defensive wars in the ranking
 
-`[-n normalizePerMember]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalizePerMember]` - [boolean](arguments#boolean)
 
 > Rank the average wars per alliance member
 
-`[-i ignore2dInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i ignore2dInactives]` - [boolean](arguments#boolean)
 
 > Ignore inactive nations when determining alliance member counts
 
-`[-a rankByNation]` - [boolean](https://t.ly/maKT#boolean)
+`[-a rankByNation]` - [boolean](arguments#boolean)
 
 > Rank by nation instead of alliance
 
-`[-t warType]` - [WarType](https://t.ly/maKT#wartype)
+`[-t warType]` - [WarType](arguments#wartype)
 
 > Only rank these war types
 > (A war declaration type)
 
-`[-s statuses]` - [Set&lt;WarStatus&gt;](https://t.ly/maKT#setwarstatus)
+`[-s statuses]` - [Set&lt;WarStatus&gt;](arguments#setwarstatus)
 
 > Only rank wars with these statuses
 > (A comma separated list of war statuses)
@@ -13388,13 +13388,13 @@ Generate ranking of war status by Alliance
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<defenders>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
@@ -13409,13 +13409,13 @@ Generate ranking of war status by Nation
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<defenders>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<defenders>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
@@ -13430,16 +13430,16 @@ Display a graph of the number of attacks by the specified nations per day over a
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[cutoff]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[cutoff]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > Period of time to graph
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[allowedTypes]` - [Set&lt;AttackType&gt;](https://t.ly/maKT#setattacktype)
+`[allowedTypes]` - [Set&lt;AttackType&gt;](arguments#setattacktype)
 
 > Restrict to a list of attack types
 > (A comma separated list of attack types)
@@ -13454,41 +13454,41 @@ War costs between two coalitions over a time period
 
 **Arguments:**
 
-`<coalition1>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<coalition1>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<coalition2>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<coalition2>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`<timeStart>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<timeStart>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[timeEnd]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[timeEnd]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[-u ignoreUnits]` - [boolean](https://t.ly/maKT#boolean)
+`[-u ignoreUnits]` - [boolean](arguments#boolean)
 
-`[-i ignoreInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i ignoreInfra]` - [boolean](arguments#boolean)
 
-`[-c ignoreConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c ignoreConsumption]` - [boolean](arguments#boolean)
 
-`[-l ignoreLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l ignoreLoot]` - [boolean](arguments#boolean)
 
-`[-b ignoreBuildings]` - [boolean](https://t.ly/maKT#boolean)
+`[-b ignoreBuildings]` - [boolean](arguments#boolean)
 
-`[-id listWarIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-id listWarIds]` - [boolean](arguments#boolean)
 
-`[-t showWarTypes]` - [boolean](https://t.ly/maKT#boolean)
+`[-t showWarTypes]` - [boolean](arguments#boolean)
 
-`[-w allowedWarTypes]` - [Set&lt;WarType&gt;](https://t.ly/maKT#setwartype)
+`[-w allowedWarTypes]` - [Set&lt;WarType&gt;](arguments#setwartype)
 
 > A comma separated list of war declaration types
 
-`[-s allowedWarStatus]` - [Set&lt;WarStatus&gt;](https://t.ly/maKT#setwarstatus)
+`[-s allowedWarStatus]` - [Set&lt;WarStatus&gt;](arguments#setwarstatus)
 
 > A comma separated list of war statuses
 
-`[-a allowedAttackTypes]` - [Set&lt;AttackType&gt;](https://t.ly/maKT#setattacktype)
+`[-a allowedAttackTypes]` - [Set&lt;AttackType&gt;](arguments#setattacktype)
 
 > A comma separated list of attack types
 
@@ -13501,9 +13501,9 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Arguments:**
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -13517,22 +13517,22 @@ If a tax base is set for the nation or alliance then only the portion within mem
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[baseTaxRate]` - [TaxRate](https://t.ly/maKT#taxrate)
+`[baseTaxRate]` - [TaxRate](arguments#taxrate)
 
 > Set to 0/0 to include all taxes
 > (A tax rate in the form of `money/rss`)
 
-`[startDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[startDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[endDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[endDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -13549,7 +13549,7 @@ View a nation's taxability, in-game tax rate, and internal tax-rate
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -13565,7 +13565,7 @@ Note: this command does set nations brackets. See: `/tax setNationBracketAuto` a
 
 **Arguments:**
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -13582,17 +13582,17 @@ Get a sheet of a nation tax deposits over a period
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[startDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[startDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[endDate]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[endDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -13609,13 +13609,13 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 **Arguments:**
 
-`[nations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to set tax brackets for
 > If not specified, all nations in the alliance will be used
 > (A comma separated list of nations, alliances and filters)
 
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
+`[-p ping]` - [boolean](arguments#boolean)
 
 > Ping users if their brackets are modified
 
@@ -13643,11 +13643,11 @@ Dummy command. No output
 
 **Arguments:**
 
-`<colors>` - [Set&lt;NationColor&gt;](https://t.ly/maKT#setnationcolor)
+`<colors>` - [Set&lt;NationColor&gt;](arguments#setnationcolor)
 
 > TODO CM REF
 
-`<filter>` - [Predicate&lt;NationColor&gt;](https://t.ly/maKT#predicatenationcolor)
+`<filter>` - [Predicate&lt;NationColor&gt;](arguments#predicatenationcolor)
 
 
 ---
@@ -13659,17 +13659,17 @@ Only resources sold for $0 or food bought for cash are accepted
 
 **Arguments:**
 
-`<receiver>` - [DBNation](https://t.ly/maKT#dbnation)
+`<receiver>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[amount]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[amount]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`[-a useLogin]` - [boolean](https://t.ly/maKT#boolean)
+`[-a useLogin]` - [boolean](arguments#boolean)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -13684,7 +13684,7 @@ Get the average trade price of resources over a period of time
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Time to average over (from today)
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
@@ -13697,19 +13697,19 @@ Generate a graph comparing market values of two resource amounts by day
 
 **Arguments:**
 
-`<stockpile1>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<stockpile1>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`<stockpile2>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<stockpile2>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
-`<numDays>` - [int](https://t.ly/maKT#int)
+`<numDays>` - [int](arguments#int)
 
 > A whole number
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -13724,41 +13724,41 @@ Get a ranking of alliances or nations by their resource production
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > The resources to rank production of
 > (A comma separated list of resource types)
 
-`[nationList]` - [NationList](https://t.ly/maKT#nationlist)
+`[nationList]` - [NationList](arguments#nationlist)
 
 > Nations to include in the ranking
 > (A comma separated list of nations, alliances and filters)
 
-`[-m ignoreMilitaryUpkeep]` - [boolean](https://t.ly/maKT#boolean)
+`[-m ignoreMilitaryUpkeep]` - [boolean](arguments#boolean)
 
-`[-t ignoreTradeBonus]` - [boolean](https://t.ly/maKT#boolean)
+`[-t ignoreTradeBonus]` - [boolean](arguments#boolean)
 
 > Exclude color trade bloc bonus
 
-`[-b ignoreNationBonus]` - [boolean](https://t.ly/maKT#boolean)
+`[-b ignoreNationBonus]` - [boolean](arguments#boolean)
 
 > Exclude the new nation bonus
 
-`[-n includeNegative]` - [boolean](https://t.ly/maKT#boolean)
+`[-n includeNegative]` - [boolean](arguments#boolean)
 
 > Include negative resource revenue
 
-`[-a listByNation]` - [boolean](https://t.ly/maKT#boolean)
+`[-a listByNation]` - [boolean](arguments#boolean)
 
 > Rank by nation instead of alliances
 
-`[-s listAverage]` - [boolean](https://t.ly/maKT#boolean)
+`[-s listAverage]` - [boolean](arguments#boolean)
 
 > Rank by average per nation instead of total per alliance
 
-`[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-u uploadFile]` - [boolean](arguments#boolean)
 
-`[-i includeInactive]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactive]` - [boolean](arguments#boolean)
 
 > Include inactive nations (2 days)
 
@@ -13770,24 +13770,24 @@ List nations who have bought and sold the most of a resource over a period
 
 **Arguments:**
 
-`<type>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<type>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[buyOrSell]` - [String](https://t.ly/maKT#string)
+`[buyOrSell]` - [String](arguments#string)
 
 > A single line of text
 
-`[-a groupByAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAlliance]` - [boolean](arguments#boolean)
 
 > Group rankings by each nation's current alliance
 
-`[-p includeMoneyTrades]` - [boolean](https://t.ly/maKT#boolean)
+`[-p includeMoneyTrades]` - [boolean](arguments#boolean)
 
 > Include trades done outside of standard market prices
 
@@ -13804,7 +13804,7 @@ Get the margin between buy and sell for each resource
 
 **Arguments:**
 
-`[-p usePercent]` - [boolean](https://t.ly/maKT#boolean)
+`[-p usePercent]` - [boolean](arguments#boolean)
 
 > Display the margin percent instead of absolute difference
 
@@ -13816,17 +13816,17 @@ Generate a graph of average trade buy and sell margin by day
 
 **Arguments:**
 
-`<numDays>` - [int](https://t.ly/maKT#int)
+`<numDays>` - [int](arguments#int)
 
 > A whole number
 
-`[percent=true]` - [boolean](https://t.ly/maKT#boolean)
+`[percent=true]` - [boolean](arguments#boolean)
 
 > Use the margin percent instead of absolute difference
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -13842,18 +13842,18 @@ Money trades are selling resources for close to $0 or buying for very large mone
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-f forceUpdate]` - [boolean](https://t.ly/maKT#boolean)
+`[-f forceUpdate]` - [boolean](arguments#boolean)
 
-`[-a addBalance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a addBalance]` - [boolean](arguments#boolean)
 
 > Return a deposits add command for each grouping
 
@@ -13865,45 +13865,45 @@ Create a bot trade offer on discord for buying a resource
 
 **Arguments:**
 
-`<resource>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<resource>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
-`<quantity>` - [Long](https://t.ly/maKT#long)
+`<quantity>` - [Long](arguments#long)
 
 > The quantity of the resource you are receiving
 > (A whole number)
 
-`[-minPPU minPPU]` - [Integer](https://t.ly/maKT#integer)
+`[-minPPU minPPU]` - [Integer](arguments#integer)
 
 > The minimum price per unit you are exchanging for
 > (A whole number)
 
-`[-maxPPU maxPPU]` - [Integer](https://t.ly/maKT#integer)
+`[-maxPPU maxPPU]` - [Integer](arguments#integer)
 
 > The maximum price per unit you are exchanging for
 > (A whole number)
 
-`[-n negotiable]` - [Boolean](https://t.ly/maKT#boolean)
+`[-n negotiable]` - [Boolean](arguments#boolean)
 
 > If prices are negotiable
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > When the offer is no longer available
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`[-x exchangeFor]` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > The resources you will exchange for
 > (A comma separated list of resource types)
 
-`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The equivalent price per unit you will accept for each resource
 > (A comma separated list of resources and their amounts)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -13917,22 +13917,22 @@ List the bot offers nations have on discord for you buying a given resource
 
 **Arguments:**
 
-`<youBuy>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<youBuy>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
-`[youProvide=MONEY]` - [ResourceType](https://t.ly/maKT#resourcetype)
+`[youProvide=MONEY]` - [ResourceType](arguments#resourcetype)
 
-`[allowedTraders]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[allowedTraders]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-l sortByLowestMinPrice]` - [boolean](https://t.ly/maKT#boolean)
+`[-l sortByLowestMinPrice]` - [boolean](arguments#boolean)
 
 > Sort the offers by the lowest minimum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
 
-`[-h sortByLowestMaxPrice]` - [boolean](https://t.ly/maKT#boolean)
+`[-h sortByLowestMaxPrice]` - [boolean](arguments#boolean)
 
 > Sort the offers by the lowest maximum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
@@ -13948,17 +13948,17 @@ Delete one of your bot trade offers on discord
 
 **Arguments:**
 
-`[deleteResource]` - [ResourceType](https://t.ly/maKT#resourcetype)
+`[deleteResource]` - [ResourceType](arguments#resourcetype)
 
 > The resource you want to remove all your offers of
 > (The name of a resource)
 
-`[buyOrSell]` - [String](https://t.ly/maKT#string)
+`[buyOrSell]` - [String](arguments#string)
 
 > Remove BUYING or SELLING of that resource
 > (A single line of text)
 
-`[-i deleteId]` - [Integer](https://t.ly/maKT#integer)
+`[-i deleteId]` - [Integer](arguments#integer)
 
 > The offer id you want to delete
 > (A whole number)
@@ -13974,7 +13974,7 @@ View the details of a bot trade offer on discord
 
 **Arguments:**
 
-`<offerId>` - [int](https://t.ly/maKT#int)
+`<offerId>` - [int](arguments#int)
 
 > The id of a trade offer
 > (A whole number)
@@ -14001,45 +14001,45 @@ Create a bot trade offer on discord for selling a resource
 
 **Arguments:**
 
-`<resource>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<resource>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
-`<quantity>` - [Long](https://t.ly/maKT#long)
+`<quantity>` - [Long](arguments#long)
 
 > The quantity of the resource you are sending
 > (A whole number)
 
-`[-minPPU minPPU]` - [Integer](https://t.ly/maKT#integer)
+`[-minPPU minPPU]` - [Integer](arguments#integer)
 
 > The minimum price per unit you are exchanging for
 > (A whole number)
 
-`[-maxPPU maxPPU]` - [Integer](https://t.ly/maKT#integer)
+`[-maxPPU maxPPU]` - [Integer](arguments#integer)
 
 > The maximum price per unit you are exchanging for
 > (A whole number)
 
-`[-n negotiable]` - [Boolean](https://t.ly/maKT#boolean)
+`[-n negotiable]` - [Boolean](arguments#boolean)
 
 > If prices are negotiable
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > When the offer is no longer available
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`[-x exchangeFor]` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > The resources you will exchange for
 > (A comma separated list of resource types)
 
-`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The equivalent price per unit you will accept for each resource
 > (A comma separated list of resources and their amounts)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14053,22 +14053,22 @@ List the bot offers nations have on discord for you selling a given resource
 
 **Arguments:**
 
-`<youSell>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<youSell>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
-`[youReceive=MONEY]` - [ResourceType](https://t.ly/maKT#resourcetype)
+`[youReceive=MONEY]` - [ResourceType](arguments#resourcetype)
 
-`[allowedTraders]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[allowedTraders]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-l sortByLowestMinPrice]` - [boolean](https://t.ly/maKT#boolean)
+`[-l sortByLowestMinPrice]` - [boolean](arguments#boolean)
 
 > Sort the offers by the lowest minimum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
 
-`[-h sortByLowestMaxPrice]` - [boolean](https://t.ly/maKT#boolean)
+`[-h sortByLowestMaxPrice]` - [boolean](arguments#boolean)
 
 > Sort the offers by the lowest maximum offer price
 > Comparison prices for resources are converted to weekly average cash equivalent
@@ -14084,46 +14084,46 @@ Update one of your bot trade offers on discord
 
 **Arguments:**
 
-`<offerId>` - [int](https://t.ly/maKT#int)
+`<offerId>` - [int](arguments#int)
 
 > The id of your trade offer
 > (A whole number)
 
-`<quantity>` - [Long](https://t.ly/maKT#long)
+`<quantity>` - [Long](arguments#long)
 
 > The quantity of the resource you are exchanging
 > (A whole number)
 
-`[-minPPU minPPU]` - [Integer](https://t.ly/maKT#integer)
+`[-minPPU minPPU]` - [Integer](arguments#integer)
 
 > The minimum price per unit you are exchanging for
 > (A whole number)
 
-`[-maxPPU maxPPU]` - [Integer](https://t.ly/maKT#integer)
+`[-maxPPU maxPPU]` - [Integer](arguments#integer)
 
 > The maximum price per unit you are exchanging for
 > (A whole number)
 
-`[-n negotiable]` - [Boolean](https://t.ly/maKT#boolean)
+`[-n negotiable]` - [Boolean](arguments#boolean)
 
 > If prices are negotiable
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > When the offer is no longer available
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-x exchangeFor]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`[-x exchangeFor]` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > The resources you will accept in return
 > (A comma separated list of resource types)
 
-`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The equivalent price per unit you will accept for each resource
 > (A comma separated list of resources and their amounts)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14147,17 +14147,17 @@ Generate a graph of average buy and sell trade price by day
 
 **Arguments:**
 
-`<resources>` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`<resources>` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
-`<numDays>` - [int](https://t.ly/maKT#int)
+`<numDays>` - [int](arguments#int)
 
 > A whole number
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14172,11 +14172,11 @@ View an accumulation of all the net trades nations have made over a time period
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
@@ -14191,20 +14191,20 @@ View an accumulation of all the net trades a nation made, grouped by nation.
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-a groupByAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-a groupByAlliance]` - [boolean](arguments#boolean)
 
 > Group by alliance instead of nation
 
-`[-u uploadFile]` - [boolean](https://t.ly/maKT#boolean)
+`[-u uploadFile]` - [boolean](arguments#boolean)
 
 
 ---
@@ -14214,15 +14214,15 @@ Generate a graph of average trade buy and sell total by day
 
 **Arguments:**
 
-`<numDays>` - [int](https://t.ly/maKT#int)
+`<numDays>` - [int](arguments#int)
 
 > A whole number
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
-`[-r resources]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`[-r resources]` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
@@ -14238,7 +14238,7 @@ Credits are grouped by 10,000, food by 10, everything else is actual price
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Date to start from
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
@@ -14256,23 +14256,23 @@ Show the total market value of resource amounts
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`[-n normalize]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalize]` - [boolean](arguments#boolean)
 
 > Remove negative amounts and return the scaled resource amounts of equivalent value
 
-`[-b useBuyPrice]` - [boolean](https://t.ly/maKT#boolean)
+`[-b useBuyPrice]` - [boolean](arguments#boolean)
 
 > Use the average buying price
 
-`[-s useSellPrice]` - [boolean](https://t.ly/maKT#boolean)
+`[-s useSellPrice]` - [boolean](arguments#boolean)
 
 > Use the average selling price
 
-`[-t convertType]` - [ResourceType](https://t.ly/maKT#resourcetype)
+`[-t convertType]` - [ResourceType](arguments#resourcetype)
 
 > Show total value in a resource instead of money
 > (The name of a resource)
@@ -14295,15 +14295,15 @@ Generate a graph of average trade buy and sell volume by day
 
 **Arguments:**
 
-`<numDays>` - [int](https://t.ly/maKT#int)
+`<numDays>` - [int](arguments#int)
 
 > A whole number
 
-`[-j attachJson]` - [boolean](https://t.ly/maKT#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
-`[-c attachCsv]` - [boolean](https://t.ly/maKT#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
-`[-r resources]` - [List&lt;ResourceType&gt;](https://t.ly/maKT#listresourcetype)
+`[-r resources]` - [List&lt;ResourceType&gt;](arguments#listresourcetype)
 
 > A comma separated list of resource types
 
@@ -14321,59 +14321,59 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 **Arguments:**
 
-`<sheet>` - [TransferSheet](https://t.ly/maKT#transfersheet)
+`<sheet>` - [TransferSheet](arguments#transfersheet)
 
 > A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource
 
-`<depositType>` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+`<depositType>` - [DepositTypeInfo](arguments#deposittypeinfo)
 
 > A DepositType optionally with a value and a city tag
 
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n depositsAccount]` - [DBNation](arguments#dbnation)
 
 > The nation account to deduct from
 > (nation id, name or url)
 
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-a useAllianceBank]` - [DBAlliance](arguments#dballiance)
 
 > The alliance bank to send from
 > Defaults to the offshore
 > (An alliance name id or url)
 
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-o useOffshoreAccount]` - [DBAlliance](arguments#dballiance)
 
 > The alliance account to deduct from
 > Alliance must be registered to this guild
 > Defaults to all the alliances of this guild
 > (An alliance name id or url)
 
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-t taxAccount]` - [TaxBracket](arguments#taxbracket)
 
 > The tax account to deduct from
 > (A tax id or url)
 
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+`[-ta existingTaxAccount]` - [boolean](arguments#boolean)
 
 > Deduct from the receiver's tax bracket account
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Have the transfer ignored from nation holdings after a timeframe
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
+`[-m convertToMoney]` - [boolean](arguments#boolean)
 
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+`[-em escrow_mode]` - [EscrowMode](arguments#escrowmode)
 
 > The mode for escrowing funds (e.g. if the receiver is blockaded)
 > Defaults to never
 > (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
 
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+`[-b bypassChecks]` - [boolean](arguments#boolean)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-k key]` - [UUID](https://t.ly/maKT#uuid)
+`[-k key]` - [UUID](arguments#uuid)
 
 > Universally Unique IDentifier
 
@@ -14388,39 +14388,39 @@ Send from your alliance offshore account to another account (internal transfer)
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://t.ly/maKT#mapresourcetype-doublealliancedepositlimit)
+`<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetype-doublealliancedepositlimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
-`<receiver>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`<receiver>` - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)
 
 > A nation or alliance name, url or id, or a guild id
 
-`[receiverGuild]` - [Guild](https://t.ly/maKT#guild)
+`[receiverGuild]` - [Guild](arguments#guild)
 
 > The guild to send to
 > Else it will use the guild of the receiver
 > (A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>)
 
-`[receiverAlliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[receiverAlliance]` - [DBAlliance](arguments#dballiance)
 
 > The alliance to send to
 > Else it will use the alliance of the receiver
 > (An alliance name id or url)
 
-`[senderAlliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[senderAlliance]` - [DBAlliance](arguments#dballiance)
 
 > The alliance to send from
 > Else it will use the alliance of the sender
 > (An alliance name id or url)
 
-`[senderNation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[senderNation]` - [DBNation](arguments#dbnation)
 
 > The nation to send from
 > Else it will use the nation of the sender
 > (nation id, name or url)
 
-`[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
+`[-f confirm]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14433,33 +14433,33 @@ Send from your nation's deposits) to another account (internal transfer
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://t.ly/maKT#mapresourcetype-doublealliancedepositlimit)
+`<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetype-doublealliancedepositlimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
-`<receiver>` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`<receiver>` - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)
 
 > A nation or alliance name, url or id, or a guild id
 
-`[receiverGuild]` - [Guild](https://t.ly/maKT#guild)
+`[receiverGuild]` - [Guild](arguments#guild)
 
 > The guild to send to
 > Else it will use the guild of the receiver
 > (A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>)
 
-`[receiverAlliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[receiverAlliance]` - [DBAlliance](arguments#dballiance)
 
 > The alliance to send to
 > Else it will use the alliance of the receiver
 > (An alliance name id or url)
 
-`[senderAlliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[senderAlliance]` - [DBAlliance](arguments#dballiance)
 
 > The alliance to send from
 > Else it will use the alliance of the sender
 > (An alliance name id or url)
 
-`[-f confirm]` - [boolean](https://t.ly/maKT#boolean)
+`[-f confirm]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14473,17 +14473,17 @@ Optionally specify warchest and offshoring account
 
 **Arguments:**
 
-`[to]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[to]` - [DBAlliance](arguments#dballiance)
 
 > Offshore alliance to send funds to
 > (An alliance name id or url)
 
-`[warchest={}]` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`[warchest={}]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The amount of resources to keep in the bank
 > (A comma separated list of resources and their amounts)
 
-`[account]` - [NationOrAllianceOrGuild](https://t.ly/maKT#nationorallianceorguild)
+`[account]` - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)
 
 > The account to offshore with (defaults to the sender alliance)
 > (A nation or alliance name, url or id, or a guild id)
@@ -14501,74 +14501,74 @@ Disburse raw resources needed to operate cities
 
 **Arguments:**
 
-`<nationList>` - [NationList](https://t.ly/maKT#nationlist)
+`<nationList>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<daysDefault>` - [double](https://t.ly/maKT#double)
+`<daysDefault>` - [double](arguments#double)
 
 > Days of operation to send
 > (A decimal number)
 
-`[depositType=#tax]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+`[depositType=#tax]` - [DepositTypeInfo](arguments#deposittypeinfo)
 
 > The transfer note
 > Use `#IGNORE` to not deduct from deposits
 > (A DepositType optionally with a value and a city tag)
 
-`[-d noDailyCash]` - [boolean](https://t.ly/maKT#boolean)
+`[-d noDailyCash]` - [boolean](arguments#boolean)
 
 > Do not send money below the daily login bonus
 
-`[-c noCash]` - [boolean](https://t.ly/maKT#boolean)
+`[-c noCash]` - [boolean](arguments#boolean)
 
 > Do not send ANY money
 
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n depositsAccount]` - [DBNation](arguments#dbnation)
 
 > The nation account to deduct from
 > (nation id, name or url)
 
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-a useAllianceBank]` - [DBAlliance](arguments#dballiance)
 
 > The alliance bank to send from
 > Defaults to the offshore
 > (An alliance name id or url)
 
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-o useOffshoreAccount]` - [DBAlliance](arguments#dballiance)
 
 > The alliance account to deduct from
 > Alliance must be registered to this guild
 > Defaults to all the alliances of this guild
 > (An alliance name id or url)
 
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-t taxAccount]` - [TaxBracket](arguments#taxbracket)
 
 > The tax account to deduct from
 > (A tax id or url)
 
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+`[-ta existingTaxAccount]` - [boolean](arguments#boolean)
 
 > Deduct from the receiver's tax bracket account
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Have the transfer ignored from nation holdings after a timeframe
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
+`[-m convertToMoney]` - [boolean](arguments#boolean)
 
 > Have the transfer valued as cash in nation holdings
 
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+`[-em escrow_mode]` - [EscrowMode](arguments#escrowmode)
 
 > The mode for escrowing funds (e.g. if the receiver is blockaded)
 > Defaults to never
 > (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
 
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+`[-b bypassChecks]` - [boolean](arguments#boolean)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14582,71 +14582,71 @@ Transfer from the alliance bank (alliance deposits)
 
 **Arguments:**
 
-`<receiver>` - [NationOrAlliance](https://t.ly/maKT#nationoralliance)
+`<receiver>` - [NationOrAlliance](arguments#nationoralliance)
 
 > A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
 
-`<transfer>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](https://t.ly/maKT#mapresourcetype-doublealliancedepositlimit)
+`<transfer>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetype-doublealliancedepositlimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
-`<depositType>` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+`<depositType>` - [DepositTypeInfo](arguments#deposittypeinfo)
 
 > A DepositType optionally with a value and a city tag
 
-`[-n nationAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n nationAccount]` - [DBNation](arguments#dbnation)
 
 > The nation account to deduct from
 > (nation id, name or url)
 
-`[-a senderAlliance]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-a senderAlliance]` - [DBAlliance](arguments#dballiance)
 
 > The alliance bank to send from
 > Defaults to the offshore
 > (An alliance name id or url)
 
-`[-o allianceAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-o allianceAccount]` - [DBAlliance](arguments#dballiance)
 
 > The alliance account to deduct from
 > Alliance must be registered to this guild
 > Defaults to all the alliances of this guild
 > (An alliance name id or url)
 
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-t taxAccount]` - [TaxBracket](arguments#taxbracket)
 
 > The tax account to deduct from
 > (A tax id or url)
 
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+`[-ta existingTaxAccount]` - [boolean](arguments#boolean)
 
 > Deduct from the receiver's tax bracket account
 
-`[-m onlyMissingFunds]` - [boolean](https://t.ly/maKT#boolean)
+`[-m onlyMissingFunds]` - [boolean](arguments#boolean)
 
 > Only send funds the receiver is lacking from the amount
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Have the transfer ignored from nation holdings after a timeframe
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-g token]` - [UUID](https://t.ly/maKT#uuid)
+`[-g token]` - [UUID](arguments#uuid)
 
 > Universally Unique IDentifier
 
-`[-c convertCash]` - [boolean](https://t.ly/maKT#boolean)
+`[-c convertCash]` - [boolean](arguments#boolean)
 
 > Transfer valued at cash equivalent in nation holdings
 
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+`[-em escrow_mode]` - [EscrowMode](arguments#escrowmode)
 
 > The mode for escrowing funds (e.g. if the receiver is blockaded)
 > Defaults to never
 > (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
 
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+`[-b bypassChecks]` - [boolean](arguments#boolean)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14659,67 +14659,67 @@ Withdraw from the alliance bank (your deposits)
 
 **Arguments:**
 
-`<transfer>` - [Map&lt;ResourceType, Double&gt;\[NationDepositLimit\]](https://t.ly/maKT#mapresourcetype-doublenationdepositlimit)
+`<transfer>` - [Map&lt;ResourceType, Double&gt;\[NationDepositLimit\]](arguments#mapresourcetype-doublenationdepositlimit)
 
 > A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
 
-`[depositType=#deposit]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+`[depositType=#deposit]` - [DepositTypeInfo](arguments#deposittypeinfo)
 
 > A DepositType optionally with a value and a city tag
 
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n depositsAccount]` - [DBNation](arguments#dbnation)
 
 > The nation account to deduct from
 > (nation id, name or url)
 
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-a useAllianceBank]` - [DBAlliance](arguments#dballiance)
 
 > The alliance bank to send from
 > Defaults to the offshore
 > (An alliance name id or url)
 
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-o useOffshoreAccount]` - [DBAlliance](arguments#dballiance)
 
 > The alliance account to deduct from
 > Alliance must be registered to this guild
 > Defaults to all the alliances of this guild
 > (An alliance name id or url)
 
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-t taxAccount]` - [TaxBracket](arguments#taxbracket)
 
 > The tax account to deduct from
 > (A tax id or url)
 
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+`[-ta existingTaxAccount]` - [boolean](arguments#boolean)
 
 > Deduct from the receiver's tax bracket account
 
-`[-m onlyMissingFunds]` - [boolean](https://t.ly/maKT#boolean)
+`[-m onlyMissingFunds]` - [boolean](arguments#boolean)
 
 > Only send funds the receiver is lacking from the amount
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Have the transfer ignored from nation holdings after a timeframe
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-g token]` - [UUID](https://t.ly/maKT#uuid)
+`[-g token]` - [UUID](arguments#uuid)
 
 > Universally Unique IDentifier
 
-`[-c convertCash]` - [boolean](https://t.ly/maKT#boolean)
+`[-c convertCash]` - [boolean](arguments#boolean)
 
 > Transfer valued at cash equivalent in nation holdings
 
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+`[-em escrow_mode]` - [EscrowMode](arguments#escrowmode)
 
 > The mode for escrowing funds (e.g. if the receiver is blockaded)
 > Defaults to never
 > (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
 
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+`[-b bypassChecks]` - [boolean](arguments#boolean)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14732,72 +14732,72 @@ Transfer the missing resource amounts per city to a list of nations
 
 **Arguments:**
 
-`<nations>` - [NationList](https://t.ly/maKT#nationlist)
+`<nations>` - [NationList](arguments#nationlist)
 
 > A comma separated list of nations, alliances and filters
 
-`<resourcesPerCity>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<resourcesPerCity>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > The resources each nation needs for each city
 > Only resources they are missing is sent
 > (A comma separated list of resources and their amounts)
 
-`[note]` - [DepositTypeInfo](https://t.ly/maKT#deposittypeinfo)
+`[note]` - [DepositTypeInfo](arguments#deposittypeinfo)
 
 > The transfer note to use
 > Defaults to `#WARCHEST`
 > (A DepositType optionally with a value and a city tag)
 
-`[-s skipStockpile]` - [boolean](https://t.ly/maKT#boolean)
+`[-s skipStockpile]` - [boolean](arguments#boolean)
 
 > Do not check nation stockpile
 > Sends the full amount of resources to each nation
 
-`[-n depositsAccount]` - [DBNation](https://t.ly/maKT#dbnation)
+`[-n depositsAccount]` - [DBNation](arguments#dbnation)
 
 > The nation account to deduct from
 > (nation id, name or url)
 
-`[-a useAllianceBank]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-a useAllianceBank]` - [DBAlliance](arguments#dballiance)
 
 > The alliance bank to send from
 > Defaults to the offshore
 > (An alliance name id or url)
 
-`[-o useOffshoreAccount]` - [DBAlliance](https://t.ly/maKT#dballiance)
+`[-o useOffshoreAccount]` - [DBAlliance](arguments#dballiance)
 
 > The alliance account to deduct from
 > Alliance must be registered to this guild
 > Defaults to all the alliances of this guild
 > (An alliance name id or url)
 
-`[-t taxAccount]` - [TaxBracket](https://t.ly/maKT#taxbracket)
+`[-t taxAccount]` - [TaxBracket](arguments#taxbracket)
 
 > The tax account to deduct from
 > (A tax id or url)
 
-`[-ta existingTaxAccount]` - [boolean](https://t.ly/maKT#boolean)
+`[-ta existingTaxAccount]` - [boolean](arguments#boolean)
 
 > Deduct from the receiver's tax bracket account
 
-`[-e expire]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-e expire]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > Have the transfer ignored from nation holdings after a timeframe
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
-`[-m convertToMoney]` - [boolean](https://t.ly/maKT#boolean)
+`[-m convertToMoney]` - [boolean](arguments#boolean)
 
 > Have the transfer valued as cash in nation holdings
 
-`[-em escrow_mode]` - [EscrowMode](https://t.ly/maKT#escrowmode)
+`[-em escrow_mode]` - [EscrowMode](arguments#escrowmode)
 
 > The mode for escrowing funds (e.g. if the receiver is blockaded)
 > Defaults to never
 > (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
 
-`[-b bypassChecks]` - [boolean](https://t.ly/maKT#boolean)
+`[-b bypassChecks]` - [boolean](arguments#boolean)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -14812,7 +14812,7 @@ Approve a pending treaty from an alliance
 
 **Arguments:**
 
-`<senders>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > Alliance that sent the treaty
 > (A comma separated list of alliances)
@@ -14829,7 +14829,7 @@ Cancel a treaty in-game
 
 **Arguments:**
 
-`<senders>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The other alliance the treaty is with
 > (A comma separated list of alliances)
@@ -14849,7 +14849,7 @@ Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of 
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 
@@ -14861,20 +14861,20 @@ Send a treaty to an alliance
 
 **Arguments:**
 
-`<receiver>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<receiver>` - [DBAlliance](arguments#dballiance)
 
 > Alliance to send treaty to
 > (An alliance name id or url)
 
-`<type>` - [TreatyType](https://t.ly/maKT#treatytype)
+`<type>` - [TreatyType](arguments#treatytype)
 
 > An in-game treaty type
 
-`<days>` - [int](https://t.ly/maKT#int)
+`<days>` - [int](arguments#int)
 
 > A whole number
 
-`[message]` - [String](https://t.ly/maKT#string)
+`[message]` - [String](arguments#string)
 
 > A single line of text
 
@@ -14892,11 +14892,11 @@ Get the cost of military units and their upkeep
 
 **Arguments:**
 
-`<units>` - [Map&lt;MilitaryUnit, Long&gt;](https://t.ly/maKT#mapmilitaryunit-long)
+`<units>` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
 
 > A comma separated list of units and their amounts
 
-`[wartime]` - [Boolean](https://t.ly/maKT#boolean)
+`[wartime]` - [Boolean](arguments#boolean)
 
 > Show the upkeep during war time
 
@@ -14910,15 +14910,15 @@ Get the military unit count history (dates/times) for a nation
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
 
 > Military unit name
 
-`[-p page]` - [Integer](https://t.ly/maKT#integer)
+`[-p page]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -14932,11 +14932,11 @@ Unregister a nation to a discord user
 
 **Arguments:**
 
-`[nation=%user%]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation=%user%]` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 
 ---
@@ -14958,24 +14958,24 @@ Allies with requests to have their blockade lifted are prioritized
 
 **Arguments:**
 
-`[allies]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[allies]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to check for blockades
 > (A comma separated list of nations, alliances and filters)
 
-`[targets=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[targets=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The list of enemies to check blockading
 > Defaults to all nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-s myShips]` - [Integer](https://t.ly/maKT#integer)
+`[-s myShips]` - [Integer](arguments#integer)
 
 > The number of ships used to break the blockade
 > Defaults to your current number of ships
 > (A whole number)
 
-`[-r numResults=5]` - [Integer](https://t.ly/maKT#integer)
+`[-r numResults=5]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -14991,15 +14991,15 @@ e.g. `/war blockade request diff:4day note:i am low on warchest`
 
 **Arguments:**
 
-`<diff>` - [long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`<diff>` - [long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`<note>` - [String\[TextArea\]](https://t.ly/maKT#stringtextarea)
+`<note>` - [String\[TextArea\]](arguments#stringtextarea)
 
 > A single line of text
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -15013,7 +15013,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 **Arguments:**
 
-`[nation]` - [DBNation](https://t.ly/maKT#dbnation)
+`[nation]` - [DBNation](arguments#dbnation)
 
 > The nation which is beiging
 > Defaults to your own nation
@@ -15032,7 +15032,7 @@ Show a war card embed on discord for a war by id
 
 **Arguments:**
 
-`<warId>` - [int](https://t.ly/maKT#int)
+`<warId>` - [int](arguments#int)
 
 > A whole number
 
@@ -15047,30 +15047,30 @@ Add `-m` to send standard counter messages
 
 **Arguments:**
 
-`<enemy>` - [DBNation](https://t.ly/maKT#dbnation)
+`<enemy>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[attackers]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[attackers]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Nations to counter with
 > Default: This guild's alliance nations
 > (A comma separated list of nations, alliances and filters)
 
-`[max=3]` - [int](https://t.ly/maKT#int)
+`[max=3]` - [int](arguments#int)
 
 > Max number of nations to counter with
 > (A whole number)
 
-`[-p pingMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-p pingMembers]` - [boolean](arguments#boolean)
 
 > Ping the countering nations on discord
 
-`[-a skipAddMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-a skipAddMembers]` - [boolean](arguments#boolean)
 
 > Do not add countering nations to a war room for the enemy
 
-`[-m sendMail]` - [boolean](https://t.ly/maKT#boolean)
+`[-m sendMail]` - [boolean](arguments#boolean)
 
 > Send counter message ingame to the nations countering
 
@@ -15088,38 +15088,38 @@ Add `-a` to only list active nations (past hour)
 
 **Arguments:**
 
-`<target>` - [DBNation](https://t.ly/maKT#dbnation)
+`<target>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`[counterWith]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[counterWith]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Nations to counter with
 > Default: This guild's alliance nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-o allowAttackersWithMaxOffensives]` - [boolean](https://t.ly/maKT#boolean)
+`[-o allowAttackersWithMaxOffensives]` - [boolean](arguments#boolean)
 
 > Show counters from nations at max offensive wars
 > i.e. They can counter when they finish a war
 
-`[-w filterWeak]` - [boolean](https://t.ly/maKT#boolean)
+`[-w filterWeak]` - [boolean](arguments#boolean)
 
 > Remove countering nations weaker than the enemy
 
-`[-a onlyActive]` - [boolean](https://t.ly/maKT#boolean)
+`[-a onlyActive]` - [boolean](arguments#boolean)
 
 > Remove countering nations that are inactive (2 days)
 
-`[-d requireDiscord]` - [boolean](https://t.ly/maKT#boolean)
+`[-d requireDiscord]` - [boolean](arguments#boolean)
 
 > Remove countering nations NOT registered with Locutus
 
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
+`[-p ping]` - [boolean](arguments#boolean)
 
 > Include the discord mention of countering nations
 
-`[-s allowSameAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-s allowSameAlliance]` - [boolean](arguments#boolean)
 
 > Include counters from the same alliance as the defender
 
@@ -15139,29 +15139,29 @@ Add `-e` to include enemies not attacking
 
 **Arguments:**
 
-`[enemyFilter]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[enemyFilter]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Only include these attackers
 > (A comma separated list of nations, alliances and filters)
 
-`[allies]` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`[allies]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > Show attackers against these alliances
 > (A comma separated list of alliances)
 
-`[-a excludeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a excludeApplicants]` - [boolean](arguments#boolean)
 
 > Exclude applicants
 
-`[-i excludeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i excludeInactives]` - [boolean](arguments#boolean)
 
 > Exclude inactive nations (3.4 days)
 
-`[-e includeAllEnemies]` - [boolean](https://t.ly/maKT#boolean)
+`[-e includeAllEnemies]` - [boolean](arguments#boolean)
 
 > Include enemies not attacking
 
-`[-s sheetUrl]` - [String](https://t.ly/maKT#string)
+`[-s sheetUrl]` - [String](arguments#string)
 
 > A single line of text
 
@@ -15176,7 +15176,7 @@ View the percent times an alliance counters in-game wars
 
 **Arguments:**
 
-`<alliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<alliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
@@ -15194,38 +15194,38 @@ Add `-a` to only list active nations (past hour)
 
 **Arguments:**
 
-`<war>` - [DBWar](https://t.ly/maKT#dbwar)
+`<war>` - [DBWar](arguments#dbwar)
 
 > A war id or url
 
-`[counterWith]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[counterWith]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Nations to counter with
 > Default: This guild's alliance nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-o allowAttackersWithMaxOffensives]` - [boolean](https://t.ly/maKT#boolean)
+`[-o allowAttackersWithMaxOffensives]` - [boolean](arguments#boolean)
 
 > Show counters from nations at max offensive wars
 > i.e. They can counter when they finish a war
 
-`[-w filterWeak]` - [boolean](https://t.ly/maKT#boolean)
+`[-w filterWeak]` - [boolean](arguments#boolean)
 
 > Remove countering nations weaker than the enemy
 
-`[-a onlyActive]` - [boolean](https://t.ly/maKT#boolean)
+`[-a onlyActive]` - [boolean](arguments#boolean)
 
 > Remove countering nations that are inactive (2 days)
 
-`[-d requireDiscord]` - [boolean](https://t.ly/maKT#boolean)
+`[-d requireDiscord]` - [boolean](arguments#boolean)
 
 > Remove countering nations NOT registered with Locutus
 
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
+`[-p ping]` - [boolean](arguments#boolean)
 
 > Include the discord mention of countering nations
 
-`[-s allowSameAlliance]` - [boolean](https://t.ly/maKT#boolean)
+`[-s allowSameAlliance]` - [boolean](arguments#boolean)
 
 > Include counters from the same alliance as the defender
 
@@ -15242,7 +15242,7 @@ Check if declaring war on a nation is allowed by the guild's Do Not Raid (DNR) s
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -15255,12 +15255,12 @@ Target alliances are sorted by free war slots
 
 **Arguments:**
 
-`<topX>` - [int](https://t.ly/maKT#int)
+`<topX>` - [int](arguments#int)
 
 > Exclude the top X alliances (by active nation score)
 > (A whole number)
 
-`[-p page]` - [Integer](https://t.ly/maKT#integer)
+`[-p page]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -15275,19 +15275,19 @@ Find nations with high bounties within your war range
 
 **Arguments:**
 
-`[-r onlyWeaker]` - [boolean](https://t.ly/maKT#boolean)
+`[-r onlyWeaker]` - [boolean](arguments#boolean)
 
 > Only list enemies with less ground than you
 
-`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](arguments#boolean)
 
 > Ignore the do not raid settings for this server
 
-`[-b bountyTypes]` - [Set&lt;WarType&gt;](https://t.ly/maKT#setwartype)
+`[-b bountyTypes]` - [Set&lt;WarType&gt;](arguments#setwartype)
 
 > A comma separated list of war declaration types
 
-`[-n numResults=5]` - [Integer](https://t.ly/maKT#integer)
+`[-n numResults=5]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -15305,47 +15305,47 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-a includeApps]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApps]` - [boolean](arguments#boolean)
 
 > Include targets which are applicants
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
 > Include targets which are inactive
 
-`[-w filterWeak]` - [boolean](https://t.ly/maKT#boolean)
+`[-w filterWeak]` - [boolean](arguments#boolean)
 
 > Remove nations with stronger ground than you
 
-`[-n noNavy]` - [boolean](https://t.ly/maKT#boolean)
+`[-n noNavy]` - [boolean](arguments#boolean)
 
 > Only include enemies with no navy
 
-`[-m targetMeanInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-m targetMeanInfra]` - [boolean](arguments#boolean)
 
 > Sort results by average infrastructure instead of damage estimate
 
-`[-c targetCityMax]` - [boolean](https://t.ly/maKT#boolean)
+`[-c targetCityMax]` - [boolean](arguments#boolean)
 
 > Sort results by top city infrastructure instead of damage estimate
 
-`[-b includeBeige]` - [boolean](https://t.ly/maKT#boolean)
+`[-b includeBeige]` - [boolean](arguments#boolean)
 
 > Include targets currently on beige
 
-`[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
+`[-d resultsInDm]` - [boolean](arguments#boolean)
 
-`[-s warRange]` - [Double](https://t.ly/maKT#double)
+`[-s warRange]` - [Double](arguments#double)
 
 > Score to search for targets within war range of
 > Defaults to your score
 > (A decimal number)
 
-`[-r relativeNavalStrength]` - [Double](https://t.ly/maKT#double)
+`[-r relativeNavalStrength]` - [Double](arguments#double)
 
 > Exclude targets with ships equal to this multiple relative to yours
 > i.e. `1.0` would be nations with ships equal or less than yours
@@ -15363,51 +15363,51 @@ Defaults to `enemies` coalition
 
 **Arguments:**
 
-`[targets=~enemies]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[targets=~enemies]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[numResults=8]` - [int](https://t.ly/maKT#int)
+`[numResults=8]` - [int](arguments#int)
 
 > A whole number
 
-`[-r attackerScore]` - [Double](https://t.ly/maKT#double)
+`[-r attackerScore]` - [Double](arguments#double)
 
 > Score to search for targets within war range of
 > Defaults to your score
 > (A decimal number)
 
-`[-i includeInactives]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactives]` - [boolean](arguments#boolean)
 
 > Include inactive nations in the search
 > Defaults to false
 
-`[-a includeApplicants]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 > Include applicants in the search
 > Defaults to false
 
-`[-p onlyPriority]` - [boolean](https://t.ly/maKT#boolean)
+`[-p onlyPriority]` - [boolean](arguments#boolean)
 
 > Only list targets with offensive wars they are winning
 
-`[-w onlyWeak]` - [boolean](https://t.ly/maKT#boolean)
+`[-w onlyWeak]` - [boolean](arguments#boolean)
 
 > Only list targets weaker than you
 
-`[-e onlyEasy]` - [boolean](https://t.ly/maKT#boolean)
+`[-e onlyEasy]` - [boolean](arguments#boolean)
 
 > Sort by easiest targets
 
-`[-c onlyLessCities]` - [boolean](https://t.ly/maKT#boolean)
+`[-c onlyLessCities]` - [boolean](arguments#boolean)
 
 > Only list targets with less cities than you
 
-`[-d resultsInDm]` - [boolean](https://t.ly/maKT#boolean)
+`[-d resultsInDm]` - [boolean](arguments#boolean)
 
 > Return results in direct message
 
-`[-s includeStrong]` - [boolean](https://t.ly/maKT#boolean)
+`[-s includeStrong]` - [boolean](arguments#boolean)
 
 > Include nations much stronger than you in the search
 > Defaults to false
@@ -15425,35 +15425,35 @@ Defaults to 7d inactive
 
 **Arguments:**
 
-`[targets=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[targets=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-r numResults=5]` - [Integer](https://t.ly/maKT#integer)
+`[-r numResults=5]` - [Integer](arguments#integer)
 
 > A whole number
 
-`[-a activeTimeCutoff]` - [Long\[Timediff\]](https://t.ly/maKT#longtimediff)
+`[-a activeTimeCutoff]` - [Long\[Timediff\]](arguments#longtimediff)
 
 > A time difference or unix timestamp which will resolve as a difference relative to the current date
 
-`[-w weakground]` - [boolean](https://t.ly/maKT#boolean)
+`[-w weakground]` - [boolean](arguments#boolean)
 
-`[-b beigeTurns]` - [Integer](https://t.ly/maKT#integer)
+`[-b beigeTurns]` - [Integer](arguments#integer)
 
-`[-v vmTurns]` - [Integer](https://t.ly/maKT#integer)
+`[-v vmTurns]` - [Integer](arguments#integer)
 
-`[-n nationScore]` - [Double](https://t.ly/maKT#double)
+`[-n nationScore]` - [Double](arguments#double)
 
 > A decimal number
 
-`[-s defensiveSlots]` - [Integer](https://t.ly/maKT#integer)
+`[-s defensiveSlots]` - [Integer](arguments#integer)
 
-`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](arguments#boolean)
 
-`[-l ignoreBankLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l ignoreBankLoot]` - [boolean](arguments#boolean)
 
-`[-c ignoreCityRevenue]` - [boolean](https://t.ly/maKT#boolean)
+`[-c ignoreCityRevenue]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -15466,15 +15466,15 @@ Find nations in war range that have a treasure
 
 **Arguments:**
 
-`[-r onlyWeaker]` - [boolean](https://t.ly/maKT#boolean)
+`[-r onlyWeaker]` - [boolean](arguments#boolean)
 
 > Only list enemies with less ground than you
 
-`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](arguments#boolean)
 
 > Ignore the do not raid settings for this server
 
-`[-n numResults=5]` - [Integer](https://t.ly/maKT#integer)
+`[-n numResults=5]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -15490,24 +15490,24 @@ Allies with requests to have their blockade lifted are prioritized
 
 **Arguments:**
 
-`[allies]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[allies]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations to check for blockades
 > (A comma separated list of nations, alliances and filters)
 
-`[targets=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[targets=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The list of enemies to check blockading
 > Defaults to all nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-s myShips]` - [Integer](https://t.ly/maKT#integer)
+`[-s myShips]` - [Integer](arguments#integer)
 
 > The number of ships used to break the blockade
 > Defaults to your current number of ships
 > (A whole number)
 
-`[-r numResults=5]` - [Integer](https://t.ly/maKT#integer)
+`[-r numResults=5]` - [Integer](arguments#integer)
 
 > A whole number
 
@@ -15523,45 +15523,45 @@ Not suitable if you have no military
 
 **Arguments:**
 
-`<targets>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<targets>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`[-r numResults=10]` - [Integer](https://t.ly/maKT#integer)
+`[-r numResults=10]` - [Integer](arguments#integer)
 
 > A whole number
 
-`[-d ignoreDNR]` - [boolean](https://t.ly/maKT#boolean)
+`[-d ignoreDNR]` - [boolean](arguments#boolean)
 
 > Ignore the configured Do Not Raid list
 
-`[-a includeAllies]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeAllies]` - [boolean](arguments#boolean)
 
 > Include allies for finding suitable counters
 
-`[-n nationsToBlitzWith]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[-n nationsToBlitzWith]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations attacking
 > Defaults to your nation
 > (A comma separated list of nations, alliances and filters)
 
-`[-s maxRelativeTargetStrength=1.2]` - [Double](https://t.ly/maKT#double)
+`[-s maxRelativeTargetStrength=1.2]` - [Double](arguments#double)
 
 > The maximum allowed military strength of the target nation relative to you
 > (A decimal number)
 
-`[-c maxRelativeCounterStrength=1.2]` - [Double](https://t.ly/maKT#double)
+`[-c maxRelativeCounterStrength=1.2]` - [Double](arguments#double)
 
 > The maximum allowed military strength of counters relative to you
 > (A decimal number)
 
-`[-w withinAllAttackersRange]` - [boolean](https://t.ly/maKT#boolean)
+`[-w withinAllAttackersRange]` - [boolean](arguments#boolean)
 
 > Only list targets within range of ALL attackers
 
-`[-o ignoreODP]` - [boolean](https://t.ly/maKT#boolean)
+`[-o ignoreODP]` - [boolean](arguments#boolean)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -15576,7 +15576,7 @@ Show war info for a nation
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -15592,45 +15592,45 @@ Add `-m` to send standard counter messages
 
 **Arguments:**
 
-`<enemy>` - [DBNation](https://t.ly/maKT#dbnation)
+`<enemy>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Nations to counter with
 > Default: This guild's alliance nations
 > (A comma separated list of nations, alliances and filters)
 
-`[max=3]` - [int](https://t.ly/maKT#int)
+`[max=3]` - [int](arguments#int)
 
 > Max number of nations to counter with
 > (A whole number)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
-`[-w excludeWeakAttackers]` - [boolean](https://t.ly/maKT#boolean)
+`[-w excludeWeakAttackers]` - [boolean](arguments#boolean)
 
 > Remove countering nations weaker than the enemy
 
-`[-d requireDiscord]` - [boolean](https://t.ly/maKT#boolean)
+`[-d requireDiscord]` - [boolean](arguments#boolean)
 
 > Remove countering nations NOT registered with Locutus
 
-`[-o allowAttackersWithMaxOffensives]` - [boolean](https://t.ly/maKT#boolean)
+`[-o allowAttackersWithMaxOffensives]` - [boolean](arguments#boolean)
 
 > Show counters from nations at max offensive wars
 > i.e. They can counter when they finish a war
 
-`[-p pingMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-p pingMembers]` - [boolean](arguments#boolean)
 
 > Ping the countering nations on discord
 
-`[-a skipAddMembers]` - [boolean](https://t.ly/maKT#boolean)
+`[-a skipAddMembers]` - [boolean](arguments#boolean)
 
 > Do not add countering nations to a war room for the enemy
 
-`[-m sendMail]` - [boolean](https://t.ly/maKT#boolean)
+`[-m sendMail]` - [boolean](arguments#boolean)
 
 > Send counter message ingame to the nations countering
 
@@ -15645,41 +15645,41 @@ Create war rooms from a blitz sheet
 
 **Arguments:**
 
-`<blitzSheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<blitzSheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[customMessage]` - [String](https://t.ly/maKT#string)
+`[customMessage]` - [String](arguments#string)
 
 > Custom message to send in each created war room
 > (A single line of text)
 
-`[-c addCounterMessage]` - [boolean](https://t.ly/maKT#boolean)
+`[-c addCounterMessage]` - [boolean](arguments#boolean)
 
 > If the default counter message should be sent
 
-`[-p ping]` - [boolean](https://t.ly/maKT#boolean)
+`[-p ping]` - [boolean](arguments#boolean)
 
 > If the added member should be pinged in the channel
 
-`[-m addMember]` - [boolean](https://t.ly/maKT#boolean)
+`[-m addMember]` - [boolean](arguments#boolean)
 
 > If the member should be added to the war room
 
-`[-a allowedNations]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[-a allowedNations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > The nations from the blitz sheet to create war rooms for
 > Defaults to everyone
 > (A comma separated list of nations, alliances and filters)
 
-`[-h headerRow]` - [Integer](https://t.ly/maKT#integer)
+`[-h headerRow]` - [Integer](arguments#integer)
 
 > The row the blitz sheet header is one
 > Defaults to first row
 > (A whole number)
 
-`[-f force]` - [boolean](https://t.ly/maKT#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 
@@ -15704,7 +15704,7 @@ Run this command in a war room to assign it to a category
 
 **Arguments:**
 
-`<category>` - [Category](https://t.ly/maKT#category)
+`<category>` - [Category](arguments#category)
 
 > The category to move this channel to
 > (A discord category name or mention)
@@ -15733,22 +15733,22 @@ Filters out wars where nations did not perform actions
 
 **Arguments:**
 
-`<allies>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<allies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The alliances with nations you want to reimburse
 > (A comma separated list of alliances)
 
-`<enemies>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<enemies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > The enemies during the conflict
 > (A comma separated list of alliances)
 
-`<cutoff>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Starting time of the conflict
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`<removeWarsWithNoDefenderActions>` - [boolean](https://t.ly/maKT#boolean)
+`<removeWarsWithNoDefenderActions>` - [boolean](arguments#boolean)
 
 > If wars with no actions by the defender should NOT be reimbursed
 
@@ -15767,80 +15767,80 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
 
 **Arguments:**
 
-`<attNations>` - [NationList](https://t.ly/maKT#nationlist)
+`<attNations>` - [NationList](arguments#nationlist)
 
 > Nations that should be used for the attackers
 > It is recommended to use a google sheet of the attackers available
 > (A comma separated list of nations, alliances and filters)
 
-`<defNations>` - [NationList](https://t.ly/maKT#nationlist)
+`<defNations>` - [NationList](arguments#nationlist)
 
 > Nations that should be used for the defenders
 > It is recommended to use a google sheet of the priority defenders (unless you are sure you can hit every nation)
 > (A comma separated list of nations, alliances and filters)
 
-`[maxOff=3]` - [int](https://t.ly/maKT#int)
+`[maxOff=3]` - [int](arguments#int)
 
 > How many offensive slots a nation can have (defaults to 3)
 > (A whole number)
 
-`[sameAAPriority=0]` - [double](https://t.ly/maKT#double)
+`[sameAAPriority=0]` - [double](arguments#double)
 
 > Value between 0 and 1 to prioritize assigning a target to nations in the same alliance
 > Default: 0
 > (A decimal number)
 
-`[sameActivityPriority=0]` - [double](https://t.ly/maKT#double)
+`[sameActivityPriority=0]` - [double](arguments#double)
 
 > Value between 0 and 1 to prioritize assigning targets to nations with similar activity patterns
 > Recommended not to use if you know who is attacking
 > (A decimal number)
 
-`[turn=-1]` - [int](https://t.ly/maKT#int)
+`[turn=-1]` - [int](arguments#int)
 
 > The turn in the day (between 0 and 11) when you expect the blitz to happen
 > (A whole number)
 
-`[attActivity=0]` - [double](https://t.ly/maKT#double)
+`[attActivity=0]` - [double](arguments#double)
 
 > A value between 0 and 1 to filter out attackers below this level of daily activity (default: 0, which is 0%)
 > Recommend using if you did not provide a sheet of attackers
 > (A decimal number)
 
-`[defActivity=0]` - [double](https://t.ly/maKT#double)
+`[defActivity=0]` - [double](arguments#double)
 
 > A value between 0 and 1 to filter out defenders below this level of activity (default: 0)
 > Recommend using if you did not provide a sheet of defenders
 > (A decimal number)
 
-`[-w processActiveWars=true]` - [boolean](https://t.ly/maKT#boolean)
+`[-w processActiveWars=true]` - [boolean](arguments#boolean)
 
 > Factor in existing wars of attackers and defenders
 > i.e. To determine slots available and nation strength
 
-`[-e onlyEasyTargets]` - [boolean](https://t.ly/maKT#boolean)
+`[-e onlyEasyTargets]` - [boolean](arguments#boolean)
 
 > Only assign down declares
 
-`[-c maxCityRatio]` - [Double](https://t.ly/maKT#double)
+`[-c maxCityRatio]` - [Double](arguments#double)
 
 > Maximum ratio of defender cities to attacker
 > e.g. A value of 1.5 means defenders can have 1.5x more cities than the attacker
 > (A decimal number)
 
-`[-g maxGroundRatio]` - [Double](https://t.ly/maKT#double)
+`[-g maxGroundRatio]` - [Double](arguments#double)
 
 > Maximum ratio of defender ground strength to attacker
 > e.g. A value of 1.5 means defenders can have 1.5x more ground strength than the attacker
 > (A decimal number)
 
-`[-a maxAirRatio]` - [Double](https://t.ly/maKT#double)
+`[-a maxAirRatio]` - [Double](arguments#double)
 
 > Maximum ratio of defender aircraft to attacker
 > e.g. A value of 1.5 means defenders can have 1.5x more aircraft than the attacker
 > (A decimal number)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -15857,41 +15857,41 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[-c excludeConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c excludeConsumption]` - [boolean](arguments#boolean)
 
-`[-i excludeInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i excludeInfra]` - [boolean](arguments#boolean)
 
-`[-l excludeLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l excludeLoot]` - [boolean](arguments#boolean)
 
-`[-u excludeUnitCost]` - [boolean](https://t.ly/maKT#boolean)
+`[-u excludeUnitCost]` - [boolean](arguments#boolean)
 
-`[-g includeGray]` - [boolean](https://t.ly/maKT#boolean)
+`[-g includeGray]` - [boolean](arguments#boolean)
 
 > Include nations on the gray color bloc
 
-`[-d includeDefensives]` - [boolean](https://t.ly/maKT#boolean)
+`[-d includeDefensives]` - [boolean](arguments#boolean)
 
 > Include defensive wars
 
-`[-n normalizePerCity]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalizePerCity]` - [boolean](arguments#boolean)
 
 > Use the average cost per city
 
-`[-w normalizePerWar]` - [boolean](https://t.ly/maKT#boolean)
+`[-w normalizePerWar]` - [boolean](arguments#boolean)
 
 > Use the average cost per war
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -15907,31 +15907,31 @@ War cost (for each nation) broken down by war type
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<attackers>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > A comma separated list of nations and alliances
 
-`<defenders>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<defenders>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`[endTime]` - [Long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[endTime]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
-`[-c excludeConsumption]` - [boolean](https://t.ly/maKT#boolean)
+`[-c excludeConsumption]` - [boolean](arguments#boolean)
 
-`[-i excludeInfra]` - [boolean](https://t.ly/maKT#boolean)
+`[-i excludeInfra]` - [boolean](arguments#boolean)
 
-`[-l excludeLoot]` - [boolean](https://t.ly/maKT#boolean)
+`[-l excludeLoot]` - [boolean](arguments#boolean)
 
-`[-u excludeUnitCost]` - [boolean](https://t.ly/maKT#boolean)
+`[-u excludeUnitCost]` - [boolean](arguments#boolean)
 
-`[-n normalizePerCity]` - [boolean](https://t.ly/maKT#boolean)
+`[-n normalizePerCity]` - [boolean](arguments#boolean)
 
 > Average the cost by the nation's city count
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -15947,19 +15947,19 @@ Generate a sheet of raid targets
 
 **Arguments:**
 
-`<attackers>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<targets>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<targets>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[-i includeInactiveAttackers]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeInactiveAttackers]` - [boolean](arguments#boolean)
 
-`[-a includeApplicantAttackers]` - [boolean](https://t.ly/maKT#boolean)
+`[-a includeApplicantAttackers]` - [boolean](arguments#boolean)
 
-`[-b includeBeigeAttackers]` - [boolean](https://t.ly/maKT#boolean)
+`[-b includeBeigeAttackers]` - [boolean](arguments#boolean)
 
-`[-s sheet]` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -15977,22 +15977,22 @@ Sheet columns: `nation`, `att1`, `att1`, `att3`
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`[maxWars=3]` - [int](https://t.ly/maKT#int)
+`[maxWars=3]` - [int](arguments#int)
 
 > Max wars per attacker
 > (A whole number)
 
-`[nationsFilter=*]` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`[nationsFilter=*]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > Only allow attacking these nations
 > (A comma separated list of nations, alliances and filters)
 
-`[-h headerRow]` - [Integer](https://t.ly/maKT#integer)
+`[-h headerRow]` - [Integer](arguments#integer)
 
 > Which row of the sheet has the header
 > Default: 1st row
@@ -16010,20 +16010,20 @@ Add `-i` to list concluded wars
 
 **Arguments:**
 
-`<allies>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<allies>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<enemies>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<enemies>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
-`[cutoff=5d]` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`[cutoff=5d]` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > Cutoff date for wars (default 5 days ago)
 > (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
 
-`[-i includeConcludedWars]` - [boolean](https://t.ly/maKT#boolean)
+`[-i includeConcludedWars]` - [boolean](arguments#boolean)
 
-`[-s sheetId]` - [String](https://t.ly/maKT#string)
+`[-s sheetId]` - [String](arguments#string)
 
 > A single line of text
 
@@ -16038,7 +16038,7 @@ Add `-i` to list concluded wars
 
 **Arguments:**
 
-`<nation>` - [DBNation](https://t.ly/maKT#dbnation)
+`<nation>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -16058,41 +16058,41 @@ e.g. `/who @borg`
 
 **Arguments:**
 
-`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](https://t.ly/maKT#setnationoralliance)
+`<nationOrAlliances>` - [Set&lt;NationOrAlliance&gt;](arguments#setnationoralliance)
 
 > The nations to get info about
 > (A comma separated list of nations and alliances)
 
-`[sortBy]` - [NationPlaceholder](https://t.ly/maKT#nationplaceholder)
+`[sortBy]` - [NationPlaceholder](arguments#nationplaceholder)
 
 > Sort any listed nations by this attribute
 > (See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>)
 
-`[-l list]` - [boolean](https://t.ly/maKT#boolean)
+`[-l list]` - [boolean](arguments#boolean)
 
 > List the nations instead of just providing a summary
 
-`[-a listAlliances]` - [boolean](https://t.ly/maKT#boolean)
+`[-a listAlliances]` - [boolean](arguments#boolean)
 
 > List the alliances of the provided nation
 
-`[-r listRawUserIds]` - [boolean](https://t.ly/maKT#boolean)
+`[-r listRawUserIds]` - [boolean](arguments#boolean)
 
 > List the discord user ids of each nation
 
-`[-m listMentions]` - [boolean](https://t.ly/maKT#boolean)
+`[-m listMentions]` - [boolean](arguments#boolean)
 
 > List the discord user mentions of each nation
 
-`[-i listInfo]` - [boolean](https://t.ly/maKT#boolean)
+`[-i listInfo]` - [boolean](arguments#boolean)
 
 > List paginated info of each nation
 
-`[-c listChannels]` - [boolean](https://t.ly/maKT#boolean)
+`[-c listChannels]` - [boolean](arguments#boolean)
 
 > List all interview channels of each nation
 
-`[-p page]` - [Integer](https://t.ly/maKT#integer)
+`[-p page]` - [Integer](arguments#integer)
 
 > A whole number
 

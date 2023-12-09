@@ -33,7 +33,7 @@ If this resource is on the given continent
 
 **Arguments:**
 
-`<continents>` - [Set&lt;Continent&gt;](https://t.ly/maKT#setcontinent)
+`<continents>` - [Set&lt;Continent&gt;](arguments#setcontinent)
 
 > A comma separated list of continents, or `*`
 
@@ -157,11 +157,11 @@ The total production of resources for nations
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
-`<includeNegatives>` - [boolean](https://t.ly/maKT#boolean)
+`<includeNegatives>` - [boolean](arguments#boolean)
 
 
 ---

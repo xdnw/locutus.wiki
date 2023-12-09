@@ -33,7 +33,7 @@ Count of nations in alliance matching a filter
 
 **Arguments:**
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -47,7 +47,7 @@ Count of nations in alliance matching a filter
 
 **Arguments:**
 
-`[power]` - [Double](https://t.ly/maKT#double)
+`[power]` - [Double](arguments#double)
 
 > A decimal number
 
@@ -81,13 +81,13 @@ Average of nation attribute for specific nations in alliance
 
 **Arguments:**
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -101,15 +101,15 @@ Returns the average value of the given attribute per another attribute (such as 
 
 **Arguments:**
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`<per>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<per>` - [NationAttributeDouble](arguments#nationattributedouble)
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -203,7 +203,7 @@ Number of offensive and defensive wars since date
 
 **Arguments:**
 
-`<date>` - [long](https://t.ly/maKT#long)
+`<date>` - [long](arguments#long)
 
 > A whole number
 
@@ -217,7 +217,7 @@ Rank by score
 
 **Arguments:**
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -231,11 +231,11 @@ Gets a resource amount from a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`<resource>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<resource>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
@@ -249,7 +249,7 @@ Gets the total resource value for a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
@@ -273,7 +273,7 @@ Revenue of taxable alliance members
 
 **Arguments:**
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -287,13 +287,13 @@ Sum of nation attribute for specific nations in alliance
 
 **Arguments:**
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -328,7 +328,7 @@ Get the treaty level number with another alliance
 
 **Arguments:**
 
-`<alliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<alliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
@@ -342,7 +342,7 @@ Get the treaty type with another alliance
 
 **Arguments:**
 
-`<alliance>` - [DBAlliance](https://t.ly/maKT#dballiance)
+`<alliance>` - [DBAlliance](arguments#dballiance)
 
 > An alliance name id or url
 
@@ -366,7 +366,7 @@ Is allied with another alliance
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 

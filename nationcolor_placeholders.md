@@ -43,7 +43,7 @@ Get the number of nations on this color.
 
 **Arguments:**
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 

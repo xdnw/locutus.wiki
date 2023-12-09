@@ -95,7 +95,7 @@ Can be declared on by a nation of score
 
 **Arguments:**
 
-`<score>` - [double](https://t.ly/maKT#double)
+`<score>` - [double](arguments#double)
 
 > A decimal number
 
@@ -109,7 +109,7 @@ Can be spied by a nation of score
 
 **Arguments:**
 
-`<score>` - [double](https://t.ly/maKT#double)
+`<score>` - [double](arguments#double)
 
 > A decimal number
 
@@ -123,7 +123,7 @@ Can declare war on a nation of score
 
 **Arguments:**
 
-`<score>` - [double](https://t.ly/maKT#double)
+`<score>` - [double](arguments#double)
 
 > A decimal number
 
@@ -137,7 +137,7 @@ Can perform a spy attack against a nation of score
 
 **Arguments:**
 
-`<score>` - [double](https://t.ly/maKT#double)
+`<score>` - [double](arguments#double)
 
 > A decimal number
 
@@ -149,20 +149,20 @@ Sheet lookup
 
 **Arguments:**
 
-`<sheet>` - [SpreadSheet](https://t.ly/maKT#spreadsheet)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
 
 > A google spreadsheet id or url
 > For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
 
-`<tabName>` - [String](https://t.ly/maKT#string)
+`<tabName>` - [String](arguments#string)
 
 > A single line of text
 
-`<columnSearch>` - [String](https://t.ly/maKT#string)
+`<columnSearch>` - [String](arguments#string)
 
-`<columnOutput>` - [String](https://t.ly/maKT#string)
+`<columnOutput>` - [String](arguments#string)
 
-`<search>` - [String](https://t.ly/maKT#string)
+`<search>` - [String](arguments#string)
 
 **Permission:**
 
@@ -177,7 +177,7 @@ Renamed to `cityurl`
 
 **Arguments:**
 
-`<index>` - [int](https://t.ly/maKT#int)
+`<index>` - [int](arguments#int)
 
 > A whole number
 
@@ -191,7 +191,7 @@ Get the city url by index
 
 **Arguments:**
 
-`<index>` - [int](https://t.ly/maKT#int)
+`<index>` - [int](arguments#int)
 
 > A whole number
 
@@ -216,7 +216,7 @@ Number of wars matching a filter
 
 **Arguments:**
 
-`<warFilter>` - [Predicate&lt;DBWar&gt;](https://t.ly/maKT#predicatedbwar)
+`<warFilter>` - [Predicate&lt;DBWar&gt;](arguments#predicatedbwar)
 
 
 ---
@@ -278,11 +278,11 @@ Days since last specified consecutive daily logins
 
 **Arguments:**
 
-`<checkPastXDays>` - [long](https://t.ly/maKT#long)
+`<checkPastXDays>` - [long](arguments#long)
 
 > A whole number
 
-`<sequentialDays>` - [int](https://t.ly/maKT#int)
+`<sequentialDays>` - [int](arguments#int)
 
 
 ---
@@ -551,7 +551,7 @@ Alliance rank by score
 
 **Arguments:**
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -585,7 +585,7 @@ Get the number of active offensive wars with a list of nations
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -610,7 +610,7 @@ Get number of buildings
 
 **Arguments:**
 
-`<building>` - [Building](https://t.ly/maKT#building)
+`<building>` - [Building](arguments#building)
 
 > A city building type
 
@@ -624,7 +624,7 @@ Number of buildings per city
 
 **Arguments:**
 
-`[buildings]` - [Set&lt;Building&gt;](https://t.ly/maKT#setbuilding)
+`[buildings]` - [Set&lt;Building&gt;](arguments#setbuilding)
 
 > A comma separated list of building types
 
@@ -752,7 +752,7 @@ Number of buildings total
 
 **Arguments:**
 
-`[buildings]` - [Set&lt;Building&gt;](https://t.ly/maKT#setbuilding)
+`[buildings]` - [Set&lt;Building&gt;](arguments#setbuilding)
 
 > A comma separated list of building types
 
@@ -776,7 +776,7 @@ Number of cities at a date
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -790,7 +790,7 @@ Number of cities built since date
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -804,11 +804,11 @@ Cost of cities built since a date divided by the current city count
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<allowProjects>` - [boolean](https://t.ly/maKT#boolean)
+`<allowProjects>` - [boolean](arguments#boolean)
 
 
 ---
@@ -820,11 +820,11 @@ Cost of cities built since a date
 
 **Arguments:**
 
-`<time>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
-`<allowProjects>` - [boolean](https://t.ly/maKT#boolean)
+`<allowProjects>` - [boolean](arguments#boolean)
 
 
 ---
@@ -837,7 +837,7 @@ c1-10, c11-15
 
 **Arguments:**
 
-`<ranges>` - [CityRanges](https://t.ly/maKT#cityranges)
+`<ranges>` - [CityRanges](arguments#cityranges)
 
 > A range of city counts (inclusive)
 
@@ -951,7 +951,7 @@ Get the number of active defensive wars with a list of nations
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -1035,7 +1035,7 @@ Get the number of active wars with a list of nations
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -1089,11 +1089,11 @@ Effective ground strength with munitions, enemy air control, and daily rebuy
 
 **Arguments:**
 
-`<munitions>` - [boolean](https://t.ly/maKT#boolean)
+`<munitions>` - [boolean](arguments#boolean)
 
-`<enemyAc>` - [boolean](https://t.ly/maKT#boolean)
+`<enemyAc>` - [boolean](arguments#boolean)
 
-`[includeRebuy]` - [Double](https://t.ly/maKT#double)
+`[includeRebuy]` - [Double](arguments#double)
 
 > A decimal number
 
@@ -1125,7 +1125,7 @@ Get unix timestamp of when a unit was purchased last
 
 **Arguments:**
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
 
 > Military unit name
 
@@ -1299,7 +1299,7 @@ Number of defensive wars since date
 
 **Arguments:**
 
-`<date>` - [long](https://t.ly/maKT#long)
+`<date>` - [long](arguments#long)
 
 > A whole number
 
@@ -1313,7 +1313,7 @@ Number of offensive wars since date
 
 **Arguments:**
 
-`<date>` - [long](https://t.ly/maKT#long)
+`<date>` - [long](arguments#long)
 
 > A whole number
 
@@ -1367,7 +1367,7 @@ Number of offensive and defensive wars since date
 
 **Arguments:**
 
-`<date>` - [long](https://t.ly/maKT#long)
+`<date>` - [long](arguments#long)
 
 > A whole number
 
@@ -1519,11 +1519,11 @@ Gets a resource amount from a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
-`<resource>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<resource>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 
@@ -1537,7 +1537,7 @@ Gets the total resource value for a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](https://t.ly/maKT#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 
 > A comma separated list of resources and their amounts
 
@@ -1661,11 +1661,11 @@ Get the effective military strength of the strongegst nation within the provided
 
 **Arguments:**
 
-`<minScore>` - [double](https://t.ly/maKT#double)
+`<minScore>` - [double](arguments#double)
 
 > A decimal number
 
-`<maxScore>` - [double](https://t.ly/maKT#double)
+`<maxScore>` - [double](arguments#double)
 
 
 ---
@@ -1687,11 +1687,11 @@ Effective strength of the strongest nation this nation is attacking (offensive w
 
 **Arguments:**
 
-`<minScore>` - [double](https://t.ly/maKT#double)
+`<minScore>` - [double](arguments#double)
 
 > A decimal number
 
-`<maxScore>` - [double](https://t.ly/maKT#double)
+`<maxScore>` - [double](arguments#double)
 
 
 ---
@@ -1767,16 +1767,21 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits
-`This command is public`
-
-Get number of a specific military unit
+Get units at a specific date
 
 **Arguments:**
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
 
 > Military unit name
 
+`<date>` - [long](arguments#long)
+
+> A whole number
+
+**Permission:**
+
+- [Role(MILCOM)](permissions#role)
 
 ---
 
@@ -1907,7 +1912,7 @@ Check if the nation has all permissions
 
 **Arguments:**
 
-`<permissions>` - [Set&lt;AlliancePermission&gt;](https://t.ly/maKT#setalliancepermission)
+`<permissions>` - [Set&lt;AlliancePermission&gt;](arguments#setalliancepermission)
 
 > A comma separated list of In-game permission in an alliance
 
@@ -1921,7 +1926,7 @@ Check if the nation has any permissions
 
 **Arguments:**
 
-`<permissions>` - [Set&lt;AlliancePermission&gt;](https://t.ly/maKT#setalliancepermission)
+`<permissions>` - [Set&lt;AlliancePermission&gt;](arguments#setalliancepermission)
 
 > A comma separated list of In-game permission in an alliance
 
@@ -2025,7 +2030,7 @@ Check if the nation has a permissions
 
 **Arguments:**
 
-`<permission>` - [AlliancePermission](https://t.ly/maKT#alliancepermission)
+`<permission>` - [AlliancePermission](arguments#alliancepermission)
 
 > In-game permission in an alliance
 
@@ -2049,7 +2054,7 @@ If the nation has a project
 
 **Arguments:**
 
-`<project>` - [Project](https://t.ly/maKT#project)
+`<project>` - [Project](arguments#project)
 
 > A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
 
@@ -2063,11 +2068,11 @@ If the nation has all of the specified projects
 
 **Arguments:**
 
-`<projects>` - [Set&lt;Project&gt;](https://t.ly/maKT#setproject)
+`<projects>` - [Set&lt;Project&gt;](arguments#setproject)
 
 > A comma separated list of nation projects
 
-`[any]` - [boolean](https://t.ly/maKT#boolean)
+`[any]` - [boolean](arguments#boolean)
 
 
 ---
@@ -2089,7 +2094,7 @@ If there is remaining purchase for a unit today
 
 **Arguments:**
 
-`<unit>` - [MilitaryUnit](https://t.ly/maKT#militaryunit)
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
 
 > Military unit name
 
@@ -2123,7 +2128,7 @@ The modifier for infra damage
 
 **Arguments:**
 
-`<type>` - [AttackType](https://t.ly/maKT#attacktype)
+`<type>` - [AttackType](arguments#attacktype)
 
 > An attack type
 
@@ -2137,7 +2142,7 @@ The modifier for infra damage
 
 **Arguments:**
 
-`<type>` - [AttackType](https://t.ly/maKT#attacktype)
+`<type>` - [AttackType](arguments#attacktype)
 
 > An attack type
 
@@ -2161,11 +2166,11 @@ If this nation has an offensive war against an enemy in the provided city range
 
 **Arguments:**
 
-`<minCities>` - [double](https://t.ly/maKT#double)
+`<minCities>` - [double](arguments#double)
 
 > A decimal number
 
-`<maxCities>` - [double](https://t.ly/maKT#double)
+`<maxCities>` - [double](arguments#double)
 
 
 ---
@@ -2177,11 +2182,11 @@ If this nation has an offensive war against an enemy in the provided score range
 
 **Arguments:**
 
-`<minScore>` - [double](https://t.ly/maKT#double)
+`<minScore>` - [double](arguments#double)
 
 > A decimal number
 
-`<maxScore>` - [double](https://t.ly/maKT#double)
+`<maxScore>` - [double](arguments#double)
 
 
 ---
@@ -2243,11 +2248,11 @@ If this nation has a defensive war from an enemy in the provided city range
 
 **Arguments:**
 
-`<minCities>` - [double](https://t.ly/maKT#double)
+`<minCities>` - [double](arguments#double)
 
 > A decimal number
 
-`<maxCities>` - [double](https://t.ly/maKT#double)
+`<maxCities>` - [double](arguments#double)
 
 
 ---
@@ -2299,11 +2304,11 @@ If this nation has an war with an enemy in the provided city range
 
 **Arguments:**
 
-`<minCities>` - [double](https://t.ly/maKT#double)
+`<minCities>` - [double](arguments#double)
 
 > A decimal number
 
-`<maxCities>` - [double](https://t.ly/maKT#double)
+`<maxCities>` - [double](arguments#double)
 
 
 ---
@@ -2315,11 +2320,11 @@ If this nation has a war with an enemy in the provided score range
 
 **Arguments:**
 
-`<minScore>` - [double](https://t.ly/maKT#double)
+`<minScore>` - [double](arguments#double)
 
 > A decimal number
 
-`<maxScore>` - [double](https://t.ly/maKT#double)
+`<maxScore>` - [double](arguments#double)
 
 
 ---
@@ -2341,7 +2346,7 @@ If this nation is in a nation list
 
 **Arguments:**
 
-`<nations>` - [Set&lt;DBNation&gt;](https://t.ly/maKT#setdbnation)
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 
 > A comma separated list of nations, alliances and filters
 
@@ -2375,7 +2380,7 @@ If a specified nation is within this nations espionage range
 
 **Arguments:**
 
-`<other>` - [DBNation](https://t.ly/maKT#dbnation)
+`<other>` - [DBNation](arguments#dbnation)
 
 > nation id, name or url
 
@@ -2489,7 +2494,7 @@ The modifier for loot given when they defeat an enemy in war
 
 **Arguments:**
 
-`<isGround>` - [boolean](https://t.ly/maKT#boolean)
+`<isGround>` - [boolean](arguments#boolean)
 
 
 ---

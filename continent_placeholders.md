@@ -33,7 +33,7 @@ If the given building can be built on this continent
 
 **Arguments:**
 
-`<building>` - [Building](https://t.ly/maKT#building)
+`<building>` - [Building](arguments#building)
 
 > A city building type
 
@@ -47,13 +47,13 @@ Returns the total value of the given attribute per nation
 
 **Arguments:**
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -67,15 +67,15 @@ Returns the average value of the given attribute per another attribute (such as 
 
 **Arguments:**
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`<per>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<per>` - [NationAttributeDouble](arguments#nationattributedouble)
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -119,7 +119,7 @@ Number of nations on this continent
 
 **Arguments:**
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -163,7 +163,7 @@ Returns the season modifier for this continent at the given date
 
 **Arguments:**
 
-`<date>` - [long\[Timestamp\]](https://t.ly/maKT#longtimestamp)
+`<date>` - [long\[Timestamp\]](arguments#longtimestamp)
 
 > A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
@@ -177,13 +177,13 @@ Returns the total value of the given attribute for the nations
 
 **Arguments:**
 
-`<attribute>` - [NationAttributeDouble](https://t.ly/maKT#nationattributedouble)
+`<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
 
 > A completed nation attribute that accepts no arguments and returns a number
 > To get the attribute for an attribute with arguments, you must provide a value in brackets
 > See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
-`[filter]` - [NationFilter](https://t.ly/maKT#nationfilter)
+`[filter]` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 
@@ -197,7 +197,7 @@ If this continent has the given resource
 
 **Arguments:**
 
-`<type>` - [ResourceType](https://t.ly/maKT#resourcetype)
+`<type>` - [ResourceType](arguments#resourcetype)
 
 > The name of a resource
 

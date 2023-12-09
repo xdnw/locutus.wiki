@@ -19,7 +19,7 @@ Register your alliance
 | :books:  The #channel to receive alerts for defensive wars... |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts defense_war_channel</kbd><br></bold></summary><p>The #channel to receive alerts for defensive wars<br>Members and <code>MILCOM</code> are pinged for defensive wars<br>To set the <code>MILCOM</code> role, see: <code>/role setalias locutusrole: MILCOM discordrole: </code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts defense_war_channel</kbd><br></bold></summary><p>The #channel to receive alerts for defensive wars<br>Members and <code>MILCOM</code> are pinged for defensive wars<br>To set the <code>MILCOM</code> role, see: <code>/role setalias locutusrole: MILCOM discordrole: </code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -38,7 +38,7 @@ Set the milcom role to ping
 | :books:  A nation filter to apply to limit what wars milcom gets pinged for. |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts mention_milcom_filter</kbd><br></bold></summary><p>A nation filter to apply to limit what wars milcom gets pinged for. </p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="https://t.ly/maKT#nationfilter">NationFilter</a></p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts mention_milcom_filter</kbd><br></bold></summary><p>A nation filter to apply to limit what wars milcom gets pinged for. </p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [NationFilter](arguments#nationfilter)</p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote>
 
 ---
 
@@ -47,7 +47,7 @@ Set the milcom role to ping
 | :books:  Whether to show defensive war alerts for allies (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts show_ally_defensive_wars</kbd><br></bold></summary><p>Whether to show defensive war alerts for allies (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_war_alerts show_ally_defensive_wars</kbd><br></bold></summary><p>Whether to show defensive war alerts for allies (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -56,7 +56,7 @@ Set the milcom role to ping
 | :books:  Whether to do war alerts for offshore alliances |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts war_alert_for_offshores</kbd><br></bold></summary><p>Whether to do war alerts for offshore alliances</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_war_alerts war_alert_for_offshores</kbd><br></bold></summary><p>Whether to do war alerts for offshore alliances</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -65,7 +65,7 @@ Set the milcom role to ping
 | :books:  Whether to hide war alerts for applicants |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts hide_applicant_wars</kbd><br></bold></summary><p>Whether to hide war alerts for applicants</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_war_alerts hide_applicant_wars</kbd><br></bold></summary><p>Whether to hide war alerts for applicants</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -76,7 +76,7 @@ Set the milcom role to ping
 | :books:  The #channel to receive alerts for offensive wars... |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts offensive_war_channel</kbd><br></bold></summary><p>The #channel to receive alerts for offensive wars<br>Members and <code>FOREIGN_AFFAIRS</code> role are pinged for Do Not Raid (DNR) violations<br>To set the <code>FOREIGN_AFFAIRS</code> role, see: <code>/role setalias locutusrole: FOREIGN_AFFAIRS discordrole: </code><br>Wars against inactive nones do not create alerts</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts offensive_war_channel</kbd><br></bold></summary><p>The #channel to receive alerts for offensive wars<br>Members and <code>FOREIGN_AFFAIRS</code> role are pinged for Do Not Raid (DNR) violations<br>To set the <code>FOREIGN_AFFAIRS</code> role, see: <code>/role setalias locutusrole: FOREIGN_AFFAIRS discordrole: </code><br>Wars against inactive nones do not create alerts</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -95,7 +95,7 @@ Ping the foreign affairs role when there is a [Locutus/Wiki/do_not_raid](../wiki
 | :books:  Whether to show offensive war alerts for allies (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts show_ally_offensive_wars</kbd><br></bold></summary><p>Whether to show offensive war alerts for allies (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_war_alerts show_ally_offensive_wars</kbd><br></bold></summary><p>Whether to show offensive war alerts for allies (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -108,7 +108,7 @@ Ping the foreign affairs role when there is a [Locutus/Wiki/do_not_raid](../wiki
 | :books:  The #channel to receive alerts for changes to any war peace offers |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts war_peace_alerts</kbd><br></bold></summary><p>The #channel to receive alerts for changes to any war peace offers</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts war_peace_alerts</kbd><br></bold></summary><p>The #channel to receive alerts for changes to any war peace offers</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -119,7 +119,7 @@ Ping the foreign affairs role when there is a [Locutus/Wiki/do_not_raid](../wiki
 | :books:  The #channel to post wars when our side loses a war |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts lost_war_channel</kbd><br></bold></summary><p>The #channel to post wars when our side loses a war</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts lost_war_channel</kbd><br></bold></summary><p>The #channel to post wars when our side loses a war</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -128,7 +128,7 @@ Ping the foreign affairs role when there is a [Locutus/Wiki/do_not_raid](../wiki
 | :books:  The #channel to post wars when our side wins a war (only includes actives) |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts won_war_channel</kbd><br></bold></summary><p>The #channel to post wars when our side wins a war (only includes actives)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts won_war_channel</kbd><br></bold></summary><p>The #channel to post wars when our side wins a war (only includes actives)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -143,7 +143,7 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 | :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
 |-|
 
-<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a><br>Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br>Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br><img src="https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png" alt="Api Key Example"/></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="https://t.ly/maKT#liststringtextarea">List[TextArea]</a></p><blockquote>Multiple words or text separated by spaces<br>Use quotes for multi-word arguments<br></blockquote>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a><br>Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br>Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br><img src="https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png" alt="Api Key Example"/></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - [List[TextArea]](arguments#liststringtextarea)</p><blockquote>Multiple words or text separated by spaces<br>Use quotes for multi-word arguments<br></blockquote>
 
 ---
 
@@ -152,7 +152,7 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 | :books:  The channel to get alerts when a member has their units spied successfully |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts espionage_alert_channel</kbd><br></bold></summary><p>The channel to get alerts when a member has their units spied successfully</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts espionage_alert_channel</kbd><br></bold></summary><p>The channel to get alerts when a member has their units spied successfully</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -165,7 +165,7 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 | :books:  The #channel to receive alerts when an enemy nation leaves beige |
 |-|
 
-<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts when an enemy nation leaves beige</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts when an enemy nation leaves beige</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -174,7 +174,7 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 | :books:  The mode for the enemy alert channel to determine what alerts are posted and who is pinged... |
 |-|
 
-<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_channel_mode</kbd><br></bold></summary><p>The mode for the enemy alert channel to determine what alerts are posted and who is pinged<br>Options:<br>- PING_USERS_IN_RANGE<br>- PING_ROLE_IN_RANGE<br>- PING_ROLE_ALL</p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - <a href="https://t.ly/maKT#enemyalertchannelmode">EnemyAlertChannelMode</a></p><blockquote>An alert mode for the ENEMY_ALERT_CHANNEL when enemies leave beige<br></blockquote>
+<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_channel_mode</kbd><br></bold></summary><p>The mode for the enemy alert channel to determine what alerts are posted and who is pinged<br>Options:<br>- PING_USERS_IN_RANGE<br>- PING_ROLE_IN_RANGE<br>- PING_ROLE_ALL</p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [EnemyAlertChannelMode](arguments#enemyalertchannelmode)</p><blockquote>An alert mode for the ENEMY_ALERT_CHANNEL when enemies leave beige<br></blockquote>
 
 ---
 
@@ -183,7 +183,7 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 | :books:  A filter for enemies to alert on when they leave beige... |
 |-|
 
-<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_filter</kbd><br></bold></summary><p>A filter for enemies to alert on when they leave beige<br>Defaults to <code>#active_m&lt;7200</code> (active in the past 5 days)</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - <a href="https://t.ly/maKT#nationfilter">NationFilter</a></p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote>
+<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_filter</kbd><br></bold></summary><p>A filter for enemies to alert on when they leave beige<br>Defaults to <code>#active_m&lt;7200</code> (active in the past 5 days)</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)</p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote>
 
 ---
 
@@ -200,7 +200,7 @@ To opt out of enemy alerts:
 | :books:  The #channel to receive alerts when a raid target leaves beige.... |
 |-|
 
-<details><summary><bold><kbd>/settings_beige_alerts beige_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts when a raid target leaves beige.<br><code>/role setalias locutusrole: BEIGE_ALERT</code> must also be set and have members in range</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_beige_alerts beige_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts when a raid target leaves beige.<br><code>/role setalias locutusrole: BEIGE_ALERT</code> must also be set and have members in range</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -218,7 +218,7 @@ To opt out of enemy alerts:
 | :books:  Set the types of nations to receive automatic beige alerts for |
 |-|
 
-<details><summary><bold><kbd>/alerts beige beigealertmode</kbd><br></bold></summary><p>Set the types of nations to receive automatic beige alerts for</p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - <a href="https://t.ly/maKT#beigealertmode">BeigeAlertMode</a></p><blockquote>A mode for receiving alerts when a nation leaves beige<br></blockquote>
+<details><summary><bold><kbd>/alerts beige beigealertmode</kbd><br></bold></summary><p>Set the types of nations to receive automatic beige alerts for</p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [BeigeAlertMode](arguments#beigealertmode)</p><blockquote>A mode for receiving alerts when a nation leaves beige<br></blockquote>
 
 ---
 
@@ -227,7 +227,7 @@ To opt out of enemy alerts:
 | :books:  Set a reminder for when a nation leaves beige or VM |
 |-|
 
-<details><summary><bold><kbd>/alerts beige beigealert</kbd><br></bold></summary><p>Set a reminder for when a nation leaves beige or VM</p><p><strong>Arguments:</strong></p><p><code>&lt;targets&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[requiredLoot]</code> - <a href="https://t.ly/maKT#double">Double</a></p><blockquote>Require targets to have at least this much loot<br>Resources are valued at weekly market average prices<br>(A decimal number)<br></blockquote><p><code>[-s allowOutOfScore]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p><blockquote>Allow targets this much ns below your score range<br></blockquote>
+<details><summary><bold><kbd>/alerts beige beigealert</kbd><br></bold></summary><p>Set a reminder for when a nation leaves beige or VM</p><p><strong>Arguments:</strong></p><p><code>&lt;targets&gt;</code> - [Set](arguments#setdbnation)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[requiredLoot]</code> - [Double](arguments#double)</p><blockquote>Require targets to have at least this much loot<br>Resources are valued at weekly market average prices<br>(A decimal number)<br></blockquote><p><code>[-s allowOutOfScore]</code> - [boolean](arguments#boolean)</p><blockquote>Allow targets this much ns below your score range<br></blockquote>
 
 ---
 
@@ -236,7 +236,7 @@ To opt out of enemy alerts:
 | :books:  Set the required amount of loot for automatic beige alerts... |
 |-|
 
-<details><summary><bold><kbd>/alerts beige beigealertrequiredloot</kbd><br></bold></summary><p>Set the required amount of loot for automatic beige alerts<br>Defaults to $15m</p><p><strong>Arguments:</strong></p><p><code>&lt;requiredLoot&gt;</code> - <a href="https://t.ly/maKT#double">double</a></p><blockquote>Require the target to have at least this much estimated loot<br>Resources are valued at weekly market average prices<br>(A decimal number)<br></blockquote>
+<details><summary><bold><kbd>/alerts beige beigealertrequiredloot</kbd><br></bold></summary><p>Set the required amount of loot for automatic beige alerts<br>Defaults to $15m</p><p><strong>Arguments:</strong></p><p><code>&lt;requiredLoot&gt;</code> - [double](arguments#double)</p><blockquote>Require the target to have at least this much estimated loot<br>Resources are valued at weekly market average prices<br>(A decimal number)<br></blockquote>
 
 ---
 
@@ -245,7 +245,7 @@ To opt out of enemy alerts:
 | :books:  Only get the automatic beige alerts if you have the online status on discord... |
 |-|
 
-<details><summary><bold><kbd>/alerts beige beigealertrequiredstatus</kbd><br></bold></summary><p>Only get the automatic beige alerts if you have the online status on discord<br>Note: You will still receive alerts for targets you have subscribed to via <code>/alerts beige beigereminders</code></p><p><strong>Arguments:</strong></p><p><code>&lt;status&gt;</code> - <a href="https://t.ly/maKT#beigealertrequiredstatus">BeigeAlertRequiredStatus</a></p><blockquote>A discord status for receiving alerts when a nation leaves beige<br></blockquote>
+<details><summary><bold><kbd>/alerts beige beigealertrequiredstatus</kbd><br></bold></summary><p>Only get the automatic beige alerts if you have the online status on discord<br>Note: You will still receive alerts for targets you have subscribed to via <code>/alerts beige beigereminders</code></p><p><strong>Arguments:</strong></p><p><code>&lt;status&gt;</code> - [BeigeAlertRequiredStatus](arguments#beigealertrequiredstatus)</p><blockquote>A discord status for receiving alerts when a nation leaves beige<br></blockquote>
 
 ---
 
@@ -263,7 +263,7 @@ To opt out of enemy alerts:
 | :books:  Remove your beige reminders |
 |-|
 
-<details><summary><bold><kbd>/alerts beige removebeigereminder</kbd><br></bold></summary><p>Remove your beige reminders</p><p><strong>Arguments:</strong></p><p><code>&lt;nationsToRemove&gt;</code> - <a href="https://t.ly/maKT#setdbnation">Set</a></p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote>
+<details><summary><bold><kbd>/alerts beige removebeigereminder</kbd><br></bold></summary><p>Remove your beige reminders</p><p><strong>Arguments:</strong></p><p><code>&lt;nationsToRemove&gt;</code> - [Set](arguments#setdbnation)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote>
 
 ---
 
@@ -272,7 +272,7 @@ To opt out of enemy alerts:
 | :books:  Allow receiving automatic beige alerts a certain nation score below your current war range |
 |-|
 
-<details><summary><bold><kbd>/alerts beige setbeigealertscoreleeway</kbd><br></bold></summary><p>Allow receiving automatic beige alerts a certain nation score below your current war range</p><p><strong>Arguments:</strong></p><p><code>&lt;scoreLeeway&gt;</code> - <a href="https://t.ly/maKT#double">double</a></p><blockquote>A decimal number<br></blockquote>
+<details><summary><bold><kbd>/alerts beige setbeigealertscoreleeway</kbd><br></bold></summary><p>Allow receiving automatic beige alerts a certain nation score below your current war range</p><p><strong>Arguments:</strong></p><p><code>&lt;scoreLeeway&gt;</code> - [double](arguments#double)</p><blockquote>A decimal number<br></blockquote>
 
 ---
 
@@ -285,7 +285,7 @@ To opt out of enemy alerts:
 | :books:  The #channel to receive alerts for activity (e.g. pre blitz) |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts activity_alerts</kbd><br></bold></summary><p>The #channel to receive alerts for activity (e.g. pre blitz)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_orbis_alerts activity_alerts</kbd><br></bold></summary><p>The #channel to receive alerts for activity (e.g. pre blitz)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -294,7 +294,7 @@ To opt out of enemy alerts:
 | :books:  The #channel to receive alerts when gov members increase MMR (top 80) |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts orbis_officer_mmr_change_alerts</kbd><br></bold></summary><p>The #channel to receive alerts when gov members increase MMR (top 80)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_orbis_alerts orbis_officer_mmr_change_alerts</kbd><br></bold></summary><p>The #channel to receive alerts when gov members increase MMR (top 80)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -303,7 +303,7 @@ To opt out of enemy alerts:
 | :books:  The channel to send alerts when alliance ground units increase by more than 2.5%... |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts aa_ground_unit_alerts</kbd><br></bold></summary><p>The channel to send alerts when alliance ground units increase by more than 2.5%<br>See also setting <code>AA_GROUND_TOP_X</code> and coalition: <code>GROUND_ALERTS</code> and role alias: <code>GROUND_MILITARIZE_ALERT</code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_orbis_alerts aa_ground_unit_alerts</kbd><br></bold></summary><p>The channel to send alerts when alliance ground units increase by more than 2.5%<br>See also setting <code>AA_GROUND_TOP_X</code> and coalition: <code>GROUND_ALERTS</code> and role alias: <code>GROUND_MILITARIZE_ALERT</code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -312,7 +312,7 @@ To opt out of enemy alerts:
 | :books:  Only do alliance ground unit alerts for the top X alliances (by active member score) |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts aa_ground_top_x</kbd><br></bold></summary><p>Only do alliance ground unit alerts for the top X alliances (by active member score)</p><p><strong>Arguments:</strong></p><p><code>&lt;topX&gt;</code> - <a href="https://t.ly/maKT#int">int</a></p><blockquote>A whole number<br></blockquote>
+<details><summary><bold><kbd>/settings_orbis_alerts aa_ground_top_x</kbd><br></bold></summary><p>Only do alliance ground unit alerts for the top X alliances (by active member score)</p><p><strong>Arguments:</strong></p><p><code>&lt;topX&gt;</code> - [int](arguments#int)</p><blockquote>A whole number<br></blockquote>
 
 ---
 
@@ -321,7 +321,7 @@ To opt out of enemy alerts:
 | :books:  The #channel to receive alerts when a member in `enemies` coalitions changes MMR |
 |-|
 
-<details><summary><bold><kbd>/settings_war_alerts enemy_mmr_change_alerts</kbd><br></bold></summary><p>The #channel to receive alerts when a member in <code>enemies</code> coalitions changes MMR</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_war_alerts enemy_mmr_change_alerts</kbd><br></bold></summary><p>The #channel to receive alerts when a member in <code>enemies</code> coalitions changes MMR</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -330,7 +330,7 @@ To opt out of enemy alerts:
 | :books:  The #channel to receive alerts for activity (e.g. pre blitz) |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts activity_alerts</kbd><br></bold></summary><p>The #channel to receive alerts for activity (e.g. pre blitz)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="https://t.ly/maKT#messagechannel">MessageChannel</a></p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_orbis_alerts activity_alerts</kbd><br></bold></summary><p>The #channel to receive alerts for activity (e.g. pre blitz)</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -341,7 +341,7 @@ To opt out of enemy alerts:
 | :books:  Get an alert on discord when a target logs in within the next 5 days... |
 |-|
 
-<details><summary><bold><kbd>/alerts login</kbd><br></bold></summary><p>Get an alert on discord when a target logs in within the next 5 days<br>Useful if you want to know when they might defeat you in war or perform an attack</p><p><strong>Arguments:</strong></p><p><code>&lt;target&gt;</code> - <a href="https://t.ly/maKT#dbnation">DBNation</a></p><blockquote>nation id, name or url<br></blockquote><p><code>[-w doNotRequireWar]</code> - <a href="https://t.ly/maKT#boolean">boolean</a></p>
+<details><summary><bold><kbd>/alerts login</kbd><br></bold></summary><p>Get an alert on discord when a target logs in within the next 5 days<br>Useful if you want to know when they might defeat you in war or perform an attack</p><p><strong>Arguments:</strong></p><p><code>&lt;target&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote><p><code>[-w doNotRequireWar]</code> - [boolean](arguments#boolean)</p>
 
 ---
 

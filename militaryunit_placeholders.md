@@ -43,7 +43,7 @@ Get the max unit buys per day for a number of cities
 
 **Arguments:**
 
-`<cities>` - [int](https://t.ly/maKT#int)
+`<cities>` - [int](arguments#int)
 
 > A whole number
 

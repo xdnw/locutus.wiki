@@ -9,7 +9,8 @@ Must be used in a guild with a classpath permission set by a bot developer
 
 **Arguments:**
 
-`value`: [Class\[\]](arguments#class)
+- `value`: [Class\[\]](arguments#class)
+> The class required to execute the command
 
 ---
 
@@ -18,7 +19,8 @@ Must be run in a guild added to a coalition by the bot developer
 
 **Arguments:**
 
-`value`: [Coalition](arguments#coalition) | Options: DNR, DNR_MEMBER, CAN_RAID, FA_FIRST, CAN_RAID_INACTIVE, COUNTER, IGNORE_FA, ENEMIES, ALLIES, MASKEDALLIANCES, TRADE, OFFSHORE, OFFSHORING, TRACK_DEPOSITS, UNTRACKED, WHITELISTED, WHITELISTED_AUTO, RAIDPERMS, FROZEN_FUNDS, GROUND_ALERTS
+- `value`: [Coalition](arguments#coalition) | Options: DNR, DNR_MEMBER, CAN_RAID, FA_FIRST, CAN_RAID_INACTIVE, COUNTER, IGNORE_FA, ENEMIES, ALLIES, MASKEDALLIANCES, TRADE, OFFSHORE, OFFSHORING, TRACK_DEPOSITS, UNTRACKED, WHITELISTED, WHITELISTED_AUTO, RAIDPERMS, FROZEN_FUNDS, GROUND_ALERTS
+> The coalition the guild or alliance must be added to in the Bot Owner's root guild
 
 ---
 
@@ -37,7 +39,8 @@ Must be run in a guild that has configured the provided settings
 
 **Arguments:**
 
-`value`: [String\[\]](arguments#string)
+- `value`: [String\[\]](arguments#string)
+> A list of guild settings required to be set (default = none)
 
 `checkPermission`: [boolean](arguments#boolean)
 
@@ -48,7 +51,8 @@ Must be used in a Guild with a valid Locutus managed offshore setup
 
 **Arguments:**
 
-`value`: [long\[\]](arguments#long)
+- `value`: [long\[\]](arguments#long)
+> A list of alliance IDs allowed as the offshore (default = any)
 
 ---
 
@@ -62,7 +66,8 @@ Must be run in a guild matching the provided ids
 
 **Arguments:**
 
-`value`: [long\[\]](arguments#long)
+- `value`: [long\[\]](arguments#long)
+> A list of guild IDs allowed (default = any)
 
 ---
 
@@ -71,7 +76,8 @@ Cannot be run in guilds matching the provided ids
 
 **Arguments:**
 
-`value`: [long\[\]](arguments#long)
+- `value`: [long\[\]](arguments#long)
+> A list of guild IDs that are denied (default = none)
 
 ---
 
@@ -81,7 +87,8 @@ Default: MEMBER
 
 **Arguments:**
 
-`value`: [Rank](arguments#rank) | Options: LEADER, HEIR, OFFICER, MEMBER, APPLICANT, REMOVE, BAN, UNBAN, INVITE, UNINVITE
+- `value`: [Rank](arguments#rank) | Options: LEADER, HEIR, OFFICER, MEMBER, APPLICANT, REMOVE, BAN, UNBAN, INVITE, UNINVITE
+> The rank required (default: MEMBER)
 
 ---
 
@@ -94,15 +101,23 @@ Has the aliased roles on discord.
 
 **Arguments:**
 
-`value`: [Roles\[\]](arguments#roles) | Options: REGISTERED, MEMBER, ADMIN, MILCOM, MILCOM_NO_PINGS, ECON, ECON_STAFF, ECON_DEPOSIT_ALERTS, ECON_WITHDRAW_ALERTS, ECON_WITHDRAW_SELF, ECON_GRANT_SELF, FOREIGN_AFFAIRS, FOREIGN_AFFAIRS_STAFF, INTERNAL_AFFAIRS, INTERNAL_AFFAIRS_STAFF, APPLICANT, INTERVIEWER, MENTOR, GRADUATED, RECRUITER, TRADE_ALERT, BEIGE_ALERT, BEIGE_ALERT_OPT_OUT, BOUNTY_ALERT, WAR_ALERT_OPT_OUT, AUDIT_ALERT_OPT_OUT, BLITZ_PARTICIPANT, BLITZ_PARTICIPANT_OPT_OUT, TEMP, MAIL, BLOCKADED_ALERT, UNBLOCKADED_ALERT, UNBLOCKADED_GOV_ROLE_ALERT, ESCROW_GOV_ALERT, TREASURE_ALERT, TREASURE_ALERT_OPT_OUT, ENEMY_BEIGE_ALERT_AUDITOR, GROUND_MILITARIZE_ALERT, AI_COMMAND_ACCESS
+- `value`: [Roles\[\]](arguments#roles) | Options: REGISTERED, MEMBER, ADMIN, MILCOM, MILCOM_NO_PINGS, ECON, ECON_STAFF, ECON_DEPOSIT_ALERTS, ECON_WITHDRAW_ALERTS, ECON_WITHDRAW_SELF, ECON_GRANT_SELF, FOREIGN_AFFAIRS, FOREIGN_AFFAIRS_STAFF, INTERNAL_AFFAIRS, INTERNAL_AFFAIRS_STAFF, APPLICANT, INTERVIEWER, MENTOR, GRADUATED, RECRUITER, TRADE_ALERT, BEIGE_ALERT, BEIGE_ALERT_OPT_OUT, BOUNTY_ALERT, WAR_ALERT_OPT_OUT, AUDIT_ALERT_OPT_OUT, BLITZ_PARTICIPANT, BLITZ_PARTICIPANT_OPT_OUT, TEMP, MAIL, BLOCKADED_ALERT, UNBLOCKADED_ALERT, UNBLOCKADED_GOV_ROLE_ALERT, ESCROW_GOV_ALERT, TREASURE_ALERT, TREASURE_ALERT_OPT_OUT, ENEMY_BEIGE_ALERT_AUDITOR, GROUND_MILITARIZE_ALERT, AI_COMMAND_ACCESS
+> The roles required to execute the command
+> (all are required unless any = true)
 
-`root`: [boolean](arguments#boolean)
+- `root`: [boolean](arguments#boolean)
+> If to use the root guild
+> (not compatible with guild )
 
-`any`: [boolean](arguments#boolean)
+- `any`: [boolean](arguments#boolean)
+> Only one of the provided roles are needed to pass
 
-`guild`: [long](arguments#long)
+- `guild`: [long](arguments#long)
+> The guild to check roles in (default = same as command)
 
-`alliance`: [boolean](arguments#boolean)
+- `alliance`: [boolean](arguments#boolean)
+> Whether to allow any alliance specific roles
+> Otherwise only the guild global roles are allowed
 
 ---
 

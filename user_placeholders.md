@@ -183,7 +183,7 @@ If this member has access to a channel
 
 **Arguments:**
 
-`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
+`<channel>` - [TextChannel](arguments#textchannel)
 
 > A discord guild channel name or mention
 
@@ -197,7 +197,7 @@ If this member has all roles
 
 **Arguments:**
 
-`<roles>` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+`<roles>` - [Set&lt;Role&gt;](arguments#setrole)
 
 > A comma separated list of discord role names or mentions
 
@@ -211,7 +211,7 @@ If this member has any roles
 
 **Arguments:**
 
-`<roles>` - [Set&lt;Role&gt;](https://t.ly/maKT#setrole)
+`<roles>` - [Set&lt;Role&gt;](arguments#setrole)
 
 > A comma separated list of discord role names or mentions
 
@@ -225,7 +225,7 @@ If this member has a permission
 
 **Arguments:**
 
-`<permission>` - [Permission](https://t.ly/maKT#permission)
+`<permission>` - [Permission](arguments#permission)
 
 > A discord role permission
 
@@ -239,11 +239,11 @@ If this member has a permission in a channel
 
 **Arguments:**
 
-`<channel>` - [TextChannel](https://t.ly/maKT#textchannel)
+`<channel>` - [TextChannel](arguments#textchannel)
 
 > A discord guild channel name or mention
 
-`<permission>` - [Permission](https://t.ly/maKT#permission)
+`<permission>` - [Permission](arguments#permission)
 
 > A discord role permission
 
@@ -257,7 +257,7 @@ If this member has a role
 
 **Arguments:**
 
-`<role>` - [Role](https://t.ly/maKT#role)
+`<role>` - [Role](arguments#role)
 
 > A discord role name or mention
 
@@ -272,7 +272,7 @@ If no nation is found, returns false
 
 **Arguments:**
 
-`<filter>` - [NationFilter](https://t.ly/maKT#nationfilter)
+`<filter>` - [NationFilter](arguments#nationfilter)
 
 > A comma separated list of filters (can include nations and alliances)
 

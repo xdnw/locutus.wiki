@@ -63,7 +63,7 @@ The existing nation (if any) that corresponds to this ban
 
 **Arguments:**
 
-`<checkNetwork>` - [boolean](https://t.ly/maKT#boolean)
+`<checkNetwork>` - [boolean](arguments#boolean)
 
 
 ---

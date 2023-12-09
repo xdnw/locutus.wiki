@@ -133,7 +133,7 @@ If this treaty is between the given alliances
 
 **Arguments:**
 
-`<fromOrTo>` - [Set&lt;DBAlliance&gt;](https://t.ly/maKT#setdballiance)
+`<fromOrTo>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
 
 > A comma separated list of alliances
 

@@ -53,7 +53,7 @@ Resistance points dealt for an attack with the given success types
 
 **Arguments:**
 
-`<success>` - [SuccessType](https://t.ly/maKT#successtype)
+`<success>` - [SuccessType](arguments#successtype)
 
 > The success type of an attack
 
