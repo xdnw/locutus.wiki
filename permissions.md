@@ -9,7 +9,7 @@ Must be used in a guild with a classpath permission set by a bot developer
 
 **Arguments:**
 
-`value`: [Class\[\]](/arguments/#class)
+`value`: [Class\[\]](arguments#class)
 
 ---
 
@@ -18,7 +18,7 @@ Must be run in a guild added to a coalition by the bot developer
 
 **Arguments:**
 
-`value`: [Coalition](/arguments/#coalition) | Options: DNR, DNR_MEMBER, CAN_RAID, FA_FIRST, CAN_RAID_INACTIVE, COUNTER, IGNORE_FA, ENEMIES, ALLIES, MASKEDALLIANCES, TRADE, OFFSHORE, OFFSHORING, TRACK_DEPOSITS, UNTRACKED, WHITELISTED, WHITELISTED_AUTO, RAIDPERMS, FROZEN_FUNDS, GROUND_ALERTS
+`value`: [Coalition](arguments#coalition) | Options: DNR, DNR_MEMBER, CAN_RAID, FA_FIRST, CAN_RAID_INACTIVE, COUNTER, IGNORE_FA, ENEMIES, ALLIES, MASKEDALLIANCES, TRADE, OFFSHORE, OFFSHORING, TRACK_DEPOSITS, UNTRACKED, WHITELISTED, WHITELISTED_AUTO, RAIDPERMS, FROZEN_FUNDS, GROUND_ALERTS
 
 ---
 
@@ -37,9 +37,9 @@ Must be run in a guild that has configured the provided settings
 
 **Arguments:**
 
-`value`: [String\[\]](/arguments/#string)
+`value`: [String\[\]](arguments#string)
 
-`checkPermission`: [boolean](/arguments/#boolean)
+`checkPermission`: [boolean](arguments#boolean)
 
 ---
 
@@ -48,7 +48,7 @@ Must be used in a Guild with a valid Locutus managed offshore setup
 
 **Arguments:**
 
-`value`: [long\[\]](/arguments/#long)
+`value`: [long\[\]](arguments#long)
 
 ---
 
@@ -62,7 +62,7 @@ Must be run in a guild matching the provided ids
 
 **Arguments:**
 
-`value`: [long\[\]](/arguments/#long)
+`value`: [long\[\]](arguments#long)
 
 ---
 
@@ -71,7 +71,7 @@ Cannot be run in guilds matching the provided ids
 
 **Arguments:**
 
-`value`: [long\[\]](/arguments/#long)
+`value`: [long\[\]](arguments#long)
 
 ---
 
@@ -81,7 +81,7 @@ Default: MEMBER
 
 **Arguments:**
 
-`value`: [Rank](/arguments/#rank) | Options: LEADER, HEIR, OFFICER, MEMBER, APPLICANT, REMOVE, BAN, UNBAN, INVITE, UNINVITE
+`value`: [Rank](arguments#rank) | Options: LEADER, HEIR, OFFICER, MEMBER, APPLICANT, REMOVE, BAN, UNBAN, INVITE, UNINVITE
 
 ---
 
@@ -94,15 +94,15 @@ Has the aliased roles on discord.
 
 **Arguments:**
 
-`value`: [Roles\[\]](/arguments/#roles) | Options: REGISTERED, MEMBER, ADMIN, MILCOM, MILCOM_NO_PINGS, ECON, ECON_STAFF, ECON_DEPOSIT_ALERTS, ECON_WITHDRAW_ALERTS, ECON_WITHDRAW_SELF, ECON_GRANT_SELF, FOREIGN_AFFAIRS, FOREIGN_AFFAIRS_STAFF, INTERNAL_AFFAIRS, INTERNAL_AFFAIRS_STAFF, APPLICANT, INTERVIEWER, MENTOR, GRADUATED, RECRUITER, TRADE_ALERT, BEIGE_ALERT, BEIGE_ALERT_OPT_OUT, BOUNTY_ALERT, WAR_ALERT_OPT_OUT, AUDIT_ALERT_OPT_OUT, BLITZ_PARTICIPANT, BLITZ_PARTICIPANT_OPT_OUT, TEMP, MAIL, BLOCKADED_ALERT, UNBLOCKADED_ALERT, UNBLOCKADED_GOV_ROLE_ALERT, ESCROW_GOV_ALERT, TREASURE_ALERT, TREASURE_ALERT_OPT_OUT, ENEMY_BEIGE_ALERT_AUDITOR, GROUND_MILITARIZE_ALERT, AI_COMMAND_ACCESS
+`value`: [Roles\[\]](arguments#roles) | Options: REGISTERED, MEMBER, ADMIN, MILCOM, MILCOM_NO_PINGS, ECON, ECON_STAFF, ECON_DEPOSIT_ALERTS, ECON_WITHDRAW_ALERTS, ECON_WITHDRAW_SELF, ECON_GRANT_SELF, FOREIGN_AFFAIRS, FOREIGN_AFFAIRS_STAFF, INTERNAL_AFFAIRS, INTERNAL_AFFAIRS_STAFF, APPLICANT, INTERVIEWER, MENTOR, GRADUATED, RECRUITER, TRADE_ALERT, BEIGE_ALERT, BEIGE_ALERT_OPT_OUT, BOUNTY_ALERT, WAR_ALERT_OPT_OUT, AUDIT_ALERT_OPT_OUT, BLITZ_PARTICIPANT, BLITZ_PARTICIPANT_OPT_OUT, TEMP, MAIL, BLOCKADED_ALERT, UNBLOCKADED_ALERT, UNBLOCKADED_GOV_ROLE_ALERT, ESCROW_GOV_ALERT, TREASURE_ALERT, TREASURE_ALERT_OPT_OUT, ENEMY_BEIGE_ALERT_AUDITOR, GROUND_MILITARIZE_ALERT, AI_COMMAND_ACCESS
 
-`root`: [boolean](/arguments/#boolean)
+`root`: [boolean](arguments#boolean)
 
-`any`: [boolean](/arguments/#boolean)
+`any`: [boolean](arguments#boolean)
 
-`guild`: [long](/arguments/#long)
+`guild`: [long](arguments#long)
 
-`alliance`: [boolean](/arguments/#boolean)
+`alliance`: [boolean](arguments#boolean)
 
 ---
 
