@@ -33,7 +33,7 @@ Days since joining the alliance
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -44,7 +44,7 @@ Milliseconds since joining the alliance
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -166,7 +166,7 @@ Sheet lookup
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -205,7 +205,7 @@ If on the correct MMR for their alliance (if one is set)
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -404,7 +404,7 @@ The alliance tax rate necessary to break even when distributing raw resources
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -465,7 +465,7 @@ All time defensive wars involved in
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -476,7 +476,7 @@ All time defensive wars involved in
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -487,7 +487,7 @@ All time offensive wars involved in
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -498,7 +498,7 @@ All time wars involved in
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -509,7 +509,7 @@ Net nation deposits with their alliance guild
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -520,7 +520,7 @@ Net nation deposits with their alliance guild divided by their city count
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -701,7 +701,7 @@ Total stockpile value based on last war loss or espionage
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -1131,7 +1131,7 @@ Get unix timestamp of when a unit was purchased last
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -1228,7 +1228,7 @@ Total money looted
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -1488,7 +1488,7 @@ Set of projects this nation has
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -1639,11 +1639,7 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-**Arguments:**
-
-`<mmr>` - [MMRDouble](https://t.ly/maKT#mmrdouble)
-
-> 4 decimal numbers representing barracks, factory, hangar, drydock
+`This command has no arguments`
 
 
 ---

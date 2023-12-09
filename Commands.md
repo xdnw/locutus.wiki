@@ -38,7 +38,7 @@ Note: Do not remove deleted offshores or banks if you want to use their previous
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -53,7 +53,7 @@ Import all emojis from another guild
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -72,7 +72,7 @@ Import all emojis from another guild
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -114,7 +114,7 @@ View a list of reactions on a message sent by or mentioning the bot
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -125,7 +125,7 @@ Force an update of all interview channels and print the results
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](/permissions/role)
 
 ---
 
@@ -136,7 +136,7 @@ Opt out of audit alerts
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -161,9 +161,9 @@ Set a reminder for when a nation leaves beige or VM
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
-- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
-- [Role(BEIGE_ALERT)](../permissions/role)
+- [Whitelist()](/permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](/permissions/coalition)
+- [Role(BEIGE_ALERT)](/permissions/role)
 
 ---
 
@@ -178,9 +178,9 @@ Set the types of nations to receive automatic beige alerts for
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
-- [Role(BEIGE_ALERT/BEIGE_ALERT_OPT_OUT, any)](../permissions/role)
-- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
+- [Whitelist()](/permissions/whitelist)
+- [Role(BEIGE_ALERT/BEIGE_ALERT_OPT_OUT, any)](/permissions/role)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](/permissions/coalition)
 
 ---
 
@@ -191,7 +191,7 @@ Opt out of beige alerts
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -209,8 +209,8 @@ Defaults to $15m
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
-- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
+- [Whitelist()](/permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](/permissions/coalition)
 
 ---
 
@@ -226,8 +226,8 @@ Note: You will still receive alerts for targets you have subscribed to via `/ale
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
-- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
+- [Whitelist()](/permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](/permissions/coalition)
 
 ---
 
@@ -238,8 +238,8 @@ List your current beige reminders
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
-- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
+- [Whitelist()](/permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](/permissions/coalition)
 
 ---
 
@@ -268,8 +268,8 @@ Allow receiving automatic beige alerts a certain nation score below your current
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
-- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](../permissions/coalition)
+- [Whitelist()](/permissions/whitelist)
+- [Coalition(RAIDPERMS: `Root coalition- for allowing access to raid tools`)](/permissions/coalition)
 
 ---
 
@@ -325,8 +325,8 @@ Create an alert for specific differences between buy and sell prices for in-game
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(MEMBER)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -355,8 +355,8 @@ Create an alert when an in-game trade for a resource is past the top price point
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(MEMBER)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -376,8 +376,8 @@ Create an alert when there are no standing offers for resources in-game
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(MEMBER)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -408,8 +408,8 @@ Create an alert when an in-game trade for a resource at an absolute price point
 
 **Permission:**
 
-- [Role(TRADE_ALERT)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(TRADE_ALERT)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -433,8 +433,8 @@ Create an alert when a top offer you have in-game is undercut by another nation
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(MEMBER)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -513,7 +513,7 @@ Run the command without arguments to get a list of attributes
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -528,7 +528,7 @@ List all in-game alliance members
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -602,8 +602,8 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Permission:**
 
-- [Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -629,8 +629,8 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Permission:**
 
-- [Role(ECON_STAFF/ECON, any)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF/ECON, any)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -673,8 +673,8 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Permission:**
 
-- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -766,7 +766,7 @@ Prefix a column with `total:` to force a total
 
 **Permission:**
 
-- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](../permissions/role)
+- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -781,7 +781,7 @@ View the percent times an alliance counters in-game wars
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -873,8 +873,8 @@ View the resources in a nation or alliance
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -890,8 +890,8 @@ Approve a pending treaty from an alliance
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](/permissions/role)
 
 ---
 
@@ -907,8 +907,8 @@ Cancel a treaty in-game
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(FOREIGN_AFFAIRS)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -951,8 +951,8 @@ Send a treaty to an alliance
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](/permissions/role)
 
 ---
 
@@ -969,7 +969,7 @@ Set the archive status of the bot's announcement
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/MILCOM/ADMIN/FOREIGN_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/MILCOM/ADMIN/FOREIGN_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -1036,8 +1036,8 @@ Send an announcement to multiple nations, with random variations for each receiv
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
-- [HasApi()](../permissions/hasapi)
+- [Role(ADMIN)](/permissions/role)
+- [HasApi()](/permissions/hasapi)
 
 ---
 
@@ -1062,7 +1062,7 @@ Create an embed to view a google document for multiple nations, with random vari
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -1081,7 +1081,7 @@ Find the announcement closest matching a message
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1096,7 +1096,7 @@ Find the announcement for the closest matching invite
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1143,7 +1143,7 @@ If `allowCreation` is not enabled, only a single invite will be created per nati
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1175,7 +1175,7 @@ Mark an announcement by the bot as read/unread
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -1196,7 +1196,7 @@ View an announcement you have access to
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -1211,8 +1211,8 @@ Returns the audit excerpt and lists nations who have not bought spies
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -1249,8 +1249,8 @@ Generate an audit report of a list of nations
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -1294,8 +1294,8 @@ Run audits on member nations and generate a google sheet of the results
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(INTERNAL_AFFAIRS_STAFF/MENTOR/INTERVIEWER, any)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(INTERNAL_AFFAIRS_STAFF/MENTOR/INTERVIEWER, any)](/permissions/role)
 
 ---
 
@@ -1382,8 +1382,8 @@ If multiple keep modes are set the largest values will be used
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -1402,7 +1402,7 @@ Set the withdrawal limit (per interval) of a banker
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1432,7 +1432,7 @@ Get a sheet of a nation or alliances transactions (excluding taxes)
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -1501,7 +1501,7 @@ Only locks from game bans persist across restarts
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1616,7 +1616,7 @@ Add a build to a category with the specified city ranges
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -1639,7 +1639,7 @@ Have the bot provide a pre set build based on city count
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -1658,7 +1658,7 @@ Delete a build registered in a specific category with the provided min-cities
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -1673,7 +1673,7 @@ Print the current city builds being used by a nation
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -1684,7 +1684,7 @@ List the currently set build categories
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -1713,7 +1713,7 @@ List members who can see a discord channel
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ADMIN, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ADMIN, any)](/permissions/role)
 
 ---
 
@@ -1726,7 +1726,7 @@ Close a war room, interview or embassy discord channel
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/MILCOM/ECON/ECON_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/MILCOM/ECON/ECON_STAFF, any)](/permissions/role)
 
 ---
 
@@ -1748,7 +1748,7 @@ Close inactive channels in a category
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)](/permissions/role)
 
 ---
 
@@ -1759,7 +1759,7 @@ list channels
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1806,7 +1806,7 @@ Delete a discord channel
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1825,7 +1825,7 @@ Purge a category's channels older than the time specified
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1840,7 +1840,7 @@ List discord channels a member has access to
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ADMIN, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ADMIN, any)](/permissions/role)
 
 ---
 
@@ -1851,7 +1851,7 @@ List all guild channels and what members have access to each
 
 **Permission:**
 
-- [Role(ADMIN, any)](../permissions/role)
+- [Role(ADMIN, any)](/permissions/role)
 
 ---
 
@@ -1862,7 +1862,7 @@ Move a discord channel down 1 position
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -1873,7 +1873,7 @@ Move a discord channel up 1 position
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -1888,7 +1888,7 @@ Move an interview channel from the `interview-archive` category
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -1925,7 +1925,7 @@ Modify the permissions for a list of nations in a channel.
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -1953,7 +1953,7 @@ If you do not provide a sheet, emojis and descriptions will be generated from th
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -1968,7 +1968,7 @@ Set the category for a discord channel
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -1983,7 +1983,7 @@ Delete a conversion task for a google document to a chat dataset
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -1999,7 +1999,7 @@ Datasets are a list of information that can be used to generate chat responses
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -2015,7 +2015,7 @@ Conversion can be resumed later
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -2030,7 +2030,7 @@ Resume conversion for a google document to a chat dataset
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -2048,7 +2048,7 @@ Default datasets cannot be deleted, and if a custom dataset is deleted, tasks wi
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -2072,7 +2072,7 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -2088,7 +2088,7 @@ To view a specific dataset see: /chat embedding view
 
 **Permission:**
 
-- [Role(AI_COMMAND_ACCESS)](../permissions/role)
+- [Role(AI_COMMAND_ACCESS)](/permissions/role)
 
 ---
 
@@ -2112,7 +2112,7 @@ Search finds nearest fact, or searches questions and returns corresponding answe
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -2130,7 +2130,7 @@ Refer to API docs for details: <https://platform.openai.com/docs/api-reference/c
 
 **Permission:**
 
-- [Role(AI_COMMAND_ACCESS)](../permissions/role)
+- [Role(AI_COMMAND_ACCESS)](/permissions/role)
 
 ---
 
@@ -2142,7 +2142,7 @@ This includes status, rate limits, execution time, model, permissions, options.
 
 **Permission:**
 
-- [Role(AI_COMMAND_ACCESS)](../permissions/role)
+- [Role(AI_COMMAND_ACCESS)](/permissions/role)
 
 ---
 
@@ -2158,7 +2158,7 @@ Providers may be resumed.
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -2172,7 +2172,7 @@ Check provider status with list command.
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -2189,7 +2189,7 @@ Use provider list command to view types.
 
 **Permission:**
 
-- [Role(AI_COMMAND_ACCESS)](../permissions/role)
+- [Role(AI_COMMAND_ACCESS)](/permissions/role)
 
 ---
 
@@ -2352,7 +2352,7 @@ Note: Use `/coalition create` to use a nonstandard coalition
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -2371,7 +2371,7 @@ Create a new coalition with the provided alliances
 
 **Permission:**
 
-- [Role(FOREIGN_AFFAIRS)](../permissions/role)
+- [Role(FOREIGN_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -2386,7 +2386,7 @@ Delete an entire coalition
 
 **Permission:**
 
-- [Role(FOREIGN_AFFAIRS)](../permissions/role)
+- [Role(FOREIGN_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -2410,7 +2410,7 @@ Generate a named coalition by the treaty web of an alliance
 
 **Permission:**
 
-- [Role(FOREIGN_AFFAIRS)](../permissions/role)
+- [Role(FOREIGN_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -2434,7 +2434,7 @@ List the bot coalitions
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -2454,7 +2454,7 @@ Note: Use `/coalition delete` to delete an entire coalition
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -2545,7 +2545,7 @@ Save or paste a stored message
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -2584,7 +2584,7 @@ Login to allow the bot to run scripts through your account
 
 **Permission:**
 
-- [Rank(officer)](../permissions/rank)
+- [Rank(officer)](/permissions/rank)
 
 ---
 
@@ -2621,7 +2621,7 @@ Use `#expire=30d` to have the amount expire after X days
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -2649,7 +2649,7 @@ The google sheet must have a column for nation (name, id or url) and a column na
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -2705,7 +2705,7 @@ Balance info includes deposits, loans, grants, taxes and escrow
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -2751,7 +2751,7 @@ Adjust nation's holdings by converting negative resource values of a specific no
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -2770,7 +2770,7 @@ Check the flow for a specific transaction note, showing the net by internal addb
 
 **Permission:**
 
-- [Role(ECON_STAFF)](../permissions/role)
+- [Role(ECON_STAFF)](/permissions/role)
 
 ---
 
@@ -2795,7 +2795,7 @@ Add or subtract interest to a nation's balance based on their current balance
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -2832,7 +2832,7 @@ Resets a nations deposits to net zero (of the specific note categories)
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -2901,7 +2901,7 @@ Add `-f` to force an update
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -2931,7 +2931,7 @@ Bulk shift resources in a nations holdings to another note category
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -2968,7 +2968,7 @@ Does not change overall or note balance unless it is shifted to `#ignore`
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -3023,7 +3023,7 @@ Add a button to a discord embed from this bot which runs a command
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3067,7 +3067,7 @@ Add a modal button to a discord embed from this bot, which creates a prompt for 
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3100,7 +3100,7 @@ Unlike `embed add button`, this does not parse and validate command input.
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3131,7 +3131,7 @@ Example:
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3148,7 +3148,7 @@ Create a simple embed with a title and description
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3167,7 +3167,7 @@ Set the description of an embed from this bot
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3187,7 +3187,7 @@ Show the title, description and commands for a bot embed
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3208,7 +3208,7 @@ Remove a button from an embed from this bot
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3237,7 +3237,7 @@ Generates sheets for a coalition war:- All enemies
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3257,8 +3257,8 @@ Discord embed for checking deposits, withdrawing funds, viewing your stockpile, 
 
 **Permission:**
 
-- [HasOffshore()](../permissions/hasoffshore)
-- [Role(ADMIN)](../permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3281,8 +3281,8 @@ Discord embed for Econ Staff to view deposits, stockpiles, revenue, tax brackets
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ADMIN)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -3298,7 +3298,7 @@ To find contestable range, see: strengthTierGraph
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3313,8 +3313,8 @@ Discord embed for Internal Affairs Staff to auto-assign roles and view member ac
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ADMIN)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -3331,7 +3331,7 @@ Econ panel for members
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3346,7 +3346,7 @@ Makes a raid panel, which is a discord embed with buttons for different options 
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3365,7 +3365,7 @@ Enemy espionage finder discord embed template
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3389,7 +3389,7 @@ Discord embed for sheet to update ally and enemy spy counts, generate and send s
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3404,7 +3404,7 @@ Blockader Target & Requests discord embed template
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3432,7 +3432,7 @@ To find contestable range, see: strengthTierGraph
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3451,7 +3451,7 @@ To find contestable range, see: strengthTierGraph
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -3470,7 +3470,7 @@ Set the title of an embed from this bot
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3495,7 +3495,7 @@ Update a bot embed
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -3553,9 +3553,9 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
-- [HasOffshore()](../permissions/hasoffshore)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [HasOffshore()](/permissions/hasoffshore)
 
 ---
 
@@ -3613,9 +3613,9 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
-- [HasOffshore()](../permissions/hasoffshore)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [HasOffshore()](/permissions/hasoffshore)
 
 ---
 
@@ -3639,9 +3639,9 @@ Use the deposits sheet command to get a spreadsheet of the current escrow balanc
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
-- [HasOffshore()](../permissions/hasoffshore)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [HasOffshore()](/permissions/hasoffshore)
 
 ---
 
@@ -3663,7 +3663,7 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -3684,8 +3684,8 @@ Create a google sheet of escrowed resources amounts for a set of nations
 
 **Permission:**
 
-- [HasOffshore()](../permissions/hasoffshore)
-- [Role(ECON_STAFF/ECON/ECON_WITHDRAW_SELF, any)](../permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
+- [Role(ECON_STAFF/ECON/ECON_WITHDRAW_SELF, any)](/permissions/role)
 
 ---
 
@@ -3877,7 +3877,7 @@ Create a new build grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -3975,7 +3975,7 @@ Create a new city grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4086,7 +4086,7 @@ Create a new infra grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4187,7 +4187,7 @@ Create a new land grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4280,7 +4280,7 @@ Create a new project grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4383,7 +4383,7 @@ Create a new raws grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4496,7 +4496,7 @@ Create a new warchest grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4513,7 +4513,7 @@ Delete a grant template
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4530,7 +4530,7 @@ Set an active grant template as disabled
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4545,7 +4545,7 @@ Set a disabled grant template as enabled
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4580,7 +4580,7 @@ Full information about a grant template
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -4601,7 +4601,7 @@ List all grant templates for the specified category
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -4636,7 +4636,7 @@ List all grant templates for the specified category
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -4688,7 +4688,7 @@ Use keywords for relevant results, or ask a question.
 
 **Permission:**
 
-- [Role(AI_COMMAND_ACCESS)](../permissions/role)
+- [Role(AI_COMMAND_ACCESS)](/permissions/role)
 
 ---
 
@@ -4712,7 +4712,7 @@ Use keywords for relevant results, or ask a question.
 
 **Permission:**
 
-- [Role(AI_COMMAND_ACCESS)](../permissions/role)
+- [Role(AI_COMMAND_ACCESS)](/permissions/role)
 
 ---
 
@@ -4736,7 +4736,7 @@ Use keywords for relevant results, or ask a question.
 
 **Permission:**
 
-- [Role(AI_COMMAND_ACCESS)](../permissions/role)
+- [Role(AI_COMMAND_ACCESS)](/permissions/role)
 
 ---
 
@@ -4837,7 +4837,7 @@ Ranking of nations by how many advertisements they have registered (WIP)
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -4866,7 +4866,7 @@ Set the discord category for an interview channel
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](/permissions/role)
 
 ---
 
@@ -4886,7 +4886,7 @@ List the interview channels, by category + activity
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](/permissions/role)
 
 ---
 
@@ -4902,7 +4902,7 @@ Settings: `REWARD_MENTOR` and `REWARD_REFERRAL`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -4923,7 +4923,7 @@ Send a message to the interview channels of the nations specified
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -4957,7 +4957,7 @@ List mentors, grouped by their respective mentees
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -4974,7 +4974,7 @@ Assign yourself as someone's mentor
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF)](/permissions/role)
 
 ---
 
@@ -4993,7 +4993,7 @@ Assign a mentor to a mentee
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -5013,7 +5013,7 @@ List mentees, grouped by their respective mentors
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -5050,7 +5050,7 @@ Set yourself as the referrer for a user
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/INTERVIEWER/MENTOR/RECRUITER, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/INTERVIEWER/MENTOR/RECRUITER, any)](/permissions/role)
 
 ---
 
@@ -5067,7 +5067,7 @@ Allowed categories: `INACTIVE,ENTRY,RAIDS,BANK,SPIES,BUILD,COUNTERS,TEST,ARCHIVE
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](/permissions/role)
 
 ---
 
@@ -5078,7 +5078,7 @@ Force an update of all interview channels and print the results
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](/permissions/role)
 
 ---
 
@@ -5093,7 +5093,7 @@ Unassign a mentee from all mentors
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF)](/permissions/role)
 
 ---
 
@@ -5167,8 +5167,8 @@ It is recommended to review the output sheet before confirming and sending the r
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ADMIN)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -5179,7 +5179,7 @@ Test your alliance recruitment message by sending it to the bot creator's nation
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -5212,8 +5212,8 @@ See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 
 **Permission:**
 
-- [Role(MAIL)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MAIL)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -5269,8 +5269,8 @@ Other bulk mail commands forward to this command
 
 **Permission:**
 
-- [HasApi()](../permissions/hasapi)
-- [Role(ADMIN)](../permissions/role)
+- [HasApi()](/permissions/hasapi)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -5322,7 +5322,7 @@ Send spy or war blitz sheets to individual nations
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -5405,7 +5405,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -5547,7 +5547,7 @@ Shows how much you will receive if you defeat a nation
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -5637,8 +5637,8 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Permission:**
 
-- [Role(ECON_STAFF/ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF/ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -5703,8 +5703,8 @@ Set the in-game position of a player in the alliance.
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF, any)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -5731,8 +5731,8 @@ Notes:
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -5753,8 +5753,8 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(ECON_STAFF)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(ECON_STAFF)](/permissions/role)
 
 ---
 
@@ -5774,8 +5774,8 @@ See also: `/nation set taxbracket` and `/settings key:TAX_BASE`
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -5796,8 +5796,8 @@ Bulk set nation internal taxrates as configured in the guild setting: `REQUIRED_
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(ECON_STAFF)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(ECON_STAFF)](/permissions/role)
 
 ---
 
@@ -5828,7 +5828,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Permission:**
 
-- [Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
+- [Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -5870,7 +5870,7 @@ If `spies-used` is provided, it will cap the odds at using that number of spies
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -5961,8 +5961,8 @@ View the resources in a nation or alliance
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -6069,8 +6069,8 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6087,8 +6087,8 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6105,8 +6105,8 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6121,8 +6121,8 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6137,8 +6137,8 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6153,7 +6153,7 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6164,7 +6164,7 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6189,8 +6189,8 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/MAIL)](../permissions/role)
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [Role(INTERNAL_AFFAIRS/MAIL)](/permissions/role)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6207,7 +6207,7 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6224,7 +6224,7 @@ e.g. `/who @borg`
 
 **Permission:**
 
-- [IsGuild(672217848311054346/672217848311054346)](../permissions/isguild)
+- [IsGuild(672217848311054346/672217848311054346)](/permissions/isguild)
 
 ---
 
@@ -6240,8 +6240,8 @@ Compare the stockpile in the offshore alliance in-game bank to the total account
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -6259,7 +6259,7 @@ The alliance must use a guild with locutus settings `ALLIANCE_ID` and `API_KEY` 
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6281,7 +6281,7 @@ If allies are specified, only offshores that are not allied with any of the alli
 
 **Permission:**
 
-- [Role(ECON/MILCOM, any)](../permissions/role)
+- [Role(ECON/MILCOM, any)](/permissions/role)
 
 ---
 
@@ -6300,7 +6300,7 @@ Find potential offshores used by an alliance
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -6343,9 +6343,9 @@ Optionally specify warchest and offshoring account
 
 **Permission:**
 
-- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](../permissions/role)
-- [HasOffshore()](../permissions/hasoffshore)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](/permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -6362,7 +6362,7 @@ Only locks from game bans persist across restarts
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6410,7 +6410,7 @@ Sheet of projects each nation has
 
 **Permission:**
 
-- [Role(ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
+- [Role(ECON/INTERNAL_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -6574,7 +6574,7 @@ Add a loan for a nation or alliance
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -6592,7 +6592,7 @@ Delete all loan information
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -6608,7 +6608,7 @@ Note: To delete all loans use the loan purge command
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -6634,7 +6634,7 @@ If no loan status is provided, all loans are returned
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)](/permissions/role)
 
 ---
 
@@ -6662,7 +6662,7 @@ If no other arguments are provided, only the last updated date will be set
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -6680,7 +6680,7 @@ It is useful for loan reporting to remain accurate
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -6708,7 +6708,7 @@ This is not affect member balances and is solely for sharing information with th
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -6758,7 +6758,7 @@ Generate a sheet of all the community reports for players
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/ECON_STAFF, any)](/permissions/role)
 
 ---
 
@@ -6785,7 +6785,7 @@ Add a discord role to all users in a server
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6798,7 +6798,7 @@ Add or remove the configured auto roles to all users in this discord guild
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -6830,7 +6830,7 @@ Clear the bot managed roles on discord
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6845,7 +6845,7 @@ Clear all nicknames on discord
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6864,7 +6864,7 @@ Lists the shared servers where a user has a role.
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -6890,7 +6890,7 @@ Add or remove a role from a set of members on discord
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6927,7 +6927,7 @@ Columns:
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6959,7 +6959,7 @@ Remove a role from adding/removing specified roles
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -6987,7 +6987,7 @@ Set the discord roles the bot uses for command permissions
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7007,7 +7007,7 @@ Remove a discord role the bot uses for command permissions
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7026,7 +7026,7 @@ Add an alias for a selection of alliances
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7045,7 +7045,7 @@ Add an alias for a selection of attack types
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7064,7 +7064,7 @@ Add an alias for a selection of Audit Types
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7083,7 +7083,7 @@ Add an alias for a selection of bans
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7102,7 +7102,7 @@ Add an alias for a selection of bounties
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7121,7 +7121,7 @@ Add an alias for a selection of Buildings
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7140,7 +7140,7 @@ Add an alias for a selection of cities
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7159,7 +7159,7 @@ Add an alias for a selection of continents
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7178,7 +7178,7 @@ Add an alias for a selection of guilds
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7197,7 +7197,7 @@ Add an alias for a selection of Military Units
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7216,7 +7216,7 @@ Add an alias for a selection of Nations
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7235,7 +7235,7 @@ Add an alias for a selection of Nation Colors
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7254,7 +7254,7 @@ Add an alias for a selection of nationlists
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7273,7 +7273,7 @@ Add an alias for a selection of NationOrAlliances
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7292,7 +7292,7 @@ Add an alias for a selection of Projects
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7311,7 +7311,7 @@ Add an alias for a selection of resources
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7330,7 +7330,7 @@ Add an alias for a selection of tax brackets
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7349,7 +7349,7 @@ Add an alias for a selection of Treasures
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7368,7 +7368,7 @@ Add an alias for a selection of treaties
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7387,7 +7387,7 @@ Add an alias for a selection of Treaty Types
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7406,7 +7406,7 @@ Add an alias for a selection of users
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7437,7 +7437,7 @@ View a custom sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7476,7 +7476,7 @@ Allow a role to add/remove roles from users
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7506,7 +7506,7 @@ See: `/self list`
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/INTERNAL_AFFAIRS/ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS/FOREIGN_AFFAIRS/FOREIGN_AFFAIRS_STAFF, any)](/permissions/role)
 
 ---
 
@@ -7521,7 +7521,7 @@ Delete an alliance or guild setting
 
 **Permission:**
 
-- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7544,7 +7544,7 @@ Configure any alliance or guild settings
 
 **Permission:**
 
-- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7555,7 +7555,7 @@ View set or delete alliance or guild google sheets
 
 **Permission:**
 
-- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(ADMIN/INTERNAL_AFFAIRS/ECON/MILCOM/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -7570,7 +7570,7 @@ This is an alternative to an open ai key
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7592,7 +7592,7 @@ Used to limit costs incurred from excessive usageUsage is only tracked per sessi
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7609,7 +7609,7 @@ Get a key from: <https://platform.openai.com/account/api-keys>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7625,7 +7625,7 @@ A comma separated list of audit types to ignore:
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7640,7 +7640,7 @@ The #channel to ping members about audits
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7655,7 +7655,7 @@ The channel to receive alerts when a member leaves
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7670,7 +7670,7 @@ The channel to receive alerts when a member buys infra
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7696,7 +7696,7 @@ Use `*` as the filter to match all nations.
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7711,7 +7711,7 @@ Amount of warchest to recommend per city in form `{steel=1234,aluminum=5678,gaso
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7739,7 +7739,7 @@ Use `*` as the filter to match all nations.
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7754,7 +7754,7 @@ The daily withdraw limit (from the offshore) of non admins
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7769,7 +7769,7 @@ The time period the withdraw limit applies to (defaults to 1 day)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7784,7 +7784,7 @@ The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7797,7 +7797,7 @@ Whether members can use </offshore send:1015168434847363132> (true/false)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7810,7 +7810,7 @@ Whether members can use </transfer resources:1015168434776051740> or !grant` to 
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7823,7 +7823,7 @@ Whether members can withdraw during wartime (true/false)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7836,7 +7836,7 @@ Whether nations which are not a member of the alliance ingame can use any config
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7849,7 +7849,7 @@ Public offshores allow other alliances to see and register to use this alliance 
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7864,7 +7864,7 @@ Use `#cash` as the note when depositing or transferring funds
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7877,7 +7877,7 @@ If true, all transfers from the offshore will send via the alliance bank
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7890,7 +7890,7 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7912,7 +7912,7 @@ The highest value for each resource will be usedFormat: `role_id:resource1,resou
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7932,7 +7932,7 @@ Do not specify an alliance to set the default withdraw channel
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7953,7 +7953,7 @@ alliance1:#channel
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7968,7 +7968,7 @@ The id of the member you want to add to the blacklist
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -7983,7 +7983,7 @@ The #channel to receive alerts when there is a large tranfer in the game or a na
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -7998,7 +7998,7 @@ The #channel to receive alerts e.g. for custom `!BankAlerts`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8013,7 +8013,7 @@ The #channel to receive alerts when a nation makes a deposit (this will no longe
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8026,7 +8026,7 @@ Display deposits in a condensed format
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8039,7 +8039,7 @@ Whether members's deposits are displayed by default with a breakdown of each cat
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8054,7 +8054,7 @@ The #channel for users to request grants in
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8069,7 +8069,7 @@ The #channel to receive alerts when a nation requests a transfer
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8085,7 +8085,7 @@ The #channel to receive alerts when a raid target leaves beige.
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8099,7 +8099,7 @@ Default: True
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8114,7 +8114,7 @@ The #channel to receive alerts when an enemy nation leaves beige
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8133,7 +8133,7 @@ Options:
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8149,7 +8149,7 @@ Defaults to `#active_m<7200` (active in the past 5 days)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8164,7 +8164,7 @@ The #channel to receive alerts when an enemy gets beiged
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8179,7 +8179,7 @@ The #channel to receive alerts when an enemy gets beiged (without reason)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8229,7 +8229,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8275,7 +8275,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8322,7 +8322,7 @@ Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8337,7 +8337,7 @@ The channel to receive alerts when a bounty is placed
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8352,7 +8352,7 @@ The channel to receive alerts when a treasure moves to another nation or is abou
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8367,7 +8367,7 @@ The guild to delegate unset settings to
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8382,7 +8382,7 @@ Your alliance id
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8401,7 +8401,7 @@ Needed for alliance functions and information access, such as calculating resour
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8416,7 +8416,7 @@ Your alliance id
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8431,7 +8431,7 @@ The #channel to receive alerts for alliance creation
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8449,7 +8449,7 @@ Defaults to `0`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8464,7 +8464,7 @@ The name or id of the CATEGORY you would like embassy channels created in (for <
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8479,7 +8479,7 @@ The guild to defer coalitions to
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8494,7 +8494,7 @@ The #channel to receive alerts for treaty changes
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8509,7 +8509,7 @@ The name or id of the CATEGORY you would like </channel close current:1015168434
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8524,7 +8524,7 @@ The channel to receive info spam about expired interview channels
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8539,7 +8539,7 @@ The channel to receive alerts when a member requests an interview
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8554,7 +8554,7 @@ Only do alliance ground unit alerts for the top X alliances (by active member sc
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8570,7 +8570,7 @@ See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8585,7 +8585,7 @@ The #channel to receive alerts for activity (e.g. pre blitz)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8600,7 +8600,7 @@ The rank threshold to post exodus alerts for
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8615,7 +8615,7 @@ The channel to receive alerts when any nation in the game is banned)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8630,7 +8630,7 @@ The channel to receive alerts when any nation in the game deletes
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8645,7 +8645,7 @@ The #channel to receive alerts for war escalation alerts in orbis
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8661,7 +8661,7 @@ See also: </settings_orbis_alerts alliance_exodus_top_x:1104571317719670894>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8676,7 +8676,7 @@ The #channel to receive alerts when a nation is promoted to leader in an allianc
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8691,7 +8691,7 @@ The #channel to receive alerts when officers leave an alliance  (top 50)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8706,7 +8706,7 @@ The #channel to receive alerts when gov members increase MMR (top 80)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8722,7 +8722,7 @@ See </report add:1141362798606176256>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8737,7 +8737,7 @@ The #channel to receive alerts for nation rerolls
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8753,7 +8753,7 @@ Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8768,7 +8768,7 @@ The amount of time to delay recruitment messages by
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8783,7 +8783,7 @@ The #channel to receive recruitment message output
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8799,7 +8799,7 @@ Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8814,7 +8814,7 @@ The reward (resources) for mentoring a nation in the form `{food=1,money=3.2}`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8829,7 +8829,7 @@ The reward (resources) for referring a nation in the form `{food=1,money=3.2}`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8844,7 +8844,7 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8860,7 +8860,7 @@ See also: </role clearnicks:1015168434847363134>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8881,7 +8881,7 @@ See also:
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8898,7 +8898,7 @@ Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8911,7 +8911,7 @@ Whether to give gov/member roles to allies (this is intended for coalition serve
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8927,7 +8927,7 @@ List of roles to autorole from ally servers
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8942,7 +8942,7 @@ Cannot be used in conjuction with `AUTOROLE_ALLY_GOV`
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8958,7 +8958,7 @@ Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role a
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -8992,7 +8992,7 @@ Use </role autoassign:1015168434847363134> to auto assign
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9011,7 +9011,7 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9040,7 +9040,7 @@ Use </role autoassign:1015168434847363134> to auto assign
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9051,7 +9051,7 @@ List the sheet keys in use
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9073,7 +9073,7 @@ Set the url used for a sheet key
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9086,7 +9086,7 @@ Whether members can use </nation set taxbracket:1015168434776051733>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9113,7 +9113,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9139,7 +9139,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9156,7 +9156,7 @@ Setting is retroactive. See also: </nation set taxinternal:1015168434776051733>
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9184,7 +9184,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9213,7 +9213,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9228,7 +9228,7 @@ The #channel to receive alerts for trades
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9243,7 +9243,7 @@ The #channel to receive alerts for blockades
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9260,7 +9260,7 @@ To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: 
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9275,7 +9275,7 @@ The #channel to receive alerts when a member in `enemies` coalitions changes MMR
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9290,7 +9290,7 @@ The channel to get alerts when a member has their units spied successfully
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9303,7 +9303,7 @@ Whether to hide war alerts for applicants
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9318,7 +9318,7 @@ The #channel to post wars when our side loses a war
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9333,7 +9333,7 @@ A nation filter to apply to limit what wars milcom gets pinged for.
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9351,7 +9351,7 @@ Wars against inactive nones do not create alerts
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9364,7 +9364,7 @@ Whether to show defensive war alerts for allies (true/false)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9377,7 +9377,7 @@ Whether to show offensive war alerts for allies (true/false)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9392,7 +9392,7 @@ The #channel to receive alerts for unblockades
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9407,7 +9407,7 @@ The #channel to receive alerts for unblockade requests
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9420,7 +9420,7 @@ Whether to do war alerts for offshore alliances
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9435,7 +9435,7 @@ The #channel to receive alerts for changes to any war peace offers
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9452,7 +9452,7 @@ War rooms are only created and maintained when attacker and defender match this 
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9467,7 +9467,7 @@ The #channel to post wars when our side wins a war (only includes actives)
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9481,7 +9481,7 @@ Note: Defensive war channels must be enabled to have auto war room creation
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9496,7 +9496,7 @@ The guild to defer war rooms to
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -9532,7 +9532,7 @@ Sheets must be generated/updated with the update command
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9552,7 +9552,7 @@ The first row must have placeholders in each column, such as `{nation}` `{cities
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9563,7 +9563,7 @@ List custom sheets for this guild
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9584,7 +9584,7 @@ The tab wont be deleted from the google sheet, but it will no longer be updated.
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9602,7 +9602,7 @@ Tabs in the google sheet which aren't registered will be ignored
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9618,7 +9618,7 @@ Get the google sheet url and view the tabs for a custom sheet, and their respect
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9685,7 +9685,7 @@ Add columns to a Alliance sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9752,7 +9752,7 @@ Add columns to a AttackType sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9819,7 +9819,7 @@ Add columns to a Audit Type sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9886,7 +9886,7 @@ Add columns to a Ban sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -9953,7 +9953,7 @@ Add columns to a bounty sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10020,7 +10020,7 @@ Add columns to a Building sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10087,7 +10087,7 @@ Add columns to a City sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10154,7 +10154,7 @@ Add columns to a Continent sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10221,7 +10221,7 @@ Add columns to a Guild sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10288,7 +10288,7 @@ Add columns to a Military Unit sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10355,7 +10355,7 @@ Add columns to a Nation sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10422,7 +10422,7 @@ Add columns to a Nation Color sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10489,7 +10489,7 @@ Add columns to a NationList sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10556,7 +10556,7 @@ Add columns to a NationOrAlliance sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10623,7 +10623,7 @@ Add columns to a Project sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10690,7 +10690,7 @@ Add columns to a Resource sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10757,7 +10757,7 @@ Add columns to a TaxBracket sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10824,7 +10824,7 @@ Add columns to a treasure sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10891,7 +10891,7 @@ Add columns to a Treaty sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -10958,7 +10958,7 @@ Add columns to a TreatyType sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11025,7 +11025,7 @@ Add columns to a User sheet
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11041,7 +11041,7 @@ List sheet templates for this guild
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11058,7 +11058,7 @@ Delete a sheet template
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11079,7 +11079,7 @@ Remove columns in a sheet template
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11100,7 +11100,7 @@ Rename a sheet template
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11117,7 +11117,7 @@ View a sheet template
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
+- [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11141,7 +11141,7 @@ Get a sheet of ingame transfers for nations, filtered by the receiver
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -11165,7 +11165,7 @@ Get a sheet of ingame transfers for nations, filtered by the sender
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -11185,7 +11185,7 @@ Sheet of projects each nation has
 
 **Permission:**
 
-- [Role(ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
+- [Role(ECON/INTERNAL_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11212,7 +11212,7 @@ Get a sheet of in-game transfers for nations
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -11236,7 +11236,7 @@ Get a sheet of internal transfers for nations
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -11266,8 +11266,8 @@ Get a sheet of members and their revenue (compared to optimal city builds)
 
 **Permission:**
 
-- [Role(ECON_STAFF/ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF/ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -11293,8 +11293,8 @@ List all nations in the alliance and their in-game resource stockpile
 
 **Permission:**
 
-- [Role(ECON_STAFF/ECON, any)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF/ECON, any)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -11310,7 +11310,7 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Permission:**
 
-- [Role(ECON/ECON_STAFF, any)](../permissions/role)
+- [Role(ECON/ECON_STAFF, any)](/permissions/role)
 
 ---
 
@@ -11336,8 +11336,8 @@ Get a sheet of a nation tax deposits over a period
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -11364,8 +11364,8 @@ Generate a google sheet of tax revenue for a list of nations
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -11396,7 +11396,7 @@ Filters out wars where nations did not perform actions
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -11439,8 +11439,8 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Permission:**
 
-- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -11467,7 +11467,7 @@ Numbers represent the % of that turn a nation logs in
 
 **Permission:**
 
-- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -11495,7 +11495,7 @@ Numbers represent the % of that turn a nation logs in
 
 **Permission:**
 
-- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -11523,8 +11523,8 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Permission:**
 
-- [Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON/FOREIGN_AFFAIRS, any)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -11555,7 +11555,7 @@ See <https://github.com/xdnw/locutus/wiki/nation_placeholders> for a list of pla
 
 **Permission:**
 
-- [Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)](../permissions/role)
+- [Role(MILCOM/ECON/INTERNAL_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -11576,8 +11576,8 @@ Nations not in an alliance registered to this guild can only show the public day
 
 **Permission:**
 
-- [Role(INTERNAL_AFFAIRS_STAFF)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(INTERNAL_AFFAIRS_STAFF)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -11614,7 +11614,7 @@ Generate a sheet of nations who have left the provided alliances over a timefram
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11659,7 +11659,7 @@ e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11685,7 +11685,7 @@ Generate a sheet of alliance/nation/city military unit and building counts (MMR)
 
 **Permission:**
 
-- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](../permissions/role)
+- [Role(MILCOM/INTERNAL_AFFAIRS/ECON, any)](/permissions/role)
 
 ---
 
@@ -11734,7 +11734,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11762,7 +11762,7 @@ Damage columns:
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11813,7 +11813,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11853,7 +11853,7 @@ War cost (for each nation) broken down by war type
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11874,7 +11874,7 @@ Generate a sheet of nations and their military units relative to the nations the
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11898,7 +11898,7 @@ Convert hidude's spy sheet format to the bot's format
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11922,7 +11922,7 @@ Convert TKR's spy sheet format to the bot's format
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11946,7 +11946,7 @@ Convert dtc's spy sheet format to the bot's format
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -11990,7 +11990,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12011,7 +12011,7 @@ e.g. `/sheets_milcom lootvaluesheet #cities<10,#position>1,#active_m<2880,someAl
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12038,7 +12038,7 @@ Add `true` for the day-change argument to double the offensive op limit
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12067,7 +12067,7 @@ Add `-i` to list concluded wars
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12110,8 +12110,8 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 **Permission:**
 
-- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_STAFF/ECON/MILCOM/MILCOM_NO_PINGS)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -12292,7 +12292,7 @@ Use `success>80` to specify a cutoff for spyop success
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -12315,8 +12315,8 @@ See who was online at the time of a spy op (UTC)
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
-- [Whitelist()](../permissions/whitelist)
+- [Role(MEMBER)](/permissions/role)
+- [Whitelist()](/permissions/whitelist)
 
 ---
 
@@ -12346,7 +12346,7 @@ Find nations to gather intel on (sorted by infra * days since last intel)
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -12391,7 +12391,7 @@ e.g. `/spy find target targets:enemies operations:spies`
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -12415,7 +12415,7 @@ Convert hidude's spy sheet format to the bot's format
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12439,7 +12439,7 @@ Convert TKR's spy sheet format to the bot's format
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12463,7 +12463,7 @@ Convert dtc's spy sheet format to the bot's format
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12507,7 +12507,7 @@ Generate a subset of a spy sheet for only certain attackers or defenders
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12548,8 +12548,8 @@ Useful for finding who can participate in a spy blitz
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [HasApi()](../permissions/hasapi)
+- [IsAlliance()](/permissions/isalliance)
+- [HasApi()](/permissions/hasapi)
 
 ---
 
@@ -12598,7 +12598,7 @@ Generate a spy blitz sheet with the defender on the left and attackers on the ri
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12643,7 +12643,7 @@ e.g. `/sheets_milcom intelopsheet time:10d attacker:Rose dnrtopx:25`
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12670,7 +12670,7 @@ Add `true` for the day-change argument to double the offensive op limit
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -12793,7 +12793,7 @@ Prefix a column with `total:` to force a total
 
 **Permission:**
 
-- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](../permissions/role)
+- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](/permissions/role)
 
 ---
 
@@ -12964,7 +12964,7 @@ Generate a graph of average buy and sell trade price by day
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -13164,7 +13164,7 @@ View the percent times an alliance counters in-game wars
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -13507,7 +13507,7 @@ Generate a sheet of member tax brackets and internal tax rates
 
 **Permission:**
 
-- [Role(ECON/ECON_STAFF, any)](../permissions/role)
+- [Role(ECON/ECON_STAFF, any)](/permissions/role)
 
 ---
 
@@ -13539,8 +13539,8 @@ If a tax base is set for the nation or alliance then only the portion within mem
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -13555,7 +13555,7 @@ View a nation's taxability, in-game tax rate, and internal tax-rate
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -13572,8 +13572,8 @@ Note: this command does set nations brackets. See: `/tax setNationBracketAuto` a
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(ECON_STAFF)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(ECON_STAFF)](/permissions/role)
 
 ---
 
@@ -13599,8 +13599,8 @@ Get a sheet of a nation tax deposits over a period
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -13621,8 +13621,8 @@ Bulk set nation tax brackets as configured in the guild setting: `REQUIRED_TAX_B
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(ECON_STAFF)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(ECON_STAFF)](/permissions/role)
 
 ---
 
@@ -13673,7 +13673,7 @@ Only resources sold for $0 or food bought for cash are accepted
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -13713,7 +13713,7 @@ Generate a graph comparing market values of two resource amounts by day
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -13793,7 +13793,7 @@ List nations who have bought and sold the most of a resource over a period
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -13830,7 +13830,7 @@ Generate a graph of average trade buy and sell margin by day
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -13907,8 +13907,8 @@ Create a bot trade offer on discord for buying a resource
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
-- [HasOffshore()](../permissions/hasoffshore)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
 
 ---
 
@@ -13939,7 +13939,7 @@ List the bot offers nations have on discord for you buying a given resource
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
 
 ---
 
@@ -13965,7 +13965,7 @@ Delete one of your bot trade offers on discord
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
 
 ---
 
@@ -13981,7 +13981,7 @@ View the details of a bot trade offer on discord
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
 
 ---
 
@@ -13992,7 +13992,7 @@ List the bot trade offers you have on discord
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
 
 ---
 
@@ -14043,8 +14043,8 @@ Create a bot trade offer on discord for selling a resource
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
-- [HasOffshore()](../permissions/hasoffshore)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
 
 ---
 
@@ -14075,7 +14075,7 @@ List the bot offers nations have on discord for you selling a given resource
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
 
 ---
 
@@ -14127,8 +14127,8 @@ Update one of your bot trade offers on discord
 
 **Permission:**
 
-- [Role(MEMBER, guild: 672217848311054346)](../permissions/role)
-- [HasOffshore()](../permissions/hasoffshore)
+- [Role(MEMBER, guild: 672217848311054346)](/permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
 
 ---
 
@@ -14161,7 +14161,7 @@ Generate a graph of average buy and sell trade price by day
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -14228,7 +14228,7 @@ Generate a graph of average trade buy and sell total by day
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -14245,7 +14245,7 @@ Credits are grouped by 10,000, food by 10, everything else is actual price
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -14309,7 +14309,7 @@ Generate a graph of average trade buy and sell volume by day
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -14379,7 +14379,7 @@ OR use a column called `resources` which has a resource list (e.g. a json object
 
 **Permission:**
 
-- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](../permissions/role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](/permissions/role)
 
 ---
 
@@ -14424,7 +14424,7 @@ Send from your alliance offshore account to another account (internal transfer)
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -14463,7 +14463,7 @@ Send from your nation's deposits) to another account (internal transfer
 
 **Permission:**
 
-- [Role(ECON)](../permissions/role)
+- [Role(ECON)](/permissions/role)
 
 ---
 
@@ -14490,9 +14490,9 @@ Optionally specify warchest and offshoring account
 
 **Permission:**
 
-- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](../permissions/role)
-- [HasOffshore()](../permissions/hasoffshore)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](/permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -14572,8 +14572,8 @@ Disburse raw resources needed to operate cities
 
 **Permission:**
 
-- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](../permissions/role)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](/permissions/role)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -14650,7 +14650,7 @@ Transfer from the alliance bank (alliance deposits)
 
 **Permission:**
 
-- [Role(ECON/ECON_WITHDRAW_SELF, any)](../permissions/role)
+- [Role(ECON/ECON_WITHDRAW_SELF, any)](/permissions/role)
 
 ---
 
@@ -14723,7 +14723,7 @@ Withdraw from the alliance bank (your deposits)
 
 **Permission:**
 
-- [Role(ECON_WITHDRAW_SELF/ECON, any)](../permissions/role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any)](/permissions/role)
 
 ---
 
@@ -14801,9 +14801,9 @@ Transfer the missing resource amounts per city to a list of nations
 
 **Permission:**
 
-- [Role(ECON/ECON_WITHDRAW_SELF, any)](../permissions/role)
-- [HasOffshore()](../permissions/hasoffshore)
-- [IsAlliance()](../permissions/isalliance)
+- [Role(ECON/ECON_WITHDRAW_SELF, any)](/permissions/role)
+- [HasOffshore()](/permissions/hasoffshore)
+- [IsAlliance()](/permissions/isalliance)
 
 ---
 
@@ -14819,8 +14819,8 @@ Approve a pending treaty from an alliance
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](/permissions/role)
 
 ---
 
@@ -14836,8 +14836,8 @@ Cancel a treaty in-game
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(FOREIGN_AFFAIRS)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS)](/permissions/role)
 
 ---
 
@@ -14880,8 +14880,8 @@ Send a treaty to an alliance
 
 **Permission:**
 
-- [IsAlliance()](../permissions/isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](../permissions/role)
+- [IsAlliance()](/permissions/isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](/permissions/role)
 
 ---
 
@@ -14948,7 +14948,7 @@ Cancel your requests to have your blockades broken
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -14981,7 +14981,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15003,7 +15003,7 @@ e.g. `/war blockade request diff:4day note:i am low on warchest`
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15021,7 +15021,7 @@ As set by this guild's configured beige policy: `ALLOWED_BEIGE_REASONS`
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15076,7 +15076,7 @@ Add `-m` to send standard counter messages
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15125,7 +15125,7 @@ Add `-a` to only list active nations (past hour)
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15167,7 +15167,7 @@ Add `-e` to include enemies not attacking
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15182,7 +15182,7 @@ View the percent times an alliance counters in-game wars
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15231,7 +15231,7 @@ Add `-a` to only list active nations (past hour)
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15266,7 +15266,7 @@ Target alliances are sorted by free war slots
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15293,7 +15293,7 @@ Find nations with high bounties within your war range
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15353,7 +15353,7 @@ optional alliance and sorting (default: active nations, sorted by damage stimate
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15414,7 +15414,7 @@ Defaults to `enemies` coalition
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15457,7 +15457,7 @@ Defaults to 7d inactive
 
 **Permission:**
 
-- [Role(MEMBER/APPLICANT, any)](../permissions/role)
+- [Role(MEMBER/APPLICANT, any)](/permissions/role)
 
 ---
 
@@ -15480,7 +15480,7 @@ Find nations in war range that have a treasure
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15513,7 +15513,7 @@ Allies with requests to have their blockade lifted are prioritized
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15565,7 +15565,7 @@ Not suitable if you have no military
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15636,7 +15636,7 @@ Add `-m` to send standard counter messages
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15683,7 +15683,7 @@ Create war rooms from a blitz sheet
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15694,7 +15694,7 @@ Update the pin in the current war room channel
 
 **Permission:**
 
-- [Role(MEMBER)](../permissions/role)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
@@ -15711,7 +15711,7 @@ Run this command in a war room to assign it to a category
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15723,7 +15723,7 @@ e.g. `warcat-c1-10`
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15754,7 +15754,7 @@ Filters out wars where nations did not perform actions
 
 **Permission:**
 
-- [Role(ADMIN)](../permissions/role)
+- [Role(ADMIN)](/permissions/role)
 
 ---
 
@@ -15847,7 +15847,7 @@ Note: If the blitz sheet generated has a lot of city updeclares or unslotted ene
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15898,7 +15898,7 @@ Useful to see costs incurred by fighting for each nation, to plan for future war
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15938,7 +15938,7 @@ War cost (for each nation) broken down by war type
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -15966,7 +15966,7 @@ Generate a sheet of raid targets
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -16000,7 +16000,7 @@ Sheet columns: `nation`, `att1`, `att1`, `att3`
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -16029,7 +16029,7 @@ Add `-i` to list concluded wars
 
 **Permission:**
 
-- [Role(MILCOM)](../permissions/role)
+- [Role(MILCOM)](/permissions/role)
 
 ---
 
@@ -16044,8 +16044,8 @@ Add `-i` to list concluded wars
 
 **Permission:**
 
-- [Whitelist()](../permissions/whitelist)
-- [Role(MEMBER)](../permissions/role)
+- [Whitelist()](/permissions/whitelist)
+- [Role(MEMBER)](/permissions/role)
 
 ---
 
