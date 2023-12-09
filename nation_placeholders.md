@@ -483,7 +483,7 @@ All time defensive wars involved in
 
 ---
 
-## \#getAllTimeOffDefWars - [Entry<Integer, Integer>](arguments#Entry<Integer, Integer>)
+## \#getAllTimeOffDefWars - [Entry\<Integer, Integer\>](arguments#Entry\<Integer, Integer\>)
 `No description provided`
 
 `This command has no arguments`
@@ -729,7 +729,7 @@ Game turns left on the beige color bloc
 
 ---
 
-## \#getBlockadedBy - [Set<Integer>](arguments#Set<Integer>)
+## \#getBlockadedBy - [Set\<Integer\>](arguments#Set\<Integer\>)
 `This command is public`
 
 List of nation ids which are blockading this nation with their navy ships in-game
@@ -739,7 +739,7 @@ List of nation ids which are blockading this nation with their navy ships in-gam
 
 ---
 
-## \#getBlockading - [Set<Integer>](arguments#Set<Integer>)
+## \#getBlockading - [Set\<Integer\>](arguments#Set\<Integer\>)
 `This command is public`
 
 List of nation ids whuch are blockaded by this nation's navy ships in-game
@@ -749,7 +749,7 @@ List of nation ids whuch are blockaded by this nation's navy ships in-game
 
 ---
 
-## \#getBountySums - [Map<WarType, Long>](arguments#Map<WarType, Long>)
+## \#getBountySums - [Map\<WarType, Long\>](arguments#Map\<WarType, Long\>)
 `This command is public`
 
 Get a map of each war type to the total value of bounties for that type that this nation has
@@ -1002,7 +1002,7 @@ The number of turns until the domestic policy timer expires
 
 ---
 
-## \#getEnemies - [Set<Integer>](arguments#Set<Integer>)
+## \#getEnemies - [Set\<Integer\>](arguments#Set\<Integer\>)
 `This command is public`
 
 Set of nation ids fighting this nation
@@ -1495,7 +1495,7 @@ Turns left on the project timer before being able to buy a project
 
 ---
 
-## \#getProjects - [Set<Project>](arguments#Set<Project>)
+## \#getProjects - [Set\<Project\>](arguments#Set\<Project\>)
 Set of projects this nation has
 
 `This command has no arguments`
@@ -1781,9 +1781,7 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits - [int](arguments#int)
-`This command is public`
-
-Get number of a specific military unit
+Get units at a specific date
 
 **Arguments:**
 
@@ -1791,6 +1789,13 @@ Get number of a specific military unit
 
 > Military unit name
 
+`<date>` - [long](arguments#long)
+
+> A whole number
+
+**Permission:**
+
+- [Role(MILCOM)](permissions#role)
 
 ---
 

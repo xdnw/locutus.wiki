@@ -256,7 +256,7 @@ Gets the total resource value for a map of resources
 
 ---
 
-## \#getRevenue - [Map<ResourceType, Double>](arguments#Map<ResourceType, Double>)
+## \#getRevenue - [Map\<ResourceType, Double\>](arguments#Map\<ResourceType, Double\>)
 `This command is public`
 
 Revenue of taxable alliance members
@@ -310,7 +310,7 @@ Treasure bonus (decimal percent between 0-1)
 
 ---
 
-## \#getTreatiedAllies - [Set<DBAlliance>](arguments#Set<DBAlliance>)
+## \#getTreatiedAllies - [Set\<DBAlliance\>](arguments#Set\<DBAlliance\>)
 `This command is public`
 
 `No description provided`

@@ -80,7 +80,7 @@ The building cap for this resource's production
 
 ---
 
-## \#getContinents - [Set<Continent>](arguments#Set<Continent>)
+## \#getContinents - [Set\<Continent\>](arguments#Set\<Continent\>)
 `This command is public`
 
 Continents of this resource (if any)
@@ -100,7 +100,7 @@ The id of this resource on the graph
 
 ---
 
-## \#getInputList - [List<ResourceType>](arguments#List<ResourceType>)
+## \#getInputList - [List\<ResourceType\>](arguments#List\<ResourceType\>)
 `This command is public`
 
 The input resources for this resource (if manufactured)
@@ -150,7 +150,7 @@ The pollution modifier for this resource's production
 
 ---
 
-## \#getProduction - [Map<ResourceType, Double>](arguments#Map<ResourceType, Double>)
+## \#getProduction - [Map\<ResourceType, Double\>](arguments#Map\<ResourceType, Double\>)
 `This command is public`
 
 The total production of resources for nations

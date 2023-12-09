@@ -82,7 +82,7 @@ Returns the average value of the given attribute per another attribute (such as 
 
 ---
 
-## \#getBuildings - [Set<Building>](arguments#Set<Building>)
+## \#getBuildings - [Set\<Building\>](arguments#Set\<Building\>)
 `This command is public`
 
 Returns the buildings that are available on this continent
@@ -136,7 +136,7 @@ Returns the radiation index for this continent
 
 ---
 
-## \#getResources - [List<ResourceType>](arguments#List<ResourceType>)
+## \#getResources - [List\<ResourceType\>](arguments#List\<ResourceType\>)
 `This command is public`
 
 The resources that are available on this continent

@@ -106,7 +106,7 @@ Id of nation holding this treasure
 
 ---
 
-## \#getNationsInRange - [Set<DBNation>](arguments#Set<DBNation>)
+## \#getNationsInRange - [Set\<DBNation\>](arguments#Set\<DBNation\>)
 `This command is public`
 
 Get the nations that are in range of this treasure

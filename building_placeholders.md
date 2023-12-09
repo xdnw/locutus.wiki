@@ -26,7 +26,7 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#getContinents - [Set<Continent>](arguments#Set<Continent>)
+## \#getContinents - [Set\<Continent\>](arguments#Set\<Continent\>)
 `This command is public`
 
 Get the continents this building can be built on
