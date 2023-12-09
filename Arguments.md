@@ -750,31 +750,31 @@ Examples:
 - 3*4-6/2
 - 50.3m
 ---
-## List<Entry<[String](#String), [String](#String)>>\[Autocomplete,GuildLoan\]
+## List\<Entry\<[String](#String), [String](#String)\>\>\[Autocomplete,GuildLoan\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List<Entry<[String](#String), [String](#String)>>\[Autocomplete,ReportPerms\]
+## List\<Entry\<[String](#String), [String](#String)\>\>\[Autocomplete,ReportPerms\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List<Entry<[String](#String), [String](#String)>>\[Autocomplete\]
+## List\<Entry\<[String](#String), [String](#String)\>\>\[Autocomplete\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List<[Integer](#Integer)>
+## List\<[Integer](#Integer)\>
 A list of whole numbers (comma separated)
 
 `No examples provided`
 
 ---
-## List<[ResourceType](#ResourceType)>
+## List\<[ResourceType](#ResourceType)\>
 A comma separated list of resource types
 
 Examples:
@@ -785,31 +785,31 @@ Examples:
 - raws
 - !food
 ---
-## List<[String](#String)>\[Autocomplete,GuildCoalition\]
+## List\<[String](#String)\>\[Autocomplete,GuildCoalition\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List<[String](#String)>\[Autocomplete,NationAttributeCallable\]
+## List\<[String](#String)\>\[Autocomplete,NationAttributeCallable\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List<[String](#String)>\[Autocomplete\]
+## List\<[String](#String)\>\[Autocomplete\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List<[String](#String)>\[Autoparse\]
+## List\<[String](#String)\>\[Autoparse\]
 `No description provided`
 
 `No examples provided`
 
 ---
-## List<[String](#String)>\[TextArea\]
+## List\<[String](#String)\>\[TextArea\]
 Multiple words or text separated by spaces
 Use quotes for multi-word arguments
 
@@ -874,7 +874,7 @@ In the form `505X` where `X` is any military building
 `No examples provided`
 
 ---
-## Map<[CityRanges](#CityRanges), Set<[BeigeReason](#BeigeReason)>>
+## Map\<[CityRanges](#CityRanges), Set\<[BeigeReason](#BeigeReason)\>\>
 A map of city ranges to a list of beige reasons for defeating an enemy in war
 Priority is first to last (so put defaults at the bottom)
 
@@ -882,13 +882,13 @@ Examples:
 - c1-9:*
 c10+:INACTIVE,VACATION_MODE,APPLICANT
 ---
-## Map<[MilitaryUnit](#MilitaryUnit), [Long](#Long)>
+## Map\<[MilitaryUnit](#MilitaryUnit), [Long](#Long)\>
 A comma separated list of units and their amounts
 
 Examples:
 - {soldiers=12,tanks=56}
 ---
-## Map<[NationFilter](#NationFilter), [Integer](#Integer)>
+## Map\<[NationFilter](#NationFilter), [Integer](#Integer)\>
 A map of nation filters to tax ids
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -897,7 +897,7 @@ Examples:
 - #cities<10:1
 #cities>=10:2
 ---
-## Map<[NationFilter](#NationFilter), [MMRMatcher](#MMRMatcher)>
+## Map\<[NationFilter](#NationFilter), [MMRMatcher](#MMRMatcher)\>
 A map of nation filters to MMR
 Use X for any military building
 All nation filters are supported (e.g. roles)
@@ -907,7 +907,7 @@ Examples:
 - #cities<10:505X
 #cities>=10:0250
 ---
-## Map<[NationFilter](#NationFilter), [Role](#Role)>
+## Map\<[NationFilter](#NationFilter), [Role](#Role)\>
 Auto assign roles based on conditions
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 Accepts a list of filters to a role.
@@ -922,7 +922,7 @@ Only alliance members can be given role
 `No examples provided`
 
 ---
-## Map<[NationFilter](#NationFilter), [TaxRate](#TaxRate)>
+## Map\<[NationFilter](#NationFilter), [TaxRate](#TaxRate)\>
 A map of nation filters to tax rates
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -931,7 +931,7 @@ Examples:
 - #cities<10:100/100
 #cities>=10:25/25
 ---
-## Map<[ResourceType](#ResourceType), [Double](#Double)>
+## Map\<[ResourceType](#ResourceType), [Double](#Double)\>
 A comma separated list of resources and their amounts
 
 Examples:
@@ -941,7 +941,7 @@ Examples:
 - $53
 - {food=1}*1.5
 ---
-## Map<[ResourceType](#ResourceType), [Double](#Double)>\[AllianceDepositLimit\]
+## Map\<[ResourceType](#ResourceType), [Double](#Double)\>\[AllianceDepositLimit\]
 A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
 Examples:
@@ -950,7 +950,7 @@ Examples:
 - 5f 3$ 10.5c
 - $53
 ---
-## Map<[ResourceType](#ResourceType), [Double](#Double)>\[NationDepositLimit\]
+## Map\<[ResourceType](#ResourceType), [Double](#Double)\>\[NationDepositLimit\]
 A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
 
 Examples:
@@ -959,14 +959,14 @@ Examples:
 - 5f 3$ 10.5c
 - $53
 ---
-## Map<[Role](#Role), Set<[Role](#Role)>>
+## Map\<[Role](#Role), Set\<[Role](#Role)\>\>
 A map of a discord role to a set of roles (comma separated)
 
 Examples:
 - @Role1=@Role2,@Role3
 @role4=@role5,@role6
 ---
-## Map<[String](#String), [String](#String)>
+## Map\<[String](#String), [String](#String)\>
 `No description provided`
 
 `No examples provided`
@@ -1405,157 +1405,157 @@ Options:
 `No examples provided`
 
 ---
-## Predicate<[AttackType](#AttackType)>
+## Predicate\<[AttackType](#AttackType)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[AuditType](#AuditType)>
+## Predicate\<[AuditType](#AuditType)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[Building](#Building)>
+## Predicate\<[Building](#Building)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[Continent](#Continent)>
+## Predicate\<[Continent](#Continent)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[DBAlliance](#DBAlliance)>
+## Predicate\<[DBAlliance](#DBAlliance)\>
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
 `No examples provided`
 
 ---
-## Predicate<[DBBan](#DBBan)>
+## Predicate\<[DBBan](#DBBan)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[DBBounty](#DBBounty)>
+## Predicate\<[DBBounty](#DBBounty)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[DBCity](#DBCity)>
+## Predicate\<[DBCity](#DBCity)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[DBNation](#DBNation)>
+## Predicate\<[DBNation](#DBNation)\>
 `/help find_nation_placeholder`
 
 `No examples provided`
 
 ---
-## Predicate<[DBTrade](#DBTrade)>
+## Predicate\<[DBTrade](#DBTrade)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[DBTreasure](#DBTreasure)>
+## Predicate\<[DBTreasure](#DBTreasure)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[DBWar](#DBWar)>
+## Predicate\<[DBWar](#DBWar)\>
 `No description provided`
 
 `No examples provided`
 
 ---
-## Predicate<[GuildDB](#GuildDB)>
+## Predicate\<[GuildDB](#GuildDB)\>
 TODO CM Ref
 
 `No examples provided`
 
 ---
-## Predicate<[IAttack](#IAttack)>
+## Predicate\<[IAttack](#IAttack)\>
 `No description provided`
 
 `No examples provided`
 
 ---
-## Predicate<[MilitaryUnit](#MilitaryUnit)>
+## Predicate\<[MilitaryUnit](#MilitaryUnit)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[NationColor](#NationColor)>
+## Predicate\<[NationColor](#NationColor)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[NationList](#NationList)>
+## Predicate\<[NationList](#NationList)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[NationOrAlliance](#NationOrAlliance)>
+## Predicate\<[NationOrAlliance](#NationOrAlliance)\>
 TODO
 
 `No examples provided`
 
 ---
-## Predicate<[Project](#Project)>
+## Predicate\<[Project](#Project)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[ResourceType](#ResourceType)>
+## Predicate\<[ResourceType](#ResourceType)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[TaxBracket](#TaxBracket)>
+## Predicate\<[TaxBracket](#TaxBracket)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[TaxDeposit](#TaxDeposit)>
+## Predicate\<[TaxDeposit](#TaxDeposit)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[Transaction2](#Transaction2)>
+## Predicate\<[Transaction2](#Transaction2)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[Treaty](#Treaty)>
+## Predicate\<[Treaty](#Treaty)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[TreatyType](#TreatyType)>
+## Predicate\<[TreatyType](#TreatyType)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Predicate<[UserWrapper](#UserWrapper)>
+## Predicate\<[UserWrapper](#UserWrapper)\>
 TODO CM REF
 
 `No examples provided`
@@ -1769,272 +1769,272 @@ A selection alias is used to reference a list of nations or other entities that 
 `No examples provided`
 
 ---
-## Set<[AllianceMetric](#AllianceMetric)>
+## Set\<[AllianceMetric](#AllianceMetric)\>
 A comma separated list of alliance metrics
 
 `No examples provided`
 
 ---
-## Set<[AlliancePermission](#AlliancePermission)>
+## Set\<[AlliancePermission](#AlliancePermission)\>
 A comma separated list of In-game permission in an alliance
 
 `No examples provided`
 
 ---
-## Set<[AttackType](#AttackType)>
+## Set\<[AttackType](#AttackType)\>
 A comma separated list of attack types
 
 Examples:
 - GROUND,VICTORY
 ---
-## Set<[AuditType](#AuditType)>
+## Set\<[AuditType](#AuditType)\>
 A comma separated list of audit types
 
 `No examples provided`
 
 ---
-## Set<[AutoAuditType](#AutoAuditType)>
+## Set\<[AutoAuditType](#AutoAuditType)\>
 A comma separated list of auto audit types
 
 `No examples provided`
 
 ---
-## Set<[BeigeReason](#BeigeReason)>
+## Set\<[BeigeReason](#BeigeReason)\>
 A comma separated list of beige reasons for defeating an enemy in war
 
 `No examples provided`
 
 ---
-## Set<[Building](#Building)>
+## Set\<[Building](#Building)\>
 A comma separated list of building types
 
 `No examples provided`
 
 ---
-## Set<[Category](#Category)>
+## Set\<[Category](#Category)\>
 A comma separated list of discord categories
 
 Examples:
 - interview,warcat,public
 ---
-## Set<[Continent](#Continent)>
+## Set\<[Continent](#Continent)\>
 A comma separated list of continents, or `*`
 
 `No examples provided`
 
 ---
-## Set<[DBAlliance](#DBAlliance)>
+## Set\<[DBAlliance](#DBAlliance)\>
 A comma separated list of alliances
 
 Examples:
 - Cataclysm,790
 ---
-## Set<[DBBan](#DBBan)>
+## Set\<[DBBan](#DBBan)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[DBBounty](#DBBounty)>
+## Set\<[DBBounty](#DBBounty)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[DBCity](#DBCity)>
+## Set\<[DBCity](#DBCity)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[DBNation](#DBNation)>
+## Set\<[DBNation](#DBNation)\>
 A comma separated list of nations, alliances and filters
 
 Examples:
 - borg,AA:Cataclysm,#position>1
 ---
-## Set<[DBTrade](#DBTrade)>
+## Set\<[DBTrade](#DBTrade)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[DBTreasure](#DBTreasure)>
+## Set\<[DBTreasure](#DBTreasure)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[DBWar](#DBWar)>
+## Set\<[DBWar](#DBWar)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[EmbeddingSource](#EmbeddingSource)>
+## Set\<[EmbeddingSource](#EmbeddingSource)\>
 A comma separated list of data sets
 
 `No examples provided`
 
 ---
-## Set<[GuildDB](#GuildDB)>
+## Set\<[GuildDB](#GuildDB)\>
 TODO CM Ref
 
 `No examples provided`
 
 ---
-## Set<[IAttack](#IAttack)>
+## Set\<[IAttack](#IAttack)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[Integer](#Integer)>
+## Set\<[Integer](#Integer)\>
 `No description provided`
 
 Examples:
 - 1,2,5
 ---
-## Set<[Member](#Member)>
+## Set\<[Member](#Member)\>
 A comma separated list of discord user mentions, or if a nation name, id or url if they are registered
 
 Examples:
 - @member1,@member2
 - `*`
 ---
-## Set<[MilitaryUnit](#MilitaryUnit)>
+## Set\<[MilitaryUnit](#MilitaryUnit)\>
 A comma separated list of military units
 
 Examples:
 - SOLDIER,TANK,AIRCRAFT,SHIP,MISSILE,NUKE
 ---
-## Set<[NationAttribute](#NationAttribute)>
+## Set\<[NationAttribute](#NationAttribute)\>
 A comma separated list of nation attributes
 
 Examples:
 - warpolicy,color
 ---
-## Set<[NationAttributeDouble](#NationAttributeDouble)>
+## Set\<[NationAttributeDouble](#NationAttributeDouble)\>
 A comma separated list of numeric nation attributes
 
 Examples:
 - score,soldiers
 ---
-## Set<[NationColor](#NationColor)>
+## Set\<[NationColor](#NationColor)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[NationList](#NationList)>
+## Set\<[NationList](#NationList)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[NationOrAlliance](#NationOrAlliance)>
+## Set\<[NationOrAlliance](#NationOrAlliance)\>
 A comma separated list of nations and alliances
 
 Examples:
 - borg,AA:Cataclysm
 ---
-## Set<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)>
+## Set\<[NationOrAllianceOrGuild](#NationOrAllianceOrGuild)\>
 A comma separated list of nations, alliances and guild ids
 
 Examples:
 - borg,AA:Cataclysm,647252780817448972
 ---
-## Set<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)>
+## Set\<[NationOrAllianceOrGuildOrTaxid](#NationOrAllianceOrGuildOrTaxid)\>
 A comma separated list of nations, alliances, guild ids and tax ids or urls
 
 Examples:
 - borg,AA:Cataclysm,647252780817448972
 ---
-## Set<[Operation](#Operation)>
+## Set\<[Operation](#Operation)\>
 A comma separated list of spy operation types
 
 `No examples provided`
 
 ---
-## Set<[Project](#Project)>
+## Set\<[Project](#Project)\>
 A comma separated list of nation projects
 
 `No examples provided`
 
 ---
-## Set<[ProviderType](#ProviderType)>
+## Set\<[ProviderType](#ProviderType)\>
 A comma separated list of provider types
 
 `No examples provided`
 
 ---
-## Set<[ResourceType](#ResourceType)>
+## Set\<[ResourceType](#ResourceType)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[Role](#Role)>
+## Set\<[Role](#Role)\>
 A comma separated list of discord role names or mentions
 
 Examples:
 - @role1,@role2
 ---
-## Set<[Roles](#Roles)>
+## Set\<[Roles](#Roles)\>
 A comma separated list of bot Roles
 
 `No examples provided`
 
 ---
-## Set<[Status](#Status)>
+## Set\<[Status](#Status)\>
 A comma separated list of the status of a nation's loan
 
 `No examples provided`
 
 ---
-## Set<[TaxBracket](#TaxBracket)>
+## Set\<[TaxBracket](#TaxBracket)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[TaxDeposit](#TaxDeposit)>
+## Set\<[TaxDeposit](#TaxDeposit)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[Transaction2](#Transaction2)>
+## Set\<[Transaction2](#Transaction2)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[Treaty](#Treaty)>
+## Set\<[Treaty](#Treaty)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[TreatyType](#TreatyType)>
+## Set\<[TreatyType](#TreatyType)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[UserWrapper](#UserWrapper)>
+## Set\<[UserWrapper](#UserWrapper)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## Set<[WarStatus](#WarStatus)>
+## Set\<[WarStatus](#WarStatus)\>
 A comma separated list of war statuses
 
 Examples:
 - ACTIVE,EXPIRED
 ---
-## Set<[WarType](#WarType)>
+## Set\<[WarType](#WarType)\>
 A comma separated list of war declaration types
 
 Examples:
@@ -2309,157 +2309,157 @@ Options:
 - **NAP**
 - **NPT**
 ---
-## TypedFunction<[AttackType](#AttackType), [String](#String)>
+## TypedFunction\<[AttackType](#AttackType), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[AuditType](#AuditType), [String](#String)>
+## TypedFunction\<[AuditType](#AuditType), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[Building](#Building), [String](#String)>
+## TypedFunction\<[Building](#Building), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[Continent](#Continent), [String](#String)>
+## TypedFunction\<[Continent](#Continent), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBAlliance](#DBAlliance), [String](#String)>
+## TypedFunction\<[DBAlliance](#DBAlliance), [String](#String)\>
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBBan](#DBBan), [String](#String)>
+## TypedFunction\<[DBBan](#DBBan), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBBounty](#DBBounty), [String](#String)>
+## TypedFunction\<[DBBounty](#DBBounty), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBCity](#DBCity), [String](#String)>
+## TypedFunction\<[DBCity](#DBCity), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBNation](#DBNation), [String](#String)>
+## TypedFunction\<[DBNation](#DBNation), [String](#String)\>
 `/help find_nation_placeholder`
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBTrade](#DBTrade), [String](#String)>
+## TypedFunction\<[DBTrade](#DBTrade), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBTreasure](#DBTreasure), [String](#String)>
+## TypedFunction\<[DBTreasure](#DBTreasure), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[DBWar](#DBWar), [String](#String)>
+## TypedFunction\<[DBWar](#DBWar), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[GuildDB](#GuildDB), [String](#String)>
+## TypedFunction\<[GuildDB](#GuildDB), [String](#String)\>
 TODO CM Ref
 
 `No examples provided`
 
 ---
-## TypedFunction<[IAttack](#IAttack), [String](#String)>
+## TypedFunction\<[IAttack](#IAttack), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[MilitaryUnit](#MilitaryUnit), [String](#String)>
+## TypedFunction\<[MilitaryUnit](#MilitaryUnit), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[NationColor](#NationColor), [String](#String)>
+## TypedFunction\<[NationColor](#NationColor), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[NationList](#NationList), [String](#String)>
+## TypedFunction\<[NationList](#NationList), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[NationOrAlliance](#NationOrAlliance), [String](#String)>
+## TypedFunction\<[NationOrAlliance](#NationOrAlliance), [String](#String)\>
 TODO
 
 `No examples provided`
 
 ---
-## TypedFunction<[Project](#Project), [String](#String)>
+## TypedFunction\<[Project](#Project), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[ResourceType](#ResourceType), [String](#String)>
+## TypedFunction\<[ResourceType](#ResourceType), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[TaxBracket](#TaxBracket), [String](#String)>
+## TypedFunction\<[TaxBracket](#TaxBracket), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[TaxDeposit](#TaxDeposit), [String](#String)>
+## TypedFunction\<[TaxDeposit](#TaxDeposit), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[Transaction2](#Transaction2), [String](#String)>
+## TypedFunction\<[Transaction2](#Transaction2), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[Treaty](#Treaty), [String](#String)>
+## TypedFunction\<[Treaty](#Treaty), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[TreatyType](#TreatyType), [String](#String)>
+## TypedFunction\<[TreatyType](#TreatyType), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
 
 ---
-## TypedFunction<[UserWrapper](#UserWrapper), [String](#String)>
+## TypedFunction\<[UserWrapper](#UserWrapper), [String](#String)\>
 TODO CM REF
 
 `No examples provided`
