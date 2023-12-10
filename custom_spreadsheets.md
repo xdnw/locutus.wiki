@@ -6,6 +6,10 @@
 - Update the sheet's tabs using a command
 - Update your selection or columns at any time
 
+`Note: Ensure the bot owner has edit access to a sheet if using a custom url`
+
+email: `jessepaleg@gmail.com`
+
 
 # Premade sheet templates/selections
 
@@ -20,6 +24,8 @@ To be added. NOT currently working with custom sheet templates. For now: See the
 <details><summary>General sheets</summary><p><code>/nation sheet nationsheet</code><br><code>/sheets_ia alliancesheet</code><br><code>/alliance stats alliancenationssheet</code><br><code>/report sheet generate</code><br><code>/report loan sheet</code></p></details>
 
 ## List and configure
+
+List and set the worksheet or tab used for the above commands
 
 | :books:  List the sheet keys in use |
 |-|
@@ -53,32 +59,56 @@ See a page below for syntax and a list of supported filters
 
 ## Selection types
 
-- [alliance](../wiki/alliance_placeholders)
-- [attacktype](../wiki/attacktype_placeholders)
-- [audittype](../wiki/audittype_placeholders)
-- [ban](../wiki/ban_placeholders)
-- [bounty](../wiki/bounty_placeholders)
-- [building](../wiki/building_placeholders)
-- [city](../wiki/city_placeholders)
-- [continent](../wiki/continent_placeholders)
-- [guild](../wiki/guild_placeholders)
-- [iattack](../wiki/iattack_placeholders)
-- [militaryunit](../wiki/militaryunit_placeholders)
-- [nation](../wiki/nation_placeholders)
-- [nationcolor](../wiki/nationcolor_placeholders)
-- [nationlist](../wiki/nationlist_placeholders)
-- [nationoralliance](../wiki/nationoralliance_placeholders)
-- [project](../wiki/project_placeholders)
-- [resourcetype](../wiki/resourcetype_placeholders)
-- [taxbracket](../wiki/taxbracket_placeholders)
-- [taxdeposit](../wiki/taxdeposit_placeholders)
-- [trade](../wiki/trade_placeholders)
-- [transaction](../wiki/transaction_placeholders)
-- [treasure](../wiki/treasure_placeholders)
-- [treaty](../wiki/treaty_placeholders)
-- [treatytype](../wiki/treatytype_placeholders)
-- [user](../wiki/user_placeholders)
-- [war](../wiki/war_placeholders)
+- [alliance](alliance_placeholders)
+- [attacktype](attacktype_placeholders)
+- [audittype](audittype_placeholders)
+- [ban](ban_placeholders)
+- [bounty](bounty_placeholders)
+- [building](building_placeholders)
+- [city](city_placeholders)
+- [continent](continent_placeholders)
+- [guild](guild_placeholders)
+- [iattack](iattack_placeholders)
+- [militaryunit](militaryunit_placeholders)
+- [nation](nation_placeholders)
+- [nationcolor](nationcolor_placeholders)
+- [nationlist](nationlist_placeholders)
+- [nationoralliance](nationoralliance_placeholders)
+- [project](project_placeholders)
+- [resourcetype](resourcetype_placeholders)
+- [taxbracket](taxbracket_placeholders)
+- [taxdeposit](taxdeposit_placeholders)
+- [trade](trade_placeholders)
+- [transaction](transaction_placeholders)
+- [treasure](treasure_placeholders)
+- [treaty](treaty_placeholders)
+- [treatytype](treatytype_placeholders)
+- [user](user_placeholders)
+- [war](war_placeholders)
+
+## Tab autofill
+
+Populate a sheet's tabs based on the first row column
+
+- Each tab can have 1 selection. See the list above for supported types
+- Enter placeholders in the first row, for example, `{nation}` is a placeholder for a nation selection.
+- Placeholders can be combined with formulas.
+- Use `{row}` or `{column}` to reference the current row or column
+![Column Placeholder](column_placeholder.png)
+- The tab name **must** be the type, colon, followed by the comma-separated selection
+![Tab Selection](tab_selection.png)
+
+Run the command:
+
+
+| :books:  Generate or update a spreadsheet from a url... |
+|-|
+
+<details><summary><bold><kbd>/sheet_custom auto</kbd><br></bold></summary><p>Generate or update a spreadsheet from a url<br>Each tab must be a valid selection, prefixed by the type e.g. <code>nation:*</code><br>The first row must have placeholders in each column, such as <code>{nation}</code> <code>{cities}</code> <code>{score}</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-s saveSheet]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
 
 ## Selection alias
 

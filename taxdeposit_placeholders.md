@@ -36,6 +36,34 @@ The alliance id of the tax deposit
 
 ---
 
+## \#getAllianceInfo - [String](arguments#String)
+`This command is public`
+
+Get an attribute for the alliance of this tax record
+
+**Arguments:**
+
+`<allianceFunction>` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
+
+> <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
+
+
+---
+
+## \#getAmount - [double](arguments#double)
+`This command is public`
+
+Get the amount of a resource for this tax record
+
+**Arguments:**
+
+`<type>` - [ResourceType](arguments#resourcetype)
+
+> The name of a resource
+
+
+---
+
 ## \#getDateMs - [long](arguments#long)
 `This command is public`
 
@@ -102,6 +130,20 @@ Get the money rate
 Get the nation ID
 
 `This command has no arguments`
+
+
+---
+
+## \#getNationInfo - [String](arguments#String)
+`This command is public`
+
+Get an attribute for the nation of this tax record
+
+**Arguments:**
+
+`<nationFunction>` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
+
+> `/help find_nation_placeholder`
 
 
 ---

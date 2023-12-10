@@ -112,12 +112,12 @@ Has the aliased roles on discord.
 - `any`: [boolean](arguments#boolean)
 > Only one of the provided roles are needed to pass
 
-- `guild`: [long](arguments#long)
-> The guild to check roles in (default = same as command)
-
 - `alliance`: [boolean](arguments#boolean)
 > Whether to allow any alliance specific roles
 > Otherwise only the guild global roles are allowed
+
+- `guild`: [long](arguments#long)
+> The guild to check roles in (default = same as command)
 
 ---
 

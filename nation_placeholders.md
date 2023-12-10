@@ -928,6 +928,16 @@ Unix timestamp of date created
 
 ---
 
+## \#getDaysSinceLastCity - [int](arguments#int)
+`This command is public`
+
+Days since last city
+
+`This command has no arguments`
+
+
+---
+
 ## \#getDaysSinceLastSpyReport - [int](arguments#int)
 `This command is public`
 
@@ -1653,7 +1663,11 @@ How many spy reports they have posted today
 
 Military strength (1 plane = 1)
 
-`This command has no arguments`
+**Arguments:**
+
+`<mmr>` - [MMRDouble](arguments#mmrdouble)
+
+> 4 decimal numbers representing barracks, factory, hangar, drydock
 
 
 ---
@@ -1781,9 +1795,7 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits - [int](arguments#int)
-`This command is public`
-
-Get number of a specific military unit
+Get units at a specific date
 
 **Arguments:**
 
@@ -1791,6 +1803,13 @@ Get number of a specific military unit
 
 > Military unit name
 
+`<date>` - [long](arguments#long)
+
+> A whole number
+
+**Permission:**
+
+- [Role(MILCOM)](permissions#role)
 
 ---
 
