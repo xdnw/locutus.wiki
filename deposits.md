@@ -6,7 +6,7 @@ Offshores/Training alliances etc.
 
 The deposits check command can be used to view the account balance of nations, tax brackets as well as the alliance or guild offshore account
 - Nation e.g. `Borg` - Net funds a nation has deposited/received with the alliance bank
-- Tax bracket e.g. `#tax_id=1234` - Net funds a from tax records
+- Tax bracket e.g. `tax_id=1234` - Net funds a from tax records
 - Alliance e.g. `AA:Rose` - Net funds the alliance has deposited/received with the offshore
 - Guild ID e.g. `647252780817448972` - Net funds the `#guild` has deposited/received with the offshore
 
@@ -24,7 +24,7 @@ Nation and Tax Bracket deposits can be adjusted by econ or admin, however allian
 | :books:  Get a sheet with member nations and their deposits... |
 |-|
 
-<details><summary><bold><kbd>/deposits sheet</kbd><br></bold></summary><p>Get a sheet with member nations and their deposits<br>Each nation&apos;s safekeep should match the total balance given by deposits commandAdd <code>-b</code> to <br>Add <code>-o</code> to not include any manual deposit offsets<br>Add <code>-d</code> to not include deposits<br>Add <code>-t</code> to not include taxes<br>Add <code>-l</code> to not include loans<br>Add <code>-g</code> to not include grants<code><br>Add </code>-p<code> to include past depositors<br>Add </code>-f<code> to force an update<br><br>**Arguments:**<br><br></code>[nations]<code> - [Set&lt;DBNation&gt;](arguments#setdbnation)<br><br>&gt; A comma separated list of nations, alliances and filters<br><br></code>[offshores]<code> - [Set&lt;DBAlliance&gt;](arguments#setdballiance)<br><br>&gt; The alliances to track transfers from<br>&gt; (A comma separated list of alliances)<br><br></code>[-b ignoreTaxBase]<code> - [boolean](arguments#boolean)<br><br>&gt; use 0/0 as the tax base<br><br></code>[-o ignoreOffsets]<code> - [boolean](arguments#boolean)<br><br>&gt; Do NOT include any manual deposit offesets<br><br></code>[-t noTaxes]<code> - [boolean](arguments#boolean)<br><br>&gt; Do NOT include taxes<br><br></code>[-l noLoans]<code> - [boolean](arguments#boolean)<br><br>&gt; Do NOT include loans<br><br></code>[-g noGrants]<code> - [boolean](arguments#boolean)<br><br>&gt; Do NOT include grants<br><br></code>[-d noDeposits]<code> - [boolean](arguments#boolean)<br><br>&gt; Do NOT include deposits<br><br></code>[-p includePastDepositors]<code> - [Set&lt;Integer&gt;](arguments#setinteger)<br><br>&gt; Include past depositors<br><br></code>[-e noEscrowSheet]<code> - [boolean](arguments#boolean)<br><br>&gt; Do NOT include escrow sheet<br><br></code>[-n useFlowNote]<code> - [DepositType](arguments#deposittype)<br><br>&gt; Only show the flow for this note<br>&gt; i.e. To only see funds marked as #TRADE<br>&gt; This is for transfer flow breakdown internal, withdrawal, and deposit<br>&gt; (A note to use for a bank transfer)<br><br></code>[-f force]` - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/deposits sheet</kbd><br></bold></summary><p>Get a sheet with member nations and their deposits<br>Each nation&apos;s safekeep should match the total balance given by deposits commandAdd <code>-b</code> to <br>Add <code>-o</code> to not include any manual deposit offsets<br>Add <code>-d</code> to not include deposits<br>Add <code>-t</code> to not include taxes<br>Add <code>-l</code> to not include loans<br>Add <code>-g</code> to not include grants<br>Add <code>-p</code> to include past depositors<br>Add <code>-f</code> to force an update</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - [Set](arguments#setdbnation)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[offshores]</code> - [Set](arguments#setdballiance)</p><blockquote>The alliances to track transfers from<br>(A comma separated list of alliances)<br></blockquote><p><code>[-b ignoreTaxBase]</code> - [boolean](arguments#boolean)</p><blockquote>use 0/0 as the tax base<br></blockquote><p><code>[-o ignoreOffsets]</code> - [boolean](arguments#boolean)</p><blockquote>Do NOT include any manual deposit offsets<br></blockquote><p><code>[-t noTaxes]</code> - [boolean](arguments#boolean)</p><blockquote>Do NOT include taxes<br></blockquote><p><code>[-l noLoans]</code> - [boolean](arguments#boolean)</p><blockquote>Do NOT include loans<br></blockquote><p><code>[-g noGrants]</code> - [boolean](arguments#boolean)</p><blockquote>Do NOT include grants<br></blockquote><p><code>[-d noDeposits]</code> - [boolean](arguments#boolean)</p><blockquote>Do NOT include deposits<br></blockquote><p><code>[-p includePastDepositors]</code> - [Set](arguments#setinteger)</p><blockquote>Include past depositors<br></blockquote><p><code>[-e noEscrowSheet]</code> - [boolean](arguments#boolean)</p><blockquote>Do NOT include escrow sheet<br></blockquote><p><code>[-n useFlowNote]</code> - [DepositType](arguments#deposittype)</p><blockquote>Only show the flow for this note<br>i.e. To only see funds marked as #TRADE<br>This is for transfer flow breakdown internal, withdrawal, and deposit<br>(A note to use for a bank transfer)<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -59,7 +59,7 @@ Use the argument in the deposits command, or set the following
 | :books:  Get a sheet of a nation or alliances transactions (excluding taxes) |
 |-|
 
-<details><summary><bold><kbd>/bank records</kbd><br></bold></summary><p>Get a sheet of a nation or alliances transactions (excluding taxes)</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - [NationOrAllianceOrGuild](arguments#nationorallianceorguild)</p><blockquote>A nation or alliance name, url or id, or a guild id<br></blockquote><p><code>[timeframe=%epoch%]</code> - [long[Timestamp]](arguments#longtimestamp)</p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>[useTaxBase=false]</code> - [boolean](arguments#boolean)</p><p><code>[useOffset=true]</code> - [boolean](arguments#boolean)</p><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-o onlyOffshoreTransfers]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/bank records</kbd><br></bold></summary><p>Get a sheet of a nation or alliances transactions (excluding taxes)</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - [NationOrAllianceOrGuildOrTaxid](arguments#nationorallianceorguildortaxid)</p><blockquote>A nation or alliance name, url or id, or a guild id, or a tax id or url<br></blockquote><p><code>[timeframe=%epoch%]</code> - [long[Timestamp]](arguments#longtimestamp)</p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>[useTaxBase=false]</code> - [boolean](arguments#boolean)</p><p><code>[useOffset=true]</code> - [boolean](arguments#boolean)</p><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-o onlyOffshoreTransfers]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -96,7 +96,7 @@ Notes with values go in the form `#expire=60d`
 - `#deposit`: For funds directly deposited or withdrawn
 - `#tax`: For city raw consumption or taxes
 - `#loan`: For funds members are expected to repay at some date in the future
-- `#grant`: Can be excluded from withdrawal limit, considered a loan if no time is specified e.g. `#expire=60d`
+- `#grant`: Can be excluded from withdrawal limit, considered a loan if no time is specified e.g. `#expire=60d` or `#decay=3w`
 - `#ignore`: Excluded from deposits
 - `#trade`: Sub type of deposits, earmarked as trading funds
 
@@ -112,6 +112,7 @@ These notes are used in addition to a primary note, and usually have a value
 - `#grant #warchest`: Go to <https://politicsandwar.com/nation/military/> and purchase the desired units
 - `#grant #raws`: Raw resources for city consumption
 - `#grant #expire`: Will be excluded from deposits after the specified time e.g. `#expire=60d`
+- `#grant #decay`: Expires by reducing linearly over time until 0 e.g. `#decay=60d`
 
 ## Tracking alliances
 
@@ -177,7 +178,7 @@ For example, moving `#loan` to `#deposit`
 | :books:  Bulk shift resources in a nations holdings to another note category |
 |-|
 
-<details><summary><bold><kbd>/deposits shift</kbd><br></bold></summary><p>Bulk shift resources in a nations holdings to another note category</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote><p><code>&lt;from&gt;</code> - [DepositType](arguments#deposittype)</p><blockquote>The note to change FROM<br>(A note to use for a bank transfer)<br></blockquote><p><code>&lt;to&gt;</code> - [DepositType](arguments#deposittype)</p><blockquote>The new note to use<br>(A note to use for a bank transfer)<br></blockquote><p><code>[timediff]</code> - [Long[Timestamp]](arguments#longtimestamp)</p><blockquote>Only transfers after this timeframe<br>(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br></blockquote>
+<details><summary><bold><kbd>/deposits shift</kbd><br></bold></summary><p>Bulk shift resources in a nations holdings to another note category</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote><p><code>&lt;from&gt;</code> - [DepositType](arguments#deposittype)</p><blockquote>The note to change FROM<br>(A note to use for a bank transfer)<br></blockquote><p><code>&lt;to&gt;</code> - [DepositType](arguments#deposittype)</p><blockquote>The new note to use<br>(A note to use for a bank transfer)<br></blockquote><p><code>[expireTime]</code> - [Long[Timestamp]](arguments#longtimestamp)</p><blockquote>Make the funds expire<br>(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br></blockquote><p><code>[decayTime]</code> - [Long[Timestamp]](arguments#longtimestamp)</p><blockquote>Make the funds decay<br>(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br></blockquote>
 
 ---
 
@@ -220,7 +221,7 @@ Allow members to withdraw any resource as long as their balance has a positive m
 | :books:  If members can convert resources to cash.... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br>This is done virtually in <code>/deposits check</code>Resources are converted using market average<br>Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br>This is done virtually in Resources are converted using market average<br>Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -259,10 +260,10 @@ Allow members to withdraw any resource as long as their balance has a positive m
 
 </details>
 
-| :books:  The #channel to receive alerts e.g. for custom `!BankAlerts` |
+| :books:  The #channel to receive alerts for transfers when a nation goes into VM |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_info bank_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts e.g. for custom <code>!BankAlerts</code></p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_bank_info bank_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts for transfers when a nation goes into VM</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -321,6 +322,11 @@ Transfer from the alliance bank (alliance deposits)
 `[-e expire]` - [Long[Timediff]](arguments#longtimediff)
 
 > Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+
+`[-d decay]` - [Long[Timediff]](arguments#longtimediff)
+
+> Have the transfer decrease linearly to zero for balances over a timeframe
 > (A time difference or unix timestamp which will resolve as a difference relative to the current date)
 
 `[-g token]` - [UUID](arguments#uuid)

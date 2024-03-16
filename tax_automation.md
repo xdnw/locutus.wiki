@@ -24,7 +24,7 @@ Register your alliance id and api key
 | :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
 |-|
 
-<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a><br>Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br>Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br><img src="https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png" alt="Api Key Example"/></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - [List[TextArea]](arguments#liststringtextarea)</p><blockquote>Multiple words or text separated by spaces<br>Use quotes for multi-word arguments<br></blockquote>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/"><a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a></a><br>Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br>Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br>![Api Key Example](<a href="https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png">https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png</a>)</p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - [List[TextArea]](arguments#liststringtextarea)</p><blockquote>Multiple words or text separated by spaces<br>Use quotes for multi-word arguments<br></blockquote>
 
 ---
 
@@ -100,13 +100,13 @@ This can be useful to tracking how much members pay into a growth circle
 
 Obtain the id of the tax bracket from the alliance's tax page
 
-`/deposits check nationorallianceorguild: #tax_id=1234 showcategories: true`
+`/deposits check nationorallianceorguild: tax_id=1234 showcategories: true`
 
 ### Withdrawing from the tax bracket account
 
-Use e.g. `taxAccount: #tax_id=1234` argument in any transfer slash command e.g.
+Use e.g. `taxAccount: tax_id=1234` argument in any transfer slash command e.g.
 
-`/transfer resources receiver: Borg transfer: food=100 taxaccount: #tax_id=1234`
+`/transfer resources receiver: Borg transfer: food=100 taxaccount: tax_id=1234`
 
 Or use e.g. `existingTaxAccount: True` argument to withdraw from the bracket the receiver is currently on
 
@@ -118,7 +118,7 @@ For the legacy transfer commands `!` add e.g. `tax_id:1234` for a specific tax a
 
 Use the deposits add command, use a negative amount to subtract
 
-`/deposits add accounts: #tax_id=1234 amount: money=100 note: #tax`
+`/deposits add accounts: tax_id=1234 amount: money=100 note: #tax`
 
 # Internal tax rates
 
@@ -141,7 +141,7 @@ You can make a copy of member deposits beforehand, and correct any member deposi
 | :books:  The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.... |
 |-|
 
-<details><summary><bold><kbd>/settings_tax tax_base</kbd><br></bold></summary><p>The internal tax amount ($/rss) in the format e.g. <code>25/25</code> to be excluded in deposits.<br>Defaults to <code>100/100</code> (i.e. no taxes are included in depos).<br>Setting is retroactive. See also: <code>/nation set taxinternal</code></p><p><strong>Arguments:</strong></p><p><code>&lt;taxRate&gt;</code> - [TaxRate](arguments#taxrate)</p><blockquote>A tax rate in the form of `money/rss`<br></blockquote>
+<details><summary><bold><kbd>/settings_tax tax_base</kbd><br></bold></summary><p>The internal tax amount ($/rss) in the format e.g. <code>25/25</code> to be excluded in deposits.<br>Defaults to <code>100/100</code> (i.e. no taxes are included in depos).<br>Setting is retroactive. See also: </p><p><strong>Arguments:</strong></p><p><code>&lt;taxRate&gt;</code> - [TaxRate](arguments#taxrate)</p><blockquote>A tax rate in the form of `money/rss`<br></blockquote>
 
 ---
 
@@ -177,7 +177,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  This setting maps nation filters to tax bracket for bulk automation.... |
 |-|
 
-<details><summary><bold><kbd>/settings_tax required_tax_bracket</kbd><br></bold></summary><p>This setting maps nation filters to tax bracket for bulk automation.<br>To list nations current rates: <code>/tax listbracketauto</code><br>To bulk move nations: <code>/nation set taxbracketauto</code><br>In the form: <br><code><br>#cities&lt;10:1234<br>#cities&gt;=10:2345<br></code><br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;brackets&gt;</code> - [Map](arguments#mapnationfilter-integer)</p><blockquote>A map of nation filters to tax ids<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
+<details><summary><bold><kbd>/settings_tax required_tax_bracket</kbd><br></bold></summary><p>This setting maps nation filters to tax bracket for bulk automation.<br>To list nations current rates: <br>To bulk move nations: <br>In the form: <br><code><br>#cities&lt;10:1234<br>#cities&gt;=10:2345<br></code><br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;brackets&gt;</code> - [Map](arguments#mapnationfilter-integer)</p><blockquote>A map of nation filters to tax ids<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
 
 ---
 
@@ -206,7 +206,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  This setting maps nation filters to internal tax rate for bulk automation.... |
 |-|
 
-<details><summary><bold><kbd>/settings_tax required_internal_taxrate</kbd><br></bold></summary><p>This setting maps nation filters to internal tax rate for bulk automation.<br>To list nations current rates: <code>/tax listbracketauto</code><br>To bulk move nations: <code>/nation set taxinternalauto</code><br>Tax rate is in the form: <code>money/rss</code><br>In the form: <br><code><br>#cities&lt;10:100/100<br>#cities&gt;=10:25/25<br></code><br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [Map](arguments#mapnationfilter-taxrate)</p><blockquote>A map of nation filters to tax rates<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
+<details><summary><bold><kbd>/settings_tax required_internal_taxrate</kbd><br></bold></summary><p>This setting maps nation filters to internal tax rate for bulk automation.<br>To list nations current rates: <br>To bulk move nations: <br>Tax rate is in the form: <code>money/rss</code><br>In the form: <br><code><br>#cities&lt;10:100/100<br>#cities&gt;=10:25/25<br></code><br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [Map](arguments#mapnationfilter-taxrate)</p><blockquote>A map of nation filters to tax rates<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
 
 ---
 
@@ -235,7 +235,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  Whether members can use `/nation set taxbracket` |
 |-|
 
-<details><summary><bold><kbd>/settings_tax member_can_set_bracket</kbd><br></bold></summary><p>Whether members can use <code>/nation set taxbracket</code></p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/settings_tax member_can_set_bracket</kbd><br></bold></summary><p>Whether members can use </p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 

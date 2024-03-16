@@ -26,8 +26,30 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
-## \#allianceSeniority - [int](arguments#int)
+## \#allianceSeniority - [double](arguments#double)
 Days since joining the alliance
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(MEMBER)](permissions#role)
+
+---
+
+## \#allianceSeniorityApplicant - [double](arguments#double)
+Days since joining the alliance
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(MEMBER)](permissions#role)
+
+---
+
+## \#allianceSeniorityApplicantMs - [long](arguments#long)
+Milliseconds since joining the alliance
 
 `This command has no arguments`
 
@@ -39,6 +61,17 @@ Days since joining the alliance
 
 ## \#allianceSeniorityMs - [long](arguments#long)
 Milliseconds since joining the alliance
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(MEMBER)](permissions#role)
+
+---
+
+## \#allianceSeniorityNoneMs - [long](arguments#long)
+`No description provided`
 
 `This command has no arguments`
 
@@ -112,6 +145,20 @@ Can be spied by a nation of score
 `<score>` - [double](arguments#double)
 
 > A decimal number
+
+
+---
+
+## \#canBuildProject - [boolean](arguments#boolean)
+`This command is public`
+
+Can build project (meets requirements, free slot, doesn't have project)
+
+**Arguments:**
+
+`<project>` - [Project](arguments#project)
+
+> A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
 
 
 ---
@@ -347,6 +394,16 @@ Days since their last offensive war
 
 ---
 
+## \#daysSinceLastSelfWithdrawal - [double](arguments#double)
+`This command is public`
+
+Days since they last withdrew from their own deposits
+
+`This command has no arguments`
+
+
+---
+
 ## \#daysSinceLastShipBuy - [double](arguments#double)
 `This command is public`
 
@@ -437,7 +494,11 @@ Get the number of wars with nations matching a filter
 
 Minutes since last active in-game
 
-`This command has no arguments`
+**Arguments:**
+
+`[time]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
 
 ---
@@ -513,6 +574,16 @@ All time wars involved in
 **Permission:**
 
 - [Role(MEMBER)](permissions#role)
+
+---
+
+## \#getAlliance - [DBAlliance](arguments#DBAlliance)
+`This command is public`
+
+The alliance class
+
+`This command has no arguments`
+
 
 ---
 
@@ -603,6 +674,36 @@ Get the number of active offensive wars with a list of nations
 
 > A comma separated list of nations, alliances and filters
 
+
+---
+
+## \#getAuditResult - [Object](arguments#Object)
+Get the Audit result raw value
+
+**Arguments:**
+
+`<audit>` - [AuditType](arguments#audittype)
+
+> An audit type
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS_STAFF)](permissions#role)
+
+---
+
+## \#getAuditResultString - [String](arguments#String)
+Get the Audit result message
+
+**Arguments:**
+
+`<audit>` - [AuditType](arguments#audittype)
+
+> An audit type
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS_STAFF)](permissions#role)
 
 ---
 
@@ -769,6 +870,50 @@ Number of buildings total
 `[buildings]` - [Set&lt;Building&gt;](arguments#setbuilding)
 
 > A comma separated list of building types
+
+
+---
+
+## \#getBuyInfraCost - [double](arguments#double)
+`This command is public`
+
+Cost of buying up to a certain infra level
+
+**Arguments:**
+
+`<toInfra>` - [double](arguments#double)
+
+> A decimal number
+
+`[-u forceUrbanization]` - [boolean](arguments#boolean)
+
+`[-aec forceAEC]` - [boolean](arguments#boolean)
+
+`[-cfce forceCFCE]` - [boolean](arguments#boolean)
+
+`[-gsa forceGSA]` - [boolean](arguments#boolean)
+
+
+---
+
+## \#getBuyLandCost - [double](arguments#double)
+`This command is public`
+
+Cost of buying up to a certain land level
+
+**Arguments:**
+
+`<toLand>` - [double](arguments#double)
+
+> A decimal number
+
+`[-ra forceRAPolicy]` - [boolean](arguments#boolean)
+
+`[-aec forceAEC]` - [boolean](arguments#boolean)
+
+`[-ala forceALA]` - [boolean](arguments#boolean)
+
+`[-gsa forceGSA]` - [boolean](arguments#boolean)
 
 
 ---
@@ -982,6 +1127,45 @@ Get the number of active defensive wars with a list of nations
 
 ---
 
+## \#getDeposits - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+Get nation deposits
+
+**Arguments:**
+
+`[start]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+`[filter]` - [Predicate&lt;Transaction2&gt;](arguments#predicatetransaction2)
+
+> TODO CM REF
+
+`[-b ignoreBaseTaxrate]` - [boolean](arguments#boolean)
+
+> use 0/0 as the tax base
+> i.e. All taxes included in deposits
+> The default internal taxrate is 100/100 (all taxes excluded)
+
+`[-o ignoreOffsets]` - [boolean](arguments#boolean)
+
+> Do NOT include any manual deposit offesets
+
+`[-e includeExpired]` - [boolean](arguments#boolean)
+
+`[-i includeIgnored]` - [boolean](arguments#boolean)
+
+`[-d excludeTypes]` - [Set&lt;DepositType&gt;](arguments#setdeposittype)
+
+> A comma separated list of deposit types
+
+**Permission:**
+
+- [Role(ECON)](permissions#role)
+
+---
+
 ## \#getDomesticPolicy - [DomesticPolicy](arguments#DomesticPolicy)
 `This command is public`
 
@@ -1073,6 +1257,18 @@ Get total free building slots in this nations cities
 
 `This command has no arguments`
 
+
+---
+
+## \#getFreeOffSpyOps - [int](arguments#int)
+Get free offensive spy ops available
+-1 = No data available
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(MILCOM)](permissions#role)
 
 ---
 
@@ -1303,6 +1499,17 @@ Number of nations
 
 `This command has no arguments`
 
+
+---
+
+## \#getNetDepositsConverted - [double](arguments#double)
+`No description provided`
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(ECON_STAFF)](permissions#role)
 
 ---
 
@@ -1668,7 +1875,28 @@ How many spy reports they have posted today
 
 ---
 
+## \#getStockpile - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+Get the in-game resources a member nation has
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(ECON)](permissions#role)
+
+---
+
 ## \#getStrength - [double](arguments#double)
+`This command is public`
+
+Military strength (1 plane = 1)
+
+`This command has no arguments`
+
+
+---
+
+## \#getStrengthMMR - [double](arguments#double)
 `This command is public`
 
 Military strength (1 plane = 1)
@@ -1774,6 +2002,74 @@ Total land in their cities
 
 ---
 
+## \#getTradeAvgPpu - [long](arguments#long)
+`This command is public`
+
+Get resource quantity for this nation
+
+**Arguments:**
+
+`<dateStart>` - [long](arguments#long)
+
+> A whole number
+
+`[dateEnd]` - [Long](arguments#long)
+
+`[types]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
+
+> TODO CM REF
+
+`[filter]` - [Predicate&lt;DBTrade&gt;](arguments#predicatedbtrade)
+
+
+---
+
+## \#getTradeQuantity - [long](arguments#long)
+`This command is public`
+
+Get resource quantity for this nation
+
+**Arguments:**
+
+`<dateStart>` - [long](arguments#long)
+
+> A whole number
+
+`[dateEnd]` - [Long](arguments#long)
+
+`[types]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
+
+> TODO CM REF
+
+`[filter]` - [Predicate&lt;DBTrade&gt;](arguments#predicatedbtrade)
+
+`[-n net]` - [boolean](arguments#boolean)
+
+
+---
+
+## \#getTradeValue - [double](arguments#double)
+`This command is public`
+
+Get resource quantity for this nation
+
+**Arguments:**
+
+`<dateStart>` - [long](arguments#long)
+
+> A whole number
+
+`[dateEnd]` - [Long](arguments#long)
+
+`[types]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
+
+> TODO CM REF
+
+`[filter]` - [Predicate&lt;DBTrade&gt;](arguments#predicatedbtrade)
+
+
+---
+
 ## \#getTreasureBonusPct - [double](arguments#double)
 `This command is public`
 
@@ -1815,6 +2111,18 @@ Get number of a specific military unit
 
 > Military unit name
 
+
+---
+
+## \#getUpdateTZ - [double](arguments#double)
+Get the update timezone (in hours from UTC)
+-1 = No data available
+
+`This command has no arguments`
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS)](permissions#role)
 
 ---
 
@@ -2473,7 +2781,7 @@ If the nation is taxable
 ## \#isVerified - [boolean](arguments#boolean)
 `This command is public`
 
-If registered with Locutus
+If registered with this Bot
 
 `This command has no arguments`
 
@@ -2484,6 +2792,16 @@ If registered with Locutus
 `This command is public`
 
 Unix timestamp when last deposited in a bank
+
+`This command has no arguments`
+
+
+---
+
+## \#lastSelfWithdrawal - [long](arguments#long)
+`This command is public`
+
+Unix timestamp when they last withdrew from their own deposits
 
 `This command has no arguments`
 
@@ -2622,6 +2940,21 @@ Sum of all ordinary bounties placed on them
 
 ---
 
+## \#passesAudit - [boolean](arguments#boolean)
+If the nation passes an audit
+
+**Arguments:**
+
+`<audit>` - [AuditType](arguments#audittype)
+
+> An audit type
+
+**Permission:**
+
+- [Role(INTERNAL_AFFAIRS_STAFF)](permissions#role)
+
+---
+
 ## \#projectSlots - [int](arguments#int)
 `This command is public`
 
@@ -2636,6 +2969,16 @@ Total project slots (used + unused)
 `This command is public`
 
 Sum of all raid bounties placed on them
+
+`This command has no arguments`
+
+
+---
+
+## \#totalBountyValue - [double](arguments#double)
+`This command is public`
+
+Sum of all bounty values placed on them
 
 `This command has no arguments`
 

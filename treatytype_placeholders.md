@@ -26,12 +26,54 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
+## \#getColor - [String](arguments#String)
+`This command is public`
+
+Hex Color of treaty
+
+`This command has no arguments`
+
+
+---
+
 ## \#getName - [String](arguments#String)
 `This command is public`
 
 Get the name of the treaty.
 
 `This command has no arguments`
+
+
+---
+
+## \#getResource - [double](arguments#double)
+`This command is public`
+
+Gets a resource amount from a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`<resource>` - [ResourceType](arguments#resourcetype)
+
+> The name of a resource
+
+
+---
+
+## \#getResourceValue - [double](arguments#double)
+`This command is public`
+
+Gets the total resource value for a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
 
 
 ---
@@ -47,6 +89,16 @@ Get the numeric strength of the treaty
 ---
 
 ## \#isDefensive - [boolean](arguments#boolean)
+`This command is public`
+
+If this is a defensive treaty
+
+`This command has no arguments`
+
+
+---
+
+## \#isMandatoryDefensive - [boolean](arguments#boolean)
 `This command is public`
 
 If this is a defensive treaty

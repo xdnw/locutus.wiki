@@ -11,12 +11,22 @@ Automatically add and remove discord roles:
 
 Configure your role aliases, as seen on the [Locutus/Wiki/setup](../wiki/setup) page.
 
+## Alliance, City, Tax related roles
+
+Have an alliance set OR delegate to a server with an alliance OR set the `allies` coalition (and no alliance set)
+
+- `/settings_default registeralliance`
+
+- `/settings_default delegate_server`
+
+- `/coalition add`
+
 # Nicknames
 
 | :books:  Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: <code>/role clearnicks</code></p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [AutoNickOption](arguments#autonickoption)</p><blockquote>Mode for automatically giving discord nicknames<br></blockquote>
+<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: </p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [AutoNickOption](arguments#autonickoption)</p><blockquote>Mode for automatically giving discord nicknames<br></blockquote>
 
 ---
 
@@ -85,7 +95,11 @@ Options
 Options
 - UNUSED: `Alliance name roles which have no members`
 - ALLIANCE: `All alliance name roles`
-- UNREGISTERED: `Alliance name roles with no valid in-game alliance`
+- DELETED_ALLIANCES: `Alliance name roles with no valid in-game alliance`
+- INACTIVE_ALLIANCES: `Alliance name roles with no active members`
+- NOT_ALLOW_LISTED: `Alliance name roles not in the allow list (defined by settings:`AUTOROLE_ALLIANCES,AUTOROLE_TOP_X` and coalition:`MASKEDALLIANCES``
+- NON_MEMBERS: `Users who are not in the alliance in-game`
+- NON_ALLIES: `Users who are not in the alliance, or the `allies` / `offshore` coalition in-game`
 
 `/role clearallianceroles type: `
 
@@ -144,7 +158,7 @@ Use `/role autoassign` to auto assign
 | :books:  Auto assign roles based on conditions... |
 |-|
 
-<details><summary><bold><kbd>/settings_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br>See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a><br>Accepts a list of filters to a role.<br>In the form:<br><code><br>#cities&lt;10:@someRole<br>#cities&gt;=10:@otherRole<br></code><br>Use <code>*</code> as the filter to match all nations.<br>Only alliance members can be given roles<br>Use <code>/role autoassign</code> to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)</p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote><p><code>&lt;role&gt;</code> - [Role](arguments#role)</p><blockquote>A discord role name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br>See: <br>Accepts a list of filters to a role.<br>In the form:<br><code><br>#cities&lt;10:@someRole<br>#cities&gt;=10:@otherRole<br></code><br>Use <code>*</code> as the filter to match all nations.<br>Only alliance members can be given roles<br>Use  to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)</p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote><p><code>&lt;role&gt;</code> - [Role](arguments#role)</p><blockquote>A discord role name or mention<br></blockquote>
 
 ---
 
@@ -152,7 +166,7 @@ Use `/role autoassign` to auto assign
 
 # Sync roles
 
-Give the aliased locutus roles to all members based on the roles they have in their respective alliance server
+Give the aliased bot roles to all members based on the roles they have in their respective alliance server
 
 This cannot be enabled on an alliance server, and is intended for coalitions
 

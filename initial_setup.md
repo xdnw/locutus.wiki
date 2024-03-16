@@ -77,7 +77,7 @@ You can register all of them, or only the main ones you need
 - `MILCOM_NO_PINGS`  | requires setting `ALLIANCE_ID` - Access to milcom related commands- doesn't receive pings
 - `ECON_STAFF`  | requires setting `ALLIANCE_ID` - Has access to economy information commands
 - `FOREIGN_AFFAIRS_STAFF`  | requires setting `ALLIANCE_ID` - Role for some basic FA commands
-- `INTERNAL_AFFAIRS_STAFF`  | requires setting `ALLIANCE_ID` - Role for some basic IA commands
+- `INTERNAL_AFFAIRS_STAFF`  | requires setting `ALLIANCE_ID` - Role for some basic IA commands, such as accepting applicants
 
 
 Other roles work for specific configuration options
@@ -96,12 +96,13 @@ Here is a list of all the roles:
 - `APPLICANT`  | requires setting `INTERVIEW_PENDING_ALERTS` - Applying to join the alliance in-game
 - `INTERVIEWER`  | requires setting `INTERVIEW_PENDING_ALERTS` - Role to get pinged when a user requests an interview to join the alliance
 - `MENTOR`  | requires setting `INTERVIEW_PENDING_ALERTS` - Role for mentoring applicants who have completed their interview
-- `GRADUATED`  | requires setting `INTERVIEW_PENDING_ALERTS` - Members with this role will have their interview channels archived
+- `GRADUATED`  | requires setting `INTERVIEW_PENDING_ALERTS` - Members with this role can have their interview channels archived
 - `RECRUITER`  | requires setting `RECRUIT_MESSAGE_OUTPUT` - Role to get pinged for recruitment messages (if enabled)
 - `TRADE_ALERT`  | requires setting `TRADE_ALERT_CHANNEL` - Gets pinged for trade alerts
 - `BEIGE_ALERT`  | requires setting `BEIGE_ALERT_CHANNEL` - Gets pinged when a nation leaves beige (in their score range), and they have a slot free
 - `BEIGE_ALERT_OPT_OUT`  | requires setting `BEIGE_ALERT_CHANNEL` - Overrides the beige alert role
 - `BOUNTY_ALERT`  - Gets pings when bounties are placed in their score range
+- `BOUNTY_ALERT_OPT_OUT`  | requires setting `BOUNTY_ALERT_CHANNEL` - Opt out of received bounty alerts
 - `WAR_ALERT_OPT_OUT`  | requires setting `ENEMY_ALERT_CHANNEL` - Opt out of received war target alerts
 - `AUDIT_ALERT_OPT_OUT`  | requires setting `MEMBER_AUDIT_ALERTS` - Opt out of received audit alerts
 - `BLITZ_PARTICIPANT`  | requires setting `ALLIANCE_ID` - Opt in to blitz participation (clear this regularly)

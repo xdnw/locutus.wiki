@@ -21,7 +21,7 @@
 - OFFSHORING: `Alliances that offshore to this alliance's bank`
 - TRACK_DEPOSITS: `Alliances to track the deposits of`
 - UNTRACKED: `Dont track war alerts from these alliances`
-- WHITELISTED: `Is whitelisted to use locutus commands (root admin)`
+- WHITELISTED: `Is whitelisted to use Bot commands (root admin)`
 - WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`
 - RAIDPERMS: `Root coalition- for allowing access to raid tools`
 - FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`

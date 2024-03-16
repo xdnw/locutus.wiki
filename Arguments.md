@@ -11,7 +11,7 @@ The name of a created grant template
 
 ---
 ## AllianceMetric
-A locutus metric for alliances
+A Bot metric for alliances
 
 Options:
 - **SOLDIER**
@@ -67,6 +67,19 @@ Options:
 - **MISSILE**
 - **MISSILE_AVG**
 - **GROUND_PCT**
+- **PROJECTS**
+- **CITY_BUY_VALUE_10D**
+- **CITY_BUY_10D**
+- **PROJECT_BUY_10D**
+- **PROJECT_VALUE_10D**
+---
+## AllianceMetricMode
+`No description provided`
+
+Options:
+- **TOTAL**
+- **PER_NATION**
+- **PER_CITY**
 ---
 ## AllianceMetric\[Autocomplete\]
 `No description provided`
@@ -125,6 +138,11 @@ Options:
 - **MISSILE**
 - **MISSILE_AVG**
 - **GROUND_PCT**
+- **PROJECTS**
+- **CITY_BUY_VALUE_10D**
+- **CITY_BUY_10D**
+- **PROJECT_BUY_10D**
+- **PROJECT_VALUE_10D**
 ---
 ## AlliancePermission
 In-game permission in an alliance
@@ -380,7 +398,11 @@ Types of users to clear roles of
 Options:
 - **UNUSED: `Alliance name roles which have no members`**
 - **ALLIANCE: `All alliance name roles`**
-- **UNREGISTERED: `Alliance name roles with no valid in-game alliance`**
+- **DELETED_ALLIANCES: `Alliance name roles with no valid in-game alliance`**
+- **INACTIVE_ALLIANCES: `Alliance name roles with no active members`**
+- **NOT_ALLOW_LISTED: `Alliance name roles not in the allow list (defined by settings:`AUTOROLE_ALLIANCES,AUTOROLE_TOP_X` and coalition:`MASKEDALLIANCES``**
+- **NON_MEMBERS: `Users who are not in the alliance in-game`**
+- **NON_ALLIES: `Users who are not in the alliance, or the `allies` / `offshore` coalition in-game`**
 ---
 ## ClearRolesEnum\[Autocomplete\]
 `No description provided`
@@ -388,10 +410,14 @@ Options:
 Options:
 - **UNUSED: `Alliance name roles which have no members`**
 - **ALLIANCE: `All alliance name roles`**
-- **UNREGISTERED: `Alliance name roles with no valid in-game alliance`**
+- **DELETED_ALLIANCES: `Alliance name roles with no valid in-game alliance`**
+- **INACTIVE_ALLIANCES: `Alliance name roles with no active members`**
+- **NOT_ALLOW_LISTED: `Alliance name roles not in the allow list (defined by settings:`AUTOROLE_ALLIANCES,AUTOROLE_TOP_X` and coalition:`MASKEDALLIANCES``**
+- **NON_MEMBERS: `Users who are not in the alliance in-game`**
+- **NON_ALLIES: `Users who are not in the alliance, or the `allies` / `offshore` coalition in-game`**
 ---
 ## Coalition
-One of the default Locutus coalition names
+One of the default Bot coalition names
 
 Options:
 - **DNR: `Alliances to inclide members and applicants in the Do Not Raid list`**
@@ -409,7 +435,7 @@ Options:
 - **OFFSHORING: `Alliances that offshore to this alliance's bank`**
 - **TRACK_DEPOSITS: `Alliances to track the deposits of`**
 - **UNTRACKED: `Dont track war alerts from these alliances`**
-- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
+- **WHITELISTED: `Is whitelisted to use Bot commands (root admin)`**
 - **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
 - **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
 - **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
@@ -434,7 +460,7 @@ Options:
 - **OFFSHORING: `Alliances that offshore to this alliance's bank`**
 - **TRACK_DEPOSITS: `Alliances to track the deposits of`**
 - **UNTRACKED: `Dont track war alerts from these alliances`**
-- **WHITELISTED: `Is whitelisted to use locutus commands (root admin)`**
+- **WHITELISTED: `Is whitelisted to use Bot commands (root admin)`**
 - **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
 - **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
 - **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
@@ -473,6 +499,22 @@ Options:
 
 `No examples provided`
 
+---
+## Conflict
+The name of a stored conflict between two coalitions
+
+`No examples provided`
+
+---
+## ConflictCategory
+The category for a conflict
+
+Options:
+- **GENERATED**
+- **UNVERIFIED**
+- **MICRO**
+- **NON_MICRO**
+- **GREAT**
 ---
 ## Continent
 Continent name
@@ -595,6 +637,7 @@ Options:
 - **WARCHEST**
 - **RAWS**
 - **EXPIRE**
+- **DECAY**
 ---
 ## DepositTypeInfo
 A DepositType optionally with a value and a city tag
@@ -660,6 +703,12 @@ Options:
 - **WITHDRAWAL**
 - **DEPOSIT**
 ---
+## Font
+A font name
+
+Examples:
+- Arial
+---
 ## GPTProvider
 `No description provided`
 
@@ -692,7 +741,7 @@ Examples:
 - 647252780817448972
 ---
 ## GuildSetting
-Locutus guild settings
+Bot guild settings
 
 `No examples provided`
 
@@ -750,24 +799,6 @@ Examples:
 - 3*4-6/2
 - 50.3m
 ---
-## List\<Entry\<[String](#String),[String](#String)\>\>\[Autocomplete,GuildLoan\]
-`No description provided`
-
-`No examples provided`
-
----
-## List\<Entry\<[String](#String),[String](#String)\>\>\[Autocomplete,ReportPerms\]
-`No description provided`
-
-`No examples provided`
-
----
-## List\<Entry\<[String](#String),[String](#String)\>\>\[Autocomplete\]
-`No description provided`
-
-`No examples provided`
-
----
 ## List\<[Integer](#Integer)\>
 A list of whole numbers (comma separated)
 
@@ -784,30 +815,6 @@ Examples:
 - manu
 - raws
 - !food
----
-## List\<[String](#String)\>\[Autocomplete,GuildCoalition\]
-`No description provided`
-
-`No examples provided`
-
----
-## List\<[String](#String)\>\[Autocomplete,NationAttributeCallable\]
-`No description provided`
-
-`No examples provided`
-
----
-## List\<[String](#String)\>\[Autocomplete\]
-`No description provided`
-
-`No examples provided`
-
----
-## List\<[String](#String)\>\[Autoparse\]
-`No description provided`
-
-`No examples provided`
-
 ---
 ## List\<[String](#String)\>\[TextArea\]
 Multiple words or text separated by spaces
@@ -990,6 +997,14 @@ A discord channel name or mention
 
 Examples:
 - #channel
+---
+## MessageTrigger
+`No description provided`
+
+Options:
+- **CREATION**
+- **MEMBER_DEPARTURE**
+- **GRAVEYARD_ACTIVE**
 ---
 ## MilitaryUnit
 Military unit name
@@ -1342,6 +1357,7 @@ Options:
 - **VOICE_START_ACTIVITIES**
 - **VOICE_USE_SOUNDBOARD**
 - **VOICE_USE_EXTERNAL_SOUNDS**
+- **VOICE_SET_STATUS**
 - **REQUEST_TO_SPEAK**
 - **ADMINISTRATOR**
 - **UNKNOWN**
@@ -1395,6 +1411,7 @@ Options:
 - **VOICE_START_ACTIVITIES**
 - **VOICE_USE_SOUNDBOARD**
 - **VOICE_USE_EXTERNAL_SOUNDS**
+- **VOICE_SET_STATUS**
 - **REQUEST_TO_SPEAK**
 - **ADMINISTRATOR**
 - **UNKNOWN**
@@ -1418,6 +1435,12 @@ TODO CM REF
 
 ---
 ## Predicate\<[Building](#Building)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## Predicate\<[Conflict](#Conflict)\>
 TODO CM REF
 
 `No examples provided`
@@ -1479,6 +1502,12 @@ TODO CM REF
 ---
 ## Predicate\<[GuildDB](#GuildDB)\>
 TODO CM Ref
+
+`No examples provided`
+
+---
+## Predicate\<[GuildSetting](#GuildSetting)\>
+TODO CM REF
 
 `No examples provided`
 
@@ -1678,16 +1707,17 @@ Options:
 - **FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`**
 - **FOREIGN_AFFAIRS_STAFF: `Role for some basic FA commands`**
 - **INTERNAL_AFFAIRS: `Access to IA related commands`**
-- **INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`**
+- **INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands, such as accepting applicants`**
 - **APPLICANT: `Applying to join the alliance in-game`**
 - **INTERVIEWER: `Role to get pinged when a user requests an interview to join the alliance`**
 - **MENTOR: `Role for mentoring applicants who have completed their interview`**
-- **GRADUATED: `Members with this role will have their interview channels archived`**
+- **GRADUATED: `Members with this role can have their interview channels archived`**
 - **RECRUITER: `Role to get pinged for recruitment messages (if enabled)`**
 - **TRADE_ALERT: `Gets pinged for trade alerts`**
 - **BEIGE_ALERT: `Gets pinged when a nation leaves beige (in their score range), and they have a slot free`**
 - **BEIGE_ALERT_OPT_OUT: `Overrides the beige alert role`**
 - **BOUNTY_ALERT: `Gets pings when bounties are placed in their score range`**
+- **BOUNTY_ALERT_OPT_OUT: `Opt out of received bounty alerts`**
 - **WAR_ALERT_OPT_OUT: `Opt out of received war target alerts`**
 - **AUDIT_ALERT_OPT_OUT: `Opt out of received audit alerts`**
 - **BLITZ_PARTICIPANT: `Opt in to blitz participation (clear this regularly)`**
@@ -1722,16 +1752,17 @@ Options:
 - **FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`**
 - **FOREIGN_AFFAIRS_STAFF: `Role for some basic FA commands`**
 - **INTERNAL_AFFAIRS: `Access to IA related commands`**
-- **INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands`**
+- **INTERNAL_AFFAIRS_STAFF: `Role for some basic IA commands, such as accepting applicants`**
 - **APPLICANT: `Applying to join the alliance in-game`**
 - **INTERVIEWER: `Role to get pinged when a user requests an interview to join the alliance`**
 - **MENTOR: `Role for mentoring applicants who have completed their interview`**
-- **GRADUATED: `Members with this role will have their interview channels archived`**
+- **GRADUATED: `Members with this role can have their interview channels archived`**
 - **RECRUITER: `Role to get pinged for recruitment messages (if enabled)`**
 - **TRADE_ALERT: `Gets pinged for trade alerts`**
 - **BEIGE_ALERT: `Gets pinged when a nation leaves beige (in their score range), and they have a slot free`**
 - **BEIGE_ALERT_OPT_OUT: `Overrides the beige alert role`**
 - **BOUNTY_ALERT: `Gets pings when bounties are placed in their score range`**
+- **BOUNTY_ALERT_OPT_OUT: `Opt out of received bounty alerts`**
 - **WAR_ALERT_OPT_OUT: `Opt out of received war target alerts`**
 - **AUDIT_ALERT_OPT_OUT: `Opt out of received audit alerts`**
 - **BLITZ_PARTICIPANT: `Opt in to blitz participation (clear this regularly)`**
@@ -1817,6 +1848,12 @@ A comma separated list of discord categories
 Examples:
 - interview,warcat,public
 ---
+## Set\<[Conflict](#Conflict)\>
+The name of a stored conflict between two coalitions
+
+`No examples provided`
+
+---
 ## Set\<[Continent](#Continent)\>
 A comma separated list of continents, or `*`
 
@@ -1871,6 +1908,12 @@ TODO CM REF
 `No examples provided`
 
 ---
+## Set\<[DepositType](#DepositType)\>
+A comma separated list of deposit types
+
+`No examples provided`
+
+---
 ## Set\<[EmbeddingSource](#EmbeddingSource)\>
 A comma separated list of data sets
 
@@ -1879,6 +1922,12 @@ A comma separated list of data sets
 ---
 ## Set\<[GuildDB](#GuildDB)\>
 TODO CM Ref
+
+`No examples provided`
+
+---
+## Set\<[GuildSetting](#GuildSetting)\>
+TODO CM REF
 
 `No examples provided`
 
@@ -1956,6 +2005,12 @@ A comma separated list of spy operation types
 `No examples provided`
 
 ---
+## Set\<[OrbisMetric](#OrbisMetric)\>
+A comma separated list of beige reasons for defeating an enemy in war
+
+`No examples provided`
+
+---
 ## Set\<[Project](#Project)\>
 A comma separated list of nation projects
 
@@ -1986,8 +2041,20 @@ A comma separated list of bot Roles
 `No examples provided`
 
 ---
+## Set\<[SpreadSheet](#SpreadSheet)\>
+A comma separated list of spreadsheets
+
+`No examples provided`
+
+---
 ## Set\<[Status](#Status)\>
 A comma separated list of the status of a nation's loan
+
+`No examples provided`
+
+---
+## Set\<[SuccessType](#SuccessType)\>
+A comma separated list of attack success types
 
 `No examples provided`
 
@@ -2098,6 +2165,9 @@ Options:
 - **NEWSLETTER**
 - **CONTINENT_SHEET**
 - **RAID_SHEET**
+- **ATTACK_BREAKDOWN_SHEET**
+- **MERGES_SHEET**
+- **MILITARY_RANKING**
 ---
 ## SheetKey\[Autocomplete\]
 `No description provided`
@@ -2156,6 +2226,9 @@ Options:
 - **NEWSLETTER**
 - **CONTINENT_SHEET**
 - **RAID_SHEET**
+- **ATTACK_BREAKDOWN_SHEET**
+- **MERGES_SHEET**
+- **MILITARY_RANKING**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild
@@ -2218,7 +2291,7 @@ Examples:
 
 ---
 ## String\[GuildCoalition\]
-A name for a default or custom Locutus coalition
+A name for a default or custom Bot coalition
 
 `No examples provided`
 
@@ -2308,8 +2381,21 @@ Options:
 - **PIAT**
 - **NAP**
 - **NPT**
+- **EXTENSION**
+---
+## TypedFunction\<[AttackType](#AttackType),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
 ---
 ## TypedFunction\<[AttackType](#AttackType),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[AuditType](#AuditType),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2321,7 +2407,31 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[Building](#Building),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[Building](#Building),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[Conflict](#Conflict),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[Conflict](#Conflict),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[Continent](#Continent),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2333,13 +2443,31 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[DBAlliance](#DBAlliance),[Double](#Double)\>
+<https://github.com/xdnw/locutus/wiki/alliance_placeholders>
+
+`No examples provided`
+
+---
 ## TypedFunction\<[DBAlliance](#DBAlliance),[String](#String)\>
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
 `No examples provided`
 
 ---
+## TypedFunction\<[DBBan](#DBBan),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[DBBan](#DBBan),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[DBBounty](#DBBounty),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2351,8 +2479,20 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[DBCity](#DBCity),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[DBCity](#DBCity),[String](#String)\>
 TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[DBNation](#DBNation),[Double](#Double)\>
+`/help find_nation_placeholder`
 
 `No examples provided`
 
@@ -2363,7 +2503,19 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[DBTrade](#DBTrade),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[DBTrade](#DBTrade),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[DBTreasure](#DBTreasure),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2375,8 +2527,20 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[DBWar](#DBWar),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[DBWar](#DBWar),[String](#String)\>
 TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[GuildDB](#GuildDB),[Double](#Double)\>
+TODO CM Ref
 
 `No examples provided`
 
@@ -2387,7 +2551,31 @@ TODO CM Ref
 `No examples provided`
 
 ---
+## TypedFunction\<[GuildSetting](#GuildSetting),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[GuildSetting](#GuildSetting),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[IAttack](#IAttack),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[IAttack](#IAttack),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[MilitaryUnit](#MilitaryUnit),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2399,7 +2587,19 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[NationColor](#NationColor),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[NationColor](#NationColor),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[NationList](#NationList),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2411,13 +2611,31 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[NationOrAlliance](#NationOrAlliance),[Double](#Double)\>
+TODO
+
+`No examples provided`
+
+---
 ## TypedFunction\<[NationOrAlliance](#NationOrAlliance),[String](#String)\>
 TODO
 
 `No examples provided`
 
 ---
+## TypedFunction\<[Project](#Project),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[Project](#Project),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[ResourceType](#ResourceType),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2429,7 +2647,19 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[TaxBracket](#TaxBracket),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[TaxBracket](#TaxBracket),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[TaxDeposit](#TaxDeposit),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2441,7 +2671,19 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[Transaction2](#Transaction2),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[Transaction2](#Transaction2),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[Treaty](#Treaty),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2453,7 +2695,19 @@ TODO CM REF
 `No examples provided`
 
 ---
+## TypedFunction\<[TreatyType](#TreatyType),[Double](#Double)\>
+TODO CM REF
+
+`No examples provided`
+
+---
 ## TypedFunction\<[TreatyType](#TreatyType),[String](#String)\>
+TODO CM REF
+
+`No examples provided`
+
+---
+## TypedFunction\<[UserWrapper](#UserWrapper),[Double](#Double)\>
 TODO CM REF
 
 `No examples provided`
@@ -2567,10 +2821,4 @@ Examples:
 - 1w10h3m25s
 - dd/MM/yyyy
 - timestamp:1682013943000
----
-## void\[Autoparse\]
-`No description provided`
-
-`No examples provided`
-
 ---

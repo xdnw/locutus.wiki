@@ -59,7 +59,7 @@ You can set a role to be pinged
 
 `/role setalias locutusrole: ENEMY_BEIGE_ALERT_AUDITOR discordrole: @someRole`
 
-# Using Locutus to check if an enemy can be beiged
+# Using the Bot to check if an enemy can be beiged
 
 `/nation canibeige`
 

@@ -23,7 +23,7 @@ See:
 | :books:  Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets |
 |-|
 
-<details><summary><bold><kbd>/embed template spy_sheets</kbd><br></bold></summary><p>Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets</p><p><strong>Arguments:</strong></p><p><code>[allies=spyops]</code> - [String[GuildCoalition]](arguments#stringguildcoalition)</p><blockquote>A name for a default or custom Locutus coalition<br></blockquote><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote><p><code>[spySheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
+<details><summary><bold><kbd>/embed template spy_sheets</kbd><br></bold></summary><p>Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets</p><p><strong>Arguments:</strong></p><p><code>[allies=spyops]</code> - [String[GuildCoalition]](arguments#stringguildcoalition)</p><blockquote>A name for a default or custom Bot coalition<br></blockquote><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote><p><code>[spySheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
 
 ---
 
@@ -41,7 +41,7 @@ See:
 | :books:  Enemy espionage finder discord embed template |
 |-|
 
-<details><summary><bold><kbd>/embed template spy_enemy</kbd><br></bold></summary><p>Enemy espionage finder discord embed template</p><p><strong>Arguments:</strong></p><p><code>[coalition]</code> - [String[GuildCoalition]](arguments#stringguildcoalition)</p><blockquote>A name for a default or custom Locutus coalition<br></blockquote><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/embed template spy_enemy</kbd><br></bold></summary><p>Enemy espionage finder discord embed template</p><p><strong>Arguments:</strong></p><p><code>[coalition]</code> - [String[GuildCoalition]](arguments#stringguildcoalition)</p><blockquote>A name for a default or custom Bot coalition<br></blockquote><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
 
 ---
 
@@ -142,6 +142,8 @@ Copy the message url for an embed, and use the name of the button
 ---
 
 </details>
+
+Example: `/embed add command message: <url> label: Blah behavior: EPHEMERAL command: who arguments: nationoralliances`
 
 # Add a modal (prompt button) to an embed
 

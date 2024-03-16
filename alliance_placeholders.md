@@ -349,6 +349,16 @@ Get the treaty type with another alliance
 
 ---
 
+## \#getUrl - [String](arguments#String)
+`This command is public`
+
+Get the alliance's in-game link
+
+`This command has no arguments`
+
+
+---
+
 ## \#getWiki_link - [String](arguments#String)
 `This command is public`
 

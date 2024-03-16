@@ -9,7 +9,7 @@
 | :books:  Set the required MMR based on nation criteria... |
 |-|
 
-<details><summary><bold><kbd>/settings_audit required_mmr</kbd><br></bold></summary><p>Set the required MMR based on nation criteria<br>See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a><br>Accepts a list of filters to the required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>Use <code>*</code> as the filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;mmrMap&gt;</code> - [Map](arguments#mapnationfilter-mmrmatcher)</p><blockquote>A map of nation filters to MMR<br>Use X for any military building<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
+<details><summary><bold><kbd>/settings_audit required_mmr</kbd><br></bold></summary><p>Set the required MMR based on nation criteria<br>See: <br>Accepts a list of filters to the required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>Use <code>*</code> as the filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;mmrMap&gt;</code> - [Map](arguments#mapnationfilter-mmrmatcher)</p><blockquote>A map of nation filters to MMR<br>Use X for any military building<br>All nation filters are supported (e.g. roles)<br>Priority is first to last (so put defaults at the bottom)<br></blockquote>
 
 ---
 
@@ -18,7 +18,7 @@
 | :books:  Set the required MMR based on nation criteria... |
 |-|
 
-<details><summary><bold><kbd>/settings_audit addrequiredmmr</kbd><br></bold></summary><p>Set the required MMR based on nation criteria<br>See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a><br>Accepts a list of filters to the required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>Use <code>*</code> as the filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)</p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote><p><code>&lt;mmr&gt;</code> - [MMRMatcher](arguments#mmrmatcher)</p><blockquote>An string matching for a nation&apos;s military buildings (MMR)<br>In the form `505X` where `X` is any military building<br></blockquote>
+<details><summary><bold><kbd>/settings_audit addrequiredmmr</kbd><br></bold></summary><p>Set the required MMR based on nation criteria<br>See: <br>Accepts a list of filters to the required MMR.<br>In the form:<br><code><br>#cities&lt;10:505X<br>#cities&gt;=10:0250<br></code><br>Use <code>*</code> as the filter to match all nations.</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)</p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote><p><code>&lt;mmr&gt;</code> - [MMRMatcher](arguments#mmrmatcher)</p><blockquote>An string matching for a nation&apos;s military buildings (MMR)<br>In the form `505X` where `X` is any military building<br></blockquote>
 
 ---
 
@@ -27,7 +27,7 @@
 | :books:  Generate a sheet of alliance/nation/city military unit and building counts (MMR) |
 |-|
 
-<details><summary><bold><kbd>/sheets_milcom mmrsheet</kbd><br></bold></summary><p>Generate a sheet of alliance/nation/city military unit and building counts (MMR)</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - [Set](arguments#setdbnation)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-f forceUpdate]</code> - [boolean](arguments#boolean)</p><p><code>[-c showCities]</code> - [boolean](arguments#boolean)</p><blockquote>List the military building count of each city instead of each nation<br></blockquote>
+<details><summary><bold><kbd>/sheets_milcom mmrsheet</kbd><br></bold></summary><p>Generate a sheet of alliance/nation/city military unit and building counts (MMR)</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - [NationList](arguments#nationlist)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-f forceUpdate]</code> - [boolean](arguments#boolean)</p><p><code>[-c showCities]</code> - [boolean](arguments#boolean)</p><blockquote>List the military building count of each city instead of each nation<br></blockquote><p><code>[-t snapshotTime]</code> - [Long[Timestamp]](arguments#longtimestamp)</p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote>
 
 ---
 
@@ -162,7 +162,7 @@ Run audits on a nation, multiple nations, and optionally mail results
 | :books:  Check if a nation shares networks with others... |
 |-|
 
-<details><summary><bold><kbd>/nation list multi</kbd><br></bold></summary><p>Check if a nation shares networks with others<br>Notes:<br>- Sharing networks does not mean they are the same person (mobile networks, schools, public wifi, vpns, dynamic ips<br>- A network not shared &apos;concurrently&apos; or within a short timeframe may be a false positive<br>- Having many networks, but only a few shared may be a sign of a VPN being used (there are legitimate reasons for using a VPN)<br>- It is against game rules to use evidence to threaten or coerce others<br>See: https://politicsandwar.com/rules/</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote>
+<details><summary><bold><kbd>/nation list multi</kbd><br></bold></summary><p>Check if a nation shares networks with others<br>Notes:<br>- Sharing networks does not mean they are the same person (mobile networks, schools, public wifi, vpns, dynamic ips<br>- A network not shared &apos;concurrently&apos; or within a short timeframe may be a false positive<br>- Having many networks, but only a few shared may be a sign of a VPN being used (there are legitimate reasons for using a VPN)<br>- It is against game rules to use evidence to threaten or coerce others<br>See: <a href="https://politicsandwar.com/rules/">https://politicsandwar.com/rules/</a></p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote>
 
 ---
 
@@ -173,7 +173,7 @@ Run audits on a nation, multiple nations, and optionally mail results
 | :books:  Get a sheet of members and their revenue (compared to optimal city builds) |
 |-|
 
-<details><summary><bold><kbd>/sheets_econ revenuesheet</kbd><br></bold></summary><p>Get a sheet of members and their revenue (compared to optimal city builds)</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - [Set](arguments#setdbnation)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
+<details><summary><bold><kbd>/sheets_econ revenuesheet</kbd><br></bold></summary><p>Get a sheet of members and their revenue (compared to optimal city builds)</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - [NationList](arguments#nationlist)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-t snapshotTime]</code> - [Long[Timestamp]](arguments#longtimestamp)</p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote>
 
 ---
 
@@ -191,7 +191,7 @@ Run audits on a nation, multiple nations, and optionally mail results
 | :books:  Sheet of projects each nation has |
 |-|
 
-<details><summary><bold><kbd>/sheets_econ projectsheet</kbd><br></bold></summary><p>Sheet of projects each nation has</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - [Set](arguments#setdbnation)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
+<details><summary><bold><kbd>/sheets_econ projectsheet</kbd><br></bold></summary><p>Sheet of projects each nation has</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - [NationList](arguments#nationlist)</p><blockquote>A comma separated list of nations, alliances and filters<br></blockquote><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-t snapshotTime]</code> - [Long[Timestamp]](arguments#longtimestamp)</p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote>
 
 ---
 

@@ -97,7 +97,7 @@ See: [Locutus/Wiki/blitzes](../wiki/blitzes)
 | :books:  Create war rooms from a blitz sheet |
 |-|
 
-<details><summary><bold><kbd>/war room from_sheet</kbd><br></bold></summary><p>Create war rooms from a blitz sheet</p><p><strong>Arguments:</strong></p><p><code>&lt;blitzSheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[customMessage]</code> - [String](arguments#string)</p><blockquote>Custom message to send in each created war room<br>(A single line of text)<br></blockquote><p><code>[-c addCounterMessage]</code> - [boolean](arguments#boolean)</p><blockquote>If the default counter message should be sent<br></blockquote><p><code>[-p ping]</code> - [boolean](arguments#boolean)</p><blockquote>If the added member should be pinged in the channel<br></blockquote><p><code>[-m addMember]</code> - [boolean](arguments#boolean)</p><blockquote>If the member should be added to the war room<br></blockquote><p><code>[-a allowedNations]</code> - [Set](arguments#setdbnation)</p><blockquote>The nations from the blitz sheet to create war rooms for<br>Defaults to everyone<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[-h headerRow]</code> - [Integer](arguments#integer)</p><blockquote>The row the blitz sheet header is one<br>Defaults to first row<br>(A whole number)<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/war room from_sheet</kbd><br></bold></summary><p>Create war rooms from a blitz sheet</p><p><strong>Arguments:</strong></p><p><code>&lt;blitzSheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[customMessage]</code> - [String](arguments#string)</p><blockquote>Custom message to send in each created war room<br>(A single line of text)<br></blockquote><p><code>[-c addCounterMessage]</code> - [boolean](arguments#boolean)</p><blockquote>If the default counter message should be sent<br></blockquote><p><code>[-p ping]</code> - [boolean](arguments#boolean)</p><blockquote>If the added member should be pinged in the channel<br></blockquote><p><code>[-m addMember]</code> - [boolean](arguments#boolean)</p><blockquote>If the member should be added to the war room<br></blockquote><p><code>[-a allowedNations]</code> - [Set](arguments#setdbnation)</p><blockquote>The nations from the blitz sheet to create war rooms for<br>Defaults to everyone<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[-h headerRow]</code> - [Integer](arguments#integer)</p><blockquote>The row the blitz sheet header is one<br>Defaults to first row<br>(A whole number)<br></blockquote><p><code>[-l useLeader]</code> - [boolean](arguments#boolean)</p><blockquote>Parse nation leader instead of nation name<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -161,4 +161,11 @@ Note: The channel close command can only close war rooms and interviews
 
 # Force update war rooms
 
-!syncwarrooms *
+| :books:  Sync and debug war rooms |
+|-|
+
+<details><summary><bold><kbd>/admin sync warrooms</kbd><br></bold></summary><p>Sync and debug war rooms</p><p><strong>Arguments:</strong></p><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>

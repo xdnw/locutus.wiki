@@ -126,12 +126,54 @@ Number of nations on this continent
 
 ---
 
+## \#getOrdinal - [int](arguments#int)
+`This command is public`
+
+The ordinal of this continent
+
+`This command has no arguments`
+
+
+---
+
 ## \#getRadIndex - [double](arguments#double)
 `This command is public`
 
 Returns the radiation index for this continent
 
 `This command has no arguments`
+
+
+---
+
+## \#getResource - [double](arguments#double)
+`This command is public`
+
+Gets a resource amount from a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`<resource>` - [ResourceType](arguments#resourcetype)
+
+> The name of a resource
+
+
+---
+
+## \#getResourceValue - [double](arguments#double)
+`This command is public`
+
+Gets the total resource value for a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
 
 
 ---

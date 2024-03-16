@@ -66,8 +66,10 @@ See a page below for syntax and a list of supported filters
 - [bounty](bounty_placeholders)
 - [building](building_placeholders)
 - [city](city_placeholders)
+- [conflict](conflict_placeholders)
 - [continent](continent_placeholders)
 - [guild](guild_placeholders)
+- [guildsetting](guildsetting_placeholders)
 - [iattack](iattack_placeholders)
 - [militaryunit](militaryunit_placeholders)
 - [nation](nation_placeholders)
@@ -93,7 +95,7 @@ Populate a sheet's tabs based on the first row column
 - Each tab can have 1 selection. See the list above for supported types
 - Enter placeholders in the first row, for example, `{nation}` is a placeholder for a nation selection.
 - Placeholders can be combined with formulas.
-- Use `{row}` or `{column}` to reference the current row or column
+- Use `$row` or `$column` to reference the current row or column
 ![Column Placeholder](column_placeholders.png)
 - The tab name **must** be the type, colon, followed by the comma-separated selection
 ![Tab Selection](tab_selection.png)
@@ -204,6 +206,33 @@ To reference your named selection, use e.g. `$myAlias` or `select:myAlias`
 
 </details>
 
+| :books:  Add an alias for a selection of tax records |
+|-|
+
+<details><summary><bold><kbd>/selection_alias add taxdeposit</kbd><br></bold></summary><p>Add an alias for a selection of tax records</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote><p><code>&lt;taxes&gt;</code> - [Set](arguments#settaxdeposit)</p><blockquote>TODO CM REF<br></blockquote>
+
+---
+
+</details>
+
+| :books:  Add an alias for a selection of attacks |
+|-|
+
+<details><summary><bold><kbd>/selection_alias add iattack</kbd><br></bold></summary><p>Add an alias for a selection of attacks</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote><p><code>&lt;attacks&gt;</code> - [Set](arguments#setiattack)</p><blockquote>TODO CM REF<br></blockquote>
+
+---
+
+</details>
+
+| :books:  Add an alias for a selection of wars |
+|-|
+
+<details><summary><bold><kbd>/selection_alias add war</kbd><br></bold></summary><p>Add an alias for a selection of wars</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote><p><code>&lt;wars&gt;</code> - [Set](arguments#setdbwar)</p><blockquote>TODO CM REF<br></blockquote>
+
+---
+
+</details>
+
 ### List or remove aliases
 
 | :books:  List selection aliases for this guild |
@@ -224,13 +253,22 @@ To reference your named selection, use e.g. `$myAlias` or `select:myAlias`
 
 </details>
 
+| :books:  Rename a selection alias |
+|-|
+
+<details><summary><bold><kbd>/selection_alias rename</kbd><br></bold></summary><p>Rename a selection alias</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SelectionAlias](arguments#selectionalias)</p><blockquote>A selection alias name that has been created in this guild<br>A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets<br></blockquote><p><code>&lt;name&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote>
+
+---
+
+</details>
+
 # Sheet templates
 
 A list of columns
 
 See the type pages above for supported placeholders
 
-Use `{row}` and `{column}` to reference the current row and column
+Use `$row` and `$column` to reference the current row and column
 
 Templates are used alongside a selection to create a sheet tab
 
@@ -326,6 +364,33 @@ Use the add command multiple times to add more than 25 columns
 
 </details>
 
+| :books:  Add columns to a Bank TaxDeposit sheet |
+|-|
+
+<details><summary><bold><kbd>/sheet_template add taxdeposit</kbd><br></bold></summary><p>Add columns to a Bank TaxDeposit sheet</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - [SheetTemplate](arguments#sheettemplate)</p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>[a]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><blockquote>TODO CM REF<br></blockquote><p><code>[b]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[c]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[d]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[e]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[f]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[g]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[h]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[i]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[j]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[k]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[l]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[m]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[n]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[o]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[p]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[q]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[r]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[s]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[t]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[u]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[v]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[w]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p><p><code>[x]</code> - [TypedFunction](arguments#typedfunctiontaxdeposit-string)</p>
+
+---
+
+</details>
+
+| :books:  Add columns to an Attack sheet |
+|-|
+
+<details><summary><bold><kbd>/sheet_template add iattack</kbd><br></bold></summary><p>Add columns to an Attack sheet</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - [SheetTemplate](arguments#sheettemplate)</p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>[a]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><blockquote>TODO CM REF<br></blockquote><p><code>[b]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[c]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[d]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[e]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[f]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[g]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[h]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[i]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[j]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[k]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[l]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[m]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[n]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[o]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[p]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[q]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[r]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[s]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[t]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[u]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[v]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[w]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p><p><code>[x]</code> - [TypedFunction](arguments#typedfunctioniattack-string)</p>
+
+---
+
+</details>
+
+| :books:  Add columns to a War sheet |
+|-|
+
+<details><summary><bold><kbd>/sheet_template add war</kbd><br></bold></summary><p>Add columns to a War sheet</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - [SheetTemplate](arguments#sheettemplate)</p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>[a]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><blockquote>TODO CM REF<br></blockquote><p><code>[b]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[c]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[d]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[e]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[f]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[g]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[h]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[i]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[j]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[k]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[l]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[m]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[n]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[o]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[p]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[q]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[r]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[s]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[t]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[u]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[v]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[w]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p><p><code>[x]</code> - [TypedFunction](arguments#typedfunctiondbwar-string)</p>
+
+---
+
+</details>
+
 ### View, list, remove or modify a template
 
 | :books:  View a sheet template |
@@ -359,6 +424,15 @@ Use the add command multiple times to add more than 25 columns
 |-|
 
 <details><summary><bold><kbd>/sheet_template remove_column</kbd><br></bold></summary><p>Remove columns in a sheet template</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SheetTemplate](arguments#sheettemplate)</p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>&lt;columns&gt;</code> - [List](arguments#listinteger)</p><blockquote>A list of whole numbers (comma separated)<br></blockquote>
+
+---
+
+</details>
+
+| :books:  Rename a sheet template |
+|-|
+
+<details><summary><bold><kbd>/sheet_template rename</kbd><br></bold></summary><p>Rename a sheet template</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SheetTemplate](arguments#sheettemplate)</p><blockquote>A sheet template name that has been created in this guild<br>Sheet templates are column formats for a sheet<br>Templates, each with a selection can be used to generate multi-tabbed spreadsheets<br></blockquote><p><code>&lt;name&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote>
 
 ---
 

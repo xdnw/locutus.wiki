@@ -26,6 +26,16 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
+## \#getAlliance - [DBAlliance](arguments#DBAlliance)
+`This command is public`
+
+The alliance class for this tax record
+
+`This command has no arguments`
+
+
+---
+
 ## \#getAllianceId - [int](arguments#int)
 `This command is public`
 
@@ -114,10 +124,30 @@ Get the internal resource rate
 
 ---
 
+## \#getMarketValue - [double](arguments#double)
+`This command is public`
+
+Get market value of tax record
+
+`This command has no arguments`
+
+
+---
+
 ## \#getMoneyRate - [int](arguments#int)
 `This command is public`
 
 Get the money rate
+
+`This command has no arguments`
+
+
+---
+
+## \#getNation - [DBNation](arguments#DBNation)
+`This command is public`
+
+The nation class for this tax record
 
 `This command has no arguments`
 
@@ -148,12 +178,44 @@ Get an attribute for the nation of this tax record
 
 ---
 
+## \#getResource - [double](arguments#double)
+`This command is public`
+
+Gets a resource amount from a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`<resource>` - [ResourceType](arguments#resourcetype)
+
+> The name of a resource
+
+
+---
+
 ## \#getResourceRate - [int](arguments#int)
 `This command is public`
 
 Get the resource rate
 
 `This command has no arguments`
+
+
+---
+
+## \#getResourceValue - [double](arguments#double)
+`This command is public`
+
+Gets the total resource value for a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
 
 
 ---

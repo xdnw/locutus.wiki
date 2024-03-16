@@ -106,6 +106,17 @@ Get user mention
 
 ---
 
+## \#getNation - [DBNation](arguments#DBNation)
+`This command is public`
+
+Nation class corresponding to this user
+If no nation is found, returns null
+
+`This command has no arguments`
+
+
+---
+
 ## \#getNickname - [String](arguments#String)
 `This command is public`
 
@@ -122,6 +133,38 @@ Get user nickname
 Get user online status
 
 `This command has no arguments`
+
+
+---
+
+## \#getResource - [double](arguments#double)
+`This command is public`
+
+Gets a resource amount from a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
+
+`<resource>` - [ResourceType](arguments#resourcetype)
+
+> The name of a resource
+
+
+---
+
+## \#getResourceValue - [double](arguments#double)
+`This command is public`
+
+Gets the total resource value for a map of resources
+
+**Arguments:**
+
+`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+
+> A comma separated list of resources and their amounts
 
 
 ---

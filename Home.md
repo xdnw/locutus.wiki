@@ -85,7 +85,7 @@ For example, the `ALLIANCE_ID` settings
 
 # Overview of this Wiki
 
-### [initial setup](../wiki/initial_setup)
+### [initial_setup](../wiki/initial_setup)
 > - Inviting the bot to your discord server
 > - Registering your nation
 > - Registering your alliance
@@ -93,15 +93,14 @@ For example, the `ALLIANCE_ID` settings
 > - Remove a role alias
 > - Setting your API Key
 ### [hosting_locutus](../wiki/hosting_locutus)
-> - Table of Contents
 > - 1. Obtaining a Locutus `.jar` file <a name="obtaining-a-locutus-jar-file"></a>
 > - 3. Setting up the config yaml <a name="setting-up-the-config-yaml"></a>
 > - 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
 ### [commands](../wiki/commands)
 > List and description of all commands.
 ### [arguments](../wiki/arguments)
-> List and description of all command arguments.
-### [war alerts](../wiki/war_alerts)
+> List and description of all arguments types used in commands.
+### [war_alerts](../wiki/war_alerts)
 > - Prerequisites
 > - War Declarations
 > - War Status Updates
@@ -109,7 +108,7 @@ For example, the `ALLIANCE_ID` settings
 > - Target alerts
 > - Militarization
 > - Login Alerts
-### [auto masking](../wiki/auto_masking)
+### [auto_masking](../wiki/auto_masking)
 > - Prerequisites
 > - Nicknames
 > - Verified roles
@@ -164,6 +163,13 @@ For example, the `ALLIANCE_ID` settings
 > - Viewing, copying and editing a template
 > - Deleting a template
 > - Requirements
+### [interviews](../wiki/interviews)
+> - Prerequisites
+> - Set interview message (optional)
+> - How do applicant's apply?
+> - Managing channels
+> - Managing mentees
+> - Mentee Announcements
 ### [recruitment](../wiki/recruitment)
 > - Set an `INTERNAL_AFFAIRS` role
 > - Setup a recruitment message
@@ -188,7 +194,7 @@ For example, the `ALLIANCE_ID` settings
 > - Creating a custom coaltion
 > - Generating a coalition from treaty web
 > - Using guilds in coalitions
-### [war rooms](../wiki/war_rooms)
+### [war_rooms](../wiki/war_rooms)
 > - Known limitations
 > - Enabling war rooms
 > - Using a war server
@@ -225,6 +231,10 @@ For example, the `ALLIANCE_ID` settings
 > - Econ related auditing
 > - Day change
 > - Espionage
+### [target_finding](../wiki/target_finding)
+> - Prerequisites
+> - Target commands
+> - Target embeds
 ### [escrow](../wiki/escrow)
 > - Viewing escrow
 > - Using escrow with transfer commands
@@ -233,7 +243,7 @@ For example, the `ALLIANCE_ID` settings
 > - Reset escrow
 > - Add or set escrow using a sheet
 > - Escrow alerts
-### [sending targets](../wiki/sending_targets)
+### [sending_targets](../wiki/sending_targets)
 > - Converting spy sheet formats
 > - Sheet validation
 > - Sending sheets
@@ -242,16 +252,16 @@ For example, the `ALLIANCE_ID` settings
 > - Blockade Roles
 > - Member unblockade requests
 > - Target finder enemies blockading allies
-### [beige cycling](../wiki/beige_cycling)
+### [beige_cycling](../wiki/beige_cycling)
 > - Alerts When Enemies Are Beiged
 > - Set member beige cycling requirements
 > - Alerts when beige cycling violations occur
-> - Using Locutus to check if an enemy can be beiged
+> - Using the Bot to check if an enemy can be beiged
 > - What is Beige
 > - How to maximize your attacks during a war
 > - What is beige cycling?
 > - Example Beige cycling checklist:
-### [loan reporting](../wiki/loan_reporting)
+### [loan_reporting](../wiki/loan_reporting)
 > - Loan Reporting Overview
 > - Valid loan status
 > - Adding, updating and removing a single loan
@@ -270,7 +280,7 @@ For example, the `ALLIANCE_ID` settings
 > - I've been banned from creating reports
 > - I would like to help verify reports
 > - Administrating reports (Locutus server only)
-### [announcements and opsec](../wiki/announcements_and_opsec)
+### [announcements_and_opsec](../wiki/announcements_and_opsec)
 > - Prerequisite settings
 > - Bulk mail
 > - Reply to messages
@@ -292,7 +302,7 @@ For example, the `ALLIANCE_ID` settings
 > - Add a button to an embed
 > - Add a modal (prompt button) to an embed
 > - Multiple commands in one button
-### [custom spreadsheets](../wiki/custom_spreadsheets)
+### [custom_spreadsheets](../wiki/custom_spreadsheets)
 > - Premade sheet templates/selections
 > - Statistic sheets
 > - Selections
@@ -314,8 +324,10 @@ Used in commands to filter a selection, or as placeholders for sheets or message
 - [bounty_placeholders](../wiki/bounty_placeholders)
 - [building_placeholders](../wiki/building_placeholders)
 - [city_placeholders](../wiki/city_placeholders)
+- [conflict_placeholders](../wiki/conflict_placeholders)
 - [continent_placeholders](../wiki/continent_placeholders)
 - [guild_placeholders](../wiki/guild_placeholders)
+- [guildsetting_placeholders](../wiki/guildsetting_placeholders)
 - [iattack_placeholders](../wiki/iattack_placeholders)
 - [militaryunit_placeholders](../wiki/militaryunit_placeholders)
 - [nation_placeholders](../wiki/nation_placeholders)
