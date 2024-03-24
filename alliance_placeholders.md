@@ -34,9 +34,7 @@ Count of nations in alliance matching a filter
 **Arguments:**
 
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -48,9 +46,7 @@ Count of nations in alliance matching a filter
 **Arguments:**
 
 `[power]` - [Double](arguments#double)
-
-> A decimal number
-
+A decimal number
 
 ---
 
@@ -82,15 +78,11 @@ Average of nation attribute for specific nations in alliance
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -102,17 +94,12 @@ Returns the average value of the given attribute per another attribute (such as 
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `<per>` - [NationAttributeDouble](arguments#nationattributedouble)
-
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -204,9 +191,7 @@ Number of offensive and defensive wars since date
 **Arguments:**
 
 `<date>` - [long](arguments#long)
-
-> A whole number
-
+A whole number
 
 ---
 
@@ -218,9 +203,7 @@ Rank by score
 **Arguments:**
 
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -232,13 +215,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -250,9 +229,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 
@@ -274,9 +251,7 @@ Revenue of taxable alliance members
 **Arguments:**
 
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -288,15 +263,11 @@ Sum of nation attribute for specific nations in alliance
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -329,9 +300,7 @@ Get the treaty level number with another alliance
 **Arguments:**
 
 `<alliance>` - [DBAlliance](arguments#dballiance)
-
-> An alliance name id or url
-
+An alliance name id or url
 
 ---
 
@@ -343,9 +312,7 @@ Get the treaty type with another alliance
 **Arguments:**
 
 `<alliance>` - [DBAlliance](arguments#dballiance)
-
-> An alliance name id or url
-
+An alliance name id or url
 
 ---
 
@@ -377,8 +344,6 @@ Is allied with another alliance
 **Arguments:**
 
 `<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-
-> A comma separated list of alliances
-
+A comma separated list of alliances
 
 ---

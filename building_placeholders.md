@@ -34,9 +34,7 @@ If this building can be built in a specific continent
 **Arguments:**
 
 `<continent>` - [Continent](arguments#continent)
-
-> Continent name
-
+Continent name
 
 ---
 
@@ -48,9 +46,7 @@ Get the cost of this building for a specific resource
 **Arguments:**
 
 `<type>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -62,9 +58,7 @@ Get the number of nations that can build this building
 **Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
+A comma separated list of nations, alliances and filters
 
 ---
 
@@ -76,9 +70,7 @@ Get the average number of this building across the specified nations
 **Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
+A comma separated list of nations, alliances and filters
 
 ---
 
@@ -101,9 +93,7 @@ Get max number of this building that can be built (per city)
 **Arguments:**
 
 `[hasProject]` - [Predicate&lt;Project&gt;](arguments#predicateproject)
-
-> TODO CM REF
-
+TODO CM REF
 
 ---
 
@@ -189,9 +179,7 @@ Get the market cost of N of this building
 **Arguments:**
 
 `<num>` - [double](arguments#double)
-
-> A decimal number
-
+A decimal number
 
 ---
 
@@ -203,9 +191,7 @@ Get the pollution created by this building
 **Arguments:**
 
 `[hasProject]` - [Predicate&lt;Project&gt;](arguments#predicateproject)
-
-> TODO CM REF
-
+TODO CM REF
 
 ---
 
@@ -229,9 +215,7 @@ Only applies to power buildings, else 0
 **Arguments:**
 
 `<infra>` - [int](arguments#int)
-
-> A whole number
-
+A whole number
 
 ---
 
@@ -254,13 +238,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -294,9 +274,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 
@@ -308,9 +286,7 @@ Get the total number of this building across the specified nations
 **Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
+A comma separated list of nations, alliances and filters
 
 ---
 
@@ -354,13 +330,9 @@ Get the upkeep of this building for a specific resource
 **Arguments:**
 
 `<type>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 `[hasProject]` - [Predicate&lt;Project&gt;](arguments#predicateproject)
-
-> TODO CM REF
-
+TODO CM REF
 
 ---
 
@@ -372,9 +344,7 @@ Get the upkeep resources of this building
 **Arguments:**
 
 `[hasProject]` - [Predicate&lt;Project&gt;](arguments#predicateproject)
-
-> TODO CM REF
-
+TODO CM REF
 
 ---
 

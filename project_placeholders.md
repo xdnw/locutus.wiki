@@ -34,9 +34,7 @@ If a nation can build this project
 **Arguments:**
 
 `<nation>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 
 ---
 
@@ -68,15 +66,11 @@ Get average attribute for nations with this project
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
+A comma separated list of nations, alliances and filters
 
 ---
 
@@ -88,9 +82,7 @@ Get number of projects for a set of nations
 **Arguments:**
 
 `[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
+A comma separated list of nations, alliances and filters
 
 ---
 
@@ -142,9 +134,7 @@ Get the nth required project
 **Arguments:**
 
 `<index>` - [int](arguments#int)
-
-> A whole number
-
+A whole number
 
 ---
 
@@ -156,13 +146,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -174,9 +160,7 @@ Get cost for a specific resource
 **Arguments:**
 
 `<type>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -188,9 +172,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 
@@ -202,15 +184,11 @@ Get total attribute for nations with this project
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `[nations]` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
+A comma separated list of nations, alliances and filters
 
 ---
 
@@ -222,9 +200,7 @@ If a nation has a project
 **Arguments:**
 
 `<nation>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 
 ---
 
@@ -236,9 +212,7 @@ If a bitmask has this project
 **Arguments:**
 
 `<bitMask>` - [long](arguments#long)
-
-> A whole number
-
+A whole number
 
 ---
 
@@ -260,9 +234,7 @@ If a project is required for this project
 **Arguments:**
 
 `<project>` - [Project](arguments#project)
-
-> A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
-
+A project name. Replace spaces with `_`. See: <https://politicsandwar.com/nation/projects/>
 
 ---
 

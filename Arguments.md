@@ -2738,6 +2738,102 @@ Examples:
 - @user
 - borg
 ---
+## WarCostMode
+The mode for calculating war costs
+
+Options:
+- **DEALT**
+- **NET_DEALT**
+- **PROFIT**
+- **LOSSES**
+- **NET_LOSSES**
+---
+## WarCostMode\[Autocomplete\]
+`No description provided`
+
+Options:
+- **DEALT**
+- **NET_DEALT**
+- **PROFIT**
+- **LOSSES**
+- **NET_LOSSES**
+---
+## WarCostStat
+A war attack statistic
+
+Options:
+- **WAR_VALUE**
+- **SOLDIER**
+- **TANK**
+- **AIRCRAFT**
+- **SHIP**
+- **MISSILE**
+- **NUKE**
+- **GROUND_ATTACK**
+- **VICTORY_ATTACK**
+- **FORTIFY_ATTACK**
+- **A_LOOT_ATTACK**
+- **AIRSTRIKE_INFRA_ATTACK**
+- **AIRSTRIKE_SOLDIER_ATTACK**
+- **AIRSTRIKE_TANK_ATTACK**
+- **AIRSTRIKE_MONEY_ATTACK**
+- **AIRSTRIKE_SHIP_ATTACK**
+- **AIRSTRIKE_AIRCRAFT_ATTACK**
+- **NAVAL_ATTACK**
+- **PEACE_ATTACK**
+- **MISSILE_ATTACK**
+- **NUKE_ATTACK**
+- **MONEY**
+- **FOOD**
+- **COAL**
+- **OIL**
+- **URANIUM**
+- **IRON**
+- **BAUXITE**
+- **LEAD**
+- **GASOLINE**
+- **MUNITIONS**
+- **STEEL**
+- **ALUMINUM**
+---
+## WarCostStat\[Autocomplete\]
+`No description provided`
+
+Options:
+- **WAR_VALUE**
+- **SOLDIER**
+- **TANK**
+- **AIRCRAFT**
+- **SHIP**
+- **MISSILE**
+- **NUKE**
+- **GROUND_ATTACK**
+- **VICTORY_ATTACK**
+- **FORTIFY_ATTACK**
+- **A_LOOT_ATTACK**
+- **AIRSTRIKE_INFRA_ATTACK**
+- **AIRSTRIKE_SOLDIER_ATTACK**
+- **AIRSTRIKE_TANK_ATTACK**
+- **AIRSTRIKE_MONEY_ATTACK**
+- **AIRSTRIKE_SHIP_ATTACK**
+- **AIRSTRIKE_AIRCRAFT_ATTACK**
+- **NAVAL_ATTACK**
+- **PEACE_ATTACK**
+- **MISSILE_ATTACK**
+- **NUKE_ATTACK**
+- **MONEY**
+- **FOOD**
+- **COAL**
+- **OIL**
+- **URANIUM**
+- **IRON**
+- **BAUXITE**
+- **LEAD**
+- **GASOLINE**
+- **MUNITIONS**
+- **STEEL**
+- **ALUMINUM**
+---
 ## WarPolicy
 A war policy
 

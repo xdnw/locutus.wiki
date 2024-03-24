@@ -44,9 +44,7 @@ Get the max unit buys per day for a number of cities
 **Arguments:**
 
 `<cities>` - [int](arguments#int)
-
-> A whole number
-
+A whole number
 
 ---
 
@@ -58,13 +56,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -76,8 +70,6 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---

@@ -145,13 +145,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -163,9 +159,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 
@@ -227,9 +221,7 @@ If this member has access to a channel
 **Arguments:**
 
 `<channel>` - [TextChannel](arguments#textchannel)
-
-> A discord guild channel name or mention
-
+A discord guild channel name or mention
 
 ---
 
@@ -241,9 +233,7 @@ If this member has all roles
 **Arguments:**
 
 `<roles>` - [Set&lt;Role&gt;](arguments#setrole)
-
-> A comma separated list of discord role names or mentions
-
+A comma separated list of discord role names or mentions
 
 ---
 
@@ -255,9 +245,7 @@ If this member has any roles
 **Arguments:**
 
 `<roles>` - [Set&lt;Role&gt;](arguments#setrole)
-
-> A comma separated list of discord role names or mentions
-
+A comma separated list of discord role names or mentions
 
 ---
 
@@ -269,9 +257,7 @@ If this member has a permission
 **Arguments:**
 
 `<permission>` - [Permission](arguments#permission)
-
-> A discord role permission
-
+A discord role permission
 
 ---
 
@@ -283,13 +269,9 @@ If this member has a permission in a channel
 **Arguments:**
 
 `<channel>` - [TextChannel](arguments#textchannel)
-
-> A discord guild channel name or mention
-
+A discord guild channel name or mention
 `<permission>` - [Permission](arguments#permission)
-
-> A discord role permission
-
+A discord role permission
 
 ---
 
@@ -301,9 +283,7 @@ If this member has a role
 **Arguments:**
 
 `<role>` - [Role](arguments#role)
-
-> A discord role name or mention
-
+A discord role name or mention
 
 ---
 
@@ -316,8 +296,6 @@ If no nation is found, returns false
 **Arguments:**
 
 `<filter>` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---

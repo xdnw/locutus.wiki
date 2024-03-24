@@ -36,7 +36,7 @@
 | :books:  List the bot coalitions |
 |-|
 
-<details><summary><bold><kbd>/coalition list</kbd><br></bold></summary><p>List the bot coalitions</p><p><strong>Arguments:</strong></p><p><code>[filter]</code> - [String](arguments#string)</p><blockquote>Only list alliances or guilds containing this filter<br>(A single line of text)<br></blockquote><p><code>[-i listIds]</code> - [boolean](arguments#boolean)</p><blockquote>List the alliance and guild ids instead of names<br></blockquote><p><code>[-d ignoreDeleted]</code> - [boolean](arguments#boolean)</p><blockquote>Ignore deleted alliances<br></blockquote>
+<details><summary><bold><kbd>/coalition list</kbd><br></bold></summary><p>List the bot coalitions</p><p><strong>Arguments:</strong></p><p><code>[filter]</code> - [String](arguments#string)<br>Only list alliances or guilds containing this filter<br>(A single line of text)<br><code>[-i listIds]</code> - [boolean](arguments#boolean)<br>List the alliance and guild ids instead of names<br><code>[-d ignoreDeleted]</code> - [boolean](arguments#boolean)<br>Ignore deleted alliances</p>
 
 ---
 
@@ -61,7 +61,7 @@
 | :books:  Generate a named coalition by the treaty web of an alliance |
 |-|
 
-<details><summary><bold><kbd>/coalition generate</kbd><br></bold></summary><p>Generate a named coalition by the treaty web of an alliance</p><p><strong>Arguments:</strong></p><p><code>&lt;coalition&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote><p><code>&lt;rootAlliance&gt;</code> - [DBAlliance](arguments#dballiance)</p><blockquote>An alliance name id or url<br></blockquote><p><code>[topX=80]</code> - [int](arguments#int)</p><blockquote>Include only the top alliances<br>(A whole number)<br></blockquote>
+<details><summary><bold><kbd>/coalition generate</kbd><br></bold></summary><p>Generate a named coalition by the treaty web of an alliance</p><p><strong>Arguments:</strong></p><p><code>&lt;coalition&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>&lt;rootAlliance&gt;</code> - [DBAlliance](arguments#dballiance)<br>An alliance name id or url<br><code>[topX=80]</code> - [int](arguments#int)<br>Include only the top alliances<br>(A whole number)</p>
 
 ---
 

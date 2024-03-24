@@ -26,7 +26,7 @@ Have an alliance set OR delegate to a server with an alliance OR set the `allies
 | :books:  Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: </p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [AutoNickOption](arguments#autonickoption)</p><blockquote>Mode for automatically giving discord nicknames<br></blockquote>
+<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: </p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [AutoNickOption](arguments#autonickoption)<br>Mode for automatically giving discord nicknames</p>
 
 ---
 
@@ -35,7 +35,7 @@ Have an alliance set OR delegate to a server with an alliance OR set the `allies
 | :books:  Clear all nicknames on discord |
 |-|
 
-<details><summary><bold><kbd>/role clearnicks</kbd><br></bold></summary><p>Clear all nicknames on discord</p><p><strong>Arguments:</strong></p><p><code>[undo]</code> - [Boolean](arguments#boolean)</p><blockquote>Undo the last recent use of this command<br></blockquote>
+<details><summary><bold><kbd>/role clearnicks</kbd><br></bold></summary><p>Clear all nicknames on discord</p><p><strong>Arguments:</strong></p><p><code>[undo]</code> - [Boolean](arguments#boolean)<br>Undo the last recent use of this command</p>
 
 ---
 
@@ -69,7 +69,7 @@ Options
 | :books:  The ingame rank required to get an alliance role.... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br>Default: member<br>Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - [Rank](arguments#rank)</p><blockquote>One of the default in-game position levels<br></blockquote>
+<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br>Default: member<br>Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - [Rank](arguments#rank)<br>One of the default in-game position levels</p>
 
 ---
 
@@ -80,7 +80,7 @@ Options
 | :books:  The number of top alliances to provide roles for, defaults to `0`... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_top_x</kbd><br></bold></summary><p>The number of top alliances to provide roles for, defaults to <code>0</code><br>Alliances added to <code>MASKEDALLIANCES: </code>Additional alliances to mask with <code>/role autoassign</code> (if alliance masking is enabled)<code></code> are still included outside this range</p><p><strong>Arguments:</strong></p><p><code>&lt;topScoreRank&gt;</code> - [Integer](arguments#integer)</p><blockquote>A whole number<br></blockquote>
+<details><summary><bold><kbd>/settings_role autorole_top_x</kbd><br></bold></summary><p>The number of top alliances to provide roles for, defaults to <code>0</code><br>Alliances added to <code>MASKEDALLIANCES: </code>Additional alliances to mask with <code>/role autoassign</code> (if alliance masking is enabled)<code></code> are still included outside this range</p><p><strong>Arguments:</strong></p><p><code>&lt;topScoreRank&gt;</code> - [Integer](arguments#integer)<br>A whole number</p>
 
 ---
 
@@ -158,7 +158,7 @@ Use `/role autoassign` to auto assign
 | :books:  Auto assign roles based on conditions... |
 |-|
 
-<details><summary><bold><kbd>/settings_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br>See: <br>Accepts a list of filters to a role.<br>In the form:<br><code><br>#cities&lt;10:@someRole<br>#cities&gt;=10:@otherRole<br></code><br>Use <code>*</code> as the filter to match all nations.<br>Only alliance members can be given roles<br>Use  to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)</p><blockquote>A comma separated list of filters (can include nations and alliances)<br></blockquote><p><code>&lt;role&gt;</code> - [Role](arguments#role)</p><blockquote>A discord role name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br>See: <br>Accepts a list of filters to a role.<br>In the form:<br><code><br>#cities&lt;10:@someRole<br>#cities&gt;=10:@otherRole<br></code><br>Use <code>*</code> as the filter to match all nations.<br>Only alliance members can be given roles<br>Use  to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)<br>A comma separated list of filters (can include nations and alliances)<br><code>&lt;role&gt;</code> - [Role](arguments#role)<br>A discord role name or mention</p>
 
 ---
 
@@ -185,7 +185,7 @@ Specify the roles
 | :books:  List of roles to autorole from ally servers... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_ally_roles</kbd><br></bold></summary><p>List of roles to autorole from ally servers<br>(this is intended for coalition servers to give gov roles to allies)</p><p><strong>Arguments:</strong></p><p><code>&lt;roles&gt;</code> - [Set](arguments#setroles)</p><blockquote>A comma separated list of bot Roles<br></blockquote>
+<details><summary><bold><kbd>/settings_role autorole_ally_roles</kbd><br></bold></summary><p>List of roles to autorole from ally servers<br>(this is intended for coalition servers to give gov roles to allies)</p><p><strong>Arguments:</strong></p><p><code>&lt;roles&gt;</code> - [Set](arguments#setroles)<br>A comma separated list of bot Roles</p>
 
 ---
 
@@ -198,7 +198,7 @@ Bulk add/remove a specific role
 | :books:  Add or remove a role from a set of members on discord |
 |-|
 
-<details><summary><bold><kbd>/role mask</kbd><br></bold></summary><p>Add or remove a role from a set of members on discord</p><p><strong>Arguments:</strong></p><p><code>&lt;members&gt;</code> - [Set](arguments#setmember)</p><blockquote>A comma separated list of discord user mentions, or if a nation name, id or url if they are registered<br></blockquote><p><code>&lt;role&gt;</code> - [Role](arguments#role)</p><blockquote>A discord role name or mention<br></blockquote><p><code>&lt;value&gt;</code> - [boolean](arguments#boolean)</p><p><code>[-r toggleMaskFromOthers]</code> - [boolean](arguments#boolean)</p><blockquote>If the role should be added or removed from all other members<br>If `value` is true, the role will be removed, else added<br></blockquote>
+<details><summary><bold><kbd>/role mask</kbd><br></bold></summary><p>Add or remove a role from a set of members on discord</p><p><strong>Arguments:</strong></p><p><code>&lt;members&gt;</code> - [Set](arguments#setmember)<br>A comma separated list of discord user mentions, or if a nation name, id or url if they are registered<br><code>&lt;role&gt;</code> - [Role](arguments#role)<br>A discord role name or mention<br><code>&lt;value&gt;</code> - [boolean](arguments#boolean)<br><code>[-r toggleMaskFromOthers]</code> - [boolean](arguments#boolean)<br>If the role should be added or removed from all other members<br>If <code>value</code> is true, the role will be removed, else added</p>
 
 ---
 
@@ -209,7 +209,7 @@ Bulk add/remove multiple roles via a sheet
 | :books:  Add or remove a role from a set of members on discord based on a spreadsheet... |
 |-|
 
-<details><summary><bold><kbd>/role mask_sheet</kbd><br></bold></summary><p>Add or remove a role from a set of members on discord based on a spreadsheet<br>By default only roles will be added, specify <code>removeRoles</code> to remove roles from users not assigned the role in the sheet<br>Specify <code>listMissing</code> to list nations that are not assigned a role in the sheet<br>Columns:<br>- <code>nation</code>, <code>leader</code>, <code>user</code>, <code>member</code> (at least one)<br>- <code>role</code>, <code>role1</code>, <code>roleN</code> (multiple, or use comma separated values in one cell)</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote><p><code>[-u removeRoles]</code> - [Set](arguments#setrole)</p><blockquote>Remove these roles from users not assigned the role in the sheet<br>(A comma separated list of discord role names or mentions)<br></blockquote><p><code>[-ra removeAll]</code> - [boolean](arguments#boolean)</p><blockquote>Remove all roles mentioned in the sheet<br></blockquote><p><code>[-ln listMissing]</code> - [Set](arguments#setdbnation)</p><blockquote>List nations that are not assigned a role in the sheet<br>(A comma separated list of nations, alliances and filters)<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/role mask_sheet</kbd><br></bold></summary><p>Add or remove a role from a set of members on discord based on a spreadsheet<br>By default only roles will be added, specify <code>removeRoles</code> to remove roles from users not assigned the role in the sheet<br>Specify <code>listMissing</code> to list nations that are not assigned a role in the sheet<br>Columns:<br>- <code>nation</code>, <code>leader</code>, <code>user</code>, <code>member</code> (at least one)<br>- <code>role</code>, <code>role1</code>, <code>roleN</code> (multiple, or use comma separated values in one cell)</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br><code>[-u removeRoles]</code> - [Set](arguments#setrole)<br>Remove these roles from users not assigned the role in the sheet<br>(A comma separated list of discord role names or mentions)<br><code>[-ra removeAll]</code> - [boolean](arguments#boolean)<br>Remove all roles mentioned in the sheet<br><code>[-ln listMissing]</code> - [Set](arguments#setdbnation)<br>List nations that are not assigned a role in the sheet<br>(A comma separated list of nations, alliances and filters)<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 

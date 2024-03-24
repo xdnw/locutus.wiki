@@ -84,13 +84,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -102,9 +98,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 
@@ -166,9 +160,7 @@ If this treaty is between the given alliances
 **Arguments:**
 
 `<fromOrTo>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-
-> A comma separated list of alliances
-
+A comma separated list of alliances
 
 ---
 

@@ -5,7 +5,7 @@ The name or id of the CATEGORY you would like embassy channels created in (for `
 | :books:  Create an embassy channel in the embassy category |
 |-|
 
-<details><summary><bold><kbd>/embassy</kbd><br></bold></summary><p>Create an embassy channel in the embassy category</p><p><strong>Arguments:</strong></p><p><code>[nation=%user%]</code> - [DBNation](arguments#dbnation)</p><blockquote>The nation to create an embassy for<br>(nation id, name or url)<br></blockquote>
+<details><summary><bold><kbd>/embassy</kbd><br></bold></summary><p>Create an embassy channel in the embassy category</p><p><strong>Arguments:</strong></p><p><code>[nation=%user%]</code> - [DBNation](arguments#dbnation)<br>The nation to create an embassy for<br>(nation id, name or url)</p>
 
 ---
 
@@ -16,7 +16,7 @@ The name or id of the CATEGORY you would like embassy channels created in (for `
 | :books:  The ingame rank required to get an alliance role.... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br>Default: member<br>Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - [Rank](arguments#rank)</p><blockquote>One of the default in-game position levels<br></blockquote>
+<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br>Default: member<br>Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - [Rank](arguments#rank)<br>One of the default in-game position levels</p>
 
 ---
 

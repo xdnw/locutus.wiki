@@ -35,7 +35,7 @@ The following are reportable offenses:
 | :books:  Report a nation or user's game behavior to the bot for things such as fraud... |
 |-|
 
-<details><summary><bold><kbd>/report add</kbd><br></bold></summary><p>Report a nation or user&apos;s game behavior to the bot for things such as fraud<br>Note: Submitting spam or maliciously false reports may result in being locked out of reporting commands</p><p><strong>Arguments:</strong></p><p><code>&lt;type&gt;</code> - [ReportType](arguments#reporttype)</p><p><code>&lt;message&gt;</code> - [String[TextArea]](arguments#stringtextarea)</p><blockquote>Description of report<br>(A single line of text)<br></blockquote><p><code>[nation]</code> - [DBNation](arguments#dbnation)</p><blockquote>Nation to report<br>(nation id, name or url)<br></blockquote><p><code>[discord_user_id]</code> - [Long](arguments#long)</p><blockquote>Discord user to report<br>(A whole number)<br></blockquote><p><code>[-i imageEvidenceUrl]</code> - [String](arguments#string)</p><blockquote>Image evidence of report<br>(A single line of text)<br></blockquote><p><code>[-p forum_post]</code> - [String](arguments#string)</p><blockquote>Link to relevant forum post<br>(A single line of text)<br></blockquote><p><code>[-m news_post]</code> - [String](arguments#string)</p><blockquote>Link to relevant news post<br>(A single line of text)<br></blockquote><p><code>[-u updateReport]</code> - [Report](arguments#report)</p><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report add</kbd><br></bold></summary><p>Report a nation or user&apos;s game behavior to the bot for things such as fraud<br>Note: Submitting spam or maliciously false reports may result in being locked out of reporting commands</p><p><strong>Arguments:</strong></p><p><code>&lt;type&gt;</code> - [ReportType](arguments#reporttype)<br><code>&lt;message&gt;</code> - [String[TextArea]](arguments#stringtextarea)<br>Description of report<br>(A single line of text)<br><code>[nation]</code> - [DBNation](arguments#dbnation)<br>Nation to report<br>(nation id, name or url)<br><code>[discord_user_id]</code> - [Long](arguments#long)<br>Discord user to report<br>(A whole number)<br><code>[-i imageEvidenceUrl]</code> - [String](arguments#string)<br>Image evidence of report<br>(A single line of text)<br><code>[-p forum_post]</code> - [String](arguments#string)<br>Link to relevant forum post<br>(A single line of text)<br><code>[-m news_post]</code> - [String](arguments#string)<br>Link to relevant news post<br>(A single line of text)<br><code>[-u updateReport]</code> - [Report](arguments#report)<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -44,7 +44,7 @@ The following are reportable offenses:
 | :books:  Remove a report of a nation or user |
 |-|
 
-<details><summary><bold><kbd>/report remove</kbd><br></bold></summary><p>Remove a report of a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report[ReportPerms]](arguments#reportreportperms)</p><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report remove</kbd><br></bold></summary><p>Remove a report of a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report[ReportPerms]](arguments#reportreportperms)<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -53,7 +53,7 @@ The following are reportable offenses:
 | :books:  Add a short comment to a report |
 |-|
 
-<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report](arguments#report)</p><p><code>&lt;comment&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report](arguments#report)<br><code>&lt;comment&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -62,7 +62,7 @@ The following are reportable offenses:
 | :books:  Remove a comment on a report |
 |-|
 
-<details><summary><bold><kbd>/report comment delete</kbd><br></bold></summary><p>Remove a comment on a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report[ReportPerms]](arguments#reportreportperms)</p><p><code>[nationCommenting]</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report comment delete</kbd><br></bold></summary><p>Remove a comment on a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report[ReportPerms]](arguments#reportreportperms)<br><code>[nationCommenting]</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -75,7 +75,7 @@ The following are reportable offenses:
 | :books:  Show an analysis of a nation's risk factors including: Reports, loans, discord & game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors |
 |-|
 
-<details><summary><bold><kbd>/report analyze</kbd><br></bold></summary><p>Show an analysis of a nation&apos;s risk factors including: Reports, loans, discord &amp; game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote>
+<details><summary><bold><kbd>/report analyze</kbd><br></bold></summary><p>Show an analysis of a nation&apos;s risk factors including: Reports, loans, discord &amp; game bans, money trades and proximity with blacklisted nations, multi info, user account age, inactivity predictors</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url</p>
 
 ---
 
@@ -84,7 +84,7 @@ The following are reportable offenses:
 | :books:  List all reports about or submitted by a nation or user |
 |-|
 
-<details><summary><bold><kbd>/report search</kbd><br></bold></summary><p>List all reports about or submitted by a nation or user</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - [Integer](arguments#integer)</p><blockquote>A whole number<br></blockquote><p><code>[-d userIdReported]</code> - [Long](arguments#long)</p><p><code>[-i reportingNation]</code> - [Integer](arguments#integer)</p><p><code>[-u reportingUser]</code> - [Long](arguments#long)</p>
+<details><summary><bold><kbd>/report search</kbd><br></bold></summary><p>List all reports about or submitted by a nation or user</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - [Integer](arguments#integer)<br>A whole number<br><code>[-d userIdReported]</code> - [Long](arguments#long)<br><code>[-i reportingNation]</code> - [Integer](arguments#integer)<br><code>[-u reportingUser]</code> - [Long](arguments#long)</p>
 
 ---
 
@@ -102,7 +102,7 @@ The following are reportable offenses:
 | :books:  View the list of bans for a nation id |
 |-|
 
-<details><summary><bold><kbd>/nation list bans</kbd><br></bold></summary><p>View the list of bans for a nation id</p><p><strong>Arguments:</strong></p><p><code>&lt;nationId&gt;</code> - [int](arguments#int)</p><blockquote>A whole number<br></blockquote>
+<details><summary><bold><kbd>/nation list bans</kbd><br></bold></summary><p>View the list of bans for a nation id</p><p><strong>Arguments:</strong></p><p><code>&lt;nationId&gt;</code> - [int](arguments#int)<br>A whole number</p>
 
 ---
 
@@ -111,7 +111,7 @@ The following are reportable offenses:
 | :books:  Generate a sheet of all the community reports for players |
 |-|
 
-<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use</p>
 
 ---
 
@@ -120,7 +120,7 @@ The following are reportable offenses:
 | :books:  The channel to receive alerts when any nation or user is reported to the bot... |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary><p>The channel to receive alerts when any nation or user is reported to the bot<br>See </p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)</p><blockquote>A discord channel name or mention<br></blockquote>
+<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary><p>The channel to receive alerts when any nation or user is reported to the bot<br>See </p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention</p>
 
 ---
 
@@ -133,7 +133,7 @@ You can add a comment to your report, which may result in a review
 | :books:  Add a short comment to a report |
 |-|
 
-<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report](arguments#report)</p><p><code>&lt;comment&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report comment add</kbd><br></bold></summary><p>Add a short comment to a report</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report](arguments#report)<br><code>&lt;comment&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -160,7 +160,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Approv a report for a nation or user |
 |-|
 
-<details><summary><bold><kbd>/report approve</kbd><br></bold></summary><p>Approv a report for a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report[ReportPerms]](arguments#reportreportperms)</p><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report approve</kbd><br></bold></summary><p>Approv a report for a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - [Report[ReportPerms]](arguments#reportreportperms)<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -169,7 +169,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Mass delete reports about or submitted by a user or nation |
 |-|
 
-<details><summary><bold><kbd>/report purge</kbd><br></bold></summary><p>Mass delete reports about or submitted by a user or nation</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - [Integer](arguments#integer)</p><blockquote>A whole number<br></blockquote><p><code>[-d userIdReported]</code> - [Long](arguments#long)</p><p><code>[-i reportingNation]</code> - [Integer](arguments#integer)</p><p><code>[-u reportingUser]</code> - [Long](arguments#long)</p><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report purge</kbd><br></bold></summary><p>Mass delete reports about or submitted by a user or nation</p><p><strong>Arguments:</strong></p><p><code>[-n nationIdReported]</code> - [Integer](arguments#integer)<br>A whole number<br><code>[-d userIdReported]</code> - [Long](arguments#long)<br><code>[-i reportingNation]</code> - [Integer](arguments#integer)<br><code>[-u reportingUser]</code> - [Long](arguments#long)<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -178,7 +178,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Ban a nation from submitting new reports... |
 |-|
 
-<details><summary><bold><kbd>/report ban</kbd><br></bold></summary><p>Ban a nation from submitting new reports<br>Reports they have already submitted will remain<br>Use the purge command to delete existing reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote><p><code>&lt;timestamp&gt;</code> - [long[Timestamp]](arguments#longtimestamp)</p><blockquote>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br></blockquote><p><code>&lt;reason&gt;</code> - [String](arguments#string)</p><blockquote>A single line of text<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report ban</kbd><br></bold></summary><p>Ban a nation from submitting new reports<br>Reports they have already submitted will remain<br>Use the purge command to delete existing reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>&lt;timestamp&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>&lt;reason&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -187,7 +187,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Remove a ban on a nation submitting new reports |
 |-|
 
-<details><summary><bold><kbd>/report unban</kbd><br></bold></summary><p>Remove a ban on a nation submitting new reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)</p><blockquote>nation id, name or url<br></blockquote><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/report unban</kbd><br></bold></summary><p>Remove a ban on a nation submitting new reports</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -196,7 +196,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Import the legacy sheet of reports from a google sheet... |
 |-|
 
-<details><summary><bold><kbd>/report upload legacy_reports</kbd><br></bold></summary><p>Import the legacy sheet of reports from a google sheet<br>Expects the columns: <code>Discord ID</code>, <code>Nation ID</code>, <code>Reason</code>, <code>Reporting Entity</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
+<details><summary><bold><kbd>/report upload legacy_reports</kbd><br></bold></summary><p>Import the legacy sheet of reports from a google sheet<br>Expects the columns: <code>Discord ID</code>, <code>Nation ID</code>, <code>Reason</code>, <code>Reporting Entity</code></p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use</p>
 
 ---
 
@@ -205,7 +205,7 @@ Join the Locutus server and create a ticket to request the IA role
 | :books:  Generate a sheet of all the community reports for players |
 |-|
 
-<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)</p><blockquote>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use<br></blockquote>
+<details><summary><bold><kbd>/report sheet generate</kbd><br></bold></summary><p>Generate a sheet of all the community reports for players</p><p><strong>Arguments:</strong></p><p><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use</p>
 
 ---
 

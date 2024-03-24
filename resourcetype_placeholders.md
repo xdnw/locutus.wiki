@@ -34,9 +34,7 @@ If this resource is on the given continent
 **Arguments:**
 
 `<continents>` - [Set&lt;Continent&gt;](arguments#setcontinent)
-
-> A comma separated list of continents, or `*`
-
+A comma separated list of continents, or `*`
 
 ---
 
@@ -158,11 +156,8 @@ The total production of resources for nations
 **Arguments:**
 
 `<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-
-> A comma separated list of nations, alliances and filters
-
+A comma separated list of nations, alliances and filters
 `<includeNegatives>` - [boolean](arguments#boolean)
-
 
 ---
 
@@ -184,13 +179,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -202,9 +193,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 

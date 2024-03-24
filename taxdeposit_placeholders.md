@@ -54,9 +54,7 @@ Get an attribute for the alliance of this tax record
 **Arguments:**
 
 `<allianceFunction>` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-
-> <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
-
+<https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
 ---
 
@@ -68,9 +66,7 @@ Get the amount of a resource for this tax record
 **Arguments:**
 
 `<type>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -172,9 +168,7 @@ Get an attribute for the nation of this tax record
 **Arguments:**
 
 `<nationFunction>` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-
-> `/help find_nation_placeholder`
-
+`/help find_nation_placeholder`
 
 ---
 
@@ -186,13 +180,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -214,9 +204,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 

@@ -44,9 +44,7 @@ Get the number of nations on this color.
 **Arguments:**
 
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -58,13 +56,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -76,9 +70,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 

@@ -34,9 +34,7 @@ If the given building can be built on this continent
 **Arguments:**
 
 `<building>` - [Building](arguments#building)
-
-> A city building type
-
+A city building type
 
 ---
 
@@ -48,15 +46,11 @@ Returns the total value of the given attribute per nation
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -68,17 +62,12 @@ Returns the average value of the given attribute per another attribute (such as 
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `<per>` - [NationAttributeDouble](arguments#nationattributedouble)
-
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -120,9 +109,7 @@ Number of nations on this continent
 **Arguments:**
 
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -154,13 +141,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -172,9 +155,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 
@@ -206,9 +187,7 @@ Returns the season modifier for this continent at the given date
 **Arguments:**
 
 `<date>` - [long\[Timestamp\]](arguments#longtimestamp)
-
-> A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
-
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
 ---
 
@@ -220,15 +199,11 @@ Returns the total value of the given attribute for the nations
 **Arguments:**
 
 `<attribute>` - [NationAttributeDouble](arguments#nationattributedouble)
-
-> A completed nation attribute that accepts no arguments and returns a number
-> To get the attribute for an attribute with arguments, you must provide a value in brackets
-> See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-
+A completed nation attribute that accepts no arguments and returns a number
+To get the attribute for an attribute with arguments, you must provide a value in brackets
+See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 `[filter]` - [NationFilter](arguments#nationfilter)
-
-> A comma separated list of filters (can include nations and alliances)
-
+A comma separated list of filters (can include nations and alliances)
 
 ---
 
@@ -240,9 +215,7 @@ If this continent has the given resource
 **Arguments:**
 
 `<type>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 

@@ -44,33 +44,19 @@ Get the average unit casualties for the attacker.
 **Arguments:**
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
-
-> Military unit name
-
+Military unit name
 `<attacker>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 `<defender>` - [DBNation](arguments#dbnation)
-
 `[victory=IMMENSE_TRIUMPH]` - [SuccessType](arguments#successtype)
-
-> The success type of an attack
-
+The success type of an attack
 `[warType=raid]` - [WarType](arguments#wartype)
-
-> A war declaration type
-
+A war declaration type
 `[defAirControl=false]` - [boolean](arguments#boolean)
-
 `[attAirControl=false]` - [boolean](arguments#boolean)
-
 `[defFortified=false]` - [boolean](arguments#boolean)
-
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
-
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
-
 
 ---
 
@@ -82,33 +68,19 @@ Get the maximum unit casualties for the attacker.
 **Arguments:**
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
-
-> Military unit name
-
+Military unit name
 `<attacker>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 `<defender>` - [DBNation](arguments#dbnation)
-
 `[victory=IMMENSE_TRIUMPH]` - [SuccessType](arguments#successtype)
-
-> The success type of an attack
-
+The success type of an attack
 `[warType=raid]` - [WarType](arguments#wartype)
-
-> A war declaration type
-
+A war declaration type
 `[defAirControl=false]` - [boolean](arguments#boolean)
-
 `[attAirControl=false]` - [boolean](arguments#boolean)
-
 `[defFortified=false]` - [boolean](arguments#boolean)
-
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
-
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
-
 
 ---
 
@@ -120,33 +92,19 @@ Get the minimum unit casualties for the attacker.
 **Arguments:**
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
-
-> Military unit name
-
+Military unit name
 `<attacker>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 `<defender>` - [DBNation](arguments#dbnation)
-
 `[victory=IMMENSE_TRIUMPH]` - [SuccessType](arguments#successtype)
-
-> The success type of an attack
-
+The success type of an attack
 `[warType=raid]` - [WarType](arguments#wartype)
-
-> A war declaration type
-
+A war declaration type
 `[defAirControl=false]` - [boolean](arguments#boolean)
-
 `[attAirControl=false]` - [boolean](arguments#boolean)
-
 `[defFortified=false]` - [boolean](arguments#boolean)
-
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
-
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
-
 
 ---
 
@@ -158,33 +116,19 @@ Get the average unit casualties for the defender.
 **Arguments:**
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
-
-> Military unit name
-
+Military unit name
 `<attacker>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 `<defender>` - [DBNation](arguments#dbnation)
-
 `[victory=IMMENSE_TRIUMPH]` - [SuccessType](arguments#successtype)
-
-> The success type of an attack
-
+The success type of an attack
 `[warType=raid]` - [WarType](arguments#wartype)
-
-> A war declaration type
-
+A war declaration type
 `[defAirControl=false]` - [boolean](arguments#boolean)
-
 `[attAirControl=false]` - [boolean](arguments#boolean)
-
 `[defFortified=false]` - [boolean](arguments#boolean)
-
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
-
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
-
 
 ---
 
@@ -196,33 +140,19 @@ Get the maximum unit casualties for the defender.
 **Arguments:**
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
-
-> Military unit name
-
+Military unit name
 `<attacker>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 `<defender>` - [DBNation](arguments#dbnation)
-
 `[victory=IMMENSE_TRIUMPH]` - [SuccessType](arguments#successtype)
-
-> The success type of an attack
-
+The success type of an attack
 `[warType=raid]` - [WarType](arguments#wartype)
-
-> A war declaration type
-
+A war declaration type
 `[defAirControl=false]` - [boolean](arguments#boolean)
-
 `[attAirControl=false]` - [boolean](arguments#boolean)
-
 `[defFortified=false]` - [boolean](arguments#boolean)
-
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
-
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
-
 
 ---
 
@@ -234,33 +164,19 @@ Get the minimum unit casualties for the defender.
 **Arguments:**
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
-
-> Military unit name
-
+Military unit name
 `<attacker>` - [DBNation](arguments#dbnation)
-
-> nation id, name or url
-
+nation id, name or url
 `<defender>` - [DBNation](arguments#dbnation)
-
 `[victory=IMMENSE_TRIUMPH]` - [SuccessType](arguments#successtype)
-
-> The success type of an attack
-
+The success type of an attack
 `[warType=raid]` - [WarType](arguments#wartype)
-
-> A war declaration type
-
+A war declaration type
 `[defAirControl=false]` - [boolean](arguments#boolean)
-
 `[attAirControl=false]` - [boolean](arguments#boolean)
-
 `[defFortified=false]` - [boolean](arguments#boolean)
-
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
-
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
-
 
 ---
 
@@ -292,9 +208,7 @@ Resistance points dealt for an attack with the given success types
 **Arguments:**
 
 `<success>` - [SuccessType](arguments#successtype)
-
-> The success type of an attack
-
+The success type of an attack
 
 ---
 
@@ -316,13 +230,9 @@ Gets a resource amount from a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
-
-> The name of a resource
-
+The name of a resource
 
 ---
 
@@ -334,9 +244,7 @@ Gets the total resource value for a map of resources
 **Arguments:**
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-
-> A comma separated list of resources and their amounts
-
+A comma separated list of resources and their amounts
 
 ---
 
@@ -348,9 +256,7 @@ Get the unit type at the given index
 **Arguments:**
 
 `<index>` - [int](arguments#int)
-
-> A whole number
-
+A whole number
 
 ---
 
