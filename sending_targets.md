@@ -20,7 +20,7 @@
 | :books:  Convert TKR's spy sheet format to the bot's format |
 |-|
 
-<details><summary><bold><kbd>/spy sheet converttkr</kbd><br></bold></summary><p>Convert TKR&apos;s spy sheet format to the bot&apos;s format</p><p><strong>Arguments:</strong></p><p><code>&lt;input&gt;</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br><code>[-s output]</code> - [SpreadSheet](arguments#spreadsheet)<br><code>[-a groupByAttacker]</code> - [boolean](arguments#boolean)<br>If results (left column) are grouped by the attacker instead of the defender<br><code>[-f forceUpdate]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/spy sheet converttkr</kbd><br></bold></summary><p>Convert TKR&apos;s spy sheet format to the bot&apos;s format</p><p><strong>Arguments:</strong></p><p><code>&lt;input&gt;</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br><code>[-s output]</code> - [SpreadSheet](arguments#spreadsheet)<br><code>[-a groupByAttacker]</code> - [boolean](arguments#boolean)<br>If results (left column) are grouped by the attacker instead of the defender<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 

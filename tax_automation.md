@@ -41,10 +41,10 @@ Register your alliance id and api key
 
 </details>
 
-| :books:  Get a sheet of a nation tax deposits over a period |
+| :books:  Get a sheet of a nation's in-game tax records and full resource amounts over a period |
 |-|
 
-<details><summary><bold><kbd>/tax records</kbd><br></bold></summary><p>Get a sheet of a nation tax deposits over a period</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>[startDate]</code> - [Long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[endDate]</code> - [Long[Timestamp]](arguments#longtimestamp)<br><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use</p>
+<details><summary><bold><kbd>/tax records</kbd><br></bold></summary><p>Get a sheet of a nation&apos;s in-game tax records and full resource amounts over a period</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>[startDate]</code> - [Long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[endDate]</code> - [Long[Timestamp]](arguments#longtimestamp)<br><code>[-s sheet]</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use</p>
 
 ---
 

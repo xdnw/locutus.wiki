@@ -52,16 +52,6 @@ A comma separated list of resources and their amounts
 
 ---
 
-## \#getSheetUrl - [String](arguments#String)
-`This command is public`
-
-Get the sheet url for this nation/alliance
-
-`This command has no arguments`
-
-
----
-
 ## \#isValid - [boolean](arguments#boolean)
 `This command is public`
 

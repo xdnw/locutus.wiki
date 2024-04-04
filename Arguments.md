@@ -641,6 +641,7 @@ Options:
 ---
 ## DepositTypeInfo
 A DepositType optionally with a value and a city tag
+See: <https://github.com/xdnw/locutus/wiki/deposits#transfer-notes>
 
 Examples:
 - #grant #city=1
@@ -739,6 +740,19 @@ A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#
 
 Examples:
 - 647252780817448972
+---
+## GuildOrAlliance
+A guild or alliance name, url or id. Prefix with `AA:` or `guild:` to avoid ambiguity if there exists both by the same name or id
+
+Examples:
+- guild:216800987002699787
+- aa:1234
+---
+## GuildOrAlliance\[Autocomplete\]
+`No description provided`
+
+`No examples provided`
+
 ---
 ## GuildSetting
 Bot guild settings
@@ -1920,6 +1934,12 @@ A comma separated list of data sets
 `No examples provided`
 
 ---
+## Set\<[EmbeddingType](#EmbeddingType)\>
+A comma separated list of embedding types
+
+`No examples provided`
+
+---
 ## Set\<[GuildDB](#GuildDB)\>
 TODO CM Ref
 
@@ -2049,6 +2069,12 @@ A comma separated list of spreadsheets
 ---
 ## Set\<[Status](#Status)\>
 A comma separated list of the status of a nation's loan
+
+`No examples provided`
+
+---
+## Set\<[String](#String)\>\[WikiCategory\]
+A comma separated list of wiki categories
 
 `No examples provided`
 
@@ -2769,18 +2795,18 @@ Options:
 - **SHIP**
 - **MISSILE**
 - **NUKE**
-- **GROUND_ATTACK**
-- **VICTORY_ATTACK**
-- **FORTIFY_ATTACK**
-- **A_LOOT_ATTACK**
-- **AIRSTRIKE_INFRA_ATTACK**
-- **AIRSTRIKE_SOLDIER_ATTACK**
-- **AIRSTRIKE_TANK_ATTACK**
-- **AIRSTRIKE_MONEY_ATTACK**
-- **AIRSTRIKE_SHIP_ATTACK**
-- **AIRSTRIKE_AIRCRAFT_ATTACK**
-- **NAVAL_ATTACK**
-- **PEACE_ATTACK**
+- **GROUND**
+- **VICTORY**
+- **FORTIFY**
+- **A_LOOT**
+- **AIRSTRIKE_INFRA**
+- **AIRSTRIKE_SOLDIER**
+- **AIRSTRIKE_TANK**
+- **AIRSTRIKE_MONEY**
+- **AIRSTRIKE_SHIP**
+- **AIRSTRIKE_AIRCRAFT**
+- **NAVAL**
+- **PEACE**
 - **MISSILE_ATTACK**
 - **NUKE_ATTACK**
 - **MONEY**
@@ -2807,18 +2833,18 @@ Options:
 - **SHIP**
 - **MISSILE**
 - **NUKE**
-- **GROUND_ATTACK**
-- **VICTORY_ATTACK**
-- **FORTIFY_ATTACK**
-- **A_LOOT_ATTACK**
-- **AIRSTRIKE_INFRA_ATTACK**
-- **AIRSTRIKE_SOLDIER_ATTACK**
-- **AIRSTRIKE_TANK_ATTACK**
-- **AIRSTRIKE_MONEY_ATTACK**
-- **AIRSTRIKE_SHIP_ATTACK**
-- **AIRSTRIKE_AIRCRAFT_ATTACK**
-- **NAVAL_ATTACK**
-- **PEACE_ATTACK**
+- **GROUND**
+- **VICTORY**
+- **FORTIFY**
+- **A_LOOT**
+- **AIRSTRIKE_INFRA**
+- **AIRSTRIKE_SOLDIER**
+- **AIRSTRIKE_TANK**
+- **AIRSTRIKE_MONEY**
+- **AIRSTRIKE_SHIP**
+- **AIRSTRIKE_AIRCRAFT**
+- **NAVAL**
+- **PEACE**
 - **MISSILE_ATTACK**
 - **NUKE_ATTACK**
 - **MONEY**

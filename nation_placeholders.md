@@ -897,6 +897,18 @@ A unix timestamp, a DMY date or a time difference that will resolve to a timesta
 
 ---
 
+## \#getCityAvg - [double](arguments#double)
+`This command is public`
+
+Get the average value of a city attribute for this nation's cities
+
+**Arguments:**
+
+`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+TODO CM REF
+
+---
+
 ## \#getCityCostPerCitySince - [double](arguments#double)
 `This command is public`
 
@@ -936,6 +948,18 @@ A range of city counts (inclusive)
 
 ---
 
+## \#getCityMax - [double](arguments#double)
+`This command is public`
+
+Get the maximum value of a city attribute for this nation's cities
+
+**Arguments:**
+
+`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+TODO CM REF
+
+---
+
 ## \#getCityTimerAbsoluteTurn - [long](arguments#long)
 `This command is public`
 
@@ -943,6 +967,18 @@ Absolute turn the city time ends before being able to buy a city
 
 `This command has no arguments`
 
+
+---
+
+## \#getCityTotal - [double](arguments#double)
+`This command is public`
+
+Get the summed total of a city attribute for this nation's cities
+
+**Arguments:**
+
+`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+TODO CM REF
 
 ---
 
@@ -1081,6 +1117,16 @@ A comma separated list of deposit types
 
 **Permission:**
 - [Role(ECON)](permissions#role)
+
+---
+
+## \#getDiscordUser - [UserWrapper](arguments#UserWrapper)
+`This command is public`
+
+Get the discord user object
+
+`This command has no arguments`
+
 
 ---
 
@@ -1376,16 +1422,6 @@ The nation name
 `This command is public`
 
 Nation Name
-
-`This command has no arguments`
-
-
----
-
-## \#getNationUrl - [String](arguments#String)
-`This command is public`
-
-Game url for nation
 
 `This command has no arguments`
 
@@ -1995,6 +2031,16 @@ Get the update timezone (in hours from UTC)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS)](permissions#role)
+
+---
+
+## \#getUrl - [String](arguments#String)
+`This command is public`
+
+Game url for nation
+
+`This command has no arguments`
+
 
 ---
 
