@@ -273,7 +273,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/transfer resources` or !grant` to access their own funds (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary><p>Whether members can use  or !grant<code> to access their own funds (true/false)<br><br>**Arguments:**<br><br></code>` - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary><p>Whether members can use <code>/transfer resources</code> or !grant<code> to access their own funds (true/false)<br><br>**Arguments:**<br><br></code>` - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -293,7 +293,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/offshore send` (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use  (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use <code>/offshore send</code> (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 

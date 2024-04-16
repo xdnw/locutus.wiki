@@ -101,13 +101,6 @@ Has the aliased roles on discord.
 
 **Arguments:**
 
-- `guild`: [long](arguments#long)
-> The guild to check roles in (default = same as command)
-
-- `alliance`: [boolean](arguments#boolean)
-> Whether to allow any alliance specific roles
-> Otherwise only the guild global roles are allowed
-
 - `value`: [Roles\[\]](arguments#roles) | Options: REGISTERED, MEMBER, ADMIN, MILCOM, MILCOM_NO_PINGS, ECON, ECON_STAFF, ECON_DEPOSIT_ALERTS, ECON_WITHDRAW_ALERTS, ECON_WITHDRAW_SELF, ECON_GRANT_SELF, FOREIGN_AFFAIRS, FOREIGN_AFFAIRS_STAFF, INTERNAL_AFFAIRS, INTERNAL_AFFAIRS_STAFF, APPLICANT, INTERVIEWER, MENTOR, GRADUATED, RECRUITER, TRADE_ALERT, BEIGE_ALERT, BEIGE_ALERT_OPT_OUT, BOUNTY_ALERT, BOUNTY_ALERT_OPT_OUT, WAR_ALERT_OPT_OUT, AUDIT_ALERT_OPT_OUT, BLITZ_PARTICIPANT, BLITZ_PARTICIPANT_OPT_OUT, TEMP, MAIL, BLOCKADED_ALERT, UNBLOCKADED_ALERT, UNBLOCKADED_GOV_ROLE_ALERT, ESCROW_GOV_ALERT, TREASURE_ALERT, TREASURE_ALERT_OPT_OUT, ENEMY_BEIGE_ALERT_AUDITOR, GROUND_MILITARIZE_ALERT, AI_COMMAND_ACCESS
 > The roles required to execute the command
 > (all are required unless any = true)
@@ -118,6 +111,13 @@ Has the aliased roles on discord.
 
 - `any`: [boolean](arguments#boolean)
 > Only one of the provided roles are needed to pass
+
+- `guild`: [long](arguments#long)
+> The guild to check roles in (default = same as command)
+
+- `alliance`: [boolean](arguments#boolean)
+> Whether to allow any alliance specific roles
+> Otherwise only the guild global roles are allowed
 
 ---
 

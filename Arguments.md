@@ -1803,7 +1803,8 @@ Options:
 ---
 ## SelectionAlias
 A selection alias name that has been created in this guild
-A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
+Used to reference a list of nations or other entities that can be used in commands and sheets
+If the command supports it, you can specify a new selection alias inline e.g. `nation:*,#cities>10`
 
 `No examples provided`
 
@@ -2260,6 +2261,7 @@ Options:
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 
 `No examples provided`
 

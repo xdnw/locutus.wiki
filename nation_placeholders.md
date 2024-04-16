@@ -2008,17 +2008,14 @@ Turns remaining until their day change (DC)
 ---
 
 ## \#getUnits - [int](arguments#int)
-Get units at a specific date
+`This command is public`
+
+Get number of a specific military unit
 
 **Arguments:**
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
 Military unit name
-`<date>` - [long](arguments#long)
-A whole number
-
-**Permission:**
-- [Role(MILCOM)](permissions#role)
 
 ---
 

@@ -790,7 +790,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -841,7 +841,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -5231,7 +5231,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -6174,7 +6174,8 @@ View a custom sheet
 
 `<selection>` - [SelectionAlias](arguments#selectionalias)
 A selection alias name that has been created in this guild
-A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
+Used to reference a list of nations or other entities that can be used in commands and sheets
+If the command supports it, you can specify a new selection alias inline e.g. `nation:*,#cities>10`
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -6188,7 +6189,8 @@ Rename a selection alias
 
 `<sheet>` - [SelectionAlias](arguments#selectionalias)
 A selection alias name that has been created in this guild
-A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
+Used to reference a list of nations or other entities that can be used in commands and sheets
+If the command supports it, you can specify a new selection alias inline e.g. `nation:*,#cities>10`
 `<name>` - [String](arguments#string)
 A single line of text
 
@@ -6495,7 +6497,7 @@ A time difference or unix timestamp which will resolve as a difference relative 
 ---
 
 ## /settings_bank_access DEFAULT_OFFSHORE_ACCOUNT
-The default account to offshore into via </offshore send:1015168434847363132>
+The default account to offshore into via `/offshore send`
 
 **Arguments:**
 
@@ -6521,7 +6523,7 @@ A time difference or unix timestamp which will resolve as a difference relative 
 ---
 
 ## /settings_bank_access MEMBER_CAN_OFFSHORE
-Whether members can use </offshore send:1015168434847363132> (true/false)
+Whether members can use `/offshore send` (true/false)
 
 **Arguments:**
 
@@ -6533,7 +6535,7 @@ Whether members can use </offshore send:1015168434847363132> (true/false)
 ---
 
 ## /settings_bank_access MEMBER_CAN_WITHDRAW
-Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false)
+Whether members can use `/transfer resources` or !grant` to access their own funds (true/false)
 
 **Arguments:**
 
@@ -6582,7 +6584,7 @@ Public offshores allow other alliances to see and register to use this alliance 
 
 ## /settings_bank_access RESOURCE_CONVERSION
 If members can convert resources to cash.
-This is done virtually in </deposits check:1015168434776051741>Resources are converted using market average
+This is done virtually in `/deposits check`Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds
 
 **Arguments:**
@@ -6621,7 +6623,7 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 ## /settings_bank_access addGrantTemplateLimit
 The global grant template send limits for each role, limiting how much each granter can send per interval.
 This applies in addition to any limits set in the individual template.
-The ECON role overrides grant template limits. See: </role setalias:1015168434847363134>
+The ECON role overrides grant template limits. See: `/role setalias`
 The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
 
 **Arguments:**
@@ -6915,7 +6917,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -6961,7 +6963,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -7005,7 +7007,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -7130,7 +7132,7 @@ A whole number
 ---
 
 ## /settings_foreign_affairs EMBASSY_CATEGORY
-The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1015170851873763338>)
+The name or id of the CATEGORY you would like embassy channels created in (for `/embassy`)
 
 **Arguments:**
 
@@ -7169,7 +7171,7 @@ A discord channel name or mention
 ---
 
 ## /settings_interview ARCHIVE_CATEGORY
-The name or id of the CATEGORY you would like </channel close current:1015168434847363133> to move channels to
+The name or id of the CATEGORY you would like `/channel close current` to move channels to
 
 **Arguments:**
 
@@ -7301,7 +7303,7 @@ A discord channel name or mention
 
 ## /settings_orbis_alerts ORBIS_ALLIANCE_EXODUS_ALERTS
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: </settings_orbis_alerts alliance_exodus_top_x:1104571317719670894>
+See also: `/settings_orbis_alerts alliance_exodus_top_x`
 
 **Arguments:**
 
@@ -7354,7 +7356,7 @@ A discord channel name or mention
 
 ## /settings_orbis_alerts REPORT_ALERT_CHANNEL
 The channel to receive alerts when any nation or user is reported to the bot
-See </report add:1141362798606176256>
+See `/report add`
 
 **Arguments:**
 
@@ -7381,7 +7383,7 @@ A discord channel name or mention
 
 ## /settings_recruit RECRUIT_MESSAGE_CONTENT
 The recruit message body
-Must also set </settings_recruit recruit_message_output:1104571317719670892>
+Must also set `/settings_recruit recruit_message_output`
 
 **Arguments:**
 
@@ -7421,7 +7423,7 @@ A discord channel name or mention
 
 ## /settings_recruit RECRUIT_MESSAGE_SUBJECT
 The recruit message subject
-Must also set </settings_recruit recruit_message_content:1104571317719670892>
+Must also set `/settings_recruit recruit_message_content`
 
 **Arguments:**
 
@@ -7505,7 +7507,7 @@ A comma separated list of resources and their amounts
 ---
 
 ## /settings_role ASSIGNABLE_ROLES
-Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </self add:1015168434847363135> </self remove:1015168434847363135>
+Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
 
 **Arguments:**
 
@@ -7519,7 +7521,7 @@ A map of a discord role to a set of roles (comma separated)
 
 ## /settings_role AUTONICK
 Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
-See also: </role clearnicks:1015168434847363134>
+See also: `/role clearnicks`
 
 **Arguments:**
 
@@ -7535,10 +7537,10 @@ Mode for automatically giving discord nicknames
 Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
-- </role clearallianceroles:1015168434847363134>
-- </settings_role autorole_alliance_rank:1104571317719670888>
-- </settings_role autorole_member_apps:1104571317719670888>
-- </settings_role autorole_top_x:1104571317719670888>
+- `/role clearallianceroles`
+- `/settings_role autorole_alliance_rank`
+- `/settings_role autorole_member_apps`
+- `/settings_role autorole_top_x`
 
 **Arguments:**
 
@@ -7630,7 +7632,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use </role autoassign:1015168434847363134> to auto assign
+Use `/role autoassign` to auto assign
 
 **Arguments:**
 
@@ -7652,7 +7654,7 @@ Only alliance members can be given role
 ---
 
 ## /settings_role addAssignableRole
-Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </self add:1015168434847363135> </self remove:1015168434847363135>
+Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
 
 **Arguments:**
 
@@ -7677,7 +7679,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use </role autoassign:1015168434847363134> to auto assign
+Use `/role autoassign` to auto assign
 
 **Arguments:**
 
@@ -7720,7 +7722,7 @@ A single line of text
 ---
 
 ## /settings_tax MEMBER_CAN_SET_BRACKET
-Whether members can use </nation set taxbracket:1015168434776051733>
+Whether members can use `/nation set taxbracket`
 
 **Arguments:**
 
@@ -7733,8 +7735,8 @@ Whether members can use </nation set taxbracket:1015168434776051733>
 
 ## /settings_tax REQUIRED_INTERNAL_TAXRATE
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: </tax listbracketauto:1015168434906071119>
-To bulk move nations: </nation set taxinternalauto:1015168434776051733>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxinternalauto`
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -7758,8 +7760,8 @@ Priority is first to last (so put defaults at the bottom)
 
 ## /settings_tax REQUIRED_TAX_BRACKET
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: </tax listbracketauto:1015168434906071119>
-To bulk move nations: </nation set taxbracketauto:1015168434776051733>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxbracketauto`
 In the form: 
 ```
 #cities<10:1234
@@ -7783,7 +7785,7 @@ Priority is first to last (so put defaults at the bottom)
 ## /settings_tax TAX_BASE
 The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.
 Defaults to `100/100` (i.e. no taxes are included in depos).
-Setting is retroactive. See also: </nation set taxinternal:1015168434776051733>
+Setting is retroactive. See also: `/nation set taxinternal`
 
 **Arguments:**
 
@@ -7797,8 +7799,8 @@ A tax rate in the form of `money/rss`
 
 ## /settings_tax addRequiredBracket
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: </tax listbracketauto:1015168434906071119>
-To bulk move nations: </nation set taxbracketauto:1015168434776051733>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxbracketauto`
 In the form: 
 ```
 #cities<10:1234
@@ -7821,8 +7823,8 @@ A tax id or url
 
 ## /settings_tax addRequiredInternalTaxrate
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: </tax listbracketauto:1015168434906071119>
-To bulk move nations: </nation set taxinternalauto:1015168434776051733>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxinternalauto`
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -8109,11 +8111,13 @@ Custom sheets have named tabs comprised of template-selection pairs
 A single line of text
 `<select>` - [SelectionAlias](arguments#selectionalias)
 A selection alias name that has been created in this guild
-A selection alias is used to reference a list of nations or other entities that can be used in commands and sheets
+Used to reference a list of nations or other entities that can be used in commands and sheets
+If the command supports it, you can specify a new selection alias inline e.g. `nation:*,#cities>10`
 `<columns>` - [SheetTemplate](arguments#sheettemplate)
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
@@ -8205,6 +8209,7 @@ Add columns to a Alliance sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[column1]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 `[column2]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
@@ -8245,6 +8250,7 @@ Add columns to a AttackType sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
@@ -8285,6 +8291,7 @@ Add columns to a Audit Type sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
@@ -8325,6 +8332,7 @@ Add columns to a Ban sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
@@ -8365,6 +8373,7 @@ Add columns to a bounty sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
@@ -8405,6 +8414,7 @@ Add columns to a Building sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
@@ -8445,6 +8455,7 @@ Add columns to a City sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
@@ -8485,6 +8496,7 @@ Add columns to a Continent sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
@@ -8525,6 +8537,7 @@ Add columns to a Guild sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
 TODO CM Ref
 `[b]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
@@ -8565,6 +8578,7 @@ Add columns to a Guild Setting sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
@@ -8605,6 +8619,7 @@ Add columns to an Attack sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
@@ -8645,6 +8660,7 @@ Add columns to a Military Unit sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
@@ -8685,6 +8701,7 @@ Add columns to a Nation sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[column1]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
 `/help find_nation_placeholder`
 `[column2]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
@@ -8725,6 +8742,7 @@ Add columns to a Nation Color sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
@@ -8765,6 +8783,7 @@ Add columns to a NationList sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
@@ -8805,6 +8824,7 @@ Add columns to a NationOrAlliance sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
 TODO
 `[b]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
@@ -8845,6 +8865,7 @@ Add columns to a Project sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
@@ -8885,6 +8906,7 @@ Add columns to a Resource sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
@@ -8925,6 +8947,7 @@ Add columns to a TaxBracket sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
@@ -8965,6 +8988,7 @@ Add columns to a Bank TaxDeposit sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
@@ -9005,6 +9029,7 @@ Add columns to a treasure sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
@@ -9045,6 +9070,7 @@ Add columns to a Treaty sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
@@ -9085,6 +9111,7 @@ Add columns to a TreatyType sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
@@ -9125,6 +9152,7 @@ Add columns to a User sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
@@ -9165,6 +9193,7 @@ Add columns to a War sheet
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `[a]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
 TODO CM REF
 `[b]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
@@ -9219,6 +9248,7 @@ Delete a sheet template
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9234,6 +9264,7 @@ Remove columns in a sheet template
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `<columns>` - [List&lt;Integer&gt;](arguments#listinteger)
 A list of whole numbers (comma separated)
 
@@ -9251,6 +9282,7 @@ Rename a sheet template
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 `<name>` - [String](arguments#string)
 A single line of text
 
@@ -9268,6 +9300,7 @@ View a sheet template
 A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
+If the command supports it, you can specify a new template inline
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -11473,7 +11506,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11496,7 +11529,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11516,7 +11549,7 @@ The offer id you want to delete
 (A whole number)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11530,7 +11563,7 @@ The id of a trade offer
 (A whole number)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11541,7 +11574,7 @@ List the bot trade offers you have on discord
 
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11575,7 +11608,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11598,7 +11631,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11633,7 +11666,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11825,7 +11858,7 @@ Defaults to never
 Universally Unique IDentifier
 
 **Permission:**
-- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
 
 ---
 
@@ -11855,7 +11888,7 @@ __Optional: Send From:__
 > Defaults to your alliance (if valid)
 > (An alliance name id or url)
 
-`[-f confirm]` - [boolean](arguments#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 - [Role(ECON)](permissions#role)
@@ -11892,7 +11925,7 @@ __Optional: Send From:__
 > Defaults to your nation
 > (nation id, name or url)
 
-`[-f confirm]` - [boolean](arguments#boolean)
+`[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
 - [Role(ECON)](permissions#role)
@@ -11926,7 +11959,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -11993,7 +12026,7 @@ Skip checking receiver activity, blockade, VM etc.
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
 - [IsAlliance](permissions#isalliance)
 
 ---
@@ -12181,7 +12214,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -12242,7 +12275,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -12412,17 +12445,20 @@ __Counter Options:__
 > Nations to counter with
 > Default: This guild's alliance nations
 > (A comma separated list of nations, alliances and filters)
-`[-o allowAttackersWithMaxOffensives]` - [boolean](arguments#boolean)
+`[-o allowMaxOffensives]` - [boolean](arguments#boolean)
 Show counters from nations at max offensive wars
 i.e. They can counter when they finish a war
 > `[-w filterWeak]` - [boolean](arguments#boolean)
 > Remove countering nations weaker than the enemy
-> `[-a onlyActive]` - [boolean](arguments#boolean)
+> `[-a onlyOnline]` - [boolean](arguments#boolean)
 > Remove countering nations that are inactive (2 days)
 > `[-d requireDiscord]` - [boolean](arguments#boolean)
 > Remove countering nations NOT registered with Locutus
 > `[-s allowSameAlliance]` - [boolean](arguments#boolean)
 > Don't filter out counters from the same alliance as the defender
+
+`[-i includeInactive]` - [boolean](arguments#boolean)
+`[-m includeNonMembers]` - [boolean](arguments#boolean)
 __Display Info:__
 > `[-p ping]` - [boolean](arguments#boolean)
 > Include the discord mention of countering nations
@@ -12498,10 +12534,12 @@ Remove countering nations weaker than the enemy
 Remove countering nations that are inactive (2 days)
 `[-d requireDiscord]` - [boolean](arguments#boolean)
 Remove countering nations NOT registered with Locutus
-`[-p ping]` - [boolean](arguments#boolean)
-Include the discord mention of countering nations
 `[-s allowSameAlliance]` - [boolean](arguments#boolean)
 Include counters from the same alliance as the defender
+`[-i includeInactive]` - [boolean](arguments#boolean)
+`[-m includeNonMembers]` - [boolean](arguments#boolean)
+`[-p ping]` - [boolean](arguments#boolean)
+Include the discord mention of countering nations
 
 **Permission:**
 - [Role(MEMBER/MILCOM, any)](permissions#role)
