@@ -1,57 +1,14 @@
 # Command Help
 
-<details><summary>Command Syntax</summary>- `<arg>` - A required parameter
-- `[arg]` - An optional parameter
-- `<arg1|arg2>` - Multiple parameters options
-- `<arg=value>` - Default or suggested value
-- `[-f flag]` - A optional command argument flag</details>
+<details><summary>Command Syntax</summary><ul><li><code>&lt;arg&gt;</code> - A required parameter</li><li><code>[arg]</code> - An optional parameter</li><li><code>&lt;arg1|arg2&gt;</code> - Multiple parameters options</li><li><code>&lt;arg=value&gt;</code> - Default or suggested value</li><li><code>[-f flag]</code> - A optional command argument flag</li></ul></details>
 
-<details><summary>Using the help commands</summary>Show the description, usage information and permissions for a command
+<details><summary>Using the help commands</summary><p>Show the description, usage information and permissions for a command</p><p><code>/help command</code></p><hr/><p>Locate a command you are looking for.<br>Use keywords for relevant results, or ask a question.</p><p><code>/help find_command</code></p><hr/><p>Locate a nation placeholder you are looking for.<br>Use keywords for relevant results, or ask a question.</p><p><code>/help find_nation_placeholder</code></p><hr/><p>Show the description, usage information and permissions for a nation placeholder</p><p><code>/help nation_placeholder</code></p></details>
 
-`/help command`
+<details><summary>List available settings</summary><p><code>/settings info</code></p><hr/><p>Locate a setting you are looking for.<br>Use keywords for relevant results, or ask a question.</p><p><code>/help find_setting</code></p></details>
 
----
+<details><summary>List ALL settings</summary><p><code>/settings info listall: true</code></p></details>
 
-Locate a command you are looking for.
-Use keywords for relevant results, or ask a question.
-
-`/help find_command`
-
----
-
-Locate a nation placeholder you are looking for.
-Use keywords for relevant results, or ask a question.
-
-`/help find_nation_placeholder`
-
----
-
-Show the description, usage information and permissions for a nation placeholder
-
-`/help nation_placeholder`</details>
-
-<details><summary>List available settings</summary>`/settings info`
-
----
-
-Locate a setting you are looking for.
-Use keywords for relevant results, or ask a question.
-
-`/help find_setting`
-
----
-
-</details>
-
-<details><summary>List ALL settings</summary>`/settings info listall: true`
-
----
-
-</details>
-
-<details><summary>View a setting</summary>For example, the `ALLIANCE_ID` settings
-
-`/settings info key: ALLIANCE_ID`</details>
+<details><summary>View a setting</summary><p>For example, the <code>ALLIANCE_ID</code> setting</p><p><code>/settings info key: ALLIANCE_ID</code></p></details>
 
 # Overview of this Wiki
 
