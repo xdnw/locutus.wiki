@@ -6497,7 +6497,7 @@ A time difference or unix timestamp which will resolve as a difference relative 
 ---
 
 ## /settings_bank_access DEFAULT_OFFSHORE_ACCOUNT
-The default account to offshore into via `/offshore send`
+The default account to offshore into via </offshore send:1015168434847363132>
 
 **Arguments:**
 
@@ -6523,7 +6523,7 @@ A time difference or unix timestamp which will resolve as a difference relative 
 ---
 
 ## /settings_bank_access MEMBER_CAN_OFFSHORE
-Whether members can use `/offshore send` (true/false)
+Whether members can use </offshore send:1015168434847363132> (true/false)
 
 **Arguments:**
 
@@ -6535,7 +6535,7 @@ Whether members can use `/offshore send` (true/false)
 ---
 
 ## /settings_bank_access MEMBER_CAN_WITHDRAW
-Whether members can use `/transfer resources` or !grant` to access their own funds (true/false)
+Whether members can use </transfer resources:1015168434776051740> or !grant` to access their own funds (true/false)
 
 **Arguments:**
 
@@ -6584,7 +6584,7 @@ Public offshores allow other alliances to see and register to use this alliance 
 
 ## /settings_bank_access RESOURCE_CONVERSION
 If members can convert resources to cash.
-This is done virtually in `/deposits check`Resources are converted using market average
+This is done virtually in </deposits check:1015168434776051741>Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds
 
 **Arguments:**
@@ -6623,7 +6623,7 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 ## /settings_bank_access addGrantTemplateLimit
 The global grant template send limits for each role, limiting how much each granter can send per interval.
 This applies in addition to any limits set in the individual template.
-The ECON role overrides grant template limits. See: `/role setalias`
+The ECON role overrides grant template limits. See: </role setalias:1015168434847363134>
 The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
 
 **Arguments:**
@@ -6917,7 +6917,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: `/coalition create` with ENEMIES: `Enemies`
+Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -6963,7 +6963,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: `/coalition create` with ENEMIES: `Enemies`
+Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -7007,7 +7007,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: `/coalition create` with ENEMIES: `Enemies`
+Also set: </coalition create:1015168434906071114> with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -7132,7 +7132,7 @@ A whole number
 ---
 
 ## /settings_foreign_affairs EMBASSY_CATEGORY
-The name or id of the CATEGORY you would like embassy channels created in (for `/embassy`)
+The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1015170851873763338>)
 
 **Arguments:**
 
@@ -7171,7 +7171,7 @@ A discord channel name or mention
 ---
 
 ## /settings_interview ARCHIVE_CATEGORY
-The name or id of the CATEGORY you would like `/channel close current` to move channels to
+The name or id of the CATEGORY you would like </channel close current:1015168434847363133> to move channels to
 
 **Arguments:**
 
@@ -7303,7 +7303,7 @@ A discord channel name or mention
 
 ## /settings_orbis_alerts ORBIS_ALLIANCE_EXODUS_ALERTS
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: `/settings_orbis_alerts alliance_exodus_top_x`
+See also: </settings_orbis_alerts alliance_exodus_top_x:1104571317719670894>
 
 **Arguments:**
 
@@ -7356,7 +7356,7 @@ A discord channel name or mention
 
 ## /settings_orbis_alerts REPORT_ALERT_CHANNEL
 The channel to receive alerts when any nation or user is reported to the bot
-See `/report add`
+See </report add:1141362798606176256>
 
 **Arguments:**
 
@@ -7383,7 +7383,7 @@ A discord channel name or mention
 
 ## /settings_recruit RECRUIT_MESSAGE_CONTENT
 The recruit message body
-Must also set `/settings_recruit recruit_message_output`
+Must also set </settings_recruit recruit_message_output:1104571317719670892>
 
 **Arguments:**
 
@@ -7423,7 +7423,7 @@ A discord channel name or mention
 
 ## /settings_recruit RECRUIT_MESSAGE_SUBJECT
 The recruit message subject
-Must also set `/settings_recruit recruit_message_content`
+Must also set </settings_recruit recruit_message_content:1104571317719670892>
 
 **Arguments:**
 
@@ -7507,7 +7507,7 @@ A comma separated list of resources and their amounts
 ---
 
 ## /settings_role ASSIGNABLE_ROLES
-Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
+Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </self add:1015168434847363135> </self remove:1015168434847363135>
 
 **Arguments:**
 
@@ -7521,7 +7521,7 @@ A map of a discord role to a set of roles (comma separated)
 
 ## /settings_role AUTONICK
 Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
-See also: `/role clearnicks`
+See also: </role clearnicks:1015168434847363134>
 
 **Arguments:**
 
@@ -7537,10 +7537,10 @@ Mode for automatically giving discord nicknames
 Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
-- `/role clearallianceroles`
-- `/settings_role autorole_alliance_rank`
-- `/settings_role autorole_member_apps`
-- `/settings_role autorole_top_x`
+- </role clearallianceroles:1015168434847363134>
+- </settings_role autorole_alliance_rank:1104571317719670888>
+- </settings_role autorole_member_apps:1104571317719670888>
+- </settings_role autorole_top_x:1104571317719670888>
 
 **Arguments:**
 
@@ -7632,7 +7632,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use `/role autoassign` to auto assign
+Use </role autoassign:1015168434847363134> to auto assign
 
 **Arguments:**
 
@@ -7654,7 +7654,7 @@ Only alliance members can be given role
 ---
 
 ## /settings_role addAssignableRole
-Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
+Map roles that can be assigned (or removed). See </self create:1015168434847363135> </role removeassignablerole:1015168434847363134> </self add:1015168434847363135> </self remove:1015168434847363135>
 
 **Arguments:**
 
@@ -7679,7 +7679,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use `/role autoassign` to auto assign
+Use </role autoassign:1015168434847363134> to auto assign
 
 **Arguments:**
 
@@ -7722,7 +7722,7 @@ A single line of text
 ---
 
 ## /settings_tax MEMBER_CAN_SET_BRACKET
-Whether members can use `/nation set taxbracket`
+Whether members can use </nation set taxbracket:1015168434776051733>
 
 **Arguments:**
 
@@ -7735,8 +7735,8 @@ Whether members can use `/nation set taxbracket`
 
 ## /settings_tax REQUIRED_INTERNAL_TAXRATE
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: `/tax listbracketauto`
-To bulk move nations: `/nation set taxinternalauto`
+To list nations current rates: </tax listbracketauto:1015168434906071119>
+To bulk move nations: </nation set taxinternalauto:1015168434776051733>
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -7760,8 +7760,8 @@ Priority is first to last (so put defaults at the bottom)
 
 ## /settings_tax REQUIRED_TAX_BRACKET
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: `/tax listbracketauto`
-To bulk move nations: `/nation set taxbracketauto`
+To list nations current rates: </tax listbracketauto:1015168434906071119>
+To bulk move nations: </nation set taxbracketauto:1015168434776051733>
 In the form: 
 ```
 #cities<10:1234
@@ -7785,7 +7785,7 @@ Priority is first to last (so put defaults at the bottom)
 ## /settings_tax TAX_BASE
 The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.
 Defaults to `100/100` (i.e. no taxes are included in depos).
-Setting is retroactive. See also: `/nation set taxinternal`
+Setting is retroactive. See also: </nation set taxinternal:1015168434776051733>
 
 **Arguments:**
 
@@ -7799,8 +7799,8 @@ A tax rate in the form of `money/rss`
 
 ## /settings_tax addRequiredBracket
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: `/tax listbracketauto`
-To bulk move nations: `/nation set taxbracketauto`
+To list nations current rates: </tax listbracketauto:1015168434906071119>
+To bulk move nations: </nation set taxbracketauto:1015168434776051733>
 In the form: 
 ```
 #cities<10:1234
@@ -7823,8 +7823,8 @@ A tax id or url
 
 ## /settings_tax addRequiredInternalTaxrate
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: `/tax listbracketauto`
-To bulk move nations: `/nation set taxinternalauto`
+To list nations current rates: </tax listbracketauto:1015168434906071119>
+To bulk move nations: </nation set taxinternalauto:1015168434776051733>
 Tax rate is in the form: `money/rss`
 In the form: 
 ```

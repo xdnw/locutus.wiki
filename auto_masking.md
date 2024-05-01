@@ -26,7 +26,7 @@ Have an alliance set OR delegate to a server with an alliance OR set the `allies
 | :books:  Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: <code>/role clearnicks</code></p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [AutoNickOption](arguments#autonickoption)<br>Mode for automatically giving discord nicknames</p>
+<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br>See also: </p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - [AutoNickOption](arguments#autonickoption)<br>Mode for automatically giving discord nicknames</p>
 
 ---
 
@@ -158,7 +158,7 @@ Use `/role autoassign` to auto assign
 | :books:  Auto assign roles based on conditions... |
 |-|
 
-<details><summary><bold><kbd>/settings_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br>See: <br>Accepts a list of filters to a role.<br>In the form:<br><code><br>#cities&lt;10:@someRole<br>#cities&gt;=10:@otherRole<br></code><br>Use <code>*</code> as the filter to match all nations.<br>Only alliance members can be given roles<br>Use <code>/role autoassign</code> to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)<br>A comma separated list of filters (can include nations and alliances)<br><code>&lt;role&gt;</code> - [Role](arguments#role)<br>A discord role name or mention</p>
+<details><summary><bold><kbd>/settings_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br>See: <br>Accepts a list of filters to a role.<br>In the form:<br><code><br>#cities&lt;10:@someRole<br>#cities&gt;=10:@otherRole<br></code><br>Use <code>*</code> as the filter to match all nations.<br>Only alliance members can be given roles<br>Use  to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - [NationFilter](arguments#nationfilter)<br>A comma separated list of filters (can include nations and alliances)<br><code>&lt;role&gt;</code> - [Role](arguments#role)<br>A discord role name or mention</p>
 
 ---
 

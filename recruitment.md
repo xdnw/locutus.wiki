@@ -38,7 +38,7 @@
 | :books:  The recruit message subject... |
 |-|
 
-<details><summary><bold><kbd>/settings_recruit recruit_message_subject</kbd><br></bold></summary><p>The recruit message subject<br>Must also set <code>/settings_recruit recruit_message_content</code></p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [String](arguments#string)<br>A single line of text</p>
+<details><summary><bold><kbd>/settings_recruit recruit_message_subject</kbd><br></bold></summary><p>The recruit message subject<br>Must also set </p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - [String](arguments#string)<br>A single line of text</p>
 
 ---
 
@@ -47,7 +47,7 @@
 | :books:  The recruit message body... |
 |-|
 
-<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br>Must also set <code>/settings_recruit recruit_message_output</code></p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - [String](arguments#string)<br>A single line of text</p>
+<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br>Must also set </p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - [String](arguments#string)<br>A single line of text</p>
 
 ---
 

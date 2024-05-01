@@ -221,7 +221,7 @@ Allow members to withdraw any resource as long as their balance has a positive m
 | :books:  If members can convert resources to cash.... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br>This is done virtually in <code>/deposits check</code>Resources are converted using market average<br>Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br>This is done virtually in Resources are converted using market average<br>Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - [boolean](arguments#boolean)</p>
 
 ---
 

@@ -51,7 +51,7 @@ Sort with: `/interview sortinterviews`
 | :books:  The name or id of the CATEGORY you would like `/channel close current` to move channels to |
 |-|
 
-<details><summary><bold><kbd>/settings_interview archive_category</kbd><br></bold></summary><p>The name or id of the CATEGORY you would like <code>/channel close current</code> to move channels to</p><p><strong>Arguments:</strong></p><p><code>&lt;category&gt;</code> - [Category](arguments#category)<br>A discord category name or mention</p>
+<details><summary><bold><kbd>/settings_interview archive_category</kbd><br></bold></summary><p>The name or id of the CATEGORY you would like  to move channels to</p><p><strong>Arguments:</strong></p><p><code>&lt;category&gt;</code> - [Category](arguments#category)<br>A discord category name or mention</p>
 
 ---
 
