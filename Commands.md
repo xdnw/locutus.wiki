@@ -11314,6 +11314,23 @@ Ping users if their brackets are modified
 
 ---
 
+## /tax set_from_sheet
+Set a nation's tax bracket from a sheet
+Expects columns, `nation` (or `leader` or `user`) and `bracket` or `internal` (for internal taxrates)
+
+**Arguments:**
+
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
+A google spreadsheet id or url
+For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
+`[-f force]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ECON)](permissions#role)
+- [IsAlliance](permissions#isalliance)
+
+---
+
 ## /test dummy
 `This command is public`
 

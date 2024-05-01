@@ -230,6 +230,17 @@ Use the deposits add command, use a negative amount to subtract
 
 </details>
 
+# Set tax bracket or internal rate from a sheet
+
+| :books:  Set a nation's tax bracket from a sheet... |
+|-|
+
+<details><summary><bold><kbd>/tax set_from_sheet</kbd><br></bold></summary><p>Set a nation&apos;s tax bracket from a sheet<br>Expects columns, <code>nation</code> (or <code>leader</code> or <code>user</code>) and <code>bracket</code> or <code>internal</code> (for internal taxrates)</p><p><strong>Arguments:</strong></p><p><code>&lt;sheet&gt;</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
 # Letting members change their tax bracket
 
 | :books:  Whether members can use `/nation set taxbracket` |

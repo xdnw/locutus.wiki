@@ -1,87 +1,57 @@
-# Command Syntax
+# Command Help
 
-- `<arg>` - A required parameter
+<details><summary>Command Syntax</summary>- `<arg>` - A required parameter
 - `[arg]` - An optional parameter
 - `<arg1|arg2>` - Multiple parameters options
 - `<arg=value>` - Default or suggested value
-- `[-f flag]` - A optional command argument flag
+- `[-f flag]` - A optional command argument flag</details>
 
-# Using the help commands
-
-Show the description, usage information and permissions for a command
+<details><summary>Using the help commands</summary>Show the description, usage information and permissions for a command
 
 `/help command`
 
-
-
 ---
-
-
 
 Locate a command you are looking for.
 Use keywords for relevant results, or ask a question.
 
 `/help find_command`
 
-
-
 ---
-
-
 
 Locate a nation placeholder you are looking for.
 Use keywords for relevant results, or ask a question.
 
 `/help find_nation_placeholder`
 
-
-
 ---
-
-
 
 Show the description, usage information and permissions for a nation placeholder
 
-`/help nation_placeholder`
+`/help nation_placeholder`</details>
 
-## For server owners
-
-List available settings
-
-`/settings info`
-
-
+<details><summary>List available settings</summary>`/settings info`
 
 ---
-
-
 
 Locate a setting you are looking for.
 Use keywords for relevant results, or ask a question.
 
 `/help find_setting`
 
+---
 
+</details>
+
+<details><summary>List ALL settings</summary>`/settings info listall: true`
 
 ---
 
+</details>
 
+<details><summary>View a setting</summary>For example, the `ALLIANCE_ID` settings
 
-List ALL settings
-
-`/settings info listall: true`
-
-
-
----
-
-
-
-View a setting
-
-For example, the `ALLIANCE_ID` settings
-
-`/settings info key: ALLIANCE_ID`
+`/settings info key: ALLIANCE_ID`</details>
 
 # Overview of this Wiki
 
@@ -220,6 +190,7 @@ For example, the `ALLIANCE_ID` settings
 > - Internal tax rates
 > - Automated conditional tax brackets
 > - Automated conditional internal rates
+> - Set tax bracket or internal rate from a sheet
 > - Letting members change their tax bracket
 ### [auditing](../wiki/auditing)
 > - Auditing MMR
