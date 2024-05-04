@@ -118,6 +118,7 @@ Here is a list of all the roles:
 - `ENEMY_BEIGE_ALERT_AUDITOR`  | requires setting `ENEMY_BEIGED_ALERT_VIOLATIONS` - Role to receive pings when an enemy gets beiged
 - `GROUND_MILITARIZE_ALERT`  | requires setting `AA_GROUND_UNIT_ALERTS` - Role to receive pings when alliances militarize
 - `AI_COMMAND_ACCESS`  - Access to AI commands on the discord server
+- `ESPIONAGE_ALERTS`  | requires setting `DEFENSE_WAR_CHANNEL` - Role to receive pings when an alliance member gets spied
 
 
 # Remove a role alias

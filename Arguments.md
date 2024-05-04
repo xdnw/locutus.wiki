@@ -1747,6 +1747,7 @@ Options:
 - **ENEMY_BEIGE_ALERT_AUDITOR: `Role to receive pings when an enemy gets beiged`**
 - **GROUND_MILITARIZE_ALERT: `Role to receive pings when alliances militarize`**
 - **AI_COMMAND_ACCESS: `Access to AI commands on the discord server`**
+- **ESPIONAGE_ALERTS: `Role to receive pings when an alliance member gets spied`**
 ---
 ## Roles\[Autocomplete\]
 `No description provided`
@@ -1792,6 +1793,7 @@ Options:
 - **ENEMY_BEIGE_ALERT_AUDITOR: `Role to receive pings when an enemy gets beiged`**
 - **GROUND_MILITARIZE_ALERT: `Role to receive pings when alliances militarize`**
 - **AI_COMMAND_ACCESS: `Access to AI commands on the discord server`**
+- **ESPIONAGE_ALERTS: `Role to receive pings when an alliance member gets spied`**
 ---
 ## Safety
 Spy safety level

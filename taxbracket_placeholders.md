@@ -26,6 +26,68 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
+## \#getAlliance - [DBAlliance](arguments#DBAlliance)
+`This command is public`
+
+The alliance object for this bracket
+
+`This command has no arguments`
+
+
+---
+
+## \#getAlliance_id - [int](arguments#int)
+`This command is public`
+
+The alliance id this bracket belongs to, else 0
+
+`This command has no arguments`
+
+
+---
+
+## \#getId - [int](arguments#int)
+`This command is public`
+
+Id of the tax bracket
+
+`This command has no arguments`
+
+
+---
+
+## \#getMoneyRate - [int](arguments#int)
+`This command is public`
+
+Money tax rate
+
+`This command has no arguments`
+
+
+---
+
+## \#getName - [String](arguments#String)
+`This command is public`
+
+The name of this tax bracket
+
+`This command has no arguments`
+
+
+---
+
+## \#getNationList - [NationList](arguments#NationList)
+`This command is public`
+
+The list of nations currently in this bracket
+
+**Arguments:**
+
+`[filter]` - [NationFilter](arguments#nationfilter)
+A comma separated list of filters (can include nations and alliances)
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 
@@ -49,5 +111,35 @@ Gets the total resource value for a map of resources
 
 `<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
 A comma separated list of resources and their amounts
+
+---
+
+## \#getRssRate - [int](arguments#int)
+`This command is public`
+
+Resource tax rate
+
+`This command has no arguments`
+
+
+---
+
+## \#getTaxRate - [TaxRate](arguments#TaxRate)
+`This command is public`
+
+Tax rate object
+
+`This command has no arguments`
+
+
+---
+
+## \#getUrl - [String](arguments#String)
+`This command is public`
+
+Url of this tax bracket in-game
+
+`This command has no arguments`
+
 
 ---

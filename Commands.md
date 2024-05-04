@@ -790,7 +790,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -841,7 +841,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -5231,7 +5231,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -11523,7 +11523,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11546,7 +11546,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11566,7 +11566,7 @@ The offer id you want to delete
 (A whole number)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11580,7 +11580,7 @@ The id of a trade offer
 (A whole number)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11591,7 +11591,7 @@ List the bot trade offers you have on discord
 
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11625,7 +11625,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11648,7 +11648,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11683,7 +11683,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11875,7 +11875,7 @@ Defaults to never
 Universally Unique IDentifier
 
 **Permission:**
-- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
 
 ---
 
@@ -11976,7 +11976,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -12043,7 +12043,7 @@ Skip checking receiver activity, blockade, VM etc.
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
 - [IsAlliance](permissions#isalliance)
 
 ---
@@ -12231,7 +12231,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -12292,7 +12292,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -12837,6 +12837,30 @@ Ping the countering nations on discord
 Do not add countering nations to a war room for the enemy
 `[-m sendMail]` - [boolean](arguments#boolean)
 Send counter message ingame to the nations countering
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+
+---
+
+## /war room delete_for_enemies
+Delete war rooms against the enemies specified
+
+**Arguments:**
+
+`<enemy_rooms>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
+A comma separated list of nations, alliances and filters
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+
+---
+
+## /war room delete_planning
+Delete planning war rooms with no participants
+
+`This command has no arguments`
+
 
 **Permission:**
 - [Role(MILCOM)](permissions#role)
