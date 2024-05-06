@@ -7,7 +7,10 @@ For fine grained war stats, please use other bot commands
 
 # Listing conflicts
 
-<details><summary><bold><kbd>/conflict list</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>[-i includeInactive]</code> - [boolean](arguments#boolean)</p>
+| :books:  Get a list of the conflicts in the database |
+|-|
+
+<details><summary><bold><kbd>/conflict list</kbd><br></bold></summary><p>Get a list of the conflicts in the database</p><p><strong>Arguments:</strong></p><p><code>[-i includeInactive]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -15,7 +18,14 @@ For fine grained war stats, please use other bot commands
 
 # Viewing conflict attributes on discord
 
-TODO
+| :books:  View a conflict's configured information |
+|-|
+
+<details><summary><bold><kbd>/conflict info</kbd><br></bold></summary><p>View a conflict&apos;s configured information</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;showParticipants&gt;</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
 
 # Site Administration
 
@@ -23,11 +33,57 @@ TODO
 
 Note: Conflicts created within the bot are NOT automatically pushed to the site, see below for instructions
 
-## Importing conflicts
+## Importing conflicts / Website sync
 
-TODO: Instructions for wiki/ctowned importing
+| :books:  Import a wiki page as a conflict... |
+|-|
 
-<details><summary><bold><kbd>/conflict clone</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>[-c ctowned]</code> - [boolean](arguments#boolean)<br><code>[-g graphData]</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions<br><code>[-a allianceNames]</code> - [boolean](arguments#boolean)<br><code>[-w wiki]</code> - [boolean](arguments#boolean)<br><code>[-s all]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict sync wiki_page</kbd><br></bold></summary><p>Import a wiki page as a conflict<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[url]</code> - [String](arguments#string)<br><code>[useCache=true]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
+| :books:  Import all wiki pages as conflicts... |
+|-|
+
+<details><summary><bold><kbd>/conflict sync wiki_all</kbd><br></bold></summary><p>Import all wiki pages as conflicts<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>[useCache=true]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
+| :books:  Import ctowned conflicts into the database... |
+|-|
+
+<details><summary><bold><kbd>/conflict sync ctowned</kbd><br></bold></summary><p>Import ctowned conflicts into the database<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>[useCache=true]</code> - [boolean](arguments#boolean)<br>If the cached version of the site is used</p>
+
+---
+
+</details>
+
+| :books:  Bulk import conflict data from multiple sources... |
+|-|
+
+<details><summary><bold><kbd>/conflict sync multiple_sources</kbd><br></bold></summary><p>Bulk import conflict data from multiple sources<br>Including ctowned, wiki, graph data, alliance names or ALL<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>[-c ctowned]</code> - [boolean](arguments#boolean)<br><code>[-g graphData]</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions<br><code>[-a allianceNames]</code> - [boolean](arguments#boolean)<br><code>[-w wiki]</code> - [boolean](arguments#boolean)<br><code>[-s all]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
+| :books:  Import alliance names (to match with the ids of deleted alliances)... |
+|-|
+
+<details><summary><bold><kbd>/conflict sync alliance_names</kbd><br></bold></summary><p>Import alliance names (to match with the ids of deleted alliances)<br>This does not push the data to the site</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
+
+| :books:  Recalculate the graph data for a set of conflicts... |
+|-|
+
+<details><summary><bold><kbd>/conflict sync recalculate_graphs</kbd><br></bold></summary><p>Recalculate the graph data for a set of conflicts<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflicts&gt;</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions</p>
 
 ---
 
@@ -35,15 +91,19 @@ TODO: Instructions for wiki/ctowned importing
 
 ## Manually Creating/Deleting a conflict
 
-TODO: Instructions for manually creating/deleting a conflict
+| :books:  Manually create an ongoing conflict between two coalitions |
+|-|
 
-<details><summary><bold><kbd>/conflict create</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;category&gt;</code> - [ConflictCategory](arguments#conflictcategory)<br>The category for a conflict<br><code>&lt;coalition1&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>&lt;coalition2&gt;</code> - [Set](arguments#setdballiance)<br><code>[-n conflictName]</code> - [String](arguments#string)<br>A single line of text<br><code>[-d start]</code> - [Long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date</p>
+<details><summary><bold><kbd>/conflict create</kbd><br></bold></summary><p>Manually create an ongoing conflict between two coalitions</p><p><strong>Arguments:</strong></p><p><code>&lt;category&gt;</code> - [ConflictCategory](arguments#conflictcategory)<br>The category for a conflict<br><code>&lt;coalition1&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>&lt;coalition2&gt;</code> - [Set](arguments#setdballiance)<br><code>[-n conflictName]</code> - [String](arguments#string)<br>A single line of text<br><code>[-d start]</code> - [Long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date</p>
 
 ---
 
 </details>
 
-<details><summary><bold><kbd>/conflict delete</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>[-f confirm]</code> - [boolean](arguments#boolean)</p>
+| :books:  Delete a conflict from the database... |
+|-|
+
+<details><summary><bold><kbd>/conflict delete</kbd><br></bold></summary><p>Delete a conflict from the database<br>Does not push changes to the website</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>[-f confirm]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -53,13 +113,19 @@ TODO: Instructions for manually creating/deleting a conflict
 
 ### Start/End date
 
-<details><summary><bold><kbd>/conflict start</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;time&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-a alliance]</code> - [DBAlliance](arguments#dballiance)<br>An alliance name id or url</p>
+| :books:  Set the start date for a conflict... |
+|-|
+
+<details><summary><bold><kbd>/conflict edit start</kbd><br></bold></summary><p>Set the start date for a conflict<br>Use a value of <code>-1</code> to specify no start date (if prividing an alliance)<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;time&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-a alliance]</code> - [DBAlliance](arguments#dballiance)<br>An alliance name id or url</p>
 
 ---
 
 </details>
 
-<details><summary><bold><kbd>/conflict end</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;time&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-a alliance]</code> - [DBAlliance](arguments#dballiance)<br>An alliance name id or url</p>
+| :books:  Set the end date for a conflict... |
+|-|
+
+<details><summary><bold><kbd>/conflict edit end</kbd><br></bold></summary><p>Set the end date for a conflict<br>Use a value of <code>-1</code> to specify no end date<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;time&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-a alliance]</code> - [DBAlliance](arguments#dballiance)<br>Only set the end date for a single alliance<br>(An alliance name id or url)</p>
 
 ---
 
@@ -67,29 +133,78 @@ TODO: Instructions for manually creating/deleting a conflict
 
 ### Participants
 
-TODO participant START/END
+| :books:  Add a set of alliances to a conflict... |
+|-|
 
-<details><summary><bold><kbd>/conflict alliance add</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict alliance add</kbd><br></bold></summary><p>Add a set of alliances to a conflict<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
+| :books:  Remove a set of alliances from a conflict... |
+|-|
+
+<details><summary><bold><kbd>/conflict alliance remove</kbd><br></bold></summary><p>Remove a set of alliances from a conflict<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances</p>
 
 ---
 
 </details>
 
-<details><summary><bold><kbd>/conflict alliance remove</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances</p>
+#### Participant start/end dates
 
----
+Use `-1` for the start/end date to match the conflict start/end date
 
-</details>
+`/conflict edit start conflict: <conflict> time: <time> alliance: <alliance>`
+
+`/conflict edit end conflict: <conflict> time: <time> alliance: <alliance>`
 
 ### Attributes
 
-<details><summary><bold><kbd>/conflict rename</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;name&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
+| :books:  Set the name of a conflict |
+|-|
+
+<details><summary><bold><kbd>/conflict edit rename</kbd><br></bold></summary><p>Set the name of a conflict</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;name&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
 </details>
 
-TODO: Wiki link
+| :books:  Sets the wiki page for a conflict |
+|-|
+
+<details><summary><bold><kbd>/conflict edit wiki</kbd><br></bold></summary><p>Sets the wiki page for a conflict</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;url&gt;</code> - [String](arguments#string)<br>A single line of text</p>
+
+---
+
+</details>
+
+| :books:  Sets the wiki page for a conflict |
+|-|
+
+<details><summary><bold><kbd>/conflict edit status</kbd><br></bold></summary><p>Sets the wiki page for a conflict</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;status&gt;</code> - [String](arguments#string)<br>A single line of text</p>
+
+---
+
+</details>
+
+| :books:  Sets the wiki page for a conflict |
+|-|
+
+<details><summary><bold><kbd>/conflict edit casus_belli</kbd><br></bold></summary><p>Sets the wiki page for a conflict</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;casus_belli&gt;</code> - [String](arguments#string)<br>A single line of text</p>
+
+---
+
+</details>
+
+| :books:  Sets the wiki page for a conflict |
+|-|
+
+<details><summary><bold><kbd>/conflict edit category</kbd><br></bold></summary><p>Sets the wiki page for a conflict</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;category&gt;</code> - [ConflictCategory](arguments#conflictcategory)<br>The category for a conflict</p>
+
+---
+
+</details>
 
 ## Pushing stats to webpage
 
@@ -101,10 +216,10 @@ If `includeGraphs` is false, the graph pages will not be updated
 
 ### Updating ALL conflicts
 
-`/conflict sync conflicts: * includegraphs: true`
+`/conflict sync website conflicts: * includegraphs: true`
 
 ### Updating a specific conflict
 
 The conflict ID is in the conflict URL
 
-`/conflict sync conflicts: 1234 includegraphs: true`
+`/conflict sync website conflicts: 1234 includegraphs: true`

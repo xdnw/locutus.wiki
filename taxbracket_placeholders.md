@@ -26,6 +26,18 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
+## \#countNations - [int](arguments#int)
+`This command is public`
+
+Count the number of nations in this tax bracket
+
+**Arguments:**
+
+`[filter]` - [NationFilter](arguments#nationfilter)
+A comma separated list of filters (can include nations and alliances)
+
+---
+
 ## \#getAlliance - [DBAlliance](arguments#DBAlliance)
 `This command is public`
 
