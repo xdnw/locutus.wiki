@@ -2019,6 +2019,21 @@ Military unit name
 
 ---
 
+## \#getUnitsAt - [int](arguments#int)
+Get units at a specific date
+
+**Arguments:**
+
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
+Military unit name
+`<date>` - [long](arguments#long)
+A whole number
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+
+---
+
 ## \#getUpdateTZ - [double](arguments#double)
 Get the update timezone (in hours from UTC)
 -1 = No data available

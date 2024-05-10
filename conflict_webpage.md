@@ -1,6 +1,5 @@
 Live at: <https://wars.locutus.link/>
 
-
 Browse featured Alliance Vs Alliance conflicts and statistics
 For fine grained war stats, please use other bot commands
 
@@ -22,6 +21,17 @@ For fine grained war stats, please use other bot commands
 |-|
 
 <details><summary><bold><kbd>/conflict info</kbd><br></bold></summary><p>View a conflict&apos;s configured information</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;showParticipants&gt;</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
+# Creating a personal unlisted conflict
+
+| :books:  Create a temporary conflict between two coalitions... |
+|-|
+
+<details><summary><bold><kbd>/conflict create_temp</kbd><br></bold></summary><p>Create a temporary conflict between two coalitions<br>Conflict is not auto updated</p><p><strong>Arguments:</strong></p><p><code>&lt;col1&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>&lt;col2&gt;</code> - [Set](arguments#setdballiance)<br><code>&lt;start&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[end]</code> - [Long[Timestamp]](arguments#longtimestamp)<br><code>[-g includeGraphs]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -75,6 +85,15 @@ Note: Conflicts created within the bot are NOT automatically pushed to the site,
 |-|
 
 <details><summary><bold><kbd>/conflict sync alliance_names</kbd><br></bold></summary><p>Import alliance names (to match with the ids of deleted alliances)<br>This does not push the data to the site</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
+
+| :books:  Recalculate the table data for a set of conflicts... |
+|-|
+
+<details><summary><bold><kbd>/conflict sync recalculate_tables</kbd><br></bold></summary><p>Recalculate the table data for a set of conflicts<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflicts&gt;</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions</p>
 
 ---
 
@@ -216,10 +235,12 @@ If `includeGraphs` is false, the graph pages will not be updated
 
 ### Updating ALL conflicts
 
-`/conflict sync website conflicts: * includegraphs: true`
+`/conflict sync website conflicts: * upload_graphs: true`
 
 ### Updating a specific conflict
 
 The conflict ID is in the conflict URL
 
-`/conflict sync website conflicts: 1234 includegraphs: true`
+Set `reinitialize_wars` or `reinitialize_graphs` to fully recalculate table and graph data before uploading
+
+`/conflict sync website conflicts: 1234 upload_graphs: true`

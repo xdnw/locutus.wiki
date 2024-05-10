@@ -440,6 +440,7 @@ Options:
 - **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
 - **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
 - **GROUND_ALERTS: `The coalition to use for alliance ground alerts. See setting: `AA_GROUND_UNIT_ALERTS``**
+- **MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`**
 ---
 ## Coalition\[Autocomplete\]
 `No description provided`
@@ -465,6 +466,7 @@ Options:
 - **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
 - **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
 - **GROUND_ALERTS: `The coalition to use for alliance ground alerts. See setting: `AA_GROUND_UNIT_ALERTS``**
+- **MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`**
 ---
 ## Color
 A color name or hex code

@@ -790,7 +790,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -841,7 +841,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -1664,6 +1664,56 @@ A discord category name or mention
 
 ---
 
+## /channel sort category_filter
+Sort the channels in a set of categories into new categories based on the category name
+The channels must be in the form `{nation}-{nation_id}`
+Receiving categories must resolve to a nation filter: <https://github.com/xdnw/locutus/wiki/Nation_placeholders>
+Set a category prefix to only send channels to categories starting with a specific word (e.g. `interview-`)
+Set a filter to only sort channels for those nations
+
+**Arguments:**
+
+`<from>` - [Set&lt;Category&gt;](arguments#setcategory)
+Categories to sort from
+(A comma separated list of discord categories)
+`<categoryPrefix>` - [String](arguments#string)
+Category prefix to sort channels into
+(A single line of text)
+`[filter]` - [NationFilter](arguments#nationfilter)
+Optional filter to only sort channels for those nations
+(A comma separated list of filters (can include nations and alliances))
+`[-w warn_on_filter_fail]` - [boolean](arguments#boolean)
+`[-f force]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(INTERNAL_AFFAIRS_STAFF)](permissions#role)
+
+---
+
+## /channel sort sheet
+Sort the channels in a set of categories into new categories based on a spreadsheet
+The channels must be in the form `{nation}-{nation_id}`
+The sheet must have columns: (`nation` or `leader`) and `category`
+Set a filter to only sort channels for those nations
+
+**Arguments:**
+
+`<from>` - [Set&lt;Category&gt;](arguments#setcategory)
+Categories to sort from
+(A comma separated list of discord categories)
+`<sheet>` - [SpreadSheet](arguments#spreadsheet)
+A google spreadsheet id or url
+For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
+`[filter]` - [NationFilter](arguments#nationfilter)
+A comma separated list of filters (can include nations and alliances)
+`[-w warn_on_filter_fail]` - [boolean](arguments#boolean)
+`[-f force]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(INTERNAL_AFFAIRS)](permissions#role)
+
+---
+
 ## /chat conversion delete
 Delete a conversion task for a google document to a chat dataset
 
@@ -2118,8 +2168,6 @@ A comma separated list of nations, alliances and filters
 ---
 
 ## /conflict alliance add
-`This command is public`
-
 Add a set of alliances to a conflict
 This does not push the data to the site
 
@@ -2131,6 +2179,206 @@ The name of a stored conflict between two coalitions
 A comma separated list of alliances
 `[-col1 isCoalition1]` - [boolean](arguments#boolean)
 `[-col2 isCoalition2]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict alliance remove
+Remove a set of alliances from a conflict
+This does not push the data to the site
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict create
+Manually create an ongoing conflict between two coalitions
+
+**Arguments:**
+
+`<category>` - [ConflictCategory](arguments#conflictcategory)
+The category for a conflict
+`<coalition1>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
+`<coalition2>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+`[-n conflictName]` - [String](arguments#string)
+A single line of text
+`[-d start]` - [Long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict create_temp
+Create a temporary conflict between two coalitions
+Conflict is not auto updated
+
+**Arguments:**
+
+`<col1>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
+`<col2>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+`[-g includeGraphs]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /conflict delete
+Delete a conflict from the database
+Does not push changes to the website
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`[-f confirm]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict edit casus_belli
+Sets the wiki page for a conflict
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<casus_belli>` - [String](arguments#string)
+A single line of text
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict edit category
+Sets the wiki page for a conflict
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<category>` - [ConflictCategory](arguments#conflictcategory)
+The category for a conflict
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict edit end
+Set the end date for a conflict
+Use a value of `-1` to specify no end date
+This does not push the data to the site
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[-a alliance]` - [DBAlliance](arguments#dballiance)
+Only set the end date for a single alliance
+(An alliance name id or url)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict edit rename
+Set the name of a conflict
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<name>` - [String](arguments#string)
+A single line of text
+`[-col1 isCoalition1]` - [boolean](arguments#boolean)
+`[-col2 isCoalition2]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict edit start
+Set the start date for a conflict
+Use a value of `-1` to specify no start date (if prividing an alliance)
+This does not push the data to the site
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[-a alliance]` - [DBAlliance](arguments#dballiance)
+An alliance name id or url
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict edit status
+Sets the wiki page for a conflict
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<status>` - [String](arguments#string)
+A single line of text
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict edit wiki
+Sets the wiki page for a conflict
+
+**Arguments:**
+
+`<conflict>` - [Conflict](arguments#conflict)
+The name of a stored conflict between two coalitions
+`<url>` - [String](arguments#string)
+A single line of text
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
 
 ---
 
@@ -2155,6 +2403,132 @@ Get a list of the conflicts in the database
 **Arguments:**
 
 `[-i includeInactive]` - [boolean](arguments#boolean)
+
+---
+
+## /conflict sync alliance_names
+Import alliance names (to match with the ids of deleted alliances)
+This does not push the data to the site
+
+`This command has no arguments`
+
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict sync ctowned
+Import ctowned conflicts into the database
+This does not push the data to the site
+
+**Arguments:**
+
+`[useCache=true]` - [boolean](arguments#boolean)
+If the cached version of the site is used
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict sync multiple_sources
+Bulk import conflict data from multiple sources
+Including ctowned, wiki, graph data, alliance names or ALL
+This does not push the data to the site
+
+**Arguments:**
+
+`[-c ctowned]` - [boolean](arguments#boolean)
+`[-g graphData]` - [Set&lt;Conflict&gt;](arguments#setconflict)
+The name of a stored conflict between two coalitions
+`[-a allianceNames]` - [boolean](arguments#boolean)
+`[-w wiki]` - [boolean](arguments#boolean)
+`[-s all]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict sync recalculate_graphs
+Recalculate the graph data for a set of conflicts
+This does not push the data to the site
+
+**Arguments:**
+
+`<conflicts>` - [Set&lt;Conflict&gt;](arguments#setconflict)
+The name of a stored conflict between two coalitions
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict sync recalculate_tables
+Recalculate the table data for a set of conflicts
+This does not push the data to the site
+
+**Arguments:**
+
+`<conflicts>` - [Set&lt;Conflict&gt;](arguments#setconflict)
+The name of a stored conflict between two coalitions
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict sync website
+Pushes conflict data to the AWS bucket for the website
+
+**Arguments:**
+
+`[conflicts]` - [Set&lt;Conflict&gt;](arguments#setconflict)
+The name of a stored conflict between two coalitions
+`[-u upload_graph]` - [boolean](arguments#boolean)
+`[-w reinitialize_wars]` - [boolean](arguments#boolean)
+`[-g reinitialize_graphs]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict sync wiki_all
+Import all wiki pages as conflicts
+This does not push the data to the site
+
+**Arguments:**
+
+`[useCache=true]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict sync wiki_page
+Import a wiki page as a conflict
+This does not push the data to the site
+
+**Arguments:**
+
+`<name>` - [String](arguments#string)
+A single line of text
+`[url]` - [String](arguments#string)
+`[useCache=true]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
 
 ---
 
@@ -5245,7 +5619,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -11537,7 +11911,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11560,7 +11934,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11580,7 +11954,7 @@ The offer id you want to delete
 (A whole number)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11594,7 +11968,7 @@ The id of a trade offer
 (A whole number)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11605,7 +11979,7 @@ List the bot trade offers you have on discord
 
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11639,7 +12013,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11662,7 +12036,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 
 ---
 
@@ -11697,7 +12071,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
+- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11889,7 +12263,7 @@ Defaults to never
 Universally Unique IDentifier
 
 **Permission:**
-- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
 
 ---
 
@@ -11990,7 +12364,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
+- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -12057,7 +12431,7 @@ Skip checking receiver activity, blockade, VM etc.
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
+- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
 - [IsAlliance](permissions#isalliance)
 
 ---
@@ -12245,7 +12619,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -12306,7 +12680,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
