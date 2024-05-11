@@ -790,7 +790,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
 
 ---
 
@@ -841,7 +841,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
 
 ---
 
@@ -2375,6 +2375,53 @@ Sets the wiki page for a conflict
 The name of a stored conflict between two coalitions
 `<url>` - [String](arguments#string)
 A single line of text
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict featured add_rule
+Configure the guilds and conflict ids that will be featured by this guild
+By default all conflicts are featured
+Specify either a set of conflicts, or a guild to feature all conflicts from that guild
+
+**Arguments:**
+
+`[conflicts]` - [Set&lt;Conflict&gt;](arguments#setconflict)
+The name of a stored conflict between two coalitions
+`[guild]` - [Guild](arguments#guild)
+A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
+
+**Permission:**
+- [Role(MILCOM)](permissions#role)
+- [Coalition(MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`)](permissions#coalition)
+
+---
+
+## /conflict featured list_rules
+`This command is public`
+
+List the ruleset for which conflicts are featured by this guild (if any are set)
+This consists of a list of either guilds that created the conflict, or individual conflicts
+
+`This command has no arguments`
+
+
+---
+
+## /conflict featured remove_rule
+Configure the guilds and conflict ids that will be featured by this guild
+By default all conflicts are featured
+Specify either a set of conflicts, or a guild to feature all conflicts from that guild
+
+**Arguments:**
+
+`[conflicts]` - [Set&lt;Conflict&gt;](arguments#setconflict)
+The name of a stored conflict between two coalitions
+`[guild]` - [Guild](arguments#guild)
+A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
 **Permission:**
 - [Role(MILCOM)](permissions#role)
@@ -5619,7 +5666,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
+- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -6904,6 +6951,18 @@ The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a
 
 `<timediff>` - [Long\[Timediff\]](arguments#longtimediff)
 A time difference or unix timestamp which will resolve as a difference relative to the current date
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /settings_bank_access MEMBER_CAN_ESCROW
+Whether members can use </escrow withdraw:1138347817786671145> to withdraw their escrowed funds
+
+**Arguments:**
+
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 - [Role(ADMIN)](permissions#role)
@@ -11911,7 +11970,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -11934,7 +11993,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -11954,7 +12013,7 @@ The offer id you want to delete
 (A whole number)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -11968,7 +12027,7 @@ The id of a trade offer
 (A whole number)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -11979,7 +12038,7 @@ List the bot trade offers you have on discord
 
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -12013,7 +12072,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -12036,7 +12095,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -12071,7 +12130,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -12263,7 +12322,7 @@ Defaults to never
 Universally Unique IDentifier
 
 **Permission:**
-- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
+- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
 
 ---
 
@@ -12364,7 +12423,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
+- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -12431,7 +12490,7 @@ Skip checking receiver activity, blockade, VM etc.
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
+- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
 - [IsAlliance](permissions#isalliance)
 
 ---
@@ -12619,7 +12678,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
 
 ---
 
@@ -12680,7 +12739,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
 
 ---
 

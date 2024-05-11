@@ -235,7 +235,7 @@ If `includeGraphs` is false, the graph pages will not be updated
 
 ### Updating ALL conflicts
 
-`/conflict sync website conflicts: * upload_graphs: true`
+`/conflict sync website conflicts: * upload_graph: true`
 
 ### Updating a specific conflict
 
@@ -243,4 +243,35 @@ The conflict ID is in the conflict URL
 
 Set `reinitialize_wars` or `reinitialize_graphs` to fully recalculate table and graph data before uploading
 
-`/conflict sync website conflicts: 1234 upload_graphs: true`
+`/conflict sync website conflicts: 1234 upload_graph: true`
+
+# Filtering Featured Conflicts
+
+Select the guilds or conflict ids that are featured on the website when your guild's featured ruleset is selected
+
+| :books:  Configure the guilds and conflict ids that will be featured by this guild... |
+|-|
+
+<details><summary><bold><kbd>/conflict featured add_rule</kbd><br></bold></summary><p>Configure the guilds and conflict ids that will be featured by this guild<br>By default all conflicts are featured<br>Specify either a set of conflicts, or a guild to feature all conflicts from that guild</p><p><strong>Arguments:</strong></p><p><code>[conflicts]</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions<br><code>[guild]</code> - [Guild](arguments#guild)<br>A discord guild id. See: </p>
+
+---
+
+</details>
+
+| :books:  Configure the guilds and conflict ids that will be featured by this guild... |
+|-|
+
+<details><summary><bold><kbd>/conflict featured remove_rule</kbd><br></bold></summary><p>Configure the guilds and conflict ids that will be featured by this guild<br>By default all conflicts are featured<br>Specify either a set of conflicts, or a guild to feature all conflicts from that guild</p><p><strong>Arguments:</strong></p><p><code>[conflicts]</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions<br><code>[guild]</code> - [Guild](arguments#guild)<br>A discord guild id. See: </p>
+
+---
+
+</details>
+
+| :books:  List the ruleset for which conflicts are featured by this guild (if any are set)... |
+|-|
+
+<details><summary><bold><kbd>/conflict featured list_rules</kbd><br></bold></summary><p>List the ruleset for which conflicts are featured by this guild (if any are set)<br>This consists of a list of either guilds that created the conflict, or individual conflicts</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
