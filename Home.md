@@ -25,7 +25,7 @@
 > - 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
 ### [commands](../wiki/commands)
 > List and description of all commands.
-### [commands](../wiki/commands)
+### [guild_settings](../wiki/guild_settings)
 > List and description of all commands.
 ### [arguments](../wiki/arguments)
 > List and description of all arguments types used in commands.
@@ -133,7 +133,7 @@
 > - War room pins
 > - Manually closing war rooms
 > - Creating a sheet of war rooms
-> - Force update war rooms
+> - Force update/delete war rooms
 ### [countering](../wiki/countering)
 > - Find a member in range of an enemy
 > - Create a sheet of uncountered enemies
