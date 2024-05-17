@@ -22,7 +22,8 @@ To delete a setting
 
 </details>
 
-## Settings## `ALLIANCE_ID`
+## Settings
+## `ALLIANCE_ID`
 type: `Set<Integer>`
 category: `DEFAULT`
 Desc:
