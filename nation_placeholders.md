@@ -2333,7 +2333,7 @@ If the nation has all of the specified projects
 
 `<projects>` - [Set&lt;Project&gt;](arguments#setproject)
 A comma separated list of nation projects
-`[any]` - [boolean](arguments#boolean)
+`[any=false]` - [boolean](arguments#boolean)
 
 ---
 

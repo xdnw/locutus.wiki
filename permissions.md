@@ -14,6 +14,18 @@ Must be used in a guild with a classpath permission set by a bot developer
 
 ---
 
+## CmdAlliance
+Must have the permissions ingame with their alliance
+
+**Arguments:**
+
+`any`: [boolean](arguments#boolean)
+
+- `value`: [AlliancePermission\[\]](arguments#alliancepermission) | Options: VIEW_BANK, WITHDRAW_BANK, CHANGE_PERMISSIONS, SEE_SPIES, SEE_RESET_TIMERS, TAX_BRACKETS, POST_ANNOUNCEMENTS, MANAGE_ANNOUNCEMENTS, ACCEPT_APPLICANTS, REMOVE_MEMBERS, EDIT_ALLIANCE_INFO, MANAGE_TREATIES, MANAGE_MARKET_SHARE, MANAGE_EMBARGOES, PROMOTE_SELF_TO_LEADER
+> The alliance permissions required
+
+---
+
 ## Coalition
 Must be run in a guild added to a coalition by the bot developer
 

@@ -4,7 +4,7 @@ Browse featured Alliance Vs Alliance conflicts and statistics
 For fine grained war stats, please use other bot commands
 
 
-# Listing conflicts
+# Listing featured
 
 | :books:  Get a list of the conflicts in the database |
 |-|
@@ -26,7 +26,7 @@ For fine grained war stats, please use other bot commands
 
 </details>
 
-# Creating a personal unlisted conflict
+# Creating a personal conflict (non featured)
 
 | :books:  Create a temporary conflict between two coalitions... |
 |-|
@@ -37,18 +37,25 @@ For fine grained war stats, please use other bot commands
 
 </details>
 
-# Site Administration
+# Website Administration
 
 !! ONLY AVAILABLE TO SITE MODERATORS !!
 
-Note: Conflicts created within the bot are NOT automatically pushed to the site, see below for instructions
+Note: Conflicts created within the bot may NOT be automatically pushed to the site. See the sync command below
+
+Your browser may cache site data. To disable caching in chrome:
+
+1. Press `F12` or `Ctrl + Shift + i`. Press `Command + Option+i` if you’re using MacOS.
+2. When the console appears, click on the `Network` tab and then tick the `Disable Cache` checkbox
 
 ## Importing conflicts / Website sync
+
+Use `*` for arguments accepting `Set<Conflict>` to specify ALL featured conflicts
 
 | :books:  Import a wiki page as a conflict... |
 |-|
 
-<details><summary><bold><kbd>/conflict sync wiki_page</kbd><br></bold></summary><p>Import a wiki page as a conflict<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[url]</code> - [String](arguments#string)<br><code>[useCache=true]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict sync wiki_page</kbd><br></bold></summary><p>Import a wiki page as a conflict<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[url]</code> - [String](arguments#string)<br><code>[useCache=true]</code> - [boolean](arguments#boolean)<br><code>[-p skipPushToSite]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -75,7 +82,7 @@ Note: Conflicts created within the bot are NOT automatically pushed to the site,
 | :books:  Bulk import conflict data from multiple sources... |
 |-|
 
-<details><summary><bold><kbd>/conflict sync multiple_sources</kbd><br></bold></summary><p>Bulk import conflict data from multiple sources<br>Including ctowned, wiki, graph data, alliance names or ALL<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>[-c ctowned]</code> - [boolean](arguments#boolean)<br><code>[-g graphData]</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions<br><code>[-a allianceNames]</code> - [boolean](arguments#boolean)<br><code>[-w wiki]</code> - [boolean](arguments#boolean)<br><code>[-s all]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict sync multiple_sources</kbd><br></bold></summary><p>Bulk import conflict data from multiple sources<br>Including ctowned, wiki, graph data, alliance names or ALL<br>This does not push the data to the site unless <code>all</code> is used</p><p><strong>Arguments:</strong></p><p><code>[-c ctowned]</code> - [boolean](arguments#boolean)<br><code>[-g graphData]</code> - [Set](arguments#setconflict)<br>The name of a stored conflict between two coalitions<br><code>[-a allianceNames]</code> - [boolean](arguments#boolean)<br><code>[-w wiki]</code> - [boolean](arguments#boolean)<br><code>[-s all]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -110,10 +117,10 @@ Note: Conflicts created within the bot are NOT automatically pushed to the site,
 
 ## Manually Creating/Deleting a conflict
 
-| :books:  Manually create an ongoing conflict between two coalitions |
+| :books:  Manually create an ongoing conflict between two coalitions... |
 |-|
 
-<details><summary><bold><kbd>/conflict create</kbd><br></bold></summary><p>Manually create an ongoing conflict between two coalitions</p><p><strong>Arguments:</strong></p><p><code>&lt;category&gt;</code> - [ConflictCategory](arguments#conflictcategory)<br>The category for a conflict<br><code>&lt;coalition1&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>&lt;coalition2&gt;</code> - [Set](arguments#setdballiance)<br><code>[-n conflictName]</code> - [String](arguments#string)<br>A single line of text<br><code>[-d start]</code> - [Long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date</p>
+<details><summary><bold><kbd>/conflict create</kbd><br></bold></summary><p>Manually create an ongoing conflict between two coalitions<br>Use <code>-1</code> for end date to specify no end date</p><p><strong>Arguments:</strong></p><p><code>&lt;category&gt;</code> - [ConflictCategory](arguments#conflictcategory)<br>The category for a conflict<br><code>&lt;coalition1&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>&lt;coalition2&gt;</code> - [Set](arguments#setdballiance)<br><code>&lt;start&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>&lt;end&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br><code>[-n conflictName]</code> - [String](arguments#string)<br>A single line of text</p>
 
 ---
 
@@ -131,6 +138,8 @@ Note: Conflicts created within the bot are NOT automatically pushed to the site,
 ## Configuring a conflict
 
 ### Start/End date
+
+You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true reinitialize_graphs: true` after changing the start/end date
 
 | :books:  Set the start date for a conflict... |
 |-|
@@ -150,12 +159,14 @@ Note: Conflicts created within the bot are NOT automatically pushed to the site,
 
 </details>
 
-### Participants
+### Add/Remove Alliance from a conflict
+
+You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true reinitialize_graphs: true` after changing the belligerents
 
 | :books:  Add a set of alliances to a conflict... |
 |-|
 
-<details><summary><bold><kbd>/conflict alliance add</kbd><br></bold></summary><p>Add a set of alliances to a conflict<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict alliance add</kbd><br></bold></summary><p>Add a set of alliances to a conflict<br>This does NOT update conflict stats</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -164,15 +175,17 @@ Note: Conflicts created within the bot are NOT automatically pushed to the site,
 | :books:  Remove a set of alliances from a conflict... |
 |-|
 
-<details><summary><bold><kbd>/conflict alliance remove</kbd><br></bold></summary><p>Remove a set of alliances from a conflict<br>This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances</p>
+<details><summary><bold><kbd>/conflict alliance remove</kbd><br></bold></summary><p>Remove a set of alliances from a conflict<br>This does NOT update conflict stats</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;alliances&gt;</code> - [Set](arguments#setdballiance)<br>A comma separated list of alliances</p>
 
 ---
 
 </details>
 
-#### Participant start/end dates
+#### Individual alliance start/end dates
 
 Use `-1` for the start/end date to match the conflict start/end date
+
+You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true reinitialize_graphs: true` after changing the start/end date
 
 `/conflict edit start conflict: <conflict> time: <time> alliance: <alliance>`
 
@@ -180,10 +193,10 @@ Use `-1` for the start/end date to match the conflict start/end date
 
 ### Attributes
 
-| :books:  Set the name of a conflict |
+| :books:  Set the name of a conflict, or the name of a conflict's coalition |
 |-|
 
-<details><summary><bold><kbd>/conflict edit rename</kbd><br></bold></summary><p>Set the name of a conflict</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;name&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict edit rename</kbd><br></bold></summary><p>Set the name of a conflict, or the name of a conflict&apos;s coalition</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;name&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[-col1 isCoalition1]</code> - [boolean](arguments#boolean)<br><code>[-col2 isCoalition2]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -229,7 +242,7 @@ Use `-1` for the start/end date to match the conflict start/end date
 
 This does NOT create any new conflicts within the bot, only updating the site with the conflicts that already exist
 
-Note: To recalculate conflict stats before updating the site, set `reloadWars: True`
+Note: To recalculate conflict stats before updating the site, set `reloadWars: True` with the command below
 
 If `includeGraphs` is false, the graph pages will not be updated
 
@@ -247,7 +260,9 @@ Set `reinitialize_wars` or `reinitialize_graphs` to fully recalculate table and 
 
 # Filtering Featured Conflicts
 
-Select the guilds or conflict ids that are featured on the website when your guild's featured ruleset is selected
+Conflicts have an id (in the url), as well as an creator (discord guild)
+
+You add `guilds` or `conflict ids` that are shown on the main webpage when your discord guild is selected on the website
 
 | :books:  Configure the guilds and conflict ids that will be featured by this guild... |
 |-|
@@ -271,6 +286,30 @@ Select the guilds or conflict ids that are featured on the website when your gui
 |-|
 
 <details><summary><bold><kbd>/conflict featured list_rules</kbd><br></bold></summary><p>List the ruleset for which conflicts are featured by this guild (if any are set)<br>This consists of a list of either guilds that created the conflict, or individual conflicts</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
+
+# Purging unused conflicts from the website
+
+When a conflict is deleted via command, it will be removed from the conflict list page, but remains accessible via direct url
+
+These conflicts as well as user generated conflicts can be purged in bulk
+
+| :books:  Purge permenent conflicts that aren't in the database |
+|-|
+
+<details><summary><bold><kbd>/conflict purge featured</kbd><br></bold></summary><p>Purge permenent conflicts that aren&apos;t in the database</p><p><strong>Arguments:</strong></p><p><code>[olderThan]</code> - [Long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
+| :books:  Purge permenent conflicts that aren't in the database |
+|-|
+
+<details><summary><bold><kbd>/conflict purge user_generated</kbd><br></bold></summary><p>Purge permenent conflicts that aren&apos;t in the database</p><p><strong>Arguments:</strong></p><p><code>&lt;olderThan&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 

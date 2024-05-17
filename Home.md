@@ -25,6 +25,8 @@
 > - 4. Credentials for Google Sheets <a name="credentials-for-google-sheets"></a>
 ### [commands](../wiki/commands)
 > List and description of all commands.
+### [commands](../wiki/commands)
+> List and description of all commands.
 ### [arguments](../wiki/arguments)
 > List and description of all arguments types used in commands.
 ### [war_alerts](../wiki/war_alerts)
