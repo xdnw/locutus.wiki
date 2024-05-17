@@ -22,8 +22,34 @@ To delete a setting
 
 </details>
 
+---
+
+### Categories
+- [DEFAULT](#category-default)
+- [FOREIGN_AFFAIRS](#category-foreign_affairs)
+- [WAR_ALERTS](#category-war_alerts)
+- [BEIGE_ALERTS](#category-beige_alerts)
+- [ORBIS_ALERTS](#category-orbis_alerts)
+- [WAR_ROOM](#category-war_room)
+- [BANK_ACCESS](#category-bank_access)
+- [BANK_INFO](#category-bank_info)
+- [TAX](#category-tax)
+- [AUDIT](#category-audit)
+- [ROLE](#category-role)
+- [REWARD](#category-reward)
+- [RECRUIT](#category-recruit)
+- [INTERVIEW](#category-interview)
+- [BOUNTY](#category-bounty)
+- [TRADE](#category-trade)
+- [ARTIFICIAL_INTELLIGENCE](#category-artificial_intelligence)
+
+
+---
+
 # Settings
-## `ALLIANCE_ID`
+## Category DEFAULT
+
+### `ALLIANCE_ID`
 type: `Set<Integer>`
 
 category: `DEFAULT`
@@ -40,7 +66,7 @@ commands:
 
 ---
 
-## `API_KEY`
+### `API_KEY`
 type: `List<String>`
 
 category: `DEFAULT`
@@ -60,7 +86,7 @@ commands:
 
 ---
 
-## `DELEGATE_SERVER`
+### `DELEGATE_SERVER`
 type: `Map<Integer, Long>`
 
 category: `DEFAULT`
@@ -77,7 +103,9 @@ commands:
 
 ---
 
-## `ALLIANCE_CREATE_ALERTS`
+## Category FOREIGN_AFFAIRS
+
+### `ALLIANCE_CREATE_ALERTS`
 type: `MessageChannel`
 
 category: `FOREIGN_AFFAIRS`
@@ -94,7 +122,7 @@ commands:
 
 ---
 
-## `DO_NOT_RAID_TOP_X`
+### `DO_NOT_RAID_TOP_X`
 type: `Integer`
 
 category: `FOREIGN_AFFAIRS`
@@ -114,7 +142,7 @@ commands:
 
 ---
 
-## `EMBASSY_CATEGORY`
+### `EMBASSY_CATEGORY`
 type: `Category`
 
 category: `FOREIGN_AFFAIRS`
@@ -131,7 +159,7 @@ commands:
 
 ---
 
-## `FA_SERVER`
+### `FA_SERVER`
 type: `GuildDB`
 
 category: `FOREIGN_AFFAIRS`
@@ -148,7 +176,7 @@ commands:
 
 ---
 
-## `TREATY_ALERTS`
+### `TREATY_ALERTS`
 type: `MessageChannel`
 
 category: `FOREIGN_AFFAIRS`
@@ -165,7 +193,9 @@ commands:
 
 ---
 
-## `BLOCKADED_ALERTS`
+## Category WAR_ALERTS
+
+### `BLOCKADED_ALERTS`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -182,7 +212,7 @@ commands:
 
 ---
 
-## `DEFENSE_WAR_CHANNEL`
+### `DEFENSE_WAR_CHANNEL`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -201,7 +231,7 @@ commands:
 
 ---
 
-## `ENEMY_MMR_CHANGE_ALERTS`
+### `ENEMY_MMR_CHANGE_ALERTS`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -218,7 +248,7 @@ commands:
 
 ---
 
-## `ESPIONAGE_ALERT_CHANNEL`
+### `ESPIONAGE_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -235,7 +265,7 @@ commands:
 
 ---
 
-## `HIDE_APPLICANT_WARS`
+### `HIDE_APPLICANT_WARS`
 type: `Boolean`
 
 category: `WAR_ALERTS`
@@ -252,7 +282,7 @@ commands:
 
 ---
 
-## `LOST_WAR_CHANNEL`
+### `LOST_WAR_CHANNEL`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -269,7 +299,7 @@ commands:
 
 ---
 
-## `MENTION_MILCOM_FILTER`
+### `MENTION_MILCOM_FILTER`
 type: `NationFilter`
 
 category: `WAR_ALERTS`
@@ -286,7 +316,7 @@ commands:
 
 ---
 
-## `OFFENSIVE_WAR_CHANNEL`
+### `OFFENSIVE_WAR_CHANNEL`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -306,7 +336,7 @@ commands:
 
 ---
 
-## `SHOW_ALLY_DEFENSIVE_WARS`
+### `SHOW_ALLY_DEFENSIVE_WARS`
 type: `Boolean`
 
 category: `WAR_ALERTS`
@@ -323,7 +353,7 @@ commands:
 
 ---
 
-## `SHOW_ALLY_OFFENSIVE_WARS`
+### `SHOW_ALLY_OFFENSIVE_WARS`
 type: `Boolean`
 
 category: `WAR_ALERTS`
@@ -340,7 +370,7 @@ commands:
 
 ---
 
-## `UNBLOCKADED_ALERTS`
+### `UNBLOCKADED_ALERTS`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -357,7 +387,7 @@ commands:
 
 ---
 
-## `UNBLOCKADE_REQUESTS`
+### `UNBLOCKADE_REQUESTS`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -374,7 +404,7 @@ commands:
 
 ---
 
-## `WAR_ALERT_FOR_OFFSHORES`
+### `WAR_ALERT_FOR_OFFSHORES`
 type: `Boolean`
 
 category: `WAR_ALERTS`
@@ -391,7 +421,7 @@ commands:
 
 ---
 
-## `WAR_PEACE_ALERTS`
+### `WAR_PEACE_ALERTS`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -408,7 +438,7 @@ commands:
 
 ---
 
-## `WAR_ROOM_FILTER`
+### `WAR_ROOM_FILTER`
 type: `NationFilter`
 
 category: `WAR_ALERTS`
@@ -427,7 +457,7 @@ commands:
 
 ---
 
-## `WON_WAR_CHANNEL`
+### `WON_WAR_CHANNEL`
 type: `MessageChannel`
 
 category: `WAR_ALERTS`
@@ -444,7 +474,9 @@ commands:
 
 ---
 
-## `ALLOWED_BEIGE_REASONS`
+## Category BEIGE_ALERTS
+
+### `ALLOWED_BEIGE_REASONS`
 type: `Map<CityRanges, Set<BeigeReason>>`
 
 category: `BEIGE_ALERTS`
@@ -493,7 +525,7 @@ commands:
 
 ---
 
-## `BEIGE_ALERT_CHANNEL`
+### `BEIGE_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BEIGE_ALERTS`
@@ -511,7 +543,7 @@ commands:
 
 ---
 
-## `BEIGE_VIOLATION_MAIL`
+### `BEIGE_VIOLATION_MAIL`
 type: `Boolean`
 
 category: `BEIGE_ALERTS`
@@ -529,7 +561,7 @@ commands:
 
 ---
 
-## `ENEMY_ALERT_CHANNEL`
+### `ENEMY_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BEIGE_ALERTS`
@@ -546,7 +578,7 @@ commands:
 
 ---
 
-## `ENEMY_ALERT_CHANNEL_MODE`
+### `ENEMY_ALERT_CHANNEL_MODE`
 type: `EnemyAlertChannelMode`
 
 category: `BEIGE_ALERTS`
@@ -567,7 +599,7 @@ commands:
 
 ---
 
-## `ENEMY_ALERT_FILTER`
+### `ENEMY_ALERT_FILTER`
 type: `NationFilter`
 
 category: `BEIGE_ALERTS`
@@ -585,7 +617,7 @@ commands:
 
 ---
 
-## `ENEMY_BEIGED_ALERT`
+### `ENEMY_BEIGED_ALERT`
 type: `MessageChannel`
 
 category: `BEIGE_ALERTS`
@@ -602,7 +634,7 @@ commands:
 
 ---
 
-## `ENEMY_BEIGED_ALERT_VIOLATIONS`
+### `ENEMY_BEIGED_ALERT_VIOLATIONS`
 type: `MessageChannel`
 
 category: `BEIGE_ALERTS`
@@ -619,7 +651,9 @@ commands:
 
 ---
 
-## `AA_GROUND_TOP_X`
+## Category ORBIS_ALERTS
+
+### `AA_GROUND_TOP_X`
 type: `Integer`
 
 category: `ORBIS_ALERTS`
@@ -636,7 +670,7 @@ commands:
 
 ---
 
-## `AA_GROUND_UNIT_ALERTS`
+### `AA_GROUND_UNIT_ALERTS`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -654,7 +688,7 @@ commands:
 
 ---
 
-## `ACTIVITY_ALERTS`
+### `ACTIVITY_ALERTS`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -671,7 +705,7 @@ commands:
 
 ---
 
-## `ALLIANCE_EXODUS_TOP_X`
+### `ALLIANCE_EXODUS_TOP_X`
 type: `Integer`
 
 category: `ORBIS_ALERTS`
@@ -688,7 +722,7 @@ commands:
 
 ---
 
-## `BAN_ALERT_CHANNEL`
+### `BAN_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -708,7 +742,7 @@ requirements:
 
 ---
 
-## `DELETION_ALERT_CHANNEL`
+### `DELETION_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -729,7 +763,7 @@ requirements:
 
 ---
 
-## `ESCALATION_ALERTS`
+### `ESCALATION_ALERTS`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -746,7 +780,7 @@ commands:
 
 ---
 
-## `ORBIS_ALLIANCE_EXODUS_ALERTS`
+### `ORBIS_ALLIANCE_EXODUS_ALERTS`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -764,7 +798,7 @@ commands:
 
 ---
 
-## `ORBIS_LEADER_CHANGE_ALERT`
+### `ORBIS_LEADER_CHANGE_ALERT`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -781,7 +815,7 @@ commands:
 
 ---
 
-## `ORBIS_OFFICER_LEAVE_ALERTS`
+### `ORBIS_OFFICER_LEAVE_ALERTS`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -798,7 +832,7 @@ commands:
 
 ---
 
-## `ORBIS_OFFICER_MMR_CHANGE_ALERTS`
+### `ORBIS_OFFICER_MMR_CHANGE_ALERTS`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -815,7 +849,7 @@ commands:
 
 ---
 
-## `REPORT_ALERT_CHANNEL`
+### `REPORT_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -836,7 +870,7 @@ requirements:
 
 ---
 
-## `REROLL_ALERT_CHANNEL`
+### `REROLL_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `ORBIS_ALERTS`
@@ -857,7 +891,9 @@ requirements:
 
 ---
 
-## `ENABLE_WAR_ROOMS`
+## Category WAR_ROOM
+
+### `ENABLE_WAR_ROOMS`
 type: `Boolean`
 
 category: `WAR_ROOM`
@@ -875,7 +911,7 @@ commands:
 
 ---
 
-## `WAR_SERVER`
+### `WAR_SERVER`
 type: `Guild`
 
 category: `WAR_ROOM`
@@ -892,7 +928,9 @@ commands:
 
 ---
 
-## `ALLOW_UNVERIFIED_BANKING`
+## Category BANK_ACCESS
+
+### `ALLOW_UNVERIFIED_BANKING`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -913,7 +951,7 @@ requirements:
 
 ---
 
-## `BANKER_WITHDRAW_LIMIT`
+### `BANKER_WITHDRAW_LIMIT`
 type: `Long`
 
 category: `BANK_ACCESS`
@@ -930,7 +968,7 @@ commands:
 
 ---
 
-## `BANKER_WITHDRAW_LIMIT_INTERVAL`
+### `BANKER_WITHDRAW_LIMIT_INTERVAL`
 type: `Long`
 
 category: `BANK_ACCESS`
@@ -947,7 +985,7 @@ commands:
 
 ---
 
-## `DEFAULT_OFFSHORE_ACCOUNT`
+### `DEFAULT_OFFSHORE_ACCOUNT`
 type: `NationOrAllianceOrGuild`
 
 category: `BANK_ACCESS`
@@ -968,7 +1006,7 @@ requirements:
 
 ---
 
-## `GRANT_LIMIT_DELAY`
+### `GRANT_LIMIT_DELAY`
 type: `Long`
 
 category: `BANK_ACCESS`
@@ -985,7 +1023,7 @@ commands:
 
 ---
 
-## `GRANT_TEMPLATE_BLACKLIST`
+### `GRANT_TEMPLATE_BLACKLIST`
 type: `Set<Integer>`
 
 category: `BANK_ACCESS`
@@ -1002,7 +1040,7 @@ commands:
 
 ---
 
-## `GRANT_TEMPLATE_LIMITS`
+### `GRANT_TEMPLATE_LIMITS`
 type: `Map<Long, Double>`
 
 category: `BANK_ACCESS`
@@ -1022,7 +1060,7 @@ commands:
 
 ---
 
-## `MEMBER_CAN_ESCROW`
+### `MEMBER_CAN_ESCROW`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1039,7 +1077,7 @@ commands:
 
 ---
 
-## `MEMBER_CAN_OFFSHORE`
+### `MEMBER_CAN_OFFSHORE`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1056,7 +1094,7 @@ commands:
 
 ---
 
-## `MEMBER_CAN_WITHDRAW`
+### `MEMBER_CAN_WITHDRAW`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1073,7 +1111,7 @@ commands:
 
 ---
 
-## `MEMBER_CAN_WITHDRAW_IGNORES_GRANTS`
+### `MEMBER_CAN_WITHDRAW_IGNORES_GRANTS`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1090,7 +1128,7 @@ commands:
 
 ---
 
-## `MEMBER_CAN_WITHDRAW_WARTIME`
+### `MEMBER_CAN_WITHDRAW_WARTIME`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1107,7 +1145,7 @@ commands:
 
 ---
 
-## `NON_AA_MEMBERS_CAN_BANK`
+### `NON_AA_MEMBERS_CAN_BANK`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1124,7 +1162,7 @@ commands:
 
 ---
 
-## `PUBLIC_OFFSHORING`
+### `PUBLIC_OFFSHORING`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1141,7 +1179,7 @@ commands:
 
 ---
 
-## `RESOURCE_CONVERSION`
+### `RESOURCE_CONVERSION`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1160,7 +1198,7 @@ commands:
 
 ---
 
-## `RESOURCE_REQUEST_CHANNEL`
+### `RESOURCE_REQUEST_CHANNEL`
 type: `Map<Long, MessageChannel>`
 
 category: `BANK_ACCESS`
@@ -1183,7 +1221,7 @@ commands:
 
 ---
 
-## `ROUTE_ALLIANCE_BANK`
+### `ROUTE_ALLIANCE_BANK`
 type: `Boolean`
 
 category: `BANK_ACCESS`
@@ -1204,7 +1242,9 @@ requirements:
 
 ---
 
-## `ADDBALANCE_ALERT_CHANNEL`
+## Category BANK_INFO
+
+### `ADDBALANCE_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BANK_INFO`
@@ -1221,7 +1261,7 @@ commands:
 
 ---
 
-## `BANK_ALERT_CHANNEL`
+### `BANK_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BANK_INFO`
@@ -1238,7 +1278,7 @@ commands:
 
 ---
 
-## `DEPOSIT_ALERT_CHANNEL`
+### `DEPOSIT_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BANK_INFO`
@@ -1255,7 +1295,7 @@ commands:
 
 ---
 
-## `DISPLAY_CONDENSED_DEPOSITS`
+### `DISPLAY_CONDENSED_DEPOSITS`
 type: `Boolean`
 
 category: `BANK_INFO`
@@ -1272,7 +1312,7 @@ commands:
 
 ---
 
-## `DISPLAY_ITEMIZED_DEPOSITS`
+### `DISPLAY_ITEMIZED_DEPOSITS`
 type: `Boolean`
 
 category: `BANK_INFO`
@@ -1289,7 +1329,7 @@ commands:
 
 ---
 
-## `GRANT_REQUEST_CHANNEL`
+### `GRANT_REQUEST_CHANNEL`
 type: `MessageChannel`
 
 category: `BANK_INFO`
@@ -1306,7 +1346,7 @@ commands:
 
 ---
 
-## `LARGE_TRANSFERS_CHANNEL`
+### `LARGE_TRANSFERS_CHANNEL`
 type: `MessageChannel`
 
 category: `BANK_INFO`
@@ -1323,7 +1363,7 @@ commands:
 
 ---
 
-## `WITHDRAW_ALERT_CHANNEL`
+### `WITHDRAW_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BANK_INFO`
@@ -1340,7 +1380,9 @@ commands:
 
 ---
 
-## `MEMBER_CAN_SET_BRACKET`
+## Category TAX
+
+### `MEMBER_CAN_SET_BRACKET`
 type: `Boolean`
 
 category: `TAX`
@@ -1357,7 +1399,7 @@ commands:
 
 ---
 
-## `REQUIRED_INTERNAL_TAXRATE`
+### `REQUIRED_INTERNAL_TAXRATE`
 type: `Map<NationFilter, TaxRate>`
 
 category: `TAX`
@@ -1378,14 +1420,14 @@ Priority is first to last (so put defaults at the bottom)
 ```
 
 commands:
-- `/settings_tax addrequiredinternaltaxrate`
 - `/settings_tax required_internal_taxrate`
+- `/settings_tax addrequiredinternaltaxrate`
 
 
 
 ---
 
-## `REQUIRED_TAX_BRACKET`
+### `REQUIRED_TAX_BRACKET`
 type: `Map<NationFilter, Integer>`
 
 category: `TAX`
@@ -1405,14 +1447,14 @@ Priority is first to last (so put defaults at the bottom)
 ```
 
 commands:
-- `/settings_tax required_tax_bracket`
 - `/settings_tax addrequiredbracket`
+- `/settings_tax required_tax_bracket`
 
 
 
 ---
 
-## `TAX_BASE`
+### `TAX_BASE`
 type: `TaxRate`
 
 category: `TAX`
@@ -1431,7 +1473,9 @@ commands:
 
 ---
 
-## `DISABLED_MEMBER_AUDITS`
+## Category AUDIT
+
+### `DISABLED_MEMBER_AUDITS`
 type: `AutoAuditType`
 
 category: `AUDIT`
@@ -1449,7 +1493,7 @@ commands:
 
 ---
 
-## `MEMBER_AUDIT_ALERTS`
+### `MEMBER_AUDIT_ALERTS`
 type: `MessageChannel`
 
 category: `AUDIT`
@@ -1466,7 +1510,7 @@ commands:
 
 ---
 
-## `MEMBER_LEAVE_ALERT_CHANNEL`
+### `MEMBER_LEAVE_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `AUDIT`
@@ -1483,7 +1527,7 @@ commands:
 
 ---
 
-## `MEMBER_REBUY_INFRA_ALERT`
+### `MEMBER_REBUY_INFRA_ALERT`
 type: `MessageChannel`
 
 category: `AUDIT`
@@ -1500,7 +1544,7 @@ commands:
 
 ---
 
-## `REQUIRED_MMR`
+### `REQUIRED_MMR`
 type: `Map<NationFilter, MMRMatcher>`
 
 category: `AUDIT`
@@ -1526,7 +1570,7 @@ commands:
 
 ---
 
-## `WARCHEST_PER_CITY`
+### `WARCHEST_PER_CITY`
 type: `Map<ResourceType, Double>`
 
 category: `AUDIT`
@@ -1543,7 +1587,9 @@ commands:
 
 ---
 
-## `ASSIGNABLE_ROLES`
+## Category ROLE
+
+### `ASSIGNABLE_ROLES`
 type: `Map<Role, Set<Role>>`
 
 category: `ROLE`
@@ -1554,14 +1600,14 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 ```
 
 commands:
-- `/settings_role addassignablerole`
 - `/settings_role assignable_roles`
+- `/settings_role addassignablerole`
 
 
 
 ---
 
-## `AUTONICK`
+### `AUTONICK`
 type: `AutoNickOption`
 
 category: `ROLE`
@@ -1579,7 +1625,7 @@ commands:
 
 ---
 
-## `AUTOROLE_ALLIANCES`
+### `AUTOROLE_ALLIANCES`
 type: `AutoRoleOption`
 
 category: `ROLE`
@@ -1602,7 +1648,7 @@ commands:
 
 ---
 
-## `AUTOROLE_ALLIANCE_RANK`
+### `AUTOROLE_ALLIANCE_RANK`
 type: `Rank`
 
 category: `ROLE`
@@ -1621,7 +1667,7 @@ commands:
 
 ---
 
-## `AUTOROLE_ALLY_GOV`
+### `AUTOROLE_ALLY_GOV`
 type: `Boolean`
 
 category: `ROLE`
@@ -1638,7 +1684,7 @@ commands:
 
 ---
 
-## `AUTOROLE_ALLY_ROLES`
+### `AUTOROLE_ALLY_ROLES`
 type: `Roles`
 
 category: `ROLE`
@@ -1656,7 +1702,7 @@ commands:
 
 ---
 
-## `AUTOROLE_MEMBER_APPS`
+### `AUTOROLE_MEMBER_APPS`
 type: `Boolean`
 
 category: `ROLE`
@@ -1675,7 +1721,7 @@ commands:
 
 ---
 
-## `AUTOROLE_TOP_X`
+### `AUTOROLE_TOP_X`
 type: `Integer`
 
 category: `ROLE`
@@ -1693,7 +1739,7 @@ commands:
 
 ---
 
-## `CONDITIONAL_ROLES`
+### `CONDITIONAL_ROLES`
 type: `Map<NationFilter, Role>`
 
 category: `ROLE`
@@ -1714,14 +1760,16 @@ Use </role autoassign:1015168434847363134> to auto assign
 ```
 
 commands:
-- `/settings_role conditional_roles`
 - `/settings_role addconditionalrole`
+- `/settings_role conditional_roles`
 
 
 
 ---
 
-## `REWARD_MENTOR`
+## Category REWARD
+
+### `REWARD_MENTOR`
 type: `Map<ResourceType, Double>`
 
 category: `REWARD`
@@ -1738,7 +1786,7 @@ commands:
 
 ---
 
-## `REWARD_REFERRAL`
+### `REWARD_REFERRAL`
 type: `Map<ResourceType, Double>`
 
 category: `REWARD`
@@ -1755,7 +1803,9 @@ commands:
 
 ---
 
-## `RECRUIT_MESSAGE_CONTENT`
+## Category RECRUIT
+
+### `RECRUIT_MESSAGE_CONTENT`
 type: `String`
 
 category: `RECRUIT`
@@ -1773,7 +1823,7 @@ commands:
 
 ---
 
-## `RECRUIT_MESSAGE_DELAY`
+### `RECRUIT_MESSAGE_DELAY`
 type: `Long`
 
 category: `RECRUIT`
@@ -1790,7 +1840,7 @@ commands:
 
 ---
 
-## `RECRUIT_MESSAGE_OUTPUT`
+### `RECRUIT_MESSAGE_OUTPUT`
 type: `MessageChannel`
 
 category: `RECRUIT`
@@ -1807,7 +1857,7 @@ commands:
 
 ---
 
-## `RECRUIT_MESSAGE_SUBJECT`
+### `RECRUIT_MESSAGE_SUBJECT`
 type: `String`
 
 category: `RECRUIT`
@@ -1825,7 +1875,7 @@ commands:
 
 ---
 
-## `TIMED_MESSAGES`
+### `TIMED_MESSAGES`
 type: `List[CustomConditionMessage]`
 
 category: `RECRUIT`
@@ -1853,7 +1903,9 @@ commands:
 
 ---
 
-## `ARCHIVE_CATEGORY`
+## Category INTERVIEW
+
+### `ARCHIVE_CATEGORY`
 type: `Category`
 
 category: `INTERVIEW`
@@ -1870,7 +1922,7 @@ commands:
 
 ---
 
-## `INTERVIEW_INFO_SPAM`
+### `INTERVIEW_INFO_SPAM`
 type: `MessageChannel`
 
 category: `INTERVIEW`
@@ -1887,7 +1939,7 @@ commands:
 
 ---
 
-## `INTERVIEW_PENDING_ALERTS`
+### `INTERVIEW_PENDING_ALERTS`
 type: `MessageChannel`
 
 category: `INTERVIEW`
@@ -1904,7 +1956,9 @@ commands:
 
 ---
 
-## `BOUNTY_ALERT_CHANNEL`
+## Category BOUNTY
+
+### `BOUNTY_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BOUNTY`
@@ -1921,7 +1975,7 @@ commands:
 
 ---
 
-## `TREASURE_ALERT_CHANNEL`
+### `TREASURE_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `BOUNTY`
@@ -1938,7 +1992,9 @@ commands:
 
 ---
 
-## `TRADE_ALERT_CHANNEL`
+## Category TRADE
+
+### `TRADE_ALERT_CHANNEL`
 type: `MessageChannel`
 
 category: `TRADE`
@@ -1955,7 +2011,9 @@ commands:
 
 ---
 
-## `ENABLE_GITHUB_COPILOT`
+## Category ARTIFICIAL_INTELLIGENCE
+
+### `ENABLE_GITHUB_COPILOT`
 type: `Boolean`
 
 category: `ARTIFICIAL_INTELLIGENCE`
@@ -1977,7 +2035,7 @@ requirements:
 
 ---
 
-## `GPT_USAGE_LIMITS`
+### `GPT_USAGE_LIMITS`
 type: `int[]`
 
 category: `ARTIFICIAL_INTELLIGENCE`
@@ -1995,7 +2053,7 @@ commands:
 
 ---
 
-## `OPENAI_KEY`
+### `OPENAI_KEY`
 type: `String`
 
 category: `ARTIFICIAL_INTELLIGENCE`
@@ -2014,7 +2072,7 @@ commands:
 
 ---
 
-## `OPENAI_MODEL`
+### `OPENAI_MODEL`
 type: `ModelType`
 
 category: `ARTIFICIAL_INTELLIGENCE`
