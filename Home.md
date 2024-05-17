@@ -26,7 +26,7 @@
 ### [commands](../wiki/commands)
 > List and description of all commands.
 ### [guild_settings](../wiki/guild_settings)
-> List and description of all commands.
+> List and description of all guild settings.
 ### [arguments](../wiki/arguments)
 > List and description of all arguments types used in commands.
 ### [war_alerts](../wiki/war_alerts)
