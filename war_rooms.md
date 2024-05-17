@@ -159,12 +159,30 @@ Note: The channel close command can only close war rooms and interviews
 
 </details>
 
-# Force update war rooms
+# Force update/delete war rooms
 
 | :books:  Sync and debug war rooms |
 |-|
 
 <details><summary><bold><kbd>/admin sync warrooms</kbd><br></bold></summary><p>Sync and debug war rooms</p><p><strong>Arguments:</strong></p><p><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+
+---
+
+</details>
+
+| :books:  Delete planning war rooms with no participants |
+|-|
+
+<details><summary><bold><kbd>/war room delete_planning</kbd><br></bold></summary><p>Delete planning war rooms with no participants</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
+
+| :books:  Delete war rooms against the enemies specified |
+|-|
+
+<details><summary><bold><kbd>/war room delete_for_enemies</kbd><br></bold></summary><p>Delete war rooms against the enemies specified</p><p><strong>Arguments:</strong></p><p><code>&lt;enemy_rooms&gt;</code> - [Set](arguments#setdbnation)<br>A comma separated list of nations, alliances and filters</p>
 
 ---
 
