@@ -238,6 +238,15 @@ You may need to run `/conflict sync website conflicts:  upload_graph: true reini
 
 </details>
 
+| :books:  Purge permenent conflicts that aren't in the database |
+|-|
+
+<details><summary><bold><kbd>/conflict edit add_forum_post</kbd><br></bold></summary><p>Purge permenent conflicts that aren&apos;t in the database</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>&lt;url&gt;</code> - [String](arguments#string)<br>A single line of text<br><code>[desc]</code> - [String](arguments#string)</p>
+
+---
+
+</details>
+
 ## Pushing stats to webpage
 
 This does NOT create any new conflicts within the bot, only updating the site with the conflicts that already exist

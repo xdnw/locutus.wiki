@@ -1600,8 +1600,8 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 ```
 
 commands:
-- `/settings_role addassignablerole`
 - `/settings_role assignable_roles`
+- `/settings_role addassignablerole`
 
 
 
