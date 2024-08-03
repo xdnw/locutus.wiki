@@ -173,3 +173,13 @@ If this treaty is pending approval
 
 
 ---
+
+## \#toLineString - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---

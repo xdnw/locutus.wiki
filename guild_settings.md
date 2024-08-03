@@ -16,7 +16,7 @@ To delete a setting
 | :books:  Delete an alliance or guild setting |
 |-|
 
-<details><summary><bold><kbd>/settings delete</kbd><br></bold></summary><p>Delete an alliance or guild setting</p><p><strong>Arguments:</strong></p><p><code>[key]</code> - [GuildSetting](arguments#guildsetting)<br>Bot guild settings</p>
+<details><summary><bold><kbd>/settings delete</kbd><br></bold></summary><p>Delete an alliance or guild setting</p><p><strong>Arguments:</strong></p><p><code>&lt;key&gt;</code> - [GuildSetting](arguments#guildsetting)<br>Bot guild settings</p>
 
 ---
 
@@ -98,6 +98,23 @@ The guild to delegate unset settings to
 
 commands:
 - `/settings_default delegate_server`
+
+
+
+---
+
+### `HIDE_LEGACY_NOTICE`
+type: `Boolean`
+
+category: `DEFAULT`
+
+Desc:
+```
+If the notice about legacy message commands is hidden in the server
+```
+
+commands:
+- `/settings_default hide_legacy_notice`
 
 
 
@@ -294,6 +311,23 @@ The #channel to post wars when our side loses a war
 
 commands:
 - `/settings_war_alerts lost_war_channel`
+
+
+
+---
+
+### `MENTION_MILCOM_COUNTERS`
+type: `Boolean`
+
+category: `WAR_ALERTS`
+
+Desc:
+```
+If the MILCOM role is pinged for defensive wars that are counters
+```
+
+commands:
+- `/settings_war_alerts mention_milcom_counters`
 
 
 
@@ -569,6 +603,12 @@ category: `BEIGE_ALERTS`
 Desc:
 ```
 The #channel to receive alerts when an enemy nation leaves beige
+Requirements for receiving alerts:
+- Must have the `BEIGE_ALERT` or `ENEMY_ALERT_OFFLINE` role
+- Be in range (score)
+- active in the past 24h- Have a free offensive war slot
+- Have at least 70% of the target's military
+- Are online, away, or DND on discord, or have the `ENEMY_ALERT_OFFLINE` role
 ```
 
 commands:
@@ -666,6 +706,9 @@ Only do alliance ground unit alerts for the top X alliances (by active member sc
 commands:
 - `/settings_orbis_alerts aa_ground_top_x`
 
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
+
 
 
 ---
@@ -684,6 +727,9 @@ See also setting `AA_GROUND_TOP_X` and coalition: `GROUND_ALERTS` and role alias
 commands:
 - `/settings_orbis_alerts aa_ground_unit_alerts`
 
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
+
 
 
 ---
@@ -700,6 +746,9 @@ The #channel to receive alerts for activity (e.g. pre blitz)
 
 commands:
 - `/settings_orbis_alerts activity_alerts`
+
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
 
 
 
@@ -737,6 +786,7 @@ commands:
 
 requirements:
 - function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
 
 
 
@@ -756,7 +806,7 @@ commands:
 - `/settings_orbis_alerts deletion_alert_channel`
 
 requirements:
-- function:Please use the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
 - function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
 
 
@@ -776,6 +826,9 @@ The #channel to receive alerts for war escalation alerts in orbis
 commands:
 - `/settings_orbis_alerts escalation_alerts`
 
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
+
 
 
 ---
@@ -794,6 +847,9 @@ See also: </settings_orbis_alerts alliance_exodus_top_x:1104571317719670894>
 commands:
 - `/settings_orbis_alerts orbis_alliance_exodus_alerts`
 
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
+
 
 
 ---
@@ -810,6 +866,9 @@ The #channel to receive alerts when a nation is promoted to leader in an allianc
 
 commands:
 - `/settings_orbis_alerts orbis_leader_change_alert`
+
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
 
 
 
@@ -828,6 +887,9 @@ The #channel to receive alerts when officers leave an alliance  (top 50)
 commands:
 - `/settings_orbis_alerts orbis_officer_leave_alerts`
 
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
+
 
 
 ---
@@ -844,6 +906,9 @@ The #channel to receive alerts when gov members increase MMR (top 80)
 
 commands:
 - `/settings_orbis_alerts orbis_officer_mmr_change_alerts`
+
+requirements:
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
 
 
 
@@ -865,6 +930,7 @@ commands:
 
 requirements:
 - function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
 
 
 
@@ -884,8 +950,25 @@ commands:
 - `/settings_orbis_alerts reroll_alert_channel`
 
 requirements:
-- function:Please use the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
+- function:Please follow the public channels for this <https://discord.gg/cUuskPDrB7> (this is to reduce unnecessary discord calls)
 - function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+
+
+
+---
+
+### `VM_ALERT_CHANNEL`
+type: `MessageChannel`
+
+category: `ORBIS_ALERTS`
+
+Desc:
+```
+The #channel to receive alerts when a nation goes into VM
+```
+
+commands:
+- `/settings_orbis_alerts vm_alert_channel`
 
 
 
@@ -1261,23 +1344,6 @@ commands:
 
 ---
 
-### `BANK_ALERT_CHANNEL`
-type: `MessageChannel`
-
-category: `BANK_INFO`
-
-Desc:
-```
-The #channel to receive alerts for transfers when a nation goes into VM
-```
-
-commands:
-- `/settings_bank_info bank_alert_channel`
-
-
-
----
-
 ### `DEPOSIT_ALERT_CHANNEL`
 type: `MessageChannel`
 
@@ -1420,8 +1486,8 @@ Priority is first to last (so put defaults at the bottom)
 ```
 
 commands:
-- `/settings_tax addrequiredinternaltaxrate`
 - `/settings_tax required_internal_taxrate`
+- `/settings_tax addrequiredinternaltaxrate`
 
 
 
@@ -1447,8 +1513,8 @@ Priority is first to last (so put defaults at the bottom)
 ```
 
 commands:
-- `/settings_tax addrequiredbracket`
 - `/settings_tax required_tax_bracket`
+- `/settings_tax addrequiredbracket`
 
 
 
@@ -1563,8 +1629,8 @@ Use `*` as the filter to match all nations.
 ```
 
 commands:
-- `/settings_audit required_mmr`
 - `/settings_audit addrequiredmmr`
+- `/settings_audit required_mmr`
 
 
 
@@ -1600,8 +1666,8 @@ Map roles that can be assigned (or removed). See </self create:10151684348473631
 ```
 
 commands:
-- `/settings_role assignable_roles`
 - `/settings_role addassignablerole`
+- `/settings_role assignable_roles`
 
 
 
@@ -1760,8 +1826,8 @@ Use </role autoassign:1015168434847363134> to auto assign
 ```
 
 commands:
-- `/settings_role addconditionalrole`
 - `/settings_role conditional_roles`
+- `/settings_role addconditionalrole`
 
 
 

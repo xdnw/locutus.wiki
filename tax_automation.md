@@ -168,7 +168,7 @@ Use the deposits add command, use a negative amount to subtract
 
 ## Resetting taxes in deposits
 
-`/deposits reset nations: Borg ignoregrants: True ignoreloans: True ignoretaxes: False ignorebankdeposits: True ignoreescrow: True`
+`/deposits reset nations: Borg ignoregrants: true ignoreloans: true ignoretaxes: false ignorebankdeposits: true ignoreescrow: true`
 
 ### See also: [Locutus/Wiki/deposits](../wiki/deposits)
 

@@ -14,7 +14,7 @@ See:
 | :books:  High infra targets where you are losing... |
 |-|
 
-<details><summary><bold><kbd>/embed template guerilla</kbd><br></bold></summary><p>High infra targets where you are losing<br>To find contestable range, see: strengthTierGraph</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention</p>
+<details><summary><bold><kbd>/embed template guerilla</kbd><br></bold></summary><p>High infra targets where you are losing<br>To find contestable range, see: strengthTierGraph</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button</p>
 
 ---
 
@@ -32,7 +32,7 @@ See:
 | :books:  Generates sheets for a coalition war:- All enemies... |
 |-|
 
-<details><summary><bold><kbd>/embed template ally_enemy_sheets</kbd><br></bold></summary><p>Generates sheets for a coalition war:- All enemies<br>- Priority enemies<br>- All allies<br>- Underutilized allies</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[allEnemiesSheet]</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br><code>[priorityEnemiesSheet]</code> - [SpreadSheet](arguments#spreadsheet)<br><code>[allAlliesSheet]</code> - [SpreadSheet](arguments#spreadsheet)<br><code>[underutilizedAlliesSheet]</code> - [SpreadSheet](arguments#spreadsheet)</p>
+<details><summary><bold><kbd>/embed template ally_enemy_sheets</kbd><br></bold></summary><p>Generates sheets for a coalition war:- All enemies<br>- Priority enemies<br>- All allies<br>- Underutilized allies</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[allEnemiesSheet]</code> - [SpreadSheet](arguments#spreadsheet)<br>A google spreadsheet id or url<br>For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br><code>[priorityEnemiesSheet]</code> - [SpreadSheet](arguments#spreadsheet)<br><code>[allAlliesSheet]</code> - [SpreadSheet](arguments#spreadsheet)<br><code>[underutilizedAlliesSheet]</code> - [SpreadSheet](arguments#spreadsheet)<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button</p>
 
 ---
 
@@ -41,7 +41,7 @@ See:
 | :books:  Enemy espionage finder discord embed template |
 |-|
 
-<details><summary><bold><kbd>/embed template spy_enemy</kbd><br></bold></summary><p>Enemy espionage finder discord embed template</p><p><strong>Arguments:</strong></p><p><code>[coalition]</code> - [String[GuildCoalition]](arguments#stringguildcoalition)<br>A name for a default or custom Bot coalition<br><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention</p>
+<details><summary><bold><kbd>/embed template spy_enemy</kbd><br></bold></summary><p>Enemy espionage finder discord embed template</p><p><strong>Arguments:</strong></p><p><code>[coalition]</code> - [String[GuildCoalition]](arguments#stringguildcoalition)<br>A name for a default or custom Bot coalition<br><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button</p>
 
 ---
 
@@ -50,7 +50,7 @@ See:
 | :books:  Blockader Target & Requests discord embed template |
 |-|
 
-<details><summary><bold><kbd>/embed template unblockade_requests</kbd><br></bold></summary><p>Blockader Target &amp; Requests discord embed template</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention</p>
+<details><summary><bold><kbd>/embed template unblockade_requests</kbd><br></bold></summary><p>Blockader Target &amp; Requests discord embed template</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button</p>
 
 ---
 
@@ -59,7 +59,7 @@ See:
 | :books:  Enemy war targets when you are winning... |
 |-|
 
-<details><summary><bold><kbd>/embed template war_winning</kbd><br></bold></summary><p>Enemy war targets when you are winning<br>Prioritizes down declares<br>To find contestable range, see: strengthTierGraph</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[-d resultsInDm]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/embed template war_winning</kbd><br></bold></summary><p>Enemy war targets when you are winning<br>Prioritizes down declares<br>To find contestable range, see: strengthTierGraph</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button<br><code>[-d resultsInDm]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -68,7 +68,7 @@ See:
 | :books:  Econ panel for members |
 |-|
 
-<details><summary><bold><kbd>/embed template member_econ</kbd><br></bold></summary><p>Econ panel for members</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[-d showDepositsInDms]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/embed template member_econ</kbd><br></bold></summary><p>Econ panel for members</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button<br><code>[-d showDepositsInDms]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -77,7 +77,7 @@ See:
 | :books:  Enemy war targets where a score range is not contestable... |
 |-|
 
-<details><summary><bold><kbd>/embed template war_contested_range</kbd><br></bold></summary><p>Enemy war targets where a score range is not contestable<br>To find contestable range, see: strengthTierGraph</p><p><strong>Arguments:</strong></p><p><code>&lt;greaterOrLess&gt;</code> - [Operation](arguments#operation)<br>If the cutoff is greater or less than the score<br>(Math comparison operation)<br><code>&lt;score&gt;</code> - [double](arguments#double)<br>The score at which the conflict is not contestable<br>(A decimal number)<br><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[-d resultsInDm]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/embed template war_contested_range</kbd><br></bold></summary><p>Enemy war targets where a score range is not contestable<br>To find contestable range, see: strengthTierGraph</p><p><strong>Arguments:</strong></p><p><code>&lt;greaterOrLess&gt;</code> - [MathOperation](arguments#mathoperation)<br>If the cutoff is greater or less than the score<br>(Math comparison operation)<br><code>&lt;score&gt;</code> - [double](arguments#double)<br>The score at which the conflict is not contestable<br>(A decimal number)<br><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button<br><code>[-d resultsInDm]</code> - [boolean](arguments#boolean)</p>
 
 ---
 

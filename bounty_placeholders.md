@@ -121,3 +121,13 @@ The type of bounty
 
 
 ---
+
+## \#toLineString - [String](arguments#String)
+`This command is public`
+
+String of the bounty type and amount
+
+`This command has no arguments`
+
+
+---

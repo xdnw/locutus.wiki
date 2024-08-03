@@ -111,8 +111,10 @@ Id of nation holding this treasure
 
 Get the nations that are in range of this treasure
 
-`This command has no arguments`
+**Arguments:**
 
+`<maxNationScore>` - [double](arguments#double)
+A decimal number
 
 ---
 

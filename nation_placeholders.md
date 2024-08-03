@@ -27,57 +27,52 @@ Use round brackets for arguments `#myFunction(123)`
 
 
 ## \#allianceSeniority - [double](arguments#double)
+`This command is public`
+
 Days since joining the alliance
 
 `This command has no arguments`
 
-
-**Permission:**
-- [Role(MEMBER)](permissions#role)
 
 ---
 
 ## \#allianceSeniorityApplicant - [double](arguments#double)
+`This command is public`
+
 Days since joining the alliance
 
 `This command has no arguments`
 
 
-**Permission:**
-- [Role(MEMBER)](permissions#role)
-
 ---
 
 ## \#allianceSeniorityApplicantMs - [long](arguments#long)
+`This command is public`
+
 Milliseconds since joining the alliance
 
 `This command has no arguments`
 
-
-**Permission:**
-- [Role(MEMBER)](permissions#role)
 
 ---
 
 ## \#allianceSeniorityMs - [long](arguments#long)
+`This command is public`
+
 Milliseconds since joining the alliance
 
 `This command has no arguments`
 
 
-**Permission:**
-- [Role(MEMBER)](permissions#role)
-
 ---
 
 ## \#allianceSeniorityNoneMs - [long](arguments#long)
+`This command is public`
+
 `No description provided`
 
 `This command has no arguments`
 
-
-**Permission:**
-- [Role(MEMBER)](permissions#role)
 
 ---
 
@@ -505,46 +500,42 @@ Decimal ratio of aircraft a nation has out of their maximum (between 0 and 1)
 ---
 
 ## \#getAllTimeDefensiveWars - [int](arguments#int)
+`This command is public`
+
 All time defensive wars involved in
 
 `This command has no arguments`
 
 
-**Permission:**
-- [Role(MEMBER)](permissions#role)
-
 ---
 
 ## \#getAllTimeOffDefWars - [Entry\<Integer,Integer\>](arguments#Entry\<Integer,Integer\>)
+`This command is public`
+
 `No description provided`
 
 `This command has no arguments`
 
 
-**Permission:**
-- [Role(MEMBER)](permissions#role)
-
 ---
 
 ## \#getAllTimeOffensiveWars - [int](arguments#int)
+`This command is public`
+
 All time offensive wars involved in
 
 `This command has no arguments`
 
 
-**Permission:**
-- [Role(MEMBER)](permissions#role)
-
 ---
 
 ## \#getAllTimeWars - [int](arguments#int)
+`This command is public`
+
 All time wars involved in
 
 `This command has no arguments`
 
-
-**Permission:**
-- [Role(MEMBER)](permissions#role)
 
 ---
 
@@ -1653,13 +1644,12 @@ Turns left on the project timer before being able to buy a project
 ---
 
 ## \#getProjects - [Set\<Project\>](arguments#Set\<Project\>)
+`This command is public`
+
 Set of projects this nation has
 
 `This command has no arguments`
 
-
-**Permission:**
-- [Role(MEMBER)](permissions#role)
 
 ---
 
@@ -1939,8 +1929,9 @@ Get resource quantity for this nation
 A whole number
 `[dateEnd]` - [Long](arguments#long)
 `[types]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
-TODO CM REF
+A comma separated list of resource types
 `[filter]` - [Predicate&lt;DBTrade&gt;](arguments#predicatedbtrade)
+TODO CM REF
 
 ---
 
@@ -1955,8 +1946,9 @@ Get resource quantity for this nation
 A whole number
 `[dateEnd]` - [Long](arguments#long)
 `[types]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
-TODO CM REF
+A comma separated list of resource types
 `[filter]` - [Predicate&lt;DBTrade&gt;](arguments#predicatedbtrade)
+TODO CM REF
 `[-n net]` - [boolean](arguments#boolean)
 
 ---
@@ -1972,8 +1964,9 @@ Get resource quantity for this nation
 A whole number
 `[dateEnd]` - [Long](arguments#long)
 `[types]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
-TODO CM REF
+A comma separated list of resource types
 `[filter]` - [Predicate&lt;DBTrade&gt;](arguments#predicatedbtrade)
+TODO CM REF
 
 ---
 
@@ -2026,8 +2019,8 @@ Get units at a specific date
 
 `<unit>` - [MilitaryUnit](arguments#militaryunit)
 Military unit name
-`<date>` - [long](arguments#long)
-A whole number
+`<date>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
 **Permission:**
 - [Role(MILCOM)](permissions#role)
@@ -2350,7 +2343,7 @@ If the nation has the treasure
 ## \#hasUnitBuyToday - [boolean](arguments#boolean)
 `This command is public`
 
-If there is remaining purchase for a unit today
+If a unit was bought today
 
 **Arguments:**
 
@@ -2376,6 +2369,19 @@ Has any bounties placed on them to defeat them in war
 
 `This command has no arguments`
 
+
+---
+
+## \#inactivity_streak - [int](arguments#int)
+`This command is public`
+
+Number of times since this nation's creation that they have been inactive for a specified number of days
+
+**Arguments:**
+
+`<daysInactive>` - [int](arguments#int)
+A whole number
+`<checkPastXDays>` - [long](arguments#long)
 
 ---
 
@@ -2863,6 +2869,26 @@ Sum of all raid bounties placed on them
 
 `This command has no arguments`
 
+
+---
+
+## \#revenue - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+Daily revenue of a nation
+
+**Arguments:**
+
+`[turns]` - [Integer](arguments#integer)
+A whole number
+`[-c no_cities]` - [boolean](arguments#boolean)
+`[-m no_military]` - [boolean](arguments#boolean)
+`[-t no_trade_bonus]` - [boolean](arguments#boolean)
+`[-b no_new_bonus]` - [boolean](arguments#boolean)
+`[-f no_food]` - [boolean](arguments#boolean)
+`[-p no_power]` - [boolean](arguments#boolean)
+`[-r treasure_bonus]` - [Double](arguments#double)
+A decimal number
 
 ---
 

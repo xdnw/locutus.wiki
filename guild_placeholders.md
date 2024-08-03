@@ -26,6 +26,16 @@ Use round brackets for arguments `#myFunction(123)`
 ---
 
 
+## \#getNotifcationChannel - [TextChannel](arguments#TextChannel)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 

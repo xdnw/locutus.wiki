@@ -64,7 +64,7 @@ Pings this role when any member is fully unblockaded and has an escrow balance: 
 | :books:  Blockader Target & Requests discord embed template |
 |-|
 
-<details><summary><bold><kbd>/embed template unblockade_requests</kbd><br></bold></summary><p>Blockader Target &amp; Requests discord embed template</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention</p>
+<details><summary><bold><kbd>/embed template unblockade_requests</kbd><br></bold></summary><p>Blockader Target &amp; Requests discord embed template</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention<br><code>[behavior]</code> - [CommandBehavior](arguments#commandbehavior)<br>The behavior for a command button</p>
 
 ---
 

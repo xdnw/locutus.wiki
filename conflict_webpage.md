@@ -129,7 +129,7 @@ Use `*` for arguments accepting `Set<Conflict>` to specify ALL featured conflict
 | :books:  Delete a conflict from the database... |
 |-|
 
-<details><summary><bold><kbd>/conflict delete</kbd><br></bold></summary><p>Delete a conflict from the database<br>Does not push changes to the website</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>[-f confirm]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict delete</kbd><br></bold></summary><p>Delete a conflict from the database<br>Does not push changes to the website</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - [Conflict](arguments#conflict)<br>The name of a stored conflict between two coalitions<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 
@@ -139,7 +139,7 @@ Use `*` for arguments accepting `Set<Conflict>` to specify ALL featured conflict
 
 ### Start/End date
 
-You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true reinitialize_graphs: true` after changing the start/end date
+You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true` after changing the start/end date
 
 | :books:  Set the start date for a conflict... |
 |-|
@@ -161,7 +161,7 @@ You may need to run `/conflict sync website conflicts:  upload_graph: true reini
 
 ### Add/Remove Alliance from a conflict
 
-You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true reinitialize_graphs: true` after changing the belligerents
+You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true` after changing the belligerents
 
 | :books:  Add a set of alliances to a conflict... |
 |-|
@@ -185,7 +185,7 @@ You may need to run `/conflict sync website conflicts:  upload_graph: true reini
 
 Use `-1` for the start/end date to match the conflict start/end date
 
-You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true reinitialize_graphs: true` after changing the start/end date
+You may need to run `/conflict sync website conflicts:  upload_graph: true reinitialize_wars: true` after changing the start/end date
 
 `/conflict edit start conflict: <conflict> time: <time> alliance: <alliance>`
 
@@ -315,10 +315,10 @@ These conflicts as well as user generated conflicts can be purged in bulk
 
 </details>
 
-| :books:  Purge permenent conflicts that aren't in the database |
+| :books:  Purge permenent conflicts on the website that aren't in the database |
 |-|
 
-<details><summary><bold><kbd>/conflict purge user_generated</kbd><br></bold></summary><p>Purge permenent conflicts that aren&apos;t in the database</p><p><strong>Arguments:</strong></p><p><code>&lt;olderThan&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/conflict purge user_generated</kbd><br></bold></summary><p>Purge permenent conflicts on the website that aren&apos;t in the database</p><p><strong>Arguments:</strong></p><p><code>&lt;olderThan&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
 
 ---
 

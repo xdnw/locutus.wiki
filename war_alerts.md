@@ -162,10 +162,10 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 
 ## Enemy Leaving Beige Alerts
 
-| :books:  The #channel to receive alerts when an enemy nation leaves beige |
+| :books:  The #channel to receive alerts when an enemy nation leaves beige... |
 |-|
 
-<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts when an enemy nation leaves beige</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention</p>
+<details><summary><bold><kbd>/settings_beige_alerts enemy_alert_channel</kbd><br></bold></summary><p>The #channel to receive alerts when an enemy nation leaves beige<br>Requirements for receiving alerts:<br>- Must have the <code>BEIGE_ALERT</code> or <code>ENEMY_ALERT_OFFLINE</code> role<br>- Be in range (score)<br>- active in the past 24h- Have a free offensive war slot<br>- Have at least 70% of the target&apos;s military<br>- Are online, away, or DND on discord, or have the <code>ENEMY_ALERT_OFFLINE</code> role</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - [MessageChannel](arguments#messagechannel)<br>A discord channel name or mention</p>
 
 ---
 
@@ -189,7 +189,11 @@ See: [Locutus/Wiki/blockade_tools](../wiki/blockade_tools)
 
 </details>
 
-To opt out of enemy alerts:
+#### Roles
+
+`/role setalias locutusrole: BEIGE_ALERT discordrole: @member`
+
+#### Opt out of enemy alerts:
 
 `/alerts enemy optout`
 
@@ -210,6 +214,15 @@ To opt out of enemy alerts:
 |-|
 
 <details><summary><bold><kbd>/alerts beige beigealertoptout</kbd><br></bold></summary><p>Opt out of beige alerts</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
+
+| :books:  View and test that the current automatic beige alert settings allow for notification |
+|-|
+
+<details><summary><bold><kbd>/alerts beige test_auto</kbd><br></bold></summary><p>View and test that the current automatic beige alert settings allow for notification</p><p><code>This command has no arguments</code></p>
 
 ---
 

@@ -119,6 +119,7 @@ Here is a list of all the roles:
 - `GROUND_MILITARIZE_ALERT`  | requires setting `AA_GROUND_UNIT_ALERTS` - Role to receive pings when alliances militarize
 - `AI_COMMAND_ACCESS`  - Access to AI commands on the discord server
 - `ESPIONAGE_ALERTS`  | requires setting `DEFENSE_WAR_CHANNEL` - Role to receive pings when an alliance member gets spied
+- `ENEMY_ALERT_OFFLINE`  | requires setting `BEIGE_ALERT_CHANNEL` - Able to receive enemy alerts when offline or invisible on discord (unless opt out, or player setting overrides)
 
 
 # Remove a role alias
