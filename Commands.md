@@ -890,7 +890,7 @@ Alliance that sent the treaty
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
 
 ---
 
@@ -941,7 +941,7 @@ A single line of text
 
 **Permission:**
 - [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+- [Role(alliance, FOREIGN_AFFAIRS)](permissions#role)
 
 ---
 
@@ -6386,7 +6386,7 @@ __Resource Amounts:__
 > (A comma separated list of resources and their amounts)
 
 **Permission:**
-- [Role(MEMBER/ECON/ECON_STAFF, any, alliance)](permissions#role)
+- [Role(alliance, MEMBER/ECON/ECON_STAFF, any)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 - [IsAlliance](permissions#isalliance)
 
@@ -12277,7 +12277,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -12300,7 +12300,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -12320,7 +12320,7 @@ The offer id you want to delete
 (A whole number)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -12334,7 +12334,7 @@ The id of a trade offer
 (A whole number)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -12345,7 +12345,7 @@ List the bot trade offers you have on discord
 
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -12379,7 +12379,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -12402,7 +12402,7 @@ Sort the offers by the lowest maximum offer price
 Comparison prices for resources are converted to weekly average cash equivalent
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 
 ---
 
@@ -12437,7 +12437,7 @@ The equivalent price per unit you will accept for each resource
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(MEMBER, guild: 672217848311054346)](permissions#role)
+- [Role(guild: 672217848311054346, MEMBER)](permissions#role)
 - [HasOffshore()](permissions#hasoffshore)
 
 ---
@@ -12626,7 +12626,7 @@ Defaults to never
 Universally Unique IDentifier
 
 **Permission:**
-- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
+- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
 
 ---
 
@@ -12761,7 +12761,7 @@ Skip checking receiver activity, blockade, VM etc.
 `[-f force]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(ECON_WITHDRAW_SELF/ECON, any, alliance)](permissions#role)
+- [Role(alliance, ECON_WITHDRAW_SELF/ECON, any)](permissions#role)
 - [IsAlliance](permissions#isalliance)
 
 ---

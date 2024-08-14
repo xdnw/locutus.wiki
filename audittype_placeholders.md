@@ -30,7 +30,7 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 - `(#myFunction<(#myOtherFunction+5)`
 
 
-## Operators
+### Operators
 - TERNARY: `?`
 - GREATER_EQUAL: `>=`
 - GREATER: `>`

@@ -30,7 +30,7 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 - `(#myFunction<(#myOtherFunction+5)`
 
 
-## Operators
+### Operators
 - TERNARY: `?`
 - GREATER_EQUAL: `>=`
 - GREATER: `>`
@@ -144,10 +144,8 @@ Id of nation holding this treasure
 
 Get the nations that are in range of this treasure
 
-**Arguments:**
+`This command has no arguments`
 
-`<maxNationScore>` - [double](arguments#double)
-A decimal number
 
 ---
 
