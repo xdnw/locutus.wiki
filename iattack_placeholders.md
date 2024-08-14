@@ -55,6 +55,7 @@ Example: `Borg`
 Example: `AA:Rose`
 - `*`: All wars
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `id`, `war_id`, `nation`, `leader`, `alliance`
 

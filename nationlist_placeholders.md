@@ -45,7 +45,9 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 - POWER: `^`
 
 ### nationlist Selectors
-- `*`: A single list with all nations- `~`: A set of nation lists for each coalition in the server- `coalition:COALITION_NAME`: A single list with the nations in the coalition
+- `*`: A single list with all nations
+- `~`: A set of nation lists for each coalition in the server
+- `coalition:COALITION_NAME`: A single list with the nations in the coalition
 Example: `coalition:allies`
 - `NATION`: Nation name, id, leader, url, user id or mention (see nation type)
 Example: `Borg`

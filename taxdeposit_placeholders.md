@@ -55,6 +55,7 @@ Example: `Borg`
 Example: `AA:Rose`
 - `*`: All tax records with the guild
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `id`, `tax_id`, `nation`
 

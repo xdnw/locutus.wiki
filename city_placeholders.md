@@ -53,6 +53,7 @@ Example: `/city/id=12345`
 Example: `Borg`
 - `*`: All cities
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `city`, `cities`
 

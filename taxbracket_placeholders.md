@@ -51,6 +51,7 @@ Example: `tx_id=12345`
 Example: `AA:Rose`
 - `*`: All tax brackets in this guilds alliances, else all tax brackets
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `id`
 

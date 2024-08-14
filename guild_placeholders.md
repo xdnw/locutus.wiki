@@ -45,8 +45,9 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 - POWER: `^`
 
 ### guild Selectors
-- `*`: All shared guilds- `GUILD`: Guild ID
+- `GUILD`: Guild ID
 Example: `123456789012345678`
+- `*`: All shared guilds
 
 
 ### Sheet Columns

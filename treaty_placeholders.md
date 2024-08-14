@@ -53,6 +53,7 @@ Example: `Rose>Eclipse`
 Example: `Rose<Eclipse`
 - `*`: All treaties
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `treaty`
 

@@ -51,6 +51,7 @@ Example: `1234`
 Example: `189573`
 - `*`: All bans
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `bans`
 

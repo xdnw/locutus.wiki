@@ -59,6 +59,7 @@ Example: `Borg`
 Example: `AA:Rose`
 - `*`: All shared users
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `user`
 

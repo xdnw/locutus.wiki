@@ -48,15 +48,15 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 - `nation:NATION_NAME`: A qualified nation name
 Example: `nation:Borg`
 - `leader:NATION_NAME`: A qualified leader name
-Example: `nation:Borg`
+Example: `leader:Borg`
 - `aa:ALLIANCE_NAME`: A qualified alliance name
 Example: `aa:Rose`
 - `alliance:ALLIANCE_NAME`: A qualified alliance name
 Example: `alliance:Eclipse`
-- `https://politicsandwar.com/nation/id=NATION_ID`: A nation id
-Example: `6`
-- `https://politicsandwar.com/alliance/id=ALLIANCE_ID`: An alliance id
-Example: `790`
+- `nation/id=NATION_ID`: A nation url
+Example: `nation/id=6`
+- `alliance/id=ALLIANCE_ID`: An alliance url
+Example: `alliance/id=790`
 - `coalition:COALITION`: A qualified coalition name
 Example: `coalition:allies`
 - `~COALITION`: A coalition name
@@ -82,6 +82,7 @@ Example: `https://politicsandwar.com/index.php?id=15&tax_id=1234`
 - `TAX_ID`: A tax bracket id or url
 Example: `tax_id=1234`
 - `*`: All nations
+
 
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `nation`, `leader`

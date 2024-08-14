@@ -51,6 +51,7 @@ Example: `12345`
 Example: `Duck Hunt`
 - `*`: All public conflicts
 
+
 ### Sheet Columns
 A google sheet url with one of the following columns is accepted: `conflict`
 
