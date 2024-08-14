@@ -1,6 +1,6 @@
-These functions can be used as PLACEHOLDERS and FILTERS.
+This page contains a list of functions that can be used as PLACEHOLDERS and FILTERS
 
-## Argument info
+### About Arguments
 Some functions here may accept an argument. The brackets imply argument type, you do NOT include them when using the function.
  - `<arg>` - A required parameter
  - `[arg]` - An optional parameter
@@ -8,7 +8,7 @@ Some functions here may accept an argument. The brackets imply argument type, yo
  - `<arg=value>` - Default or suggested value
  - `[-f flag]` - A optional command argument flag
 
-## About Placeholders
+### About Placeholders
 Placeholders in a text, such as in a spreadsheet or message, are replaced with actual values.
 
 #### Examples:
@@ -18,7 +18,7 @@ Placeholders in a text, such as in a spreadsheet or message, are replaced with a
 - `({conditional}?{ifTrue}:{ifFalse})`
 - `9-({numericalFunction}+5)*3`
 
-## About filters
+### About filters
 Filters are used to modify a selection. i.e. When you are choosing which things to act upon or display, you use filters to narrow down the selection to ones that meet a certain requirement.
 When the return type is a string, the filter can be compared using regex to the value.
 When the return type is boolean (true/false), it will be resolved to either 1 or 0
@@ -30,8 +30,8 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 - `(#myFunction<(#myOtherFunction+5)`
 
 
-## Selectors
-TERNARY: `?`
+## Operators
+- TERNARY: `?`
 - GREATER_EQUAL: `>=`
 - GREATER: `>`
 - LESS_EQUAL: `<=`
@@ -44,13 +44,14 @@ TERNARY: `?`
 - DIVIDE: `/`
 - POWER: `^`
 
-## Selectors
+### project Selectors
 - `PROJECT`: One of the entity values
 Example: `ADVANCED_URBAN_PLANNING`, `ARMS_STOCKPILE`, `BAUXITEWORKS`, `CENTER_FOR_CIVIL_ENGINEERING`, `URBAN_PLANNING`, `EMERGENCY_GASOLINE_RESERVE`, `INTELLIGENCE_AGENCY`, `INTERNATIONAL_TRADE_CENTER`, `IRON_DOME`, `IRON_WORKS`, `MASS_IRRIGATION`, `MISSILE_LAUNCH_PAD`, `MOON_LANDING`, `NUCLEAR_RESEARCH_FACILITY`, `PROPAGANDA_BUREAU`, `SPACE_PROGRAM`, `SPY_SATELLITE`, `URANIUM_ENRICHMENT_PROGRAM`, `VITAL_DEFENSE_SYSTEM`, `RECYCLING_INITIATIVE`, `PIRATE_ECONOMY`, `GREEN_TECHNOLOGIES`, `TELECOMMUNICATIONS_SATELLITE`, `ADVANCED_ENGINEERING_CORPS`, `ARABLE_LAND_AGENCY`, `CLINICAL_RESEARCH_CENTER`, `SPECIALIZED_POLICE_TRAINING_PROGRAM`, `RESEARCH_AND_DEVELOPMENT_CENTER`, `ACTIVITY_CENTER`, `GOVERNMENT_SUPPORT_AGENCY`, `METROPOLITAN_PLANNING`, `MILITARY_SALVAGE`, `FALLOUT_SHELTER`, `BUREAU_OF_DOMESTIC_AFFAIRS`, `ADVANCED_PIRATE_ECONOMY`, `MARS_LANDING`, `SURVEILLANCE_NETWORK`, `GUIDING_SATELLITE`, `NUCLEAR_LAUNCH_FACILITY`
 
 
-## Sheet Columns
-A google sheet url with one of the following columns is accepted:- `project`
+### Sheet Columns
+A google sheet url with one of the following columns is accepted: `project`
+
 ---
 
 # Placeholders
