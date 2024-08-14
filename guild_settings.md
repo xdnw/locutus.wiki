@@ -5,7 +5,7 @@ This page lists all the settings that can be set on a guild.
 | :books:  Configure any alliance or guild settings |
 |-|
 
-<details><summary><bold><kbd>/settings info</kbd><br></bold></summary><p>Configure any alliance or guild settings</p><p><strong>Arguments:</strong></p><p><code>[key]</code> - [GuildSetting](arguments#guildsetting)<br>The setting to change or view<br>(Bot guild settings)<br><code>[value]</code> - [String[TextArea]](arguments#stringtextarea)<br>The value to set the setting to<br>(A single line of text)<br><code>[-a listAll]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/settings info</kbd><br></bold></summary><p>Configure any alliance or guild settings</p><p><strong>Arguments:</strong></p><p><code>[key]</code> - <a href="arguments#guildsetting">GuildSetting</a><br />The setting to change or view<br />(Bot guild settings)<br /><code>[value]</code> - <a href="arguments#stringtextarea">String[TextArea]</a><br />The value to set the setting to<br />(A single line of text)<br /><code>[-a listAll]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -16,7 +16,7 @@ To delete a setting
 | :books:  Delete an alliance or guild setting |
 |-|
 
-<details><summary><bold><kbd>/settings delete</kbd><br></bold></summary><p>Delete an alliance or guild setting</p><p><strong>Arguments:</strong></p><p><code>&lt;key&gt;</code> - [GuildSetting](arguments#guildsetting)<br>Bot guild settings</p>
+<details><summary><bold><kbd>/settings delete</kbd><br></bold></summary><p>Delete an alliance or guild setting</p><p><strong>Arguments:</strong></p><p><code>&lt;key&gt;</code> - <a href="arguments#guildsetting">GuildSetting</a><br />Bot guild settings</p>
 
 ---
 

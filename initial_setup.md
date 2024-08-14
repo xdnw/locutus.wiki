@@ -19,7 +19,7 @@ This allows you to use nation related commands.
 
 `/register`
 
-<details><summary><bold><kbd>/register</kbd><br></bold></summary><p>Register your discord user with your Politics And War nation.</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url</p>
+<details><summary><bold><kbd>/register</kbd><br></bold></summary><p>Register your discord user with your Politics And War nation.</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url</p>
 
 ---
 
@@ -44,7 +44,7 @@ Your alliance id
 The bot uses discord roles to manage notifications and access to commands
 You must register these discord roles using
 
-<details><summary><bold><kbd>/role setalias</kbd><br></bold></summary><p>Set the discord roles the bot uses for command permissions</p><p><strong>Arguments:</strong></p><p><code>[locutusRole]</code> - [Roles](arguments#roles)<br>A discord role name, mention or id<br><code>[discordRole]</code> - [Role](arguments#role)<br>A discord role name or mention<br><code>[alliance]</code> - [DBAlliance](arguments#dballiance)<br>If the role mapping is only for a specific alliance (WIP)<br>(An alliance name id or url)<br><code>[-r removeRole]</code> - [boolean](arguments#boolean)<br>Remove the existing mapping instead of setting it</p>
+<details><summary><bold><kbd>/role setalias</kbd><br></bold></summary><p>Set the discord roles the bot uses for command permissions</p><p><strong>Arguments:</strong></p><p><code>[locutusRole]</code> - <a href="arguments#roles">Roles</a><br />A discord role name, mention or id<br /><code>[discordRole]</code> - <a href="arguments#role">Role</a><br />A discord role name or mention<br /><code>[alliance]</code> - <a href="arguments#dballiance">DBAlliance</a><br />If the role mapping is only for a specific alliance (WIP)<br />(An alliance name id or url)<br /><code>[-r removeRole]</code> - <a href="arguments#boolean">boolean</a><br />Remove the existing mapping instead of setting it</p>
 
 ---
 

@@ -1097,31 +1097,32 @@ Options:
 - **UNKNOWN**
 ---
 ## Predicate\<[AttackType](#AttackType)\>
-TODO CM REF
+A war attack type
 
 `No examples provided`
 
 ---
 ## Predicate\<[AuditType](#AuditType)\>
-TODO CM REF
+A bot audit type for a nation
 
 `No examples provided`
 
 ---
 ## Predicate\<[Building](#Building)\>
-TODO CM REF
+A city building type
 
 `No examples provided`
 
 ---
 ## Predicate\<[Conflict](#Conflict)\>
-TODO CM REF
+Public and registered alliance conflicts added to the bot
+Unlisted conflicts are not supported by conflict selectors
 
 `No examples provided`
 
 ---
 ## Predicate\<[Continent](#Continent)\>
-TODO CM REF
+One of the game continents
 
 `No examples provided`
 
@@ -1133,19 +1134,19 @@ TODO CM REF
 
 ---
 ## Predicate\<[DBBan](#DBBan)\>
-TODO CM REF
+A game ban
 
 `No examples provided`
 
 ---
 ## Predicate\<[DBBounty](#DBBounty)\>
-TODO CM REF
+A bounty
 
 `No examples provided`
 
 ---
 ## Predicate\<[DBCity](#DBCity)\>
-TODO CM REF
+A city
 
 `No examples provided`
 
@@ -1157,13 +1158,13 @@ TODO CM REF
 
 ---
 ## Predicate\<[DBTrade](#DBTrade)\>
-TODO CM REF
+A completed trade
 
 `No examples provided`
 
 ---
 ## Predicate\<[DBTreasure](#DBTreasure)\>
-TODO CM REF
+A treasure
 
 `No examples provided`
 
@@ -1175,13 +1176,13 @@ TODO CM REF
 
 ---
 ## Predicate\<[GuildDB](#GuildDB)\>
-TODO CM Ref
+A discord guild
 
 `No examples provided`
 
 ---
 ## Predicate\<[GuildSetting](#GuildSetting)\>
-TODO CM REF
+A bot setting in a guild
 
 `No examples provided`
 
@@ -1193,73 +1194,73 @@ TODO CM REF
 
 ---
 ## Predicate\<[MilitaryUnit](#MilitaryUnit)\>
-TODO CM REF
+A military unit type
 
 `No examples provided`
 
 ---
 ## Predicate\<[NationColor](#NationColor)\>
-TODO CM REF
+A nation color
 
 `No examples provided`
 
 ---
 ## Predicate\<[NationList](#NationList)\>
-TODO CM REF
+One or more groups of nations
 
 `No examples provided`
 
 ---
 ## Predicate\<[NationOrAlliance](#NationOrAlliance)\>
-TODO
+A nation or alliance
 
 `No examples provided`
 
 ---
 ## Predicate\<[Project](#Project)\>
-TODO CM REF
+A project
 
 `No examples provided`
 
 ---
 ## Predicate\<[ResourceType](#ResourceType)\>
-TODO CM REF
+A game resource
 
 `No examples provided`
 
 ---
 ## Predicate\<[TaxBracket](#TaxBracket)\>
-TODO CM REF
+A tax bracket
 
 `No examples provided`
 
 ---
 ## Predicate\<[TaxDeposit](#TaxDeposit)\>
-TODO CM REF
+A tax record
 
 `No examples provided`
 
 ---
 ## Predicate\<[Transaction2](#Transaction2)\>
-TODO CM REF
+A bank transaction
 
 `No examples provided`
 
 ---
 ## Predicate\<[Treaty](#Treaty)\>
-TODO CM REF
+A treaty between two alliances
 
 `No examples provided`
 
 ---
 ## Predicate\<[TreatyType](#TreatyType)\>
-TODO CM REF
+A treaty type
 
 `No examples provided`
 
 ---
 ## Predicate\<[UserWrapper](#UserWrapper)\>
-TODO CM REF
+A discord user
 
 `No examples provided`
 
@@ -1469,19 +1470,19 @@ Examples:
 - Cataclysm,790
 ---
 ## Set\<[DBBan](#DBBan)\>
-TODO CM REF
+A game ban
 
 `No examples provided`
 
 ---
 ## Set\<[DBBounty](#DBBounty)\>
-TODO CM REF
+A bounty
 
 `No examples provided`
 
 ---
 ## Set\<[DBCity](#DBCity)\>
-TODO CM REF
+A city
 
 `No examples provided`
 
@@ -1493,19 +1494,19 @@ Examples:
 - borg,AA:Cataclysm,#position>1
 ---
 ## Set\<[DBTrade](#DBTrade)\>
-TODO CM REF
+A completed trade
 
 `No examples provided`
 
 ---
 ## Set\<[DBTreasure](#DBTreasure)\>
-TODO CM REF
+A treasure
 
 `No examples provided`
 
 ---
 ## Set\<[DBWar](#DBWar)\>
-TODO CM REF
+A war
 
 `No examples provided`
 
@@ -1535,19 +1536,19 @@ A comma separated list of embedding types
 
 ---
 ## Set\<[GuildDB](#GuildDB)\>
-TODO CM Ref
+A discord guild
 
 `No examples provided`
 
 ---
 ## Set\<[GuildSetting](#GuildSetting)\>
-TODO CM REF
+A bot setting in a guild
 
 `No examples provided`
 
 ---
 ## Set\<[IAttack](#IAttack)\>
-TODO CM REF
+An attack in a war
 
 `No examples provided`
 
@@ -1584,13 +1585,13 @@ Examples:
 - score,soldiers
 ---
 ## Set\<[NationColor](#NationColor)\>
-TODO CM REF
+A nation color
 
 `No examples provided`
 
 ---
 ## Set\<[NationList](#NationList)\>
-TODO CM REF
+One or more groups of nations
 
 `No examples provided`
 
@@ -1685,37 +1686,37 @@ A comma separated list of attack success types
 
 ---
 ## Set\<[TaxBracket](#TaxBracket)\>
-TODO CM REF
+A tax bracket
 
 `No examples provided`
 
 ---
 ## Set\<[TaxDeposit](#TaxDeposit)\>
-TODO CM REF
+A tax record
 
 `No examples provided`
 
 ---
 ## Set\<[Transaction2](#Transaction2)\>
-TODO CM REF
+A bank transaction
 
 `No examples provided`
 
 ---
 ## Set\<[Treaty](#Treaty)\>
-TODO CM REF
+A treaty between two alliances
 
 `No examples provided`
 
 ---
 ## Set\<[TreatyType](#TreatyType)\>
-TODO CM REF
+A treaty type
 
 `No examples provided`
 
 ---
 ## Set\<[UserWrapper](#UserWrapper)\>
-TODO CM REF
+A discord user
 
 `No examples provided`
 
@@ -1797,6 +1798,8 @@ Options:
 - **INACTIVITY_STREAK**
 - **SETTINGS_SERVERS**
 - **PURCHASE_BULK**
+- **ACTIVITY_SHEET_DAY**
+- **ACTIVITY_SHEET_TURN**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild
@@ -1925,61 +1928,63 @@ Options:
 - **EXTENSION**
 ---
 ## TypedFunction\<[AttackType](#AttackType),[Double](#Double)\>
-TODO CM REF
+A war attack type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[AttackType](#AttackType),[String](#String)\>
-TODO CM REF
+A war attack type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[AuditType](#AuditType),[Double](#Double)\>
-TODO CM REF
+A bot audit type for a nation
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[AuditType](#AuditType),[String](#String)\>
-TODO CM REF
+A bot audit type for a nation
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Building](#Building),[Double](#Double)\>
-TODO CM REF
+A city building type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Building](#Building),[String](#String)\>
-TODO CM REF
+A city building type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Conflict](#Conflict),[Double](#Double)\>
-TODO CM REF
+Public and registered alliance conflicts added to the bot
+Unlisted conflicts are not supported by conflict selectors
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Conflict](#Conflict),[String](#String)\>
-TODO CM REF
+Public and registered alliance conflicts added to the bot
+Unlisted conflicts are not supported by conflict selectors
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Continent](#Continent),[Double](#Double)\>
-TODO CM REF
+One of the game continents
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Continent](#Continent),[String](#String)\>
-TODO CM REF
+One of the game continents
 
 `No examples provided`
 
@@ -1997,37 +2002,37 @@ TODO CM REF
 
 ---
 ## TypedFunction\<[DBBan](#DBBan),[Double](#Double)\>
-TODO CM REF
+A game ban
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBBan](#DBBan),[String](#String)\>
-TODO CM REF
+A game ban
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBBounty](#DBBounty),[Double](#Double)\>
-TODO CM REF
+A bounty
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBBounty](#DBBounty),[String](#String)\>
-TODO CM REF
+A bounty
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBCity](#DBCity),[Double](#Double)\>
-TODO CM REF
+A city
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBCity](#DBCity),[String](#String)\>
-TODO CM REF
+A city
 
 `No examples provided`
 
@@ -2045,217 +2050,217 @@ TODO CM REF
 
 ---
 ## TypedFunction\<[DBTrade](#DBTrade),[Double](#Double)\>
-TODO CM REF
+A completed trade
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBTrade](#DBTrade),[String](#String)\>
-TODO CM REF
+A completed trade
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBTreasure](#DBTreasure),[Double](#Double)\>
-TODO CM REF
+A treasure
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBTreasure](#DBTreasure),[String](#String)\>
-TODO CM REF
+A treasure
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBWar](#DBWar),[Double](#Double)\>
-TODO CM REF
+A war
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[DBWar](#DBWar),[String](#String)\>
-TODO CM REF
+A war
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[GuildDB](#GuildDB),[Double](#Double)\>
-TODO CM Ref
+A discord guild
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[GuildDB](#GuildDB),[String](#String)\>
-TODO CM Ref
+A discord guild
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[GuildSetting](#GuildSetting),[Double](#Double)\>
-TODO CM REF
+A bot setting in a guild
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[GuildSetting](#GuildSetting),[String](#String)\>
-TODO CM REF
+A bot setting in a guild
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[IAttack](#IAttack),[Double](#Double)\>
-TODO CM REF
+An attack in a war
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[IAttack](#IAttack),[String](#String)\>
-TODO CM REF
+An attack in a war
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[MilitaryUnit](#MilitaryUnit),[Double](#Double)\>
-TODO CM REF
+A military unit type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[MilitaryUnit](#MilitaryUnit),[String](#String)\>
-TODO CM REF
+A military unit type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[NationColor](#NationColor),[Double](#Double)\>
-TODO CM REF
+A nation color
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[NationColor](#NationColor),[String](#String)\>
-TODO CM REF
+A nation color
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[NationList](#NationList),[Double](#Double)\>
-TODO CM REF
+One or more groups of nations
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[NationList](#NationList),[String](#String)\>
-TODO CM REF
+One or more groups of nations
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[NationOrAlliance](#NationOrAlliance),[Double](#Double)\>
-TODO
+A nation or alliance
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[NationOrAlliance](#NationOrAlliance),[String](#String)\>
-TODO
+A nation or alliance
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Project](#Project),[Double](#Double)\>
-TODO CM REF
+A project
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Project](#Project),[String](#String)\>
-TODO CM REF
+A project
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[ResourceType](#ResourceType),[Double](#Double)\>
-TODO CM REF
+A game resource
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[ResourceType](#ResourceType),[String](#String)\>
-TODO CM REF
+A game resource
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[TaxBracket](#TaxBracket),[Double](#Double)\>
-TODO CM REF
+A tax bracket
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[TaxBracket](#TaxBracket),[String](#String)\>
-TODO CM REF
+A tax bracket
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[TaxDeposit](#TaxDeposit),[Double](#Double)\>
-TODO CM REF
+A tax record
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[TaxDeposit](#TaxDeposit),[String](#String)\>
-TODO CM REF
+A tax record
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Transaction2](#Transaction2),[Double](#Double)\>
-TODO CM REF
+A bank transaction
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Transaction2](#Transaction2),[String](#String)\>
-TODO CM REF
+A bank transaction
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Treaty](#Treaty),[Double](#Double)\>
-TODO CM REF
+A treaty between two alliances
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[Treaty](#Treaty),[String](#String)\>
-TODO CM REF
+A treaty between two alliances
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[TreatyType](#TreatyType),[Double](#Double)\>
-TODO CM REF
+A treaty type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[TreatyType](#TreatyType),[String](#String)\>
-TODO CM REF
+A treaty type
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[UserWrapper](#UserWrapper),[Double](#Double)\>
-TODO CM REF
+A discord user
 
 `No examples provided`
 
 ---
 ## TypedFunction\<[UserWrapper](#UserWrapper),[String](#String)\>
-TODO CM REF
+A discord user
 
 `No examples provided`
 

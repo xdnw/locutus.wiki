@@ -14,7 +14,7 @@ See first:[Locutus/Wiki/deposits](../wiki/deposits)
 | :books:  Check the flow for a specific transaction note, showing the net by internal addbalance, withdrawals, and deposits |
 |-|
 
-<details><summary><bold><kbd>/deposits flows</kbd><br></bold></summary><p>Check the flow for a specific transaction note, showing the net by internal addbalance, withdrawals, and deposits</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>&lt;note&gt;</code> - [DepositType](arguments#deposittype)<br>A note to use for a bank transfer</p>
+<details><summary><bold><kbd>/deposits flows</kbd><br></bold></summary><p>Check the flow for a specific transaction note, showing the net by internal addbalance, withdrawals, and deposits</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;note&gt;</code> - <a href="arguments#deposittype">DepositType</a><br />A note to use for a bank transfer</p>
 
 ---
 
@@ -47,7 +47,7 @@ Use a negative amount to subtract, and positive to add.
 | :books:  Shift the transfer note notegory flows for a nation.... |
 |-|
 
-<details><summary><bold><kbd>/deposits shiftflow</kbd><br></bold></summary><p>Shift the transfer note notegory flows for a nation.<br>For adjusting whether amounts are internal, withdrawn or deposited.<br>Does not change overall or note balance unless it is shifted to <code>#ignore</code></p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>&lt;noteFrom&gt;</code> - [DepositType](arguments#deposittype)<br>A note to use for a bank transfer<br><code>&lt;flowType&gt;</code> - [FlowType](arguments#flowtype)<br>Bank transaction flow type (internal, withdrawal, depost)<br><code>&lt;amount&gt;</code> - [Map](arguments#mapresourcetype-double)<br>A comma separated list of resources and their amounts<br><code>[noteTo]</code> - [DepositType](arguments#deposittype)<br><code>[-a alliance]</code> - [DBAlliance](arguments#dballiance)<br>An alliance name id or url<br><code>[-f force]</code> - [boolean](arguments#boolean)</p>
+<details><summary><bold><kbd>/deposits shiftflow</kbd><br></bold></summary><p>Shift the transfer note notegory flows for a nation.<br />For adjusting whether amounts are internal, withdrawn or deposited.<br />Does not change overall or note balance unless it is shifted to <code>#ignore</code></p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;noteFrom&gt;</code> - <a href="arguments#deposittype">DepositType</a><br />A note to use for a bank transfer<br /><code>&lt;flowType&gt;</code> - <a href="arguments#flowtype">FlowType</a><br />Bank transaction flow type (internal, withdrawal, depost)<br /><code>&lt;amount&gt;</code> - <a href="arguments#mapresourcetype-double">Map&lt;ResourceType, Double&gt;</a><br />A comma separated list of resources and their amounts<br /><code>[noteTo]</code> - <a href="arguments#deposittype">DepositType</a><br /><code>[-a alliance]</code> - <a href="arguments#dballiance">DBAlliance</a><br />An alliance name id or url<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -62,7 +62,7 @@ Use the command to show the net money trades for a nation, categorized by receiv
 | :books:  View an accumulation of all the net money trades a nation made, grouped by nation... |
 |-|
 
-<details><summary><bold><kbd>/trade moneytrades</kbd><br></bold></summary><p>View an accumulation of all the net money trades a nation made, grouped by nation<br>Money trades are selling resources for close to $0 or buying for very large money amounts</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - [DBNation](arguments#dbnation)<br>nation id, name or url<br><code>&lt;time&gt;</code> - [long[Timestamp]](arguments#longtimestamp)<br>Date to start from<br>(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br><code>[-f forceUpdate]</code> - [boolean](arguments#boolean)<br><code>[-a addBalance]</code> - [boolean](arguments#boolean)<br>Return a deposits add command for each grouping</p>
+<details><summary><bold><kbd>/trade moneytrades</kbd><br></bold></summary><p>View an accumulation of all the net money trades a nation made, grouped by nation<br />Money trades are selling resources for close to $0 or buying for very large money amounts</p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;time&gt;</code> - <a href="arguments#longtimestamp">long[Timestamp]</a><br />Date to start from<br />(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br /><code>[-f forceUpdate]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-a addBalance]</code> - <a href="arguments#boolean">boolean</a><br />Return a deposits add command for each grouping</p>
 
 ---
 

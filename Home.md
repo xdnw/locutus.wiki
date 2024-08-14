@@ -2,11 +2,11 @@
 
 <details><summary>Command Syntax</summary><ul><li><code>&lt;arg&gt;</code> - A required parameter</li><li><code>[arg]</code> - An optional parameter</li><li><code>&lt;arg1|arg2&gt;</code> - Multiple parameters options</li><li><code>&lt;arg=value&gt;</code> - Default or suggested value</li><li><code>[-f flag]</code> - A optional command argument flag</li></ul></details>
 
-<details><summary>Using the help commands</summary><p>Show the description, usage information and permissions for a command</p><p><code>/help command</code></p><hr/><p>Locate a command you are looking for.<br>Use keywords for relevant results, or ask a question.</p><p><code>/help find_command</code></p><hr/><p>Locate a nation placeholder you are looking for.<br>Use keywords for relevant results, or ask a question.</p><p><code>/help find_nation_placeholder</code></p><hr/><p>Show the description, usage information and permissions for a nation placeholder</p><p><code>/help nation_placeholder</code></p></details>
+<details><summary>Using the help commands</summary><p>Show the description, usage information and permissions for a command</p><p><code>/help command</code></p><hr /><p>Locate a command you are looking for.<br />Use keywords for relevant results, or ask a question.</p><p><code>/help find_command</code></p><hr /><p>Locate a nation placeholder you are looking for.<br />Use keywords for relevant results, or ask a question.</p><p><code>/help find_nation_placeholder</code></p><hr /><p>Show the description, usage information and permissions for a nation placeholder</p><p><code>/help nation_placeholder</code></p></details>
 
-<details><summary>List available settings</summary><p><code>/settings info</code></p><hr/><p>Locate a setting you are looking for.<br>Use keywords for relevant results, or ask a question.</p><p><code>/help find_setting</code></p></details>
+<details><summary>List available settings</summary><p><code>/settings info</code></p><hr /><p>Locate a setting you are looking for.<br />Use keywords for relevant results, or ask a question.</p><p><code>/help find_setting</code></p></details>
 
-<details><summary>List ALL settings</summary><p><code>/settings info listall: true</code></p></details>
+<details><summary>List ALL settings</summary><code>/settings info listall: true</code></details>
 
 <details><summary>View a setting</summary><p>For example, the <code>ALLIANCE_ID</code> setting</p><p><code>/settings info key: ALLIANCE_ID</code></p></details>
 
