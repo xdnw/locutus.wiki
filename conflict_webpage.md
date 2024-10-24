@@ -20,7 +20,7 @@ For fine grained war stats, please use other bot commands
 | :books:  View a conflict's configured information |
 |-|
 
-<details><summary><bold><kbd>/conflict info</kbd><br></bold></summary><p>View a conflict's configured information</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - <a href="arguments#conflict">Conflict</a><br />The name of a stored conflict between two coalitions<br /><code>&lt;showParticipants&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/conflict info</kbd><br></bold></summary><p>View a conflict's configured information</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - <a href="arguments#conflict">Conflict</a><br />The name of a stored conflict between two coalitions<br /><code>&lt;showParticipants&gt;</code> - <a href="arguments#boolean">boolean</a><br /><code>[-d hideDeleted]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-i showIds]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -55,7 +55,7 @@ Use `*` for arguments accepting `Set<Conflict>` to specify ALL featured conflict
 | :books:  Import a wiki page as a conflict... |
 |-|
 
-<details><summary><bold><kbd>/conflict sync wiki_page</kbd><br></bold></summary><p>Import a wiki page as a conflict<br />This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - <a href="arguments#string">String</a><br />A single line of text<br /><code>[url]</code> - <a href="arguments#string">String</a><br /><code>[useCache=true]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-p skipPushToSite]</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/conflict sync wiki_page</kbd><br></bold></summary><p>Import a wiki page as a conflict<br />This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>&lt;name&gt;</code> - <a href="arguments#string">String</a><br />The name of the wiki page<br />(A single line of text)<br /><code>[url]</code> - <a href="arguments#string">String</a><br />The url of the wiki page<br />(A single line of text)<br /><code>[useCache=true]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-p skipPushToSite]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 

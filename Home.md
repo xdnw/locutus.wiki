@@ -103,6 +103,7 @@
 > - Set an `INTERNAL_AFFAIRS` role
 > - Setup a recruitment message
 > - Send a test message
+> - Configure a message to send new applicants
 > - Other recruitment strategies
 ### [do_not_raid](../wiki/do_not_raid)
 > - Violation Alerts

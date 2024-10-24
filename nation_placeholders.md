@@ -48,7 +48,7 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 - `nation:NATION_NAME`: A qualified nation name
 Example: `nation:Borg`
 - `leader:NATION_NAME`: A qualified leader name
-Example: `leader:Borg`
+Example: `leader:Danzek`
 - `aa:ALLIANCE_NAME`: A qualified alliance name
 Example: `aa:Rose`
 - `alliance:ALLIANCE_NAME`: A qualified alliance name
@@ -82,6 +82,8 @@ Example: `https://politicsandwar.com/index.php?id=15&tax_id=1234`
 - `TAX_ID`: A tax bracket id or url
 Example: `tax_id=1234`
 - `*`: All nations
+- `nation(<timestamp>,<includeVM:bool>):SELECTOR`: As a sheet tab name; a snapshot selector, with optional timestamp and includeVM
+Example: `nation(5d,true):*`
 
 
 ### Sheet Columns
@@ -178,6 +180,17 @@ Decimal pct of turns they login
 `This command is public`
 
 Decimal pct of days they login in the past week
+
+`This command has no arguments`
+
+
+---
+
+## \#buildingValue - [double](arguments#double)
+`This command is public`
+
+Value of the buildings this nation has
+Cost reduction policies are not included
 
 `This command has no arguments`
 
@@ -284,6 +297,17 @@ Get the city url by index
 
 `<index>` - [int](arguments#int)
 A whole number
+
+---
+
+## \#cityValue - [double](arguments#double)
+`This command is public`
+
+Value of the cities this nation has
+Cost reduction policies are not included
+
+`This command has no arguments`
+
 
 ---
 
@@ -903,6 +927,7 @@ A decimal number
 `[-aec forceAEC]` - [boolean](arguments#boolean)
 `[-cfce forceCFCE]` - [boolean](arguments#boolean)
 `[-gsa forceGSA]` - [boolean](arguments#boolean)
+`[-bda forceBDA]` - [boolean](arguments#boolean)
 
 ---
 
@@ -919,6 +944,7 @@ A decimal number
 `[-aec forceAEC]` - [boolean](arguments#boolean)
 `[-ala forceALA]` - [boolean](arguments#boolean)
 `[-gsa forceGSA]` - [boolean](arguments#boolean)
+`[-bda forceBDA]` - [boolean](arguments#boolean)
 
 ---
 
@@ -1011,6 +1037,18 @@ A range of city counts (inclusive)
 `This command is public`
 
 Get the maximum value of a city attribute for this nation's cities
+
+**Arguments:**
+
+`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+A city
+
+---
+
+## \#getCityMin - [double](arguments#double)
+`This command is public`
+
+Get the minimum value of a city attribute for this nation's cities
 
 **Arguments:**
 
@@ -1777,6 +1815,16 @@ Daily revenue value of nation
 
 ---
 
+## \#getRevenuePerCityConverted - [double](arguments#double)
+`This command is public`
+
+Daily revenue value of nation per city
+
+`This command has no arguments`
+
+
+---
+
 ## \#getScore - [double](arguments#double)
 `This command is public`
 
@@ -2477,6 +2525,17 @@ An attack type
 
 ---
 
+## \#infraValue - [double](arguments#double)
+`This command is public`
+
+Value of the infrastructure this nation has
+Cost reduction policies are not included
+
+`This command has no arguments`
+
+
+---
+
 ## \#isAllianceColor - [boolean](arguments#boolean)
 `This command is public`
 
@@ -2756,6 +2815,17 @@ If registered with this Bot
 
 ---
 
+## \#landValue - [double](arguments#double)
+`This command is public`
+
+Value of the land this nation has
+Cost reduction policies are not included
+
+`This command has no arguments`
+
+
+---
+
 ## \#lastBankDeposit - [long](arguments#long)
 `This command is public`
 
@@ -2840,7 +2910,17 @@ Maximum total bounty placed on them of any type
 ## \#maxCityInfra - [double](arguments#double)
 `This command is public`
 
-The infra level of their highest city
+The highest infra level in their cities
+
+`This command has no arguments`
+
+
+---
+
+## \#maxCityLand - [double](arguments#double)
+`This command is public`
+
+The highest land level in their cities
 
 `This command has no arguments`
 
@@ -2924,6 +3004,17 @@ An audit type
 `This command is public`
 
 Total project slots (used + unused)
+
+`This command has no arguments`
+
+
+---
+
+## \#projectValue - [double](arguments#double)
+`This command is public`
+
+Value of the projects this nation has
+Cost reduction policies are not included
 
 `This command has no arguments`
 

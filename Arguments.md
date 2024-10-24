@@ -1800,6 +1800,9 @@ Options:
 - **PURCHASE_BULK**
 - **ACTIVITY_SHEET_DAY**
 - **ACTIVITY_SHEET_TURN**
+- **SPY_FREE**
+- **DEPARTURES**
+- **VM_HISTORY**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild

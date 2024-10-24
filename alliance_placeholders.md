@@ -287,6 +287,16 @@ Revenue of taxable alliance members
 
 ---
 
+## \#getRevenueConverted - [double](arguments#double)
+`This command is public`
+
+Market value of alliance revenue of taxable member nations
+
+`This command has no arguments`
+
+
+---
+
 ## \#getScore - [double](arguments#double)
 `This command is public`
 

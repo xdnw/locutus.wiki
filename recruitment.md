@@ -38,7 +38,7 @@
 | :books:  The recruit message subject... |
 |-|
 
-<details><summary><bold><kbd>/settings_recruit recruit_message_subject</kbd><br></bold></summary><p>The recruit message subject<br />Must also set &lt;/settings_recruit recruit_message_content:1104571317719670892&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
+<details><summary><bold><kbd>/settings_recruit recruit_message_subject</kbd><br></bold></summary><p>The recruit message subject<br />Must also set &lt;/settings_recruit recruit_message_content:1296835313351528478&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
 
 ---
 
@@ -47,7 +47,7 @@
 | :books:  The recruit message body... |
 |-|
 
-<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br />Must also set &lt;/settings_recruit recruit_message_output:1104571317719670892&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
+<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br />Must also set &lt;/settings_recruit recruit_message_output:1296835313351528478&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
 
 ---
 
@@ -79,6 +79,26 @@ Optional:
 |-|
 
 <details><summary><bold><kbd>/mail recruit</kbd><br></bold></summary><p>Test your alliance recruitment message by sending it to the bot creator's nation</p><p><code>This command has no arguments</code></p>
+
+---
+
+</details>
+
+# Configure a message to send new applicants
+
+| :books:  If new applicants are sent an ingame mail with instructions on how to join the discord |
+|-|
+
+<details><summary><bold><kbd>/settings_recruit mail_new_applicants</kbd><br></bold></summary><p>If new applicants are sent an ingame mail with instructions on how to join the discord</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+
+---
+
+</details>
+
+| :books:  The message to send to new applicants via in-game mail.... |
+|-|
+
+<details><summary><bold><kbd>/settings_recruit mail_new_applicants_text</kbd><br></bold></summary><p>The message to send to new applicants via in-game mail.<br />Supports nation placeholders, see: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders"><a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a></a></p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
 
 ---
 

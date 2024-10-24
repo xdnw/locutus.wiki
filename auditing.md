@@ -79,10 +79,10 @@ Set an opt out role on discord
 
 </details>
 
-| :books:  Opt out of audit alerts |
+| :books:  Toggle your opt out of audit alerts |
 |-|
 
-<details><summary><bold><kbd>/alerts audit optout</kbd><br></bold></summary><p>Opt out of audit alerts</p><p><code>This command has no arguments</code></p>
+<details><summary><bold><kbd>/alerts audit optout</kbd><br></bold></summary><p>Toggle your opt out of audit alerts</p><p><code>This command has no arguments</code></p>
 
 ---
 

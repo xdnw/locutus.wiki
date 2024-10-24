@@ -51,7 +51,7 @@ Example: `12345`
 - `nation:NATION_NAME`: A qualified nation name
 Example: `nation:Borg`
 - `leader:NATION_NAME`: A qualified leader name
-Example: `leader:Borg`
+Example: `leader:Danzek`
 - `aa:ALLIANCE_NAME`: A qualified alliance name
 Example: `aa:Rose`
 - `alliance:ALLIANCE_NAME`: A qualified alliance name
@@ -84,6 +84,8 @@ Example: `123456789012345678`
 Example: `https://politicsandwar.com/index.php?id=15&tax_id=1234`
 - `TAX_ID`: A tax bracket id or url
 Example: `tax_id=1234`
+- `nation(<timestamp>,<includeVM:bool>):SELECTOR`: As a sheet tab name; a snapshot selector, with optional timestamp and includeVM
+Example: `nation(5d,true):*`
 
 
 ### Sheet Columns
