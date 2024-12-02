@@ -109,7 +109,10 @@ Add an argument such as `escrow:WHEN_BLOCKADED` to the legacy `!` commands
 
 # Withdraw escrow
 
-<details><summary><bold><kbd>/escrow withdraw</kbd><br></bold></summary><p><code>No description provided</code></p><p><strong>Arguments:</strong></p><p><code>&lt;receiver&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;amount&gt;</code> - <a href="arguments#mapresourcetype-double">Map&lt;ResourceType, Double&gt;</a><br />A comma separated list of resources and their amounts<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
+| :books:  Send a nation funds from their escrowed balance, if they have any |
+|-|
+
+<details><summary><bold><kbd>/escrow withdraw</kbd><br></bold></summary><p>Send a nation funds from their escrowed balance, if they have any</p><p><strong>Arguments:</strong></p><p><code>&lt;receiver&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;amount&gt;</code> - <a href="arguments#mapresourcetype-double">Map&lt;ResourceType, Double&gt;</a><br />A comma separated list of resources and their amounts<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 

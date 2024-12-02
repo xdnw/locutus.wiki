@@ -64,6 +64,16 @@ A google sheet url with one of the following columns is accepted: `id`, `war_id`
 ---
 
 
+## \#getDate - [long](arguments#long)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 

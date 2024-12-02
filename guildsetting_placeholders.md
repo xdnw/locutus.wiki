@@ -136,18 +136,6 @@ The simple name of the setting class type
 
 ---
 
-## \#getValue - [T](arguments#T)
-The setting value
-
-**Arguments:**
-
-`[-d checkDelegate]` - [boolean](arguments#boolean)
-
-**Permission:**
-- [Role(ADMIN)](permissions#role)
-
----
-
 ## \#getValueString - [String](arguments#String)
 The human readable representation of the value
 

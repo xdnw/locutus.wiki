@@ -172,16 +172,6 @@ Resource tax rate
 
 ---
 
-## \#getTaxRate - [TaxRate](arguments#TaxRate)
-`This command is public`
-
-Tax rate object
-
-`This command has no arguments`
-
-
----
-
 ## \#getUrl - [String](arguments#String)
 `This command is public`
 

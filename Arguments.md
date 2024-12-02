@@ -507,6 +507,15 @@ Examples:
 - document:1X2Y3Z4
 - https://docs.google.com/document/d/1X2Y3Z4/edit
 ---
+## GrowthAsset
+A Growth Asset (cities, projects, infra, land)
+
+Options:
+- **CITIES**
+- **PROJECTS**
+- **INFRA**
+- **LAND**
+---
 ## Guild
 A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
 
@@ -1054,10 +1063,12 @@ Options:
 - **MANAGE_ROLES**
 - **MANAGE_PERMISSIONS**
 - **MANAGE_WEBHOOKS**
-- **MANAGE_EMOJIS_AND_STICKERS**
 - **MANAGE_GUILD_EXPRESSIONS**
 - **MANAGE_EVENTS**
+- **USE_EMBEDDED_ACTIVITIES**
 - **VIEW_CREATOR_MONETIZATION_ANALYTICS**
+- **CREATE_GUILD_EXPRESSIONS**
+- **CREATE_SCHEDULED_EVENTS**
 - **CREATE_INSTANT_INVITE**
 - **KICK_MEMBERS**
 - **BAN_MEMBERS**
@@ -1076,6 +1087,8 @@ Options:
 - **USE_APPLICATION_COMMANDS**
 - **MESSAGE_EXT_STICKER**
 - **MESSAGE_ATTACH_VOICE_MESSAGE**
+- **MESSAGE_SEND_POLLS**
+- **USE_EXTERNAL_APPLICATIONS**
 - **MANAGE_THREADS**
 - **CREATE_PUBLIC_THREADS**
 - **CREATE_PRIVATE_THREADS**
@@ -1237,6 +1250,12 @@ A tax bracket
 ---
 ## Predicate\<[TaxDeposit](#TaxDeposit)\>
 A tax record
+
+`No examples provided`
+
+---
+## Predicate\<[TextChannelWrapper](#TextChannelWrapper)\>
+A discord channel
 
 `No examples provided`
 
@@ -1535,6 +1554,12 @@ A comma separated list of embedding types
 `No examples provided`
 
 ---
+## Set\<[GrowthAsset](#GrowthAsset)\>
+A comma separated list of Growth Assets (cities, projects, infra, land)
+
+`No examples provided`
+
+---
 ## Set\<[GuildDB](#GuildDB)\>
 A discord guild
 
@@ -1697,6 +1722,12 @@ A tax record
 `No examples provided`
 
 ---
+## Set\<[TextChannelWrapper](#TextChannelWrapper)\>
+A discord channel
+
+`No examples provided`
+
+---
 ## Set\<[Transaction2](#Transaction2)\>
 A bank transaction
 
@@ -1803,6 +1834,7 @@ Options:
 - **SPY_FREE**
 - **DEPARTURES**
 - **VM_HISTORY**
+- **MULTI_BULK**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild
@@ -2216,6 +2248,18 @@ A tax record
 ---
 ## TypedFunction\<[TaxDeposit](#TaxDeposit),[String](#String)\>
 A tax record
+
+`No examples provided`
+
+---
+## TypedFunction\<[TextChannelWrapper](#TextChannelWrapper),[Double](#Double)\>
+A discord channel
+
+`No examples provided`
+
+---
+## TypedFunction\<[TextChannelWrapper](#TextChannelWrapper),[String](#String)\>
+A discord channel
 
 `No examples provided`
 

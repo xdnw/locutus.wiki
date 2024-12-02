@@ -183,7 +183,7 @@ Note: Polls will not be created if one already exists in the `nations` tab
 | :books:  View an announcement you have access to |
 |-|
 
-<details><summary><bold><kbd>/announcement view</kbd><br></bold></summary><p>View an announcement you have access to</p><p><strong>Arguments:</strong></p><p><code>&lt;ann_id&gt;</code> - <a href="arguments#int">int</a><br />A whole number<br /><code>[-d document]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-n nation]</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url</p>
+<details><summary><bold><kbd>/announcement view</kbd><br></bold></summary><p>View an announcement you have access to</p><p><strong>Arguments:</strong></p><p><code>&lt;ann_id&gt;</code> - <a href="arguments#int">int</a><br />A whole number<br /><code>[-n nation]</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url</p>
 
 ---
 

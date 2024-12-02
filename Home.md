@@ -269,6 +269,7 @@ Used in commands to filter a selection, or as placeholders for sheets or message
 - [resourcetype_placeholders](../wiki/resourcetype_placeholders)
 - [taxbracket_placeholders](../wiki/taxbracket_placeholders)
 - [taxdeposit_placeholders](../wiki/taxdeposit_placeholders)
+- [textchannel_placeholders](../wiki/textchannel_placeholders)
 - [trade_placeholders](../wiki/trade_placeholders)
 - [transaction_placeholders](../wiki/transaction_placeholders)
 - [treasure_placeholders](../wiki/treasure_placeholders)

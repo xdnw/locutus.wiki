@@ -71,6 +71,16 @@ A comma separated list of continents, or `*`
 
 ---
 
+## \#getAverageMargin - [double](arguments#double)
+`This command is public`
+
+The average margin between buy and sell in the past week for completed trades
+
+`This command has no arguments`
+
+
+---
+
 ## \#getBaseInput - [int](arguments#int)
 `This command is public`
 
@@ -131,6 +141,26 @@ The id of this resource on the graph
 
 ---
 
+## \#getHigh - [int](arguments#int)
+`This command is public`
+
+The current top buy price on the market
+
+`This command has no arguments`
+
+
+---
+
+## \#getHighAverage - [double](arguments#double)
+`This command is public`
+
+The average weekly buy price of this resource
+
+`This command has no arguments`
+
+
+---
+
 ## \#getInputList - [List\<ResourceType\>](arguments#List\<ResourceType\>)
 `This command is public`
 
@@ -141,10 +171,40 @@ The input resources for this resource (if manufactured)
 
 ---
 
+## \#getLow - [int](arguments#int)
+`This command is public`
+
+The current top sell price on the market
+
+`This command has no arguments`
+
+
+---
+
+## \#getLowAverage - [double](arguments#double)
+`This command is public`
+
+The average weekly sell price of this resource
+
+`This command has no arguments`
+
+
+---
+
 ## \#getManufacturingMultiplier - [double](arguments#double)
 `This command is public`
 
 The input output ratio for this resource (if manufactured)
+
+`This command has no arguments`
+
+
+---
+
+## \#getMargin - [int](arguments#int)
+`This command is public`
+
+The margin between the current top buy and sell price on the market
 
 `This command has no arguments`
 

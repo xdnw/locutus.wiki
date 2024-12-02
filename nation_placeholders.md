@@ -87,7 +87,7 @@ Example: `nation(5d,true):*`
 
 
 ### Sheet Columns
-A google sheet url with one of the following columns is accepted: `nation`, `leader`
+A google sheet url with one of the following columns is accepted: `nation`, `leader`, `{id}`, `{nation}`, `{leader}`
 
 ---
 
@@ -257,7 +257,7 @@ A decimal number
 
 ---
 
-## \#cellLookup - [Object](arguments#Object)
+## \#cellLookup - [String](arguments#String)
 Sheet lookup
 
 **Arguments:**
@@ -601,7 +601,7 @@ All time defensive wars involved in
 
 ---
 
-## \#getAllTimeOffDefWars - [Entry\<Integer,Integer\>](arguments#Entry\<Integer,Integer\>)
+## \#getAllTimeOffDefWars - [int\[\]](arguments#int\[\])
 `This command is public`
 
 `No description provided`
@@ -638,28 +638,6 @@ The alliance class
 
 `This command has no arguments`
 
-
----
-
-## \#getAllianceDepositValue - [double](arguments#double)
-Net nation deposits with their alliance guild
-
-`This command has no arguments`
-
-
-**Permission:**
-- [Role(ECON)](permissions#role)
-
----
-
-## \#getAllianceDepositValuePerCity - [double](arguments#double)
-Net nation deposits with their alliance guild divided by their city count
-
-`This command has no arguments`
-
-
-**Permission:**
-- [Role(ECON)](permissions#role)
 
 ---
 
@@ -705,6 +683,16 @@ Game url for alliance
 
 ---
 
+## \#getAllianceUrlMarkup - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getAlliance_id - [int](arguments#int)
 `This command is public`
 
@@ -727,7 +715,7 @@ A comma separated list of nations, alliances and filters
 
 ---
 
-## \#getAuditResult - [Object](arguments#Object)
+## \#getAuditResult - [String](arguments#String)
 Get the Audit result raw value
 
 **Arguments:**
@@ -1191,6 +1179,17 @@ A comma separated list of nations, alliances and filters
 
 ---
 
+## \#getDepositValuePerCity - [double](arguments#double)
+Net nation deposits with their alliance guild divided by their city count
+
+`This command has no arguments`
+
+
+**Permission:**
+- [Role(ECON)](permissions#role)
+
+---
+
 ## \#getDeposits - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
 Get nation deposits
 
@@ -1214,6 +1213,16 @@ A comma separated list of deposit types
 
 **Permission:**
 - [Role(ECON)](permissions#role)
+
+---
+
+## \#getDiscordString - [String](arguments#String)
+`This command is public`
+
+The unverified discord string set in-game (snapshots only)
+
+`This command has no arguments`
+
 
 ---
 
@@ -1306,6 +1315,16 @@ Get the number of active wars with a list of nations
 
 `<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 A comma separated list of nations, alliances and filters
+
+---
+
+## \#getFlagUrl - [String](arguments#String)
+`This command is public`
+
+The flag url set in-game (snapshots only)
+
+`This command has no arguments`
+
 
 ---
 
@@ -1408,6 +1427,16 @@ Military unit name
 
 ---
 
+## \#getLatestUid - [BigInteger](arguments#BigInteger)
+`This command is public`
+
+The unique network id of this nation
+
+`This command has no arguments`
+
+
+---
+
 ## \#getLeader - [String](arguments#String)
 `This command is public`
 
@@ -1468,6 +1497,16 @@ e.g. 4.9/4.8/4.3/2.5
 The average military buildings (building mmr) in all cities as a whole number
 barracks factories hangars drydocks
 Maximum is: 5553
+
+`This command has no arguments`
+
+
+---
+
+## \#getMarkdownUrl - [String](arguments#String)
+`This command is public`
+
+Markdown url for the nation
 
 `This command has no arguments`
 
@@ -1922,7 +1961,7 @@ Get the in-game resources a member nation has
 
 
 **Permission:**
-- [Role(ECON)](permissions#role)
+- [Role(ECON/INTERNAL_AFFAIRS/ECON_STAFF/MILCOM, any)](permissions#role)
 
 ---
 
@@ -2820,6 +2859,16 @@ If registered with this Bot
 
 Value of the land this nation has
 Cost reduction policies are not included
+
+`This command has no arguments`
+
+
+---
+
+## \#lastActiveMs - [long](arguments#long)
+`This command is public`
+
+The time in epoch milliseconds when this nation was last active
 
 `This command has no arguments`
 

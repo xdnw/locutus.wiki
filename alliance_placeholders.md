@@ -61,7 +61,7 @@ Example: `~enemies`
 
 
 ### Sheet Columns
-A google sheet url with one of the following columns is accepted: `alliance`
+A google sheet url with one of the following columns is accepted: `{getname}`, `{id}`, `alliance`, `{name}`, `{getid}`
 
 ---
 
@@ -69,6 +69,16 @@ A google sheet url with one of the following columns is accepted: `alliance`
 
 ---
 
+
+## \#countMembers - [int](arguments#int)
+`This command is public`
+
+Number of members, not including VM
+
+`This command has no arguments`
+
+
+---
 
 ## \#countNations - [int](arguments#int)
 `This command is public`
@@ -147,6 +157,57 @@ A comma separated list of filters (can include nations and alliances)
 
 ---
 
+## \#getBoughtAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets bought for members in this alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getCities - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getCitySpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on member cities over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getCitySpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on member cities over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
 ## \#getColor - [NationColor](arguments#NationColor)
 `This command is public`
 
@@ -154,6 +215,32 @@ A comma separated list of filters (can include nations and alliances)
 
 `This command has no arguments`
 
+
+---
+
+## \#getCumulativeRevenue - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The cumulative revenue members have produced over the period, accounting for joins/leaves, city, building, policy, and project changes
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getCumulativeRevenueValue - [double](arguments#double)
+`This command is public`
+
+The cumulative market value (current prices) of revenue members have produced over the period, accounting for joins/leaves, city, building, policy, and project changes
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 ---
 
@@ -167,6 +254,64 @@ A comma separated list of filters (can include nations and alliances)
 
 ---
 
+## \#getDeleted - [int](arguments#int)
+`This command is public`
+
+The number of alliance members who have deleted, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getDeletedAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets of the alliance members who have deleted, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getDeletedCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resource cost of the specified assets of the alliance members who have deleted, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getDeletedCostValue - [double](arguments#double)
+`This command is public`
+
+The market value of the specified assets of the alliance members who have deleted, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
 ## \#getDiscord_link - [String](arguments#String)
 `This command is public`
 
@@ -174,6 +319,151 @@ A comma separated list of filters (can include nations and alliances)
 
 `This command has no arguments`
 
+
+---
+
+## \#getEffectiveBoughtAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets bought for remaining members in this alliance over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveCitySpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on remaining members' cities over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveCitySpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on remaining members' cities over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveGrowthSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on remaining members' cities, projects, land and infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveGrowthSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on remaining members' cities, projects, land and infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveInfraSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on remaining members' infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveInfraSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on remaining members' infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveLandSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on remaining members' land over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveLandSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on remaining members' land over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveProjectSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on remaining members' projects over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getEffectiveProjectSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on remaining members' projects over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 ---
 
@@ -197,6 +487,32 @@ A comma separated list of filters (can include nations and alliances)
 
 ---
 
+## \#getGrowthSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on member cities, projects, land and infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getGrowthSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on member cities, projects, land and infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
 ## \#getId - [int](arguments#int)
 `This command is public`
 
@@ -207,6 +523,198 @@ A comma separated list of filters (can include nations and alliances)
 
 ---
 
+## \#getInfraSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on member infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getInfraSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on member infra over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getJoins - [int](arguments#int)
+`This command is public`
+
+The number of nations which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getJoinsAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets of the nations which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getJoinsCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resource cost of the specified assets of the nations which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getJoinsCostValue - [double](arguments#double)
+`This command is public`
+
+The market value of the specified assets of the nations which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getLandSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on member land over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getLandSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on member land over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getLeft - [int](arguments#int)
+`This command is public`
+
+The number of members which have left the alliance over the period, regardless of rejoining. Does not include VM or deletion
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getLeftAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets of the members which have left the alliance over the period, regardless of rejoining. Does not include VM or deletion
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getLeftCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resource cost of the specified assets of the members which have left the alliance over the period, regardless of rejoining. Does not include VM or deletion
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getLeftCostValue - [double](arguments#double)
+`This command is public`
+
+The market value of the specified assets of the members which have left the alliance over the period, regardless of rejoining. Does not include VM or deletion
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getMarkdownUrl - [String](arguments#String)
+`This command is public`
+
+Get the markdown url of this alliance
+
+`This command has no arguments`
+
+
+---
+
+## \#getMetricAt - [double](arguments#double)
+`This command is public`
+
+Get value of an alliance metric at a date
+
+**Arguments:**
+
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
+A Bot metric for alliances
+`<date>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+---
+
 ## \#getName - [String](arguments#String)
 `This command is public`
 
@@ -214,6 +722,49 @@ A comma separated list of filters (can include nations and alliances)
 
 `This command has no arguments`
 
+
+---
+
+## \#getNetAssetChange - [int](arguments#int)
+`This command is public`
+
+The net change in an asset count for members over a period
+
+**Arguments:**
+
+`<asset>` - [GrowthAsset](arguments#growthasset)
+A Growth Asset (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getNetAssetValueChange - [double](arguments#double)
+`This command is public`
+
+The net change in an asset value for members over a period
+
+**Arguments:**
+
+`<asset>` - [GrowthAsset](arguments#growthasset)
+A Growth Asset (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getNetMembersAcquired - [int](arguments#int)
+`This command is public`
+
+The number of members which have joined and remained in the alliance over the period (all sources)
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 ---
 
@@ -239,6 +790,90 @@ A whole number
 
 ---
 
+## \#getPoached - [int](arguments#int)
+`This command is public`
+
+The number of non new nations which have joined this alliance, regardless of leaving
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getPoachedAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets of the non new nations (>7d) which have joined this alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getPoachedCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resource cost of the specified assets of the non new nations (>7d) which have joined this alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getPoachedCostValue - [double](arguments#double)
+`This command is public`
+
+The market value of the specified assets of the non new nations (>7d) which have joined this alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getProjectSpending - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resources this alliance has spent on member projects over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getProjectSpendingValue - [double](arguments#double)
+`This command is public`
+
+The value the alliance has spent on member projects over a period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
 ## \#getRank - [int](arguments#int)
 `This command is public`
 
@@ -248,6 +883,64 @@ Rank by score
 
 `[filter]` - [NationFilter](arguments#nationfilter)
 A comma separated list of filters (can include nations and alliances)
+
+---
+
+## \#getRecruited - [int](arguments#int)
+`This command is public`
+
+The number of new nations (<7d) which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getRecruitedAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets of the new nations (<7d) which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getRecruitedCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resource cost of the specified assets of the new nations (<7d) which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getRecruitedCostValue - [double](arguments#double)
+`This command is public`
+
+The market value of the specified assets of the new nations (<7d) which have joined the alliance over the period, regardless of leaving
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 ---
 
@@ -377,6 +1070,122 @@ Get the alliance's in-game link
 
 `This command has no arguments`
 
+
+---
+
+## \#getVmEnded - [int](arguments#int)
+`This command is public`
+
+The number of alliance members who have ended their VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getVm_EndedAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets of the alliance members who have ended their VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getVm_EndedCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resource cost of the specified assets of the alliance members who have ended their VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getVm_EndedCostValue - [double](arguments#double)
+`This command is public`
+
+The market value of the specified assets of the alliance members who have ended their VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getVm_Entered - [int](arguments#int)
+`This command is public`
+
+The number of alliance members who have entered VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getVm_EnteredAssetCount - [int](arguments#int)
+`This command is public`
+
+The number of the specified assets of the alliance members who have entered VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getVm_EnteredCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+The resource cost of the specified assets of the alliance members who have entered VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
+
+---
+
+## \#getVm_EnteredCostValue - [double](arguments#double)
+`This command is public`
+
+The market value of the specified assets of the alliance members who have entered VM, regardless of other leave/joins over the period
+
+**Arguments:**
+
+`<assets>` - [Set&lt;GrowthAsset&gt;](arguments#setgrowthasset)
+A comma separated list of Growth Assets (cities, projects, infra, land)
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 ---
 

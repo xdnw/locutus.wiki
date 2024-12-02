@@ -80,6 +80,7 @@ See a page below for syntax and a list of supported filters
 - [resourcetype](resourcetype_placeholders)
 - [taxbracket](taxbracket_placeholders)
 - [taxdeposit](taxdeposit_placeholders)
+- [textchannel](textchannel_placeholders)
 - [trade](trade_placeholders)
 - [transaction](transaction_placeholders)
 - [treasure](treasure_placeholders)

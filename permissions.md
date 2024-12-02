@@ -73,6 +73,11 @@ Must be run in a guild matching the provided ids
 
 ---
 
+## IsMemberIngameOrDiscord
+Has membership ingame, or on discord
+
+---
+
 ## NotGuild
 Cannot be run in guilds matching the provided ids
 

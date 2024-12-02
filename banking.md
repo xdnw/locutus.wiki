@@ -273,7 +273,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/transfer resources` or !grant` to access their own funds (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary><p>Whether members can use &lt;/transfer resources:1296835312676503670&gt; or !grant` to access their own funds (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary><p>Whether members can use &lt;/transfer resources:1312282712324702358&gt; or !grant` to access their own funds (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -293,7 +293,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/offshore send` (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use &lt;/offshore send:1296835313980936274&gt; (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use &lt;/offshore send:1312526586813222985&gt; (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -319,10 +319,10 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 
 </details>
 
-| :books:  Whether nations which are not a member of the alliance ingame can use any configured banking functions, such as withdrawals |
+| :books:  Whether nations which are a member of the alliance in-game but lack the discord roles can access member withdrawals (if enabled) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access non_aa_members_can_bank</kbd><br></bold></summary><p>Whether nations which are not a member of the alliance ingame can use any configured banking functions, such as withdrawals</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access non_aa_members_can_bank</kbd><br></bold></summary><p>Whether nations which are a member of the alliance in-game but lack the discord roles can access member withdrawals (if enabled)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
