@@ -120,6 +120,7 @@ Here is a list of all the roles:
 - `AI_COMMAND_ACCESS`  - Access to AI commands on the discord server
 - `ESPIONAGE_ALERTS`  | requires setting `DEFENSE_WAR_CHANNEL` - Role to receive pings when an alliance member gets spied
 - `ENEMY_ALERT_OFFLINE`  | requires setting `BEIGE_ALERT_CHANNEL` - Able to receive enemy alerts when offline or invisible on discord (unless opt out, or player setting overrides)
+- `RESOURCE_CONVERSION`  | requires setting `RESOURCE_CONVERSION` - Set a required role for accessing resource conversion (if enabled). If no role is set, then all members have access
 
 
 # Remove a role alias

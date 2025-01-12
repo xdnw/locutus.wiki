@@ -95,6 +95,13 @@ Options:
 - **MANAGE_EMBARGOES**
 - **PROMOTE_SELF_TO_LEADER**
 ---
+## AppMenu
+The name of a custom app menu
+
+Examples:
+- user
+- message
+---
 ## AttackType
 An attack type
 
@@ -147,7 +154,7 @@ Options:
 - **OBTAIN_WARCHEST**
 - **BUY_CITY**
 - **BUY_PROJECT**
-- **BUY_RESOURCE_PRODUCTION_CENTER**
+- **ACTIVITY_CENTER**
 - **BUY_INFRA**
 - **BUY_LAND**
 - **UNPOWERED**
@@ -160,7 +167,6 @@ Options:
 - **EXCESS_POLICE**
 - **EXCESS_RECYCLING**
 - **GENERATE_CITY_BUILDS**
-- **ROI**
 - **BLOCKADED**
 ---
 ## AutoNickOption
@@ -561,6 +567,7 @@ Options:
 - **INTERVIEW**
 - **BOUNTY**
 - **TRADE**
+- **GUILD_MANAGEMENT**
 - **ARTIFICIAL_INTELLIGENCE**
 ---
 ## ICategorizableChannel
@@ -665,13 +672,13 @@ Examples:
 - c1-9:*
 c10+:INACTIVE,VACATION_MODE,APPLICANT
 ---
-## Map\<[MilitaryUnit](#MilitaryUnit),[Long](#Long)\>
+## Map\<[MilitaryUnit](#MilitaryUnit),Long\>
 A comma separated list of units and their amounts
 
 Examples:
 - {soldiers=12,tanks=56}
 ---
-## Map\<[NationFilter](#NationFilter),[Integer](#Integer)\>
+## Map\<[NationFilter](#NationFilter),Integer\>
 A map of nation filters to tax ids
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -680,7 +687,7 @@ Examples:
 - #cities<10:1
 #cities>=10:2
 ---
-## Map\<[NationFilter](#NationFilter),[MMRMatcher](#MMRMatcher)\>
+## Map\<[NationFilter](#NationFilter),MMRMatcher\>
 A map of nation filters to MMR
 Use X for any military building
 All nation filters are supported (e.g. roles)
@@ -690,7 +697,7 @@ Examples:
 - #cities<10:505X
 #cities>=10:0250
 ---
-## Map\<[NationFilter](#NationFilter),[Role](#Role)\>
+## Map\<[NationFilter](#NationFilter),Role\>
 Auto assign roles based on conditions
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 Accepts a list of filters to a role.
@@ -705,7 +712,7 @@ Only alliance members can be given role
 `No examples provided`
 
 ---
-## Map\<[NationFilter](#NationFilter),[TaxRate](#TaxRate)\>
+## Map\<[NationFilter](#NationFilter),TaxRate\>
 A map of nation filters to tax rates
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -714,7 +721,7 @@ Examples:
 - #cities<10:100/100
 #cities>=10:25/25
 ---
-## Map\<[ResourceType](#ResourceType),[Double](#Double)\>
+## Map\<[ResourceType](#ResourceType),Double\>
 A comma separated list of resources and their amounts
 
 Examples:
@@ -724,7 +731,7 @@ Examples:
 - $53
 - {food=1}*1.5
 ---
-## Map\<[ResourceType](#ResourceType),[Double](#Double)\>\[AllianceDepositLimit\]
+## Map\<[ResourceType](#ResourceType),Double\>\[AllianceDepositLimit\]
 A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 
 Examples:
@@ -733,7 +740,7 @@ Examples:
 - 5f 3$ 10.5c
 - $53
 ---
-## Map\<[ResourceType](#ResourceType),[Double](#Double)\>\[NationDepositLimit\]
+## Map\<[ResourceType](#ResourceType),Double\>\[NationDepositLimit\]
 A comma separated list of resources and their amounts, which will be restricted by an nations's account balance
 
 Examples:
@@ -749,7 +756,7 @@ Examples:
 - @Role1=@Role2,@Role3
 @role4=@role5,@role6
 ---
-## Map\<[String](#String),[String](#String)\>
+## Map\<[String](#String),String\>
 `No description provided`
 
 `No examples provided`
@@ -772,6 +779,30 @@ A discord user mention, or if a nation name, id or url if they are registered
 Examples:
 - @member
 - borg
+---
+## MembershipChangeReason
+An alliance membership change reason
+
+Options:
+- **RECRUITED**
+- **JOINED**
+- **LEFT**
+- **DELETED**
+- **VM_LEFT**
+- **VM_RETURNED**
+- **UNCHANGED**
+- **BOUGHT**
+- **SOLD**
+---
+## MenuState
+The context state of a custom app menu
+
+Options:
+- **NONE**
+- **REORDER**
+- **REMOVE_BUTTON**
+- **RENAME_BUTTON**
+- **ADD_BUTTON**
 ---
 ## Message
 A discord message url
@@ -1405,6 +1436,7 @@ Options:
 - **AI_COMMAND_ACCESS: `Access to AI commands on the discord server`**
 - **ESPIONAGE_ALERTS: `Role to receive pings when an alliance member gets spied`**
 - **ENEMY_ALERT_OFFLINE: `Able to receive enemy alerts when offline or invisible on discord (unless opt out, or player setting overrides)`**
+- **RESOURCE_CONVERSION: `Set a required role for accessing resource conversion (if enabled). If no role is set, then all members have access`**
 ---
 ## Safety
 Spy safety level
@@ -1590,6 +1622,12 @@ A comma separated list of discord user mentions, or if a nation name, id or url 
 Examples:
 - @member1,@member2
 - `*`
+---
+## Set\<[MembershipChangeReason](#MembershipChangeReason)\>
+A comma separated list of alliance membership change reasons
+
+`No examples provided`
+
 ---
 ## Set\<[MilitaryUnit](#MilitaryUnit)\>
 A comma separated list of military units
@@ -1881,6 +1919,12 @@ A name for a default or custom Bot coalition
 `No examples provided`
 
 ---
+## String\[MenuLabel\]
+A button label for a custom menu
+
+`No examples provided`
+
+---
 ## String\[TextArea\]
 A single line of text
 
@@ -1962,351 +2006,351 @@ Options:
 - **NPT**
 - **EXTENSION**
 ---
-## TypedFunction\<[AttackType](#AttackType),[Double](#Double)\>
+## TypedFunction\<[AttackType](#AttackType),Double\>
 A war attack type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[AttackType](#AttackType),[String](#String)\>
+## TypedFunction\<[AttackType](#AttackType),String\>
 A war attack type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[AuditType](#AuditType),[Double](#Double)\>
+## TypedFunction\<[AuditType](#AuditType),Double\>
 A bot audit type for a nation
 
 `No examples provided`
 
 ---
-## TypedFunction\<[AuditType](#AuditType),[String](#String)\>
+## TypedFunction\<[AuditType](#AuditType),String\>
 A bot audit type for a nation
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Building](#Building),[Double](#Double)\>
+## TypedFunction\<[Building](#Building),Double\>
 A city building type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Building](#Building),[String](#String)\>
+## TypedFunction\<[Building](#Building),String\>
 A city building type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Conflict](#Conflict),[Double](#Double)\>
+## TypedFunction\<[Conflict](#Conflict),Double\>
 Public and registered alliance conflicts added to the bot
 Unlisted conflicts are not supported by conflict selectors
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Conflict](#Conflict),[String](#String)\>
+## TypedFunction\<[Conflict](#Conflict),String\>
 Public and registered alliance conflicts added to the bot
 Unlisted conflicts are not supported by conflict selectors
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Continent](#Continent),[Double](#Double)\>
+## TypedFunction\<[Continent](#Continent),Double\>
 One of the game continents
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Continent](#Continent),[String](#String)\>
+## TypedFunction\<[Continent](#Continent),String\>
 One of the game continents
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBAlliance](#DBAlliance),[Double](#Double)\>
+## TypedFunction\<[DBAlliance](#DBAlliance),Double\>
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBAlliance](#DBAlliance),[String](#String)\>
+## TypedFunction\<[DBAlliance](#DBAlliance),String\>
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBBan](#DBBan),[Double](#Double)\>
+## TypedFunction\<[DBBan](#DBBan),Double\>
 A game ban
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBBan](#DBBan),[String](#String)\>
+## TypedFunction\<[DBBan](#DBBan),String\>
 A game ban
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBBounty](#DBBounty),[Double](#Double)\>
+## TypedFunction\<[DBBounty](#DBBounty),Double\>
 A bounty
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBBounty](#DBBounty),[String](#String)\>
+## TypedFunction\<[DBBounty](#DBBounty),String\>
 A bounty
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBCity](#DBCity),[Double](#Double)\>
+## TypedFunction\<[DBCity](#DBCity),Double\>
 A city
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBCity](#DBCity),[String](#String)\>
+## TypedFunction\<[DBCity](#DBCity),String\>
 A city
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBNation](#DBNation),[Double](#Double)\>
+## TypedFunction\<[DBNation](#DBNation),Double\>
 `/help find_nation_placeholder`
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBNation](#DBNation),[String](#String)\>
+## TypedFunction\<[DBNation](#DBNation),String\>
 `/help find_nation_placeholder`
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBTrade](#DBTrade),[Double](#Double)\>
+## TypedFunction\<[DBTrade](#DBTrade),Double\>
 A completed trade
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBTrade](#DBTrade),[String](#String)\>
+## TypedFunction\<[DBTrade](#DBTrade),String\>
 A completed trade
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBTreasure](#DBTreasure),[Double](#Double)\>
+## TypedFunction\<[DBTreasure](#DBTreasure),Double\>
 A treasure
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBTreasure](#DBTreasure),[String](#String)\>
+## TypedFunction\<[DBTreasure](#DBTreasure),String\>
 A treasure
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBWar](#DBWar),[Double](#Double)\>
+## TypedFunction\<[DBWar](#DBWar),Double\>
 A war
 
 `No examples provided`
 
 ---
-## TypedFunction\<[DBWar](#DBWar),[String](#String)\>
+## TypedFunction\<[DBWar](#DBWar),String\>
 A war
 
 `No examples provided`
 
 ---
-## TypedFunction\<[GuildDB](#GuildDB),[Double](#Double)\>
+## TypedFunction\<[GuildDB](#GuildDB),Double\>
 A discord guild
 
 `No examples provided`
 
 ---
-## TypedFunction\<[GuildDB](#GuildDB),[String](#String)\>
+## TypedFunction\<[GuildDB](#GuildDB),String\>
 A discord guild
 
 `No examples provided`
 
 ---
-## TypedFunction\<[GuildSetting](#GuildSetting),[Double](#Double)\>
+## TypedFunction\<[GuildSetting](#GuildSetting),Double\>
 A bot setting in a guild
 
 `No examples provided`
 
 ---
-## TypedFunction\<[GuildSetting](#GuildSetting),[String](#String)\>
+## TypedFunction\<[GuildSetting](#GuildSetting),String\>
 A bot setting in a guild
 
 `No examples provided`
 
 ---
-## TypedFunction\<[IAttack](#IAttack),[Double](#Double)\>
+## TypedFunction\<[IAttack](#IAttack),Double\>
 An attack in a war
 
 `No examples provided`
 
 ---
-## TypedFunction\<[IAttack](#IAttack),[String](#String)\>
+## TypedFunction\<[IAttack](#IAttack),String\>
 An attack in a war
 
 `No examples provided`
 
 ---
-## TypedFunction\<[MilitaryUnit](#MilitaryUnit),[Double](#Double)\>
+## TypedFunction\<[MilitaryUnit](#MilitaryUnit),Double\>
 A military unit type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[MilitaryUnit](#MilitaryUnit),[String](#String)\>
+## TypedFunction\<[MilitaryUnit](#MilitaryUnit),String\>
 A military unit type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationColor](#NationColor),[Double](#Double)\>
+## TypedFunction\<[NationColor](#NationColor),Double\>
 A nation color
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationColor](#NationColor),[String](#String)\>
+## TypedFunction\<[NationColor](#NationColor),String\>
 A nation color
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationList](#NationList),[Double](#Double)\>
+## TypedFunction\<[NationList](#NationList),Double\>
 One or more groups of nations
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationList](#NationList),[String](#String)\>
+## TypedFunction\<[NationList](#NationList),String\>
 One or more groups of nations
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationOrAlliance](#NationOrAlliance),[Double](#Double)\>
+## TypedFunction\<[NationOrAlliance](#NationOrAlliance),Double\>
 A nation or alliance
 
 `No examples provided`
 
 ---
-## TypedFunction\<[NationOrAlliance](#NationOrAlliance),[String](#String)\>
+## TypedFunction\<[NationOrAlliance](#NationOrAlliance),String\>
 A nation or alliance
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Project](#Project),[Double](#Double)\>
+## TypedFunction\<[Project](#Project),Double\>
 A project
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Project](#Project),[String](#String)\>
+## TypedFunction\<[Project](#Project),String\>
 A project
 
 `No examples provided`
 
 ---
-## TypedFunction\<[ResourceType](#ResourceType),[Double](#Double)\>
+## TypedFunction\<[ResourceType](#ResourceType),Double\>
 A game resource
 
 `No examples provided`
 
 ---
-## TypedFunction\<[ResourceType](#ResourceType),[String](#String)\>
+## TypedFunction\<[ResourceType](#ResourceType),String\>
 A game resource
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TaxBracket](#TaxBracket),[Double](#Double)\>
+## TypedFunction\<[TaxBracket](#TaxBracket),Double\>
 A tax bracket
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TaxBracket](#TaxBracket),[String](#String)\>
+## TypedFunction\<[TaxBracket](#TaxBracket),String\>
 A tax bracket
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TaxDeposit](#TaxDeposit),[Double](#Double)\>
+## TypedFunction\<[TaxDeposit](#TaxDeposit),Double\>
 A tax record
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TaxDeposit](#TaxDeposit),[String](#String)\>
+## TypedFunction\<[TaxDeposit](#TaxDeposit),String\>
 A tax record
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TextChannelWrapper](#TextChannelWrapper),[Double](#Double)\>
+## TypedFunction\<[TextChannelWrapper](#TextChannelWrapper),Double\>
 A discord channel
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TextChannelWrapper](#TextChannelWrapper),[String](#String)\>
+## TypedFunction\<[TextChannelWrapper](#TextChannelWrapper),String\>
 A discord channel
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Transaction2](#Transaction2),[Double](#Double)\>
+## TypedFunction\<[Transaction2](#Transaction2),Double\>
 A bank transaction
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Transaction2](#Transaction2),[String](#String)\>
+## TypedFunction\<[Transaction2](#Transaction2),String\>
 A bank transaction
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Treaty](#Treaty),[Double](#Double)\>
+## TypedFunction\<[Treaty](#Treaty),Double\>
 A treaty between two alliances
 
 `No examples provided`
 
 ---
-## TypedFunction\<[Treaty](#Treaty),[String](#String)\>
+## TypedFunction\<[Treaty](#Treaty),String\>
 A treaty between two alliances
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TreatyType](#TreatyType),[Double](#Double)\>
+## TypedFunction\<[TreatyType](#TreatyType),Double\>
 A treaty type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[TreatyType](#TreatyType),[String](#String)\>
+## TypedFunction\<[TreatyType](#TreatyType),String\>
 A treaty type
 
 `No examples provided`
 
 ---
-## TypedFunction\<[UserWrapper](#UserWrapper),[Double](#Double)\>
+## TypedFunction\<[UserWrapper](#UserWrapper),Double\>
 A discord user
 
 `No examples provided`
 
 ---
-## TypedFunction\<[UserWrapper](#UserWrapper),[String](#String)\>
+## TypedFunction\<[UserWrapper](#UserWrapper),String\>
 A discord user
 
 `No examples provided`
@@ -2349,7 +2393,19 @@ Options:
 - **TANK**
 - **SOLDIER**
 - **INFRASTRUCTURE**
-- **ATTACK_TYPE**
+- **GROUND**
+- **AIRSTRIKE_INFRA**
+- **AIRSTRIKE_SOLDIER**
+- **AIRSTRIKE_TANK**
+- **AIRSTRIKE_MONEY**
+- **AIRSTRIKE_SHIP**
+- **AIRSTRIKE_AIRCRAFT**
+- **AIRSTRIKE**
+- **NAVAL**
+- **MISSILE_SUCCESS**
+- **NUKE_SUCCESS**
+- **IT_ATTACKS**
+- **NUM_ATTACKS**
 ---
 ## WarCostMode
 The mode for calculating war costs

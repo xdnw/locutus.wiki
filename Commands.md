@@ -581,26 +581,68 @@ A whole number
 
 ---
 
-## /alliance sheets stockpileSheet
-List all nations in the alliance and their in-game resource stockpile
+## /alliance stats allianceMetricsAB
+`This command is public`
+
+Graph an alliance metric over time for two coalitions
 
 **Arguments:**
 
-__Optional: Specify Nations:__
-> `[nationFilter]` - [NationList](arguments#nationlist)
-> Only include stockpiles from these nations
-> (A comma separated list of nations, alliances and filters)
-__Display Options:__
-> `[-n normalize]` - [boolean](arguments#boolean)
-> Divide stockpiles by city count
-> `[-e onlyShowExcess]` - [boolean](arguments#boolean)
-> Only show the resources well above warchest and city operation requirements
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
+A Bot metric for alliances
+`<coalition1>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
+`<coalition2>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
+Date to start from
+(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+`[-j attachJson]` - [boolean](arguments#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
-`[-f forceUpdate]` - [boolean](arguments#boolean)
+---
+
+## /alliance stats allianceMetricsCompareByTurn
+`This command is public`
+
+Compare the metric over time between multiple alliances
+
+**Arguments:**
+
+`<metric>` - [AllianceMetric](arguments#alliancemetric)
+A Bot metric for alliances
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
+Date to start from
+(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+`[-j attachJson]` - [boolean](arguments#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
+
+---
+
+## /alliance stats allianceNationsSheet
+Create a google sheet of nations, grouped by alliance, with the specified columns
+Prefix a column with `avg:` to force an average
+Prefix a column with `total:` to force a total
+
+**Arguments:**
+
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
+A comma separated list of nations, alliances and filters
+`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
+The columns to have. See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+(Multiple words or text separated by spaces
+Use quotes for multi-word arguments)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
+A google spreadsheet id or url
+For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
+`[-t useTotal]` - [boolean](arguments#boolean)
+Use the sum of each nation's attributes instead of the average
+`[-i includeInactives]` - [boolean](arguments#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
 
 **Permission:**
-- [Role(ECON_STAFF/ECON/INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/MILCOM, any)](permissions#role)
-- [IsAlliance](permissions#isalliance)
+- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](permissions#role)
 
 ---
 
@@ -611,10 +653,10 @@ Rank alliances by an alliance attribute
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-A comma separated list of alliances
-`<attribute>` - [TypedFunction&lt;DBAlliance, Double&gt;](arguments#typedfunctiondballiance-double)
+`<attribute>` - [TypedFunction&lt;DBAlliance,Double&gt;](arguments#typedfunctiondballiancedouble)
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
+`[alliances]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
 `[-r reverseOrder]` - [boolean](arguments#boolean)
 `[-f uploadFile]` - [boolean](arguments#boolean)
 
@@ -735,10 +777,10 @@ Rank alliances by a metric
 
 **Arguments:**
 
-`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-A comma separated list of alliances
 `<metric>` - [AllianceMetric](arguments#alliancemetric)
 A Bot metric for alliances
+`[alliances]` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
 `[-r reverseOrder]` - [boolean](arguments#boolean)
 `[-f uploadFile]` - [boolean](arguments#boolean)
 
@@ -760,72 +802,6 @@ A unix timestamp, a DMY date or a time difference that will resolve to a timesta
 `<timeEnd>` - [long\[Timestamp\]](arguments#longtimestamp)
 `[-r reverseOrder]` - [boolean](arguments#boolean)
 `[-f uploadFile]` - [boolean](arguments#boolean)
-
----
-
-## /alliance treaty approve
-Approve a pending treaty from an alliance
-
-**Arguments:**
-
-`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-Alliance that sent the treaty
-(A comma separated list of alliances)
-
-**Permission:**
-- [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
-
----
-
-## /alliance treaty cancel
-Cancel a treaty in-game
-
-**Arguments:**
-
-`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-The other alliance the treaty is with
-(A comma separated list of alliances)
-
-**Permission:**
-- [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS)](permissions#role)
-
----
-
-## /alliance treaty list
-`This command is public`
-
-List the treaties of the provided alliances
-Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of your own alliance from its guild
-
-**Arguments:**
-
-`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-A comma separated list of alliances
-`[treatyFilter]` - [Predicate&lt;Treaty&gt;](arguments#predicatetreaty)
-A treaty between two alliances
-
----
-
-## /alliance treaty send
-Send a treaty to an alliance
-
-**Arguments:**
-
-`<receiver>` - [DBAlliance](arguments#dballiance)
-Alliance to send treaty to
-(An alliance name id or url)
-`<type>` - [TreatyType](arguments#treatytype)
-An in-game treaty type
-`<days>` - [int](arguments#int)
-A whole number
-`[message]` - [String](arguments#string)
-A single line of text
-
-**Permission:**
-- [IsAlliance](permissions#isalliance)
-- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
 
 ---
 
@@ -1095,6 +1071,10 @@ Otherwise the audit will be run on the last fetched info
 `[-v verbose]` - [boolean](arguments#boolean)
 Include full descriptions in the audit sheet results
 Otherwise only raw data will be included
+`[-n allowNonAlliance]` - [boolean](arguments#boolean)
+`[-d skipDiscordAudits]` - [boolean](arguments#boolean)
+`[-a skipApiAudits]` - [boolean](arguments#boolean)
+`[-w warningOrHigher]` - [boolean](arguments#boolean)
 `[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 A google spreadsheet id or url
 For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -1119,7 +1099,7 @@ __Mode 1: Using a Sheet:__
 > Columns must be named after the resource names
 > (A google spreadsheet id or url. Must have a `nation` or `leader` column as well as the names of each resource)
 __Mode 2: Specify an Amount:__
-> `[-a amount]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+> `[-a amount]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 > Exact amount of resources to deposit (capped at resources on nation)
 > Cannot be used with other deposit modes are set
 > (A comma separated list of resources and their amounts)
@@ -1139,13 +1119,13 @@ __Mode 3: Calculate an Amount:__
 > Recommended value: 1
 > Default warchest is is set via the settings command
 > (A decimal number)
-> `[-pc keepPerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+> `[-pc keepPerCity]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 > Amount of resources to keep per city
 > (A comma separated list of resources and their amounts)
-> `[-kt keepTotal]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+> `[-kt keepTotal]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 > Amount of resources to keep in total
 > (A comma separated list of resources and their amounts)
-> `[-ur unitResources]` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
+> `[-ur unitResources]` - [Map&lt;MilitaryUnit,Long&gt;](arguments#mapmilitaryunitlong)
 > Keep resources for purchasing specific units
 > (A comma separated list of units and their amounts)
 __Message Settings:__
@@ -1171,6 +1151,22 @@ __Deposit Via Api:__
 **Permission:**
 - [Role(MEMBER)](permissions#role)
 - [IsAlliance](permissions#isalliance)
+
+---
+
+## /bank import
+`No description provided`
+
+**Arguments:**
+
+`<server>` - [Guild](arguments#guild)
+A discord guild id. See: <https://en.wikipedia.org/wiki/Template:Discord_server#Getting_Guild_ID>
+`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
+A comma separated list of nations, alliances and filters
+`[-f force]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
 
 ---
 
@@ -1833,7 +1829,7 @@ Refer to API docs for details: <https://platform.openai.com/docs/api-reference/c
 **Arguments:**
 
 `<provider>` - [GPTProvider](arguments#gptprovider)
-`<options>` - [Map&lt;String, String&gt;](arguments#mapstring-string)
+`<options>` - [Map&lt;String,String&gt;](arguments#mapstringstring)
 
 **Permission:**
 - [Role(AI_COMMAND_ACCESS)](permissions#role)
@@ -2701,7 +2697,7 @@ Use `#expire=30d` to have the amount expire after X days
 
 `<accounts>` - [Set&lt;NationOrAllianceOrGuildOrTaxid&gt;](arguments#setnationorallianceorguildortaxid)
 A comma separated list of nations, alliances, guild ids and tax ids or urls
-`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `<note>` - [String](arguments#string)
 A single line of text
@@ -2959,7 +2955,7 @@ nation id, name or url
 A note to use for a bank transfer
 `<flowType>` - [FlowType](arguments#flowtype)
 Bank transaction flow type (internal, withdrawal, depost)
-`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `[noteTo]` - [DepositType](arguments#deposittype)
 `[-a alliance]` - [DBAlliance](arguments#dballiance)
@@ -3423,16 +3419,16 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 `<nations>` - [NationList](arguments#nationlist)
 A comma separated list of nations, alliances and filters
-`[-b amountBase]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-b amountBase]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The base amount of resources to escrow
 If per city is set, the highest value of each resource is chosen
 (A comma separated list of resources and their amounts)
-`[-p amountPerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-p amountPerCity]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 Amount of resources to escrow for each city the receiver has
 If base is set, the highest value of each resource is chosen
 This uses the city count now, not when the funds are withdrawn later
 (A comma separated list of resources and their amounts)
-`[-e amountExtra]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-e amountExtra]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 Additional resources to escrow
 If a base or per city are set, this adds to what is calculated for that
 (A comma separated list of resources and their amounts)
@@ -3466,16 +3462,16 @@ To transfer funds from a nation's deposits into their escrow, see the transfer c
 
 `<nations>` - [NationList](arguments#nationlist)
 A comma separated list of nations, alliances and filters
-`[-b amountBase]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-b amountBase]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The base amount of resources to escrow
 If per city is set, the highest value of each resource is chosen
 (A comma separated list of resources and their amounts)
-`[-p amountPerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-p amountPerCity]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 Amount of resources to escrow for each city the receiver has
 If base is set, the highest value of each resource is chosen
 This uses the city count now, not when the funds are withdrawn later
 (A comma separated list of resources and their amounts)
-`[-e amountExtra]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-e amountExtra]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 Additional resources to escrow
 If a base or per city are set, this adds to what is calculated for that
 (A comma separated list of resources and their amounts)
@@ -3551,7 +3547,7 @@ Send a nation funds from their escrowed balance, if they have any
 
 `<receiver>` - [DBNation](arguments#dbnation)
 nation id, name or url
-`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `[-f force]` - [boolean](arguments#boolean)
 
@@ -4117,7 +4113,7 @@ Grant units to a set of nations
 
 `<receivers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 A comma separated list of nations, alliances and filters
-`<units>` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
+`<units>` - [Map&lt;MilitaryUnit,Long&gt;](arguments#mapmilitaryunitlong)
 A comma separated list of units and their amounts
 __Unit options:__
 > `<scale_per_city>` - [boolean](arguments#boolean)
@@ -4727,7 +4723,7 @@ A filter for nations allowed to receive this grant
 Use your alliance link for all nations
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 (A comma separated list of filters (can include nations and alliances))
-`[-a allowancePerCity]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-a allowancePerCity]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The warchest allowed to grant (per city)
 Defaults to the guild setting: `WARCHEST_PER_CITY`
 (A comma separated list of resources and their amounts)
@@ -5068,18 +5064,6 @@ A comma separated list of nation projects
 
 ---
 
-## /interview adRanking
-Ranking of nations by how many advertisements they have registered (WIP)
-
-**Arguments:**
-
-`[-u uploadFile]` - [boolean](arguments#boolean)
-
-**Permission:**
-- [Role(INTERNAL_AFFAIRS/ECON, any)](permissions#role)
-
----
-
 ## /interview channel auto_rename
 Rename channels and set their topic (if empty) in a category to match the nation registered to the user added
 
@@ -5286,6 +5270,19 @@ Set yourself as the referrer for a user
 
 `<user>` - [User](arguments#user)
 A discord user mention, or if a nation name, id or url if they are registered
+
+**Permission:**
+- [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/INTERVIEWER/MENTOR/RECRUITER, any)](permissions#role)
+
+---
+
+## /interview setreferrerid
+Set yourself as the referrer for a user
+
+**Arguments:**
+
+`<userId>` - [Long](arguments#long)
+A whole number
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/INTERVIEWER/MENTOR/RECRUITER, any)](permissions#role)
@@ -5632,6 +5629,206 @@ Get info about your own nation
 
 `[-s snapshotDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+---
+
+## /menu button add
+Add a labelled button to the custom discord menu set in the guild
+Leave the command empty to enter the command in the next step
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`<label>` - [String\[MenuLabel\]](arguments#stringmenulabel)
+A button label for a custom menu
+`[command]` - [String](arguments#string)
+A single line of text
+`[-f force]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu button remove
+Remove a button from the custom discord menu set in the guild
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`<label>` - [String\[MenuLabel\]](arguments#stringmenulabel)
+A button label for a custom menu
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu button rename
+Rename a button in the custom discord menu set in the guild
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`<label>` - [String\[MenuLabel\]](arguments#stringmenulabel)
+A button label for a custom menu
+`<new_label>` - [String](arguments#string)
+A single line of text
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu button swap
+Swap the positions of two buttons in the custom discord menu set in the guild
+Leave the second button empty to prompt for the second button (via pressing it)
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`<label1>` - [String\[MenuLabel\]](arguments#stringmenulabel)
+A button label for a custom menu
+`[label2]` - [String\[MenuLabel\]](arguments#stringmenulabel)
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu cancel
+`This command is public`
+
+Cancel the current menu state and return to displaying the menu description and buttons
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+
+---
+
+## /menu context
+`This command is public`
+
+Set and display the temporary menu context for yourself
+This determines the buttons and their actions, for editing the menu, such as removing, renaming or swapping buttons
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`<state>` - [MenuState](arguments#menustate)
+The context state of a custom app menu
+
+---
+
+## /menu create
+Create a new custom discord menu set in the guild
+
+**Arguments:**
+
+`<name>` - [String](arguments#string)
+A single line of text
+`<description>` - [String](arguments#string)
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu delete
+Delete a custom discord menu set in the guild, with confirmation
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`[-f force]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu description
+Set the description for a custom discord menu set in the guild
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`<description>` - [String](arguments#string)
+A single line of text
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu edit
+Display the custom discord menu edit options for the guild
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /menu info
+`This command is public`
+
+Display the information for a custom discord menu set in the guild
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+
+---
+
+## /menu list
+`This command is public`
+
+List all custom discord menus set in the guild
+
+`This command has no arguments`
+
+
+---
+
+## /menu open
+`This command is public`
+
+Open a custom saved menu for the discord guild
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+
+---
+
+## /menu title
+Rename a custom discord menu set in the guild
+
+**Arguments:**
+
+`<menu>` - [AppMenu](arguments#appmenu)
+The name of a custom app menu
+`<name>` - [String](arguments#string)
+A single line of text
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
 
 ---
 
@@ -6138,6 +6335,22 @@ Total value instead of average per nation
 
 ---
 
+## /nation stats warStatusRankingByNation
+`This command is public`
+
+Generate ranking of war status by Nation
+
+**Arguments:**
+
+`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
+A comma separated list of nations, alliances and filters
+`<defenders>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
+`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
+Date to start from
+(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+
+---
+
 ## /nation stockpile
 View the resources in a nation or alliance
 
@@ -6149,6 +6362,22 @@ A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid am
 **Permission:**
 - [Role(MEMBER)](permissions#role)
 - [IsAlliance](permissions#isalliance)
+
+---
+
+## /nation unitHistory
+`This command is public`
+
+Get the military unit count history (dates/times) for a nation
+
+**Arguments:**
+
+`<nation>` - [DBNation](arguments#dbnation)
+nation id, name or url
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
+Military unit name
+`[-p page]` - [Integer](arguments#integer)
+A whole number
 
 ---
 
@@ -6420,11 +6649,11 @@ __Account Settings:__
 > Defaults to the sender alliance
 > (A nation or alliance name, url or id, or a guild id)
 __Resource Amounts:__
-> `[keepAmount={}]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+> `[keepAmount={}]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 > The amount of resources to keep in the bank
 > Defaults to keep nothing
 > (A comma separated list of resources and their amounts)
-> `[sendAmount]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+> `[sendAmount]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 > Specify specific resource amounts to offshore
 > Defaults to all resources
 > The send amount is auto capped by the resources available and `keepAmount`
@@ -6598,10 +6827,10 @@ A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid am
 `[status]` - [Status](arguments#status)
 The status of a nation's loan
 `[-o overwriteLoan]` - [DBLoan\[GuildLoan\]](arguments#dbloanguildloan)
-`[-p principal]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-p principal]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
-`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-r remaining]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
+`[-c amountPaid]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 `[-d dueDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 `[-a allianceLending]` - [DBAlliance](arguments#dballiance)
@@ -6669,10 +6898,10 @@ If no other arguments are provided, only the last updated date will be set
 **Arguments:**
 
 `<loan>` - [DBLoan\[GuildLoan\]](arguments#dbloanguildloan)
-`[-p principal]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-p principal]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
-`[-r remaining]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
-`[-c amountPaid]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-r remaining]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
+`[-c amountPaid]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 `[-d dueDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 `[-f force]` - [boolean](arguments#boolean)
@@ -7535,7 +7764,7 @@ A single line of text
 
 ## /settings_audit DISABLED_MEMBER_AUDITS
 A comma separated list of audit types to ignore:
-{ GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE }
+{ GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE,WRONG_COLOR }
 
 **Arguments:**
 
@@ -7599,7 +7828,7 @@ Use `*` as the filter to match all nations.
 
 **Arguments:**
 
-`<mmrMap>` - [Map&lt;NationFilter, MMRMatcher&gt;](arguments#mapnationfilter-mmrmatcher)
+`<mmrMap>` - [Map&lt;NationFilter,MMRMatcher&gt;](arguments#mapnationfiltermmrmatcher)
 A map of nation filters to MMR
 Use X for any military building
 All nation filters are supported (e.g. roles)
@@ -7615,7 +7844,7 @@ Amount of warchest to recommend per city in form `{steel=1234,aluminum=5678,gaso
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 
 **Permission:**
@@ -7641,6 +7870,41 @@ A comma separated list of filters (can include nations and alliances)
 `<mmr>` - [MMRMatcher](arguments#mmrmatcher)
 An string matching for a nation's military buildings (MMR)
 In the form `505X` where `X` is any military building
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /settings_bank_access ADD_RSS_CONVERSION_RATE
+Set the rate (as a percent of market value) each resource converts to cash
+Conversion rates can be set for different nations or roles. Use `*` to apply to everyoneIn the form: `*:{FOOD=75, COAL=90, OIL=90, URANIUM=90, LEAD=90, IRON=90, BAUXITE=90, GASOLINE=80, MUNITIONS=80, STEEL=80, ALUMINUM=80}`
+See: <https://github.com/xdnw/locutus/wiki/Nation_placeholders>
+A value of 75 = 75%
+Set to 0 to disable conversion for that resource
+If no value is set for a resource it will default to 100% of weekly market average
+**It is recommended to set both a default `*` and a specific value for each resource**
+
+**Arguments:**
+
+`<filter>` - [NationFilter](arguments#nationfilter)
+A comma separated list of filters (can include nations and alliances)
+`<prices>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
+A comma separated list of resources and their amounts
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /settings_bank_access ALLOW_NEGATIVE_RESOURCES
+If members can withdraw resources they don't have, so long as the total value of their balance is positive.
+This is done virtually in `/deposits check`Resources are converted using market average
+Use `#cash` as the note when depositing or transferring funds to convert to #cash
+
+**Arguments:**
+
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 - [Role(ADMIN)](permissions#role)
@@ -7686,12 +7950,26 @@ A time difference or unix timestamp which will resolve as a difference relative 
 ---
 
 ## /settings_bank_access DEFAULT_OFFSHORE_ACCOUNT
-The default account to offshore into via </offshore send:1312526586813222985>
+The default account to offshore into via `/offshore send`
 
 **Arguments:**
 
 `<natOrAA>` - [GuildOrAlliance](arguments#guildoralliance)
 A guild or alliance name, url or id. Prefix with `AA:` or `guild:` to avoid ambiguity if there exists both by the same name or id
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
+## /settings_bank_access FORCE_RSS_CONVERSION
+If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note
+This is performed when deposits are checked, and only to new deposits
+Requires resource conversion to be enabled for the nation
+
+**Arguments:**
+
+`<enabled>` - [boolean](arguments#boolean)
 
 **Permission:**
 - [Role(ADMIN)](permissions#role)
@@ -7712,7 +7990,7 @@ A time difference or unix timestamp which will resolve as a difference relative 
 ---
 
 ## /settings_bank_access MEMBER_CAN_ESCROW
-Whether members can use </escrow withdraw:1312526586469421117> to withdraw their escrowed funds
+Whether members can use `/escrow withdraw` to withdraw their escrowed funds
 
 **Arguments:**
 
@@ -7724,7 +8002,7 @@ Whether members can use </escrow withdraw:1312526586469421117> to withdraw their
 ---
 
 ## /settings_bank_access MEMBER_CAN_OFFSHORE
-Whether members can use </offshore send:1312526586813222985> (true/false)
+Whether members can use `/offshore send` (true/false)
 
 **Arguments:**
 
@@ -7736,7 +8014,7 @@ Whether members can use </offshore send:1312526586813222985> (true/false)
 ---
 
 ## /settings_bank_access MEMBER_CAN_WITHDRAW
-Whether members can use </transfer resources:1312282712324702358> or !grant` to access their own funds (true/false)
+Whether members can use `/transfer resources` or !grant` to access their own funds (true/false)
 
 **Arguments:**
 
@@ -7785,7 +8063,7 @@ Public offshores allow other alliances to see and register to use this alliance 
 
 ## /settings_bank_access RESOURCE_CONVERSION
 If members can convert resources to cash.
-This is done virtually in </deposits check:1312282712324702353>Resources are converted using market average
+This is done virtually in `/deposits check`Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds
 
 **Arguments:**
@@ -7824,7 +8102,7 @@ Whether members's withdraw limit ignores their expiring grants (true/false)
 ## /settings_bank_access addGrantTemplateLimit
 The global grant template send limits for each role, limiting how much each granter can send per interval.
 This applies in addition to any limits set in the individual template.
-The ECON role overrides grant template limits. See: </role setalias:1312282712211722354>
+The ECON role overrides grant template limits. See: `/role setalias`
 The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
 
 **Arguments:**
@@ -8111,7 +8389,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1312526586947436610> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -8157,7 +8435,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1312526586947436610> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 
 **Arguments:**
 
@@ -8201,11 +8479,11 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1312526586947436610> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 
 **Arguments:**
 
-`<reasons>` - [Map&lt;CityRanges, Set&lt;BeigeReason&gt;&gt;](arguments#mapcityranges-setbeigereason)
+`<reasons>` - [Map&lt;CityRanges,Set&lt;BeigeReason&gt;&gt;](arguments#mapcityrangessetbeigereason)
 A map of city ranges to a list of beige reasons for defeating an enemy in war
 Priority is first to last (so put defaults at the bottom)
 
@@ -8338,7 +8616,7 @@ A whole number
 ---
 
 ## /settings_foreign_affairs EMBASSY_CATEGORY
-The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1312526586813222987>)
+The name or id of the CATEGORY you would like embassy channels created in (for `/embassy`)
 
 **Arguments:**
 
@@ -8377,7 +8655,7 @@ A discord channel name or mention
 ---
 
 ## /settings_interview ARCHIVE_CATEGORY
-The name or id of the CATEGORY you would like </channel close current:1302998786427191340> to move channels to
+The name or id of the CATEGORY you would like `/channel close current` to move channels to
 
 **Arguments:**
 
@@ -8509,7 +8787,7 @@ A discord channel name or mention
 
 ## /settings_orbis_alerts ORBIS_ALLIANCE_EXODUS_ALERTS
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: </settings_orbis_alerts alliance_exodus_top_x:1312526586947436611>
+See also: `/settings_orbis_alerts alliance_exodus_top_x`
 
 **Arguments:**
 
@@ -8562,7 +8840,7 @@ A discord channel name or mention
 
 ## /settings_orbis_alerts REPORT_ALERT_CHANNEL
 The channel to receive alerts when any nation or user is reported to the bot
-See </report add:1312526587224391775>
+See `/report add`
 
 **Arguments:**
 
@@ -8628,7 +8906,7 @@ A single line of text
 
 ## /settings_recruit RECRUIT_MESSAGE_CONTENT
 The recruit message body
-Must also set </settings_recruit recruit_message_output:1312526586947436609>
+Must also set `/settings_recruit recruit_message_output`
 
 **Arguments:**
 
@@ -8668,7 +8946,7 @@ A discord channel name or mention
 
 ## /settings_recruit RECRUIT_MESSAGE_SUBJECT
 The recruit message subject
-Must also set </settings_recruit recruit_message_content:1312526586947436609>
+Must also set `/settings_recruit recruit_message_content`
 
 **Arguments:**
 
@@ -8730,7 +9008,7 @@ The reward (resources) for mentoring a nation in the form `{food=1,money=3.2}`
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 
 **Permission:**
@@ -8743,7 +9021,7 @@ The reward (resources) for referring a nation in the form `{food=1,money=3.2}`
 
 **Arguments:**
 
-`<amount>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<amount>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 
 **Permission:**
@@ -8752,11 +9030,11 @@ A comma separated list of resources and their amounts
 ---
 
 ## /settings_role ASSIGNABLE_ROLES
-Map roles that can be assigned (or removed). See </self create:1312526587224391776> </role removeassignablerole:1312282712211722354> </self add:1312526587224391776> </self remove:1312526587224391776>
+Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
 
 **Arguments:**
 
-`<value>` - [Map&lt;Role, Set&lt;Role&gt;&gt;](arguments#maprole-setrole)
+`<value>` - [Map&lt;Role,Set&lt;Role&gt;&gt;](arguments#maprolesetrole)
 A map of a discord role to a set of roles (comma separated)
 
 **Permission:**
@@ -8766,7 +9044,7 @@ A map of a discord role to a set of roles (comma separated)
 
 ## /settings_role AUTONICK
 Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
-See also: </role clearnicks:1312282712211722354>
+See also: `/role clearnicks`
 
 **Arguments:**
 
@@ -8782,10 +9060,10 @@ Mode for automatically giving discord nicknames
 Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
-- </role clearallianceroles:1312282712211722354>
-- </settings_role autorole_alliance_rank:1312526586947436612>
-- </settings_role autorole_member_apps:1312526586947436612>
-- </settings_role autorole_top_x:1312526586947436612>
+- `/role clearallianceroles`
+- `/settings_role autorole_alliance_rank`
+- `/settings_role autorole_member_apps`
+- `/settings_role autorole_top_x`
 
 **Arguments:**
 
@@ -8877,11 +9155,11 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use </role autoassign:1312282712211722354> to auto assign
+Use `/role autoassign` to auto assign
 
 **Arguments:**
 
-`<roleMap>` - [Map&lt;NationFilter, Role&gt;](arguments#mapnationfilter-role)
+`<roleMap>` - [Map&lt;NationFilter,Role&gt;](arguments#mapnationfilterrole)
 Auto assign roles based on conditions
 See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
 Accepts a list of filters to a role.
@@ -8899,7 +9177,7 @@ Only alliance members can be given role
 ---
 
 ## /settings_role addAssignableRole
-Map roles that can be assigned (or removed). See </self create:1312526587224391776> </role removeassignablerole:1312282712211722354> </self add:1312526587224391776> </self remove:1312526587224391776>
+Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
 
 **Arguments:**
 
@@ -8924,7 +9202,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use </role autoassign:1312282712211722354> to auto assign
+Use `/role autoassign` to auto assign
 
 **Arguments:**
 
@@ -8966,8 +9244,21 @@ A single line of text
 
 ---
 
+## /settings_tax ALLOWED_TAX_BRACKETS
+The tax bracket ids allowed to be set by members, if enabled 
+
+**Arguments:**
+
+`<brackets>` - [Set&lt;TaxBracket&gt;](arguments#settaxbracket)
+A tax bracket
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
 ## /settings_tax MEMBER_CAN_SET_BRACKET
-Whether members can use </nation set taxbracket:1312282712211722356>
+Whether members can use `/nation set taxbracket`
 
 **Arguments:**
 
@@ -8980,8 +9271,8 @@ Whether members can use </nation set taxbracket:1312282712211722356>
 
 ## /settings_tax REQUIRED_INTERNAL_TAXRATE
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: </tax listbracketauto:1312282712324702351>
-To bulk move nations: </nation set taxinternalauto:1312282712211722356>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxinternalauto`
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -8993,7 +9284,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Arguments:**
 
-`<value>` - [Map&lt;NationFilter, TaxRate&gt;](arguments#mapnationfilter-taxrate)
+`<value>` - [Map&lt;NationFilter,TaxRate&gt;](arguments#mapnationfiltertaxrate)
 A map of nation filters to tax rates
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -9005,8 +9296,8 @@ Priority is first to last (so put defaults at the bottom)
 
 ## /settings_tax REQUIRED_TAX_BRACKET
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: </tax listbracketauto:1312282712324702351>
-To bulk move nations: </nation set taxbracketauto:1312282712211722356>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxbracketauto`
 In the form: 
 ```
 #cities<10:1234
@@ -9017,7 +9308,7 @@ Priority is first to last (so put defaults at the bottom)
 
 **Arguments:**
 
-`<brackets>` - [Map&lt;NationFilter, Integer&gt;](arguments#mapnationfilter-integer)
+`<brackets>` - [Map&lt;NationFilter,Integer&gt;](arguments#mapnationfilterinteger)
 A map of nation filters to tax ids
 All nation filters are supported (e.g. roles)
 Priority is first to last (so put defaults at the bottom)
@@ -9030,7 +9321,7 @@ Priority is first to last (so put defaults at the bottom)
 ## /settings_tax TAX_BASE
 The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.
 Defaults to `100/100` (i.e. no taxes are included in depos).
-Setting is retroactive. See also: </nation set taxinternal:1312282712211722356>
+Setting is retroactive. See also: `/nation set taxinternal`
 
 **Arguments:**
 
@@ -9044,8 +9335,8 @@ A tax rate in the form of `money/rss`
 
 ## /settings_tax addRequiredBracket
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: </tax listbracketauto:1312282712324702351>
-To bulk move nations: </nation set taxbracketauto:1312282712211722356>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxbracketauto`
 In the form: 
 ```
 #cities<10:1234
@@ -9068,8 +9359,8 @@ A tax id or url
 
 ## /settings_tax addRequiredInternalTaxrate
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: </tax listbracketauto:1312282712324702351>
-To bulk move nations: </nation set taxinternalauto:1312282712211722356>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxinternalauto`
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -9340,6 +9631,19 @@ Note: Defensive war channels must be enabled to have auto war room creation
 
 ---
 
+## /settings_war_room WAR_ROOM_LOG
+The #channel to post creation and deletion of war rooms in
+
+**Arguments:**
+
+`<channel>` - [MessageChannel](arguments#messagechannel)
+A discord channel name or mention
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
+
+---
+
 ## /settings_war_room WAR_SERVER
 The guild to defer war rooms to
 
@@ -9467,31 +9771,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
+`[a]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
 <https://github.com/xdnw/locutus/wiki/alliance_placeholders>
-`[b]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[c]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[d]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[e]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[f]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[g]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[h]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[i]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[j]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[k]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[l]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[m]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[n]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[o]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[p]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[q]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[r]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[s]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[t]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[u]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[v]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[w]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
-`[x]` - [TypedFunction&lt;DBAlliance, String&gt;](arguments#typedfunctiondballiance-string)
+`[b]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[c]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[d]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[e]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[f]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[g]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[h]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[i]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[j]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[k]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[l]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[m]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[n]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[o]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[p]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[q]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[r]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[s]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[t]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[u]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[v]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[w]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
+`[x]` - [TypedFunction&lt;DBAlliance,String&gt;](arguments#typedfunctiondballiancestring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9508,31 +9812,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
+`[a]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
 A war attack type
-`[b]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[c]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[d]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[e]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[f]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[g]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[h]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[i]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[j]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[k]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[l]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[m]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[n]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[o]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[p]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[q]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[r]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[s]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[t]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[u]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[v]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[w]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
-`[x]` - [TypedFunction&lt;AttackType, String&gt;](arguments#typedfunctionattacktype-string)
+`[b]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[c]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[d]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[e]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[f]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[g]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[h]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[i]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[j]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[k]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[l]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[m]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[n]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[o]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[p]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[q]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[r]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[s]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[t]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[u]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[v]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[w]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
+`[x]` - [TypedFunction&lt;AttackType,String&gt;](arguments#typedfunctionattacktypestring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9549,31 +9853,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
+`[a]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
 A bot audit type for a nation
-`[b]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[c]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[d]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[e]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[f]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[g]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[h]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[i]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[j]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[k]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[l]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[m]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[n]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[o]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[p]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[q]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[r]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[s]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[t]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[u]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[v]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[w]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
-`[x]` - [TypedFunction&lt;AuditType, String&gt;](arguments#typedfunctionaudittype-string)
+`[b]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[c]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[d]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[e]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[f]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[g]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[h]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[i]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[j]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[k]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[l]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[m]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[n]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[o]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[p]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[q]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[r]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[s]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[t]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[u]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[v]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[w]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
+`[x]` - [TypedFunction&lt;AuditType,String&gt;](arguments#typedfunctionaudittypestring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9590,31 +9894,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
+`[a]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
 A game ban
-`[b]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[c]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[d]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[e]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[f]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[g]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[h]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[i]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[j]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[k]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[l]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[m]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[n]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[o]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[p]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[q]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[r]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[s]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[t]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[u]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[v]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[w]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
-`[x]` - [TypedFunction&lt;DBBan, String&gt;](arguments#typedfunctiondbban-string)
+`[b]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[c]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[d]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[e]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[f]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[g]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[h]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[i]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[j]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[k]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[l]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[m]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[n]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[o]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[p]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[q]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[r]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[s]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[t]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[u]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[v]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[w]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
+`[x]` - [TypedFunction&lt;DBBan,String&gt;](arguments#typedfunctiondbbanstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9631,31 +9935,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
+`[a]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
 A bounty
-`[b]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[c]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[d]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[e]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[f]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[g]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[h]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[i]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[j]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[k]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[l]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[m]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[n]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[o]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[p]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[q]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[r]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[s]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[t]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[u]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[v]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[w]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
-`[x]` - [TypedFunction&lt;DBBounty, String&gt;](arguments#typedfunctiondbbounty-string)
+`[b]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[c]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[d]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[e]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[f]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[g]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[h]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[i]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[j]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[k]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[l]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[m]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[n]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[o]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[p]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[q]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[r]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[s]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[t]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[u]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[v]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[w]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
+`[x]` - [TypedFunction&lt;DBBounty,String&gt;](arguments#typedfunctiondbbountystring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9672,31 +9976,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
+`[a]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
 A city building type
-`[b]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[c]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[d]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[e]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[f]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[g]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[h]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[i]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[j]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[k]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[l]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[m]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[n]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[o]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[p]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[q]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[r]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[s]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[t]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[u]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[v]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[w]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
-`[x]` - [TypedFunction&lt;Building, String&gt;](arguments#typedfunctionbuilding-string)
+`[b]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[c]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[d]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[e]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[f]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[g]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[h]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[i]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[j]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[k]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[l]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[m]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[n]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[o]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[p]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[q]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[r]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[s]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[t]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[u]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[v]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[w]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
+`[x]` - [TypedFunction&lt;Building,String&gt;](arguments#typedfunctionbuildingstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9713,31 +10017,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
+`[a]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
 A city
-`[b]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[c]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[d]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[e]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[f]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[g]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[h]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[i]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[j]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[k]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[l]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[m]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[n]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[o]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[p]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[q]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[r]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[s]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[t]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[u]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[v]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[w]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
-`[x]` - [TypedFunction&lt;DBCity, String&gt;](arguments#typedfunctiondbcity-string)
+`[b]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[c]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[d]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[e]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[f]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[g]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[h]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[i]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[j]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[k]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[l]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[m]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[n]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[o]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[p]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[q]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[r]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[s]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[t]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[u]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[v]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[w]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
+`[x]` - [TypedFunction&lt;DBCity,String&gt;](arguments#typedfunctiondbcitystring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9754,31 +10058,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
+`[a]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
 One of the game continents
-`[b]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[c]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[d]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[e]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[f]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[g]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[h]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[i]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[j]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[k]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[l]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[m]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[n]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[o]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[p]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[q]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[r]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[s]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[t]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[u]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[v]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[w]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
-`[x]` - [TypedFunction&lt;Continent, String&gt;](arguments#typedfunctioncontinent-string)
+`[b]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[c]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[d]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[e]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[f]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[g]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[h]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[i]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[j]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[k]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[l]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[m]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[n]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[o]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[p]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[q]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[r]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[s]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[t]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[u]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[v]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[w]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
+`[x]` - [TypedFunction&lt;Continent,String&gt;](arguments#typedfunctioncontinentstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9795,31 +10099,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
+`[a]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
 A discord guild
-`[b]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[c]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[d]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[e]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[f]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[g]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[h]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[i]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[j]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[k]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[l]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[m]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[n]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[o]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[p]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[q]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[r]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[s]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[t]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[u]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[v]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[w]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
-`[x]` - [TypedFunction&lt;GuildDB, String&gt;](arguments#typedfunctionguilddb-string)
+`[b]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[c]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[d]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[e]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[f]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[g]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[h]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[i]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[j]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[k]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[l]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[m]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[n]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[o]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[p]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[q]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[r]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[s]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[t]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[u]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[v]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[w]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
+`[x]` - [TypedFunction&lt;GuildDB,String&gt;](arguments#typedfunctionguilddbstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9836,31 +10140,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
+`[a]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
 A bot setting in a guild
-`[b]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[c]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[d]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[e]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[f]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[g]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[h]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[i]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[j]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[k]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[l]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[m]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[n]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[o]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[p]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[q]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[r]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[s]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[t]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[u]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[v]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[w]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
-`[x]` - [TypedFunction&lt;GuildSetting, String&gt;](arguments#typedfunctionguildsetting-string)
+`[b]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[c]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[d]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[e]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[f]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[g]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[h]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[i]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[j]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[k]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[l]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[m]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[n]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[o]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[p]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[q]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[r]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[s]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[t]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[u]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[v]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[w]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
+`[x]` - [TypedFunction&lt;GuildSetting,String&gt;](arguments#typedfunctionguildsettingstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9877,31 +10181,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
+`[a]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
 An attack in a war
-`[b]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[c]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[d]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[e]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[f]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[g]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[h]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[i]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[j]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[k]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[l]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[m]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[n]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[o]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[p]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[q]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[r]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[s]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[t]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[u]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[v]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[w]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
-`[x]` - [TypedFunction&lt;IAttack, String&gt;](arguments#typedfunctioniattack-string)
+`[b]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[c]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[d]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[e]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[f]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[g]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[h]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[i]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[j]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[k]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[l]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[m]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[n]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[o]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[p]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[q]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[r]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[s]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[t]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[u]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[v]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[w]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
+`[x]` - [TypedFunction&lt;IAttack,String&gt;](arguments#typedfunctioniattackstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9918,31 +10222,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
+`[a]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
 A military unit type
-`[b]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[c]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[d]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[e]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[f]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[g]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[h]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[i]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[j]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[k]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[l]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[m]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[n]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[o]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[p]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[q]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[r]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[s]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[t]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[u]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[v]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[w]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
-`[x]` - [TypedFunction&lt;MilitaryUnit, String&gt;](arguments#typedfunctionmilitaryunit-string)
+`[b]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[c]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[d]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[e]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[f]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[g]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[h]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[i]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[j]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[k]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[l]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[m]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[n]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[o]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[p]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[q]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[r]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[s]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[t]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[u]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[v]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[w]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
+`[x]` - [TypedFunction&lt;MilitaryUnit,String&gt;](arguments#typedfunctionmilitaryunitstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -9959,31 +10263,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
+`[a]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
 `/help find_nation_placeholder`
-`[b]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[c]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[d]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[e]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[f]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[g]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[h]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[i]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[j]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[k]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[l]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[m]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[n]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[o]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[p]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[q]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[r]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[s]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[t]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[u]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[v]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[w]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
-`[x]` - [TypedFunction&lt;DBNation, String&gt;](arguments#typedfunctiondbnation-string)
+`[b]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[c]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[d]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[e]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[f]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[g]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[h]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[i]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[j]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[k]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[l]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[m]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[n]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[o]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[p]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[q]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[r]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[s]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[t]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[u]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[v]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[w]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
+`[x]` - [TypedFunction&lt;DBNation,String&gt;](arguments#typedfunctiondbnationstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10000,31 +10304,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
+`[a]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
 A nation color
-`[b]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[c]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[d]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[e]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[f]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[g]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[h]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[i]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[j]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[k]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[l]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[m]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[n]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[o]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[p]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[q]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[r]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[s]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[t]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[u]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[v]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[w]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
-`[x]` - [TypedFunction&lt;NationColor, String&gt;](arguments#typedfunctionnationcolor-string)
+`[b]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[c]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[d]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[e]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[f]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[g]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[h]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[i]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[j]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[k]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[l]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[m]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[n]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[o]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[p]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[q]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[r]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[s]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[t]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[u]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[v]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[w]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
+`[x]` - [TypedFunction&lt;NationColor,String&gt;](arguments#typedfunctionnationcolorstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10041,31 +10345,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
+`[a]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
 One or more groups of nations
-`[b]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[c]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[d]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[e]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[f]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[g]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[h]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[i]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[j]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[k]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[l]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[m]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[n]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[o]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[p]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[q]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[r]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[s]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[t]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[u]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[v]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[w]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
-`[x]` - [TypedFunction&lt;NationList, String&gt;](arguments#typedfunctionnationlist-string)
+`[b]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[c]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[d]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[e]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[f]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[g]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[h]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[i]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[j]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[k]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[l]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[m]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[n]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[o]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[p]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[q]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[r]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[s]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[t]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[u]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[v]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[w]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
+`[x]` - [TypedFunction&lt;NationList,String&gt;](arguments#typedfunctionnationliststring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10082,31 +10386,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
+`[a]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
 A nation or alliance
-`[b]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[c]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[d]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[e]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[f]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[g]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[h]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[i]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[j]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[k]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[l]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[m]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[n]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[o]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[p]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[q]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[r]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[s]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[t]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[u]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[v]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[w]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
-`[x]` - [TypedFunction&lt;NationOrAlliance, String&gt;](arguments#typedfunctionnationoralliance-string)
+`[b]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[c]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[d]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[e]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[f]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[g]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[h]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[i]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[j]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[k]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[l]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[m]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[n]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[o]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[p]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[q]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[r]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[s]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[t]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[u]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[v]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[w]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
+`[x]` - [TypedFunction&lt;NationOrAlliance,String&gt;](arguments#typedfunctionnationoralliancestring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10123,31 +10427,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
+`[a]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
 A project
-`[b]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[c]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[d]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[e]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[f]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[g]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[h]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[i]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[j]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[k]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[l]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[m]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[n]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[o]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[p]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[q]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[r]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[s]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[t]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[u]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[v]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[w]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
-`[x]` - [TypedFunction&lt;Project, String&gt;](arguments#typedfunctionproject-string)
+`[b]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[c]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[d]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[e]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[f]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[g]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[h]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[i]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[j]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[k]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[l]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[m]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[n]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[o]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[p]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[q]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[r]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[s]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[t]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[u]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[v]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[w]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
+`[x]` - [TypedFunction&lt;Project,String&gt;](arguments#typedfunctionprojectstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10164,31 +10468,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
+`[a]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
 A game resource
-`[b]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[c]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[d]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[e]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[f]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[g]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[h]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[i]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[j]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[k]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[l]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[m]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[n]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[o]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[p]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[q]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[r]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[s]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[t]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[u]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[v]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[w]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
-`[x]` - [TypedFunction&lt;ResourceType, String&gt;](arguments#typedfunctionresourcetype-string)
+`[b]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[c]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[d]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[e]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[f]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[g]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[h]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[i]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[j]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[k]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[l]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[m]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[n]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[o]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[p]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[q]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[r]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[s]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[t]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[u]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[v]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[w]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
+`[x]` - [TypedFunction&lt;ResourceType,String&gt;](arguments#typedfunctionresourcetypestring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10205,31 +10509,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
+`[a]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
 A tax bracket
-`[b]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[c]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[d]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[e]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[f]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[g]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[h]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[i]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[j]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[k]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[l]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[m]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[n]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[o]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[p]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[q]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[r]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[s]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[t]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[u]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[v]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[w]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
-`[x]` - [TypedFunction&lt;TaxBracket, String&gt;](arguments#typedfunctiontaxbracket-string)
+`[b]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[c]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[d]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[e]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[f]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[g]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[h]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[i]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[j]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[k]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[l]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[m]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[n]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[o]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[p]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[q]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[r]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[s]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[t]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[u]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[v]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[w]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
+`[x]` - [TypedFunction&lt;TaxBracket,String&gt;](arguments#typedfunctiontaxbracketstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10246,31 +10550,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
+`[a]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
 A tax record
-`[b]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[c]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[d]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[e]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[f]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[g]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[h]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[i]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[j]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[k]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[l]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[m]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[n]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[o]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[p]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[q]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[r]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[s]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[t]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[u]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[v]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[w]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
-`[x]` - [TypedFunction&lt;TaxDeposit, String&gt;](arguments#typedfunctiontaxdeposit-string)
+`[b]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[c]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[d]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[e]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[f]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[g]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[h]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[i]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[j]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[k]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[l]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[m]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[n]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[o]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[p]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[q]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[r]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[s]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[t]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[u]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[v]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[w]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
+`[x]` - [TypedFunction&lt;TaxDeposit,String&gt;](arguments#typedfunctiontaxdepositstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10287,31 +10591,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
+`[a]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
 A treasure
-`[b]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[c]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[d]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[e]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[f]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[g]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[h]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[i]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[j]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[k]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[l]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[m]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[n]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[o]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[p]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[q]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[r]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[s]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[t]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[u]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[v]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[w]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
-`[x]` - [TypedFunction&lt;DBTreasure, String&gt;](arguments#typedfunctiondbtreasure-string)
+`[b]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[c]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[d]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[e]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[f]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[g]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[h]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[i]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[j]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[k]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[l]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[m]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[n]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[o]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[p]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[q]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[r]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[s]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[t]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[u]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[v]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[w]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
+`[x]` - [TypedFunction&lt;DBTreasure,String&gt;](arguments#typedfunctiondbtreasurestring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10328,31 +10632,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
+`[a]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
 A treaty between two alliances
-`[b]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[c]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[d]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[e]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[f]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[g]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[h]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[i]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[j]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[k]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[l]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[m]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[n]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[o]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[p]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[q]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[r]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[s]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[t]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[u]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[v]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[w]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
-`[x]` - [TypedFunction&lt;Treaty, String&gt;](arguments#typedfunctiontreaty-string)
+`[b]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[c]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[d]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[e]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[f]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[g]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[h]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[i]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[j]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[k]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[l]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[m]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[n]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[o]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[p]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[q]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[r]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[s]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[t]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[u]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[v]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[w]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
+`[x]` - [TypedFunction&lt;Treaty,String&gt;](arguments#typedfunctiontreatystring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10369,31 +10673,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
+`[a]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
 A treaty type
-`[b]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[c]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[d]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[e]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[f]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[g]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[h]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[i]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[j]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[k]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[l]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[m]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[n]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[o]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[p]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[q]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[r]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[s]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[t]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[u]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[v]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[w]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
-`[x]` - [TypedFunction&lt;TreatyType, String&gt;](arguments#typedfunctiontreatytype-string)
+`[b]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[c]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[d]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[e]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[f]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[g]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[h]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[i]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[j]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[k]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[l]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[m]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[n]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[o]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[p]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[q]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[r]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[s]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[t]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[u]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[v]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[w]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
+`[x]` - [TypedFunction&lt;TreatyType,String&gt;](arguments#typedfunctiontreatytypestring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10410,31 +10714,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
+`[a]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
 A discord user
-`[b]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[c]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[d]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[e]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[f]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[g]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[h]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[i]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[j]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[k]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[l]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[m]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[n]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[o]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[p]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[q]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[r]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[s]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[t]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[u]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[v]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[w]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
-`[x]` - [TypedFunction&lt;UserWrapper, String&gt;](arguments#typedfunctionuserwrapper-string)
+`[b]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[c]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[d]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[e]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[f]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[g]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[h]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[i]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[j]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[k]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[l]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[m]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[n]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[o]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[p]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[q]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[r]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[s]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[t]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[u]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[v]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[w]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
+`[x]` - [TypedFunction&lt;UserWrapper,String&gt;](arguments#typedfunctionuserwrapperstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10451,31 +10755,31 @@ A sheet template name that has been created in this guild
 Sheet templates are column formats for a sheet
 Templates, each with a selection can be used to generate multi-tabbed spreadsheets
 If the command supports it, you can specify a new template inline
-`[a]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
+`[a]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
 A war
-`[b]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[c]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[d]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[e]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[f]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[g]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[h]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[i]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[j]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[k]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[l]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[m]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[n]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[o]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[p]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[q]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[r]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[s]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[t]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[u]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[v]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[w]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
-`[x]` - [TypedFunction&lt;DBWar, String&gt;](arguments#typedfunctiondbwar-string)
+`[b]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[c]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[d]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[e]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[f]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[g]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[h]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[i]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[j]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[k]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[l]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[m]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[n]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[o]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[p]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[q]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[r]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[s]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[t]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[u]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[v]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[w]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
+`[x]` - [TypedFunction&lt;DBWar,String&gt;](arguments#typedfunctiondbwarstring)
 
 **Permission:**
 - [Role(INTERNAL_AFFAIRS_STAFF/MILCOM/ECON_STAFF/FOREIGN_AFFAIRS_STAFF/ECON/FOREIGN_AFFAIRS, any)](permissions#role)
@@ -10652,6 +10956,64 @@ For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME
 
 ---
 
+## /sheets_econ stockpileSheet
+List all nations in the alliance and their in-game resource stockpile
+
+**Arguments:**
+
+__Optional: Specify Nations:__
+> `[nationFilter]` - [NationList](arguments#nationlist)
+> Only include stockpiles from these nations
+> (A comma separated list of nations, alliances and filters)
+__Display Options:__
+> `[-n normalize]` - [boolean](arguments#boolean)
+> Divide stockpiles by city count
+> `[-e onlyShowExcess]` - [boolean](arguments#boolean)
+> Only show the resources well above warchest and city operation requirements
+
+`[-f forceUpdate]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ECON_STAFF/ECON/INTERNAL_AFFAIRS/INTERNAL_AFFAIRS_STAFF/MILCOM, any)](permissions#role)
+- [IsAlliance](permissions#isalliance)
+
+---
+
+## /sheets_econ taxBracketSheet
+Generate a sheet of member tax brackets and internal tax rates
+`note: internal tax rate is the TAX_BASE and determines what % of their taxes is excluded from deposits`
+
+**Arguments:**
+
+`[-f force]` - [boolean](arguments#boolean)
+`[-a includeApplicants]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ECON/ECON_STAFF, any)](permissions#role)
+
+---
+
+## /sheets_econ taxRecords
+Get a sheet of a nation's in-game tax records and full resource amounts over a period
+
+
+**Arguments:**
+
+`<nation>` - [DBNation](arguments#dbnation)
+nation id, name or url
+`[startDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[endDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
+`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
+A google spreadsheet id or url
+For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
+
+**Permission:**
+- [Role(ECON)](permissions#role)
+- [IsAlliance](permissions#isalliance)
+
+---
+
 ## /sheets_econ taxRevenue
 Generate a google sheet of tax revenue for a list of nations
 
@@ -10670,6 +11032,29 @@ Assumes 100/100)
 **Permission:**
 - [Role(ECON_STAFF/INTERNAL_AFFAIRS_STAFF, any)](permissions#role)
 - [IsAlliance](permissions#isalliance)
+
+---
+
+## /sheets_econ warReimburseByNationCsv
+Generate csv of war cost by nation between alliances (for reimbursement)
+Filters out wars where nations did not perform actions
+
+**Arguments:**
+
+`<allies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+The alliances with nations you want to reimburse
+(A comma separated list of alliances)
+`<enemies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+The enemies during the conflict
+(A comma separated list of alliances)
+`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
+Starting time of the conflict
+(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
+`<removeWarsWithNoDefenderActions>` - [boolean](arguments#boolean)
+If wars with no actions by the defender should NOT be reimbursed
+
+**Permission:**
+- [Role(ADMIN)](permissions#role)
 
 ---
 
@@ -11044,6 +11429,7 @@ A unix timestamp, a DMY date or a time difference that will resolve to a timesta
 `[-n normalizePerCity]` - [boolean](arguments#boolean)
 Average the cost by the nation's city count
 `[-leader useLeader]` - [boolean](arguments#boolean)
+`[-t total]` - [boolean](arguments#boolean)
 `[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
 A google spreadsheet id or url
 For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
@@ -11172,6 +11558,31 @@ For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME
 
 ---
 
+## /sheets_milcom unit_buy_sheet
+Generate a sheet of guild member nations and their unit buys today
+
+**Arguments:**
+
+`[nations]` - [NationList](arguments#nationlist)
+Nations to list in the sheet
+Defaults to the guild alliance
+(A comma separated list of nations, alliances and filters)
+`[addColumns]` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
+A space separated list of columns to add to the sheet
+Can include NationAttribute as placeholders in columns
+All NationAttribute placeholders must be surrounded by {} e.g. {nation}
+(Multiple words or text separated by spaces
+Use quotes for multi-word arguments)
+`[-sheet sheet]` - [SpreadSheet](arguments#spreadsheet)
+A google spreadsheet id or url
+For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
+
+**Permission:**
+- [IsAlliance](permissions#isalliance)
+- [HasApi](permissions#hasapi)
+
+---
+
 ## /sheets_milcom validateSpyBlitzSheet
 Run checks on a spy blitz sheet.
 Checks that all nations are in range of their spy blitz targets and that they have no more than the provided number of offensive operations.
@@ -11231,7 +11642,7 @@ Get a sheet of members and their saved up warchest (can include deposits and pot
 
 `<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
 A comma separated list of nations, alliances and filters
-`[-c perCityWarchest]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-c perCityWarchest]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The required warchest per city. Else uses the guild default
 (A comma separated list of resources and their amounts)
 `[-g includeGrants]` - [boolean](arguments#boolean)
@@ -11280,9 +11691,9 @@ A war declaration type
 `<enemy>` - [DBNation](arguments#dbnation)
 nation id, name or url
 `[me=%user%]` - [DBNation](arguments#dbnation)
-`[attackerMilitary]` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
+`[attackerMilitary]` - [Map&lt;MilitaryUnit,Long&gt;](arguments#mapmilitaryunitlong)
 A comma separated list of units and their amounts
-`[defenderMilitary]` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
+`[defenderMilitary]` - [Map&lt;MilitaryUnit,Long&gt;](arguments#mapmilitaryunitlong)
 `[-att_policy attackerPolicy]` - [WarPolicy](arguments#warpolicy)
 A war policy
 `[-def_policy defenderPolicy]` - [WarPolicy](arguments#warpolicy)
@@ -11487,103 +11898,6 @@ Graph the total spies instead of average per nation
 
 ---
 
-## /stats_other allianceMetricsAB
-`This command is public`
-
-Graph an alliance metric over time for two coalitions
-
-**Arguments:**
-
-`<metric>` - [AllianceMetric](arguments#alliancemetric)
-A Bot metric for alliances
-`<coalition1>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-A comma separated list of alliances
-`<coalition2>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
-Date to start from
-(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
-`[-j attachJson]` - [boolean](arguments#boolean)
-`[-c attachCsv]` - [boolean](arguments#boolean)
-
----
-
-## /stats_other allianceMetricsCompareByTurn
-`This command is public`
-
-Compare the metric over time between multiple alliances
-
-**Arguments:**
-
-`<metric>` - [AllianceMetric](arguments#alliancemetric)
-A Bot metric for alliances
-`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-A comma separated list of alliances
-`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
-Date to start from
-(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
-`[-j attachJson]` - [boolean](arguments#boolean)
-`[-c attachCsv]` - [boolean](arguments#boolean)
-
----
-
-## /stats_other allianceNationsSheet
-Create a google sheet of nations, grouped by alliance, with the specified columns
-Prefix a column with `avg:` to force an average
-Prefix a column with `total:` to force a total
-
-**Arguments:**
-
-`<nations>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-A comma separated list of nations, alliances and filters
-`<columns>` - [List&lt;String&gt;\[TextArea\]](arguments#liststringtextarea)
-The columns to have. See: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
-(Multiple words or text separated by spaces
-Use quotes for multi-word arguments)
-`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
-A google spreadsheet id or url
-For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
-`[-t useTotal]` - [boolean](arguments#boolean)
-Use the sum of each nation's attributes instead of the average
-`[-i includeInactives]` - [boolean](arguments#boolean)
-`[-a includeApplicants]` - [boolean](arguments#boolean)
-
-**Permission:**
-- [Role(ECON/MILCOM/FOREIGN_AFFAIRS/INTERNAL_AFFAIRS, any)](permissions#role)
-
----
-
-## /stats_other findProducer
-`This command is public`
-
-Get a ranking of alliances or nations by their resource production
-
-**Arguments:**
-
-`<resources>` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
-The resources to rank production of
-(A comma separated list of resource types)
-`[nationList]` - [NationList](arguments#nationlist)
-Nations to include in the ranking
-(A comma separated list of nations, alliances and filters)
-`[-m ignoreMilitaryUpkeep]` - [boolean](arguments#boolean)
-`[-t ignoreTradeBonus]` - [boolean](arguments#boolean)
-Exclude color trade bloc bonus
-`[-b ignoreNationBonus]` - [boolean](arguments#boolean)
-Exclude the new nation bonus
-`[-n includeNegative]` - [boolean](arguments#boolean)
-Include negative resource revenue
-`[-a listByNation]` - [boolean](arguments#boolean)
-Rank by nation instead of alliances
-`[-s listAverage]` - [boolean](arguments#boolean)
-Rank by average per nation instead of total per alliance
-`[-u uploadFile]` - [boolean](arguments#boolean)
-`[-i includeInactive]` - [boolean](arguments#boolean)
-Include inactive nations (2 days)
-`[-d snapshotDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
-A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
-
----
-
 ## /stats_other global_metrics by_time
 `This command is public`
 
@@ -11613,22 +11927,6 @@ A comma separated list of continents, or `*`
 `<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 Date to start from
 (A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
-`[-j attachJson]` - [boolean](arguments#boolean)
-`[-c attachCsv]` - [boolean](arguments#boolean)
-
----
-
-## /stats_other tradepricebyday
-`This command is public`
-
-Generate a graph of average buy and sell trade price by day
-
-**Arguments:**
-
-`<resources>` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
-A comma separated list of resource types
-`<numDays>` - [int](arguments#int)
-A whole number
 `[-j attachJson]` - [boolean](arguments#boolean)
 `[-c attachCsv]` - [boolean](arguments#boolean)
 
@@ -11725,6 +12023,24 @@ For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME
 Graph the average military buildings instead of units
 `[-t snapshotDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+---
+
+## /stats_tier nth_loot_by_score
+`This command is public`
+
+Get nth loot beige graph by score range
+
+**Arguments:**
+
+`[nations]` - [NationList](arguments#nationlist)
+A comma separated list of nations, alliances and filters
+`[n=5]` - [int](arguments#int)
+A whole number
+`[snapshotDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[-c attachCsv]` - [boolean](arguments#boolean)
+`[-j attachJson]` - [boolean](arguments#boolean)
 
 ---
 
@@ -11934,18 +12250,6 @@ A comma separated list of attack success types
 
 ---
 
-## /stats_war counterStats
-`This command is public`
-
-View the percent times an alliance counters in-game wars
-
-**Arguments:**
-
-`<alliance>` - [DBAlliance](arguments#dballiance)
-An alliance name id or url
-
----
-
 ## /stats_war myloot
 `This command is public`
 
@@ -12123,22 +12427,6 @@ Date to start from
 
 ---
 
-## /stats_war warStatusRankingByNation
-`This command is public`
-
-Generate ranking of war status by Nation
-
-**Arguments:**
-
-`<attackers>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-A comma separated list of nations, alliances and filters
-`<defenders>` - [Set&lt;DBNation&gt;](arguments#setdbnation)
-`<time>` - [long\[Timestamp\]](arguments#longtimestamp)
-Date to start from
-(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
-
----
-
 ## /stats_war warattacksbyday
 `This command is public`
 
@@ -12219,20 +12507,6 @@ __War and attack type filters:__
 
 ---
 
-## /tax bracketsheet
-Generate a sheet of member tax brackets and internal tax rates
-`note: internal tax rate is the TAX_BASE and determines what % of their taxes is excluded from deposits`
-
-**Arguments:**
-
-`[-f force]` - [boolean](arguments#boolean)
-`[-a includeApplicants]` - [boolean](arguments#boolean)
-
-**Permission:**
-- [Role(ECON/ECON_STAFF, any)](permissions#role)
-
----
-
 ## /tax deposits
 Get a sheet of a nation tax deposits over a period
 If a tax base is set for the nation or alliance then only the portion within member holdings are included by default
@@ -12286,27 +12560,6 @@ For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME
 
 ---
 
-## /tax records
-Get a sheet of a nation's in-game tax records and full resource amounts over a period
-
-
-**Arguments:**
-
-`<nation>` - [DBNation](arguments#dbnation)
-nation id, name or url
-`[startDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
-A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
-`[endDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
-`[-s sheet]` - [SpreadSheet](arguments#spreadsheet)
-A google spreadsheet id or url
-For shorthand, use a comma when specifying the sheet tab e.g. `sheet:ID,TAB_NAME`For a url, append `#gid=1234` or `#tab=tabName` to specify the id of the tab to use
-
-**Permission:**
-- [Role(ECON)](permissions#role)
-- [IsAlliance](permissions#isalliance)
-
----
-
 ## /tax set_from_sheet
 Set a nation's tax bracket from a sheet
 Expects columns, `nation` (or `leader` or `user`) and `bracket` or `internal` (for internal taxrates)
@@ -12343,7 +12596,7 @@ Only resources sold for $0 or food bought for cash are accepted
 
 `<receiver>` - [DBNation](arguments#dbnation)
 nation id, name or url
-`[amount]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[amount]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `[-a useLogin]` - [boolean](arguments#boolean)
 `[-f force]` - [boolean](arguments#boolean)
@@ -12373,13 +12626,45 @@ Generate a graph comparing market values of two resource amounts by day
 
 **Arguments:**
 
-`<stockpile1>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<stockpile1>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
-`<stockpile2>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<stockpile2>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 `<numDays>` - [int](arguments#int)
 A whole number
 `[-j attachJson]` - [boolean](arguments#boolean)
 `[-c attachCsv]` - [boolean](arguments#boolean)
+
+---
+
+## /trade findProducer
+`This command is public`
+
+Get a ranking of alliances or nations by their resource production
+
+**Arguments:**
+
+`<resources>` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
+The resources to rank production of
+(A comma separated list of resource types)
+`[nationList]` - [NationList](arguments#nationlist)
+Nations to include in the ranking
+(A comma separated list of nations, alliances and filters)
+`[-m ignoreMilitaryUpkeep]` - [boolean](arguments#boolean)
+`[-t ignoreTradeBonus]` - [boolean](arguments#boolean)
+Exclude color trade bloc bonus
+`[-b ignoreNationBonus]` - [boolean](arguments#boolean)
+Exclude the new nation bonus
+`[-n includeNegative]` - [boolean](arguments#boolean)
+Include negative resource revenue
+`[-a listByNation]` - [boolean](arguments#boolean)
+Rank by nation instead of alliances
+`[-s listAverage]` - [boolean](arguments#boolean)
+Rank by average per nation instead of total per alliance
+`[-u uploadFile]` - [boolean](arguments#boolean)
+`[-i includeInactive]` - [boolean](arguments#boolean)
+Include inactive nations (2 days)
+`[-d snapshotDate]` - [Long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
 ---
 
@@ -12423,8 +12708,9 @@ Generate a graph of average trade buy and sell margin by day
 
 **Arguments:**
 
-`<numDays>` - [int](arguments#int)
-A whole number
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 `[percent=true]` - [boolean](arguments#boolean)
 Use the margin percent instead of absolute difference
 `[-j attachJson]` - [boolean](arguments#boolean)
@@ -12456,7 +12742,7 @@ When the offer is no longer available
 `[-x exchangeFor]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
 The resources you will exchange for
 (A comma separated list of resource types)
-`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-p exchangePPU]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The equivalent price per unit you will accept for each resource
 (A comma separated list of resources and their amounts)
 `[-f force]` - [boolean](arguments#boolean)
@@ -12558,7 +12844,7 @@ When the offer is no longer available
 `[-x exchangeFor]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
 The resources you will exchange for
 (A comma separated list of resource types)
-`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-p exchangePPU]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The equivalent price per unit you will accept for each resource
 (A comma separated list of resources and their amounts)
 `[-f force]` - [boolean](arguments#boolean)
@@ -12616,7 +12902,7 @@ When the offer is no longer available
 `[-x exchangeFor]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
 The resources you will accept in return
 (A comma separated list of resource types)
-`[-p exchangePPU]` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`[-p exchangePPU]` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The equivalent price per unit you will accept for each resource
 (A comma separated list of resources and their amounts)
 `[-f force]` - [boolean](arguments#boolean)
@@ -12634,6 +12920,22 @@ Get the current top buy and sell price of each resource
 
 `This command has no arguments`
 
+
+---
+
+## /trade priceByDay
+`This command is public`
+
+Generate a graph of average buy and sell trade price by day
+
+**Arguments:**
+
+`<resources>` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
+A comma separated list of resource types
+`<numDays>` - [int](arguments#int)
+A whole number
+`[-j attachJson]` - [boolean](arguments#boolean)
+`[-c attachCsv]` - [boolean](arguments#boolean)
 
 ---
 
@@ -12677,8 +12979,9 @@ Generate a graph of average trade buy and sell total by day
 
 **Arguments:**
 
-`<numDays>` - [int](arguments#int)
-A whole number
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 `[-j attachJson]` - [boolean](arguments#boolean)
 `[-c attachCsv]` - [boolean](arguments#boolean)
 `[-r resources]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
@@ -12708,7 +13011,7 @@ Show the total market value of resource amounts
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `[-n normalize]` - [boolean](arguments#boolean)
 Remove negative amounts and return the scaled resource amounts of equivalent value
@@ -12739,8 +13042,9 @@ Generate a graph of average trade buy and sell volume by day
 
 **Arguments:**
 
-`<numDays>` - [int](arguments#int)
-A whole number
+`<start>` - [long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 `[-j attachJson]` - [boolean](arguments#boolean)
 `[-c attachCsv]` - [boolean](arguments#boolean)
 `[-r resources]` - [Set&lt;ResourceType&gt;](arguments#setresourcetype)
@@ -12805,7 +13109,7 @@ Send from your nation's deposits) to another account (internal transfer
 **Arguments:**
 
 __Amount to send:__
-> `<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetype-doublealliancedepositlimit)
+> `<amount>` - [Map&lt;ResourceType,Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetypedoublealliancedepositlimit)
 > The amount to send
 > (A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance)
 __Required: Send To:__
@@ -12838,7 +13142,7 @@ Send from your alliance offshore account to another account (internal transfer)
 **Arguments:**
 
 __Amount to send:__
-> `<amount>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetype-doublealliancedepositlimit)
+> `<amount>` - [Map&lt;ResourceType,Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetypedoublealliancedepositlimit)
 > The amount to send
 > (A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance)
 __Required: Send To:__
@@ -12942,7 +13246,7 @@ Transfer from the alliance bank (alliance deposits)
 
 `<receiver>` - [NationOrAlliance](arguments#nationoralliance)
 A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
-`<transfer>` - [Map&lt;ResourceType, Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetype-doublealliancedepositlimit)
+`<transfer>` - [Map&lt;ResourceType,Double&gt;\[AllianceDepositLimit\]](arguments#mapresourcetypedoublealliancedepositlimit)
 A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 `<depositType>` - [DepositTypeInfo](arguments#deposittypeinfo)
 A DepositType optionally with a value and a city tag
@@ -12994,7 +13298,7 @@ Withdraw from the alliance bank (nation balance)
 **Arguments:**
 
 __Amount Options:__
-> `<amount>` - [Map&lt;ResourceType, Double&gt;\[NationDepositLimit\]](arguments#mapresourcetype-doublenationdepositlimit)
+> `<amount>` - [Map&lt;ResourceType,Double&gt;\[NationDepositLimit\]](arguments#mapresourcetypedoublenationdepositlimit)
 > Amount to send
 > (A comma separated list of resources and their amounts, which will be restricted by an nations's account balance)
 `[-m only_send_missing]` - [boolean](arguments#boolean)
@@ -13056,7 +13360,7 @@ Transfer the missing resource amounts per city to a list of nations
 
 `<nations>` - [NationList](arguments#nationlist)
 A comma separated list of nations, alliances and filters
-`<resourcesPerCity>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resourcesPerCity>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 The resources each nation needs for each city
 Only resources they are missing is sent
 (A comma separated list of resources and their amounts)
@@ -13107,6 +13411,36 @@ Defaults to never
 
 ---
 
+## /treaty approve
+Approve a pending treaty from an alliance
+
+**Arguments:**
+
+`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+Alliance that sent the treaty
+(A comma separated list of alliances)
+
+**Permission:**
+- [IsAlliance](permissions#isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+
+---
+
+## /treaty cancel
+Cancel a treaty in-game
+
+**Arguments:**
+
+`<senders>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+The other alliance the treaty is with
+(A comma separated list of alliances)
+
+**Permission:**
+- [IsAlliance](permissions#isalliance)
+- [Role(FOREIGN_AFFAIRS)](permissions#role)
+
+---
+
 ## /treaty gw_nap
 `This command is public`
 
@@ -13118,6 +13452,42 @@ Get a list a recent global war Non Aggression Pacts
 
 ---
 
+## /treaty list
+`This command is public`
+
+List the treaties of the provided alliances
+Note: If you have the FORIEGN_AFFAIRS role you can view the pending treaties of your own alliance from its guild
+
+**Arguments:**
+
+`<alliances>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
+A comma separated list of alliances
+`[treatyFilter]` - [Predicate&lt;Treaty&gt;](arguments#predicatetreaty)
+A treaty between two alliances
+
+---
+
+## /treaty send
+Send a treaty to an alliance
+
+**Arguments:**
+
+`<receiver>` - [DBAlliance](arguments#dballiance)
+Alliance to send treaty to
+(An alliance name id or url)
+`<type>` - [TreatyType](arguments#treatytype)
+An in-game treaty type
+`<days>` - [int](arguments#int)
+A whole number
+`[message]` - [String](arguments#string)
+A single line of text
+
+**Permission:**
+- [IsAlliance](permissions#isalliance)
+- [Role(FOREIGN_AFFAIRS, alliance)](permissions#role)
+
+---
+
 ## /unit cost
 `This command is public`
 
@@ -13125,26 +13495,10 @@ Get the cost of military units and their upkeep
 
 **Arguments:**
 
-`<units>` - [Map&lt;MilitaryUnit, Long&gt;](arguments#mapmilitaryunit-long)
+`<units>` - [Map&lt;MilitaryUnit,Long&gt;](arguments#mapmilitaryunitlong)
 A comma separated list of units and their amounts
 `[wartime]` - [Boolean](arguments#boolean)
 Show the upkeep during war time
-
----
-
-## /unit history
-`This command is public`
-
-Get the military unit count history (dates/times) for a nation
-
-**Arguments:**
-
-`<nation>` - [DBNation](arguments#dbnation)
-nation id, name or url
-`<unit>` - [MilitaryUnit](arguments#militaryunit)
-Military unit name
-`[-p page]` - [Integer](arguments#integer)
-A whole number
 
 ---
 
@@ -13293,6 +13647,18 @@ A single line of text
 
 **Permission:**
 - [Role(MILCOM)](permissions#role)
+
+---
+
+## /war counter stats
+`This command is public`
+
+View the percent times an alliance counters in-game wars
+
+**Arguments:**
+
+`<alliance>` - [DBAlliance](arguments#dballiance)
+An alliance name id or url
 
 ---
 
@@ -13718,29 +14084,6 @@ e.g. `warcat-c1-10`
 
 **Permission:**
 - [Role(MILCOM)](permissions#role)
-
----
-
-## /war sheet ReimburseByNation
-Generate csv of war cost by nation between alliances (for reimbursement)
-Filters out wars where nations did not perform actions
-
-**Arguments:**
-
-`<allies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-The alliances with nations you want to reimburse
-(A comma separated list of alliances)
-`<enemies>` - [Set&lt;DBAlliance&gt;](arguments#setdballiance)
-The enemies during the conflict
-(A comma separated list of alliances)
-`<cutoff>` - [long\[Timestamp\]](arguments#longtimestamp)
-Starting time of the conflict
-(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)
-`<removeWarsWithNoDefenderActions>` - [boolean](arguments#boolean)
-If wars with no actions by the defender should NOT be reimbursed
-
-**Permission:**
-- [Role(ADMIN)](permissions#role)
 
 ---
 

@@ -41,6 +41,7 @@ To delete a setting
 - [INTERVIEW](#category-interview)
 - [BOUNTY](#category-bounty)
 - [TRADE](#category-trade)
+- [GUILD_MANAGEMENT](#category-guild_management)
 - [ARTIFICIAL_INTELLIGENCE](#category-artificial_intelligence)
 
 
@@ -87,7 +88,7 @@ commands:
 ---
 
 ### `DELEGATE_SERVER`
-type: `Map<Integer, Long>`
+type: `Map<Integer,Long>`
 
 category: `DEFAULT`
 
@@ -166,11 +167,14 @@ category: `FOREIGN_AFFAIRS`
 
 Desc:
 ```
-The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1312526586813222987>)
+The name or id of the CATEGORY you would like embassy channels created in (for `/embassy`)
 ```
 
 commands:
 - `/settings_foreign_affairs embassy_category`
+
+requirements:
+- function:Requires having `ALLIANCE_ID` set here, or `FA_SERVER` set to this guild in another guild.
 
 
 
@@ -225,6 +229,9 @@ The #channel to receive alerts for blockades
 commands:
 - `/settings_war_alerts blockaded_alerts`
 
+requirements:
+- setting:ALLIANCE_ID
+
 
 
 ---
@@ -243,6 +250,11 @@ To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: 
 
 commands:
 - `/settings_war_alerts defense_war_channel`
+
+requirements:
+- function:No valid alliance or `ALLIES: `Allies`` coalition exists. See: `/settings_default registeralliance` or `/coalition create`
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -295,6 +307,9 @@ Whether to hide war alerts for applicants
 commands:
 - `/settings_war_alerts hide_applicant_wars`
 
+requirements:
+- setting:OFFENSIVE_WAR_CHANNEL
+
 
 
 ---
@@ -328,6 +343,9 @@ If the MILCOM role is pinged for defensive wars that are counters
 
 commands:
 - `/settings_war_alerts mention_milcom_counters`
+
+requirements:
+- setting:DEFENSE_WAR_CHANNEL
 
 
 
@@ -365,6 +383,11 @@ Wars against inactive nones do not create alerts
 
 commands:
 - `/settings_war_alerts offensive_war_channel`
+
+requirements:
+- function:No valid alliance or `ALLIES: `Allies`` coalition exists. See: `/settings_default registeralliance` or `/coalition create`
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -511,7 +534,7 @@ commands:
 ## Category BEIGE_ALERTS
 
 ### `ALLOWED_BEIGE_REASONS`
-type: `Map<CityRanges, Set<BeigeReason>>`
+type: `Map<CityRanges,Set<BeigeReason>>`
 
 category: `BEIGE_ALERTS`
 
@@ -548,7 +571,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1312526586947436610> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 ```
 
 commands:
@@ -841,7 +864,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: </settings_orbis_alerts alliance_exodus_top_x:1312526586947436611>
+See also: `/settings_orbis_alerts alliance_exodus_top_x`
 ```
 
 commands:
@@ -922,7 +945,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The channel to receive alerts when any nation or user is reported to the bot
-See </report add:1312526587224391775>
+See `/report add`
 ```
 
 commands:
@@ -994,6 +1017,23 @@ commands:
 
 ---
 
+### `WAR_ROOM_LOG`
+type: `MessageChannel`
+
+category: `WAR_ROOM`
+
+Desc:
+```
+The #channel to post creation and deletion of war rooms in
+```
+
+commands:
+- `/settings_war_room war_room_log`
+
+
+
+---
+
 ### `WAR_SERVER`
 type: `Guild`
 
@@ -1013,6 +1053,25 @@ commands:
 
 ## Category BANK_ACCESS
 
+### `ALLOW_NEGATIVE_RESOURCES`
+type: `Boolean`
+
+category: `BANK_ACCESS`
+
+Desc:
+```
+If members can withdraw resources they don't have, so long as the total value of their balance is positive.
+This is done virtually in `/deposits check`Resources are converted using market average
+Use `#cash` as the note when depositing or transferring funds to convert to #cash
+```
+
+commands:
+- `/settings_bank_access allow_negative_resources`
+
+
+
+---
+
 ### `ALLOW_UNVERIFIED_BANKING`
 type: `Boolean`
 
@@ -1027,7 +1086,7 @@ commands:
 - `/settings_bank_access allow_unverified_banking`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1312526586611892309>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 - function:No bank is setup (see: `/offshore add`)
 
 
@@ -1075,15 +1134,34 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-The default account to offshore into via </offshore send:1312526586813222985>
+The default account to offshore into via `/offshore send`
 ```
 
 commands:
 - `/settings_bank_access default_offshore_account`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1312526586611892309>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 - function:No bank is setup (see: `/offshore add`)
+
+
+
+---
+
+### `FORCE_RSS_CONVERSION`
+type: `Long`
+
+category: `BANK_ACCESS`
+
+Desc:
+```
+If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note
+This is performed when deposits are checked, and only to new deposits
+Requires resource conversion to be enabled for the nation
+```
+
+commands:
+- `/settings_bank_access force_rss_conversion`
 
 
 
@@ -1124,7 +1202,7 @@ commands:
 ---
 
 ### `GRANT_TEMPLATE_LIMITS`
-type: `Map<Long, Double>`
+type: `Map<Long,Double>`
 
 category: `BANK_ACCESS`
 
@@ -1132,7 +1210,7 @@ Desc:
 ```
 The global grant template send limits for each role, limiting how much each granter can send per interval.
 This applies in addition to any limits set in the individual template.
-The ECON role overrides grant template limits. See: </role setalias:1312282712211722354>
+The ECON role overrides grant template limits. See: `/role setalias`
 The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
 ```
 
@@ -1150,7 +1228,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use </escrow withdraw:1312526586469421117> to withdraw their escrowed funds
+Whether members can use `/escrow withdraw` to withdraw their escrowed funds
 ```
 
 commands:
@@ -1167,7 +1245,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use </offshore send:1312526586813222985> (true/false)
+Whether members can use `/offshore send` (true/false)
 ```
 
 commands:
@@ -1184,7 +1262,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use </transfer resources:1312282712324702358> or !grant` to access their own funds (true/false)
+Whether members can use `/transfer resources` or !grant` to access their own funds (true/false)
 ```
 
 commands:
@@ -1223,6 +1301,10 @@ Whether members can withdraw during wartime (true/false)
 
 commands:
 - `/settings_bank_access member_can_withdraw_wartime`
+
+requirements:
+- coalition:offshore
+- function:No bank is setup (see: `/offshore add`)
 
 
 
@@ -1287,7 +1369,7 @@ category: `BANK_ACCESS`
 Desc:
 ```
 If members can convert resources to cash.
-This is done virtually in </deposits check:1312282712324702353>Resources are converted using market average
+This is done virtually in `/deposits check`Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds
 ```
 
@@ -1299,7 +1381,7 @@ commands:
 ---
 
 ### `RESOURCE_REQUEST_CHANNEL`
-type: `Map<Long, MessageChannel>`
+type: `Map<Long,MessageChannel>`
 
 category: `BANK_ACCESS`
 
@@ -1335,8 +1417,34 @@ commands:
 - `/settings_bank_access route_alliance_bank`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1312526586611892309>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 - function:No bank is setup (see: `/offshore add`)
+
+
+
+---
+
+### `RSS_CONVERSION_RATES`
+type: `Map<NationFilter,Map>`
+
+category: `BANK_ACCESS`
+
+Desc:
+```
+Set the rate (as a percent of market value) each resource converts to cash
+Conversion rates can be set for different nations or roles. Use `*` to apply to everyoneIn the form: `*:{FOOD=75, COAL=90, OIL=90, URANIUM=90, LEAD=90, IRON=90, BAUXITE=90, GASOLINE=80, MUNITIONS=80, STEEL=80, ALUMINUM=80}`
+See: <https://github.com/xdnw/locutus/wiki/Nation_placeholders>
+A value of 75 = 75%
+Set to 0 to disable conversion for that resource
+If no value is set for a resource it will default to 100% of weekly market average
+**It is recommended to set both a default `*` and a specific value for each resource**
+```
+
+commands:
+- `/settings_bank_access add_rss_conversion_rate`
+
+requirements:
+- setting:RESOURCE_CONVERSION
 
 
 
@@ -1465,6 +1573,23 @@ commands:
 
 ## Category TAX
 
+### `ALLOWED_TAX_BRACKETS`
+type: `Set<Integer>`
+
+category: `TAX`
+
+Desc:
+```
+The tax bracket ids allowed to be set by members, if enabled 
+```
+
+commands:
+- `/settings_tax allowed_tax_brackets`
+
+
+
+---
+
 ### `MEMBER_CAN_SET_BRACKET`
 type: `Boolean`
 
@@ -1472,7 +1597,7 @@ category: `TAX`
 
 Desc:
 ```
-Whether members can use </nation set taxbracket:1312282712211722356>
+Whether members can use `/nation set taxbracket`
 ```
 
 commands:
@@ -1483,15 +1608,15 @@ commands:
 ---
 
 ### `REQUIRED_INTERNAL_TAXRATE`
-type: `Map<NationFilter, TaxRate>`
+type: `Map<NationFilter,TaxRate>`
 
 category: `TAX`
 
 Desc:
 ```
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: </tax listbracketauto:1312282712324702351>
-To bulk move nations: </nation set taxinternalauto:1312282712211722356>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxinternalauto`
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -1511,15 +1636,15 @@ commands:
 ---
 
 ### `REQUIRED_TAX_BRACKET`
-type: `Map<NationFilter, Integer>`
+type: `Map<NationFilter,Integer>`
 
 category: `TAX`
 
 Desc:
 ```
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: </tax listbracketauto:1312282712324702351>
-To bulk move nations: </nation set taxbracketauto:1312282712211722356>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxbracketauto`
 In the form: 
 ```
 #cities<10:1234
@@ -1546,7 +1671,7 @@ Desc:
 ```
 The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.
 Defaults to `100/100` (i.e. no taxes are included in depos).
-Setting is retroactive. See also: </nation set taxinternal:1312282712211722356>
+Setting is retroactive. See also: `/nation set taxinternal`
 ```
 
 commands:
@@ -1566,7 +1691,7 @@ category: `AUDIT`
 Desc:
 ```
 A comma separated list of audit types to ignore:
-{ GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE }
+{ GRAY,HIGH_INFRA,UNPROFITABLE_FARMS,UNEVEN_INFRA,WIND_POWER,WAR_TYPE_NOT_RAID,WAR_POLICY,INACTIVE,WRONG_COLOR }
 ```
 
 commands:
@@ -1628,7 +1753,7 @@ commands:
 ---
 
 ### `REQUIRED_MMR`
-type: `Map<NationFilter, MMRMatcher>`
+type: `Map<NationFilter,MMRMatcher>`
 
 category: `AUDIT`
 
@@ -1654,7 +1779,7 @@ commands:
 ---
 
 ### `WARCHEST_PER_CITY`
-type: `Map<ResourceType, Double>`
+type: `Map<ResourceType,Double>`
 
 category: `AUDIT`
 
@@ -1673,13 +1798,13 @@ commands:
 ## Category ROLE
 
 ### `ASSIGNABLE_ROLES`
-type: `Map<Role, Set<Role>>`
+type: `Map<Role,Set<Role>>`
 
 category: `ROLE`
 
 Desc:
 ```
-Map roles that can be assigned (or removed). See </self create:1312526587224391776> </role removeassignablerole:1312282712211722354> </self add:1312526587224391776> </self remove:1312526587224391776>
+Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
 ```
 
 commands:
@@ -1698,7 +1823,7 @@ category: `ROLE`
 Desc:
 ```
 Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
-See also: </role clearnicks:1312282712211722354>
+See also: `/role clearnicks`
 ```
 
 commands:
@@ -1718,10 +1843,10 @@ Desc:
 Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
-- </role clearallianceroles:1312282712211722354>
-- </settings_role autorole_alliance_rank:1312526586947436612>
-- </settings_role autorole_member_apps:1312526586947436612>
-- </settings_role autorole_top_x:1312526586947436612>
+- `/role clearallianceroles`
+- `/settings_role autorole_alliance_rank`
+- `/settings_role autorole_member_apps`
+- `/settings_role autorole_top_x`
 ```
 
 commands:
@@ -1745,6 +1870,9 @@ Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE
 
 commands:
 - `/settings_role autorole_alliance_rank`
+
+requirements:
+- setting:AUTOROLE_ALLIANCES
 
 
 
@@ -1823,7 +1951,7 @@ commands:
 ---
 
 ### `CONDITIONAL_ROLES`
-type: `Map<NationFilter, Role>`
+type: `Map<NationFilter,Role>`
 
 category: `ROLE`
 
@@ -1839,12 +1967,12 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use </role autoassign:1312282712211722354> to auto assign
+Use `/role autoassign` to auto assign
 ```
 
 commands:
-- `/settings_role conditional_roles`
 - `/settings_role addconditionalrole`
+- `/settings_role conditional_roles`
 
 
 
@@ -1853,7 +1981,7 @@ commands:
 ## Category REWARD
 
 ### `REWARD_MENTOR`
-type: `Map<ResourceType, Double>`
+type: `Map<ResourceType,Double>`
 
 category: `REWARD`
 
@@ -1870,7 +1998,7 @@ commands:
 ---
 
 ### `REWARD_REFERRAL`
-type: `Map<ResourceType, Double>`
+type: `Map<ResourceType,Double>`
 
 category: `REWARD`
 
@@ -1931,11 +2059,17 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message body
-Must also set </settings_recruit recruit_message_output:1312526586947436609>
+Must also set `/settings_recruit recruit_message_output`
 ```
 
 commands:
 - `/settings_recruit recruit_message_content`
+
+requirements:
+- setting:RECRUIT_MESSAGE_SUBJECT
+- setting:ALLIANCE_ID
+- setting:API_KEY
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -1954,6 +2088,11 @@ The amount of time to delay recruitment messages by
 commands:
 - `/settings_recruit recruit_message_delay`
 
+requirements:
+- setting:RECRUIT_MESSAGE_OUTPUT
+- setting:ALLIANCE_ID
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+
 
 
 ---
@@ -1971,6 +2110,13 @@ The #channel to receive recruitment message output
 commands:
 - `/settings_recruit recruit_message_output`
 
+requirements:
+- setting:RECRUIT_MESSAGE_SUBJECT
+- setting:RECRUIT_MESSAGE_CONTENT
+- setting:API_KEY
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+
 
 
 ---
@@ -1983,7 +2129,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message subject
-Must also set </settings_recruit recruit_message_content:1312526586947436609>
+Must also set `/settings_recruit recruit_message_content`
 ```
 
 commands:
@@ -2030,7 +2176,7 @@ category: `INTERVIEW`
 
 Desc:
 ```
-The name or id of the CATEGORY you would like </channel close current:1302998786427191340> to move channels to
+The name or id of the CATEGORY you would like `/channel close current` to move channels to
 ```
 
 commands:
@@ -2147,7 +2293,7 @@ commands:
 - `/settings_artificial_intelligence enable_github_copilot`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1312526586611892309>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 

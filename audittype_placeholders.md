@@ -46,7 +46,7 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 
 ### audittype Selectors
 - `AUDITTYPE`: One of the entity values
-Example: `CHECK_RANK`, `INACTIVE`, `FINISH_OBJECTIVES`, `FIX_COLOR`, `CHANGE_CONTINENT`, `FIX_WAR_POLICY`, `RAID`, `UNUSED_MAP`, `BARRACKS`, `INCORRECT_MMR`, `BUY_SOLDIERS`, `BUY_HANGARS`, `BUY_PLANES`, `BUY_SHIPS`, `BEIGE_LOOT`, `RAID_TURN_CHANGE`, `BUY_SPIES`, `GATHER_INTEL`, `SPY_COMMAND`, `LOOT_COMMAND`, `DAILY_SPYOPS`, `DEPOSIT_RESOURCES`, `CHECK_DEPOSITS`, `WITHDRAW_DEPOSITS`, `OBTAIN_RESOURCES`, `SAFEKEEP`, `OBTAIN_WARCHEST`, `BUY_CITY`, `BUY_PROJECT`, `BUY_RESOURCE_PRODUCTION_CENTER`, `BUY_INFRA`, `BUY_LAND`, `UNPOWERED`, `OVERPOWERED`, `NOT_NUCLEAR`, `FREE_SLOTS`, `NEGATIVE_REVENUE`, `MISSING_PRODUCTION_BONUS`, `EXCESS_HOSPITAL`, `EXCESS_POLICE`, `EXCESS_RECYCLING`, `GENERATE_CITY_BUILDS`, `ROI`, `BLOCKADED`
+Example: `CHECK_RANK`, `INACTIVE`, `FINISH_OBJECTIVES`, `FIX_COLOR`, `CHANGE_CONTINENT`, `FIX_WAR_POLICY`, `RAID`, `UNUSED_MAP`, `BARRACKS`, `INCORRECT_MMR`, `BUY_SOLDIERS`, `BUY_HANGARS`, `BUY_PLANES`, `BUY_SHIPS`, `BEIGE_LOOT`, `RAID_TURN_CHANGE`, `BUY_SPIES`, `GATHER_INTEL`, `SPY_COMMAND`, `LOOT_COMMAND`, `DAILY_SPYOPS`, `DEPOSIT_RESOURCES`, `CHECK_DEPOSITS`, `WITHDRAW_DEPOSITS`, `OBTAIN_RESOURCES`, `SAFEKEEP`, `OBTAIN_WARCHEST`, `BUY_CITY`, `BUY_PROJECT`, `ACTIVITY_CENTER`, `BUY_INFRA`, `BUY_LAND`, `UNPOWERED`, `OVERPOWERED`, `NOT_NUCLEAR`, `FREE_SLOTS`, `NEGATIVE_REVENUE`, `MISSING_PRODUCTION_BONUS`, `EXCESS_HOSPITAL`, `EXCESS_POLICE`, `EXCESS_RECYCLING`, `GENERATE_CITY_BUILDS`, `BLOCKADED`
 
 
 ### Sheet Columns
@@ -96,7 +96,7 @@ Gets a resource amount from a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
 The name of a resource
@@ -110,7 +110,7 @@ Gets the total resource value for a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 
 ---
@@ -119,6 +119,26 @@ A comma separated list of resources and their amounts
 `This command is public`
 
 Audit severity
+
+`This command has no arguments`
+
+
+---
+
+## \#requiresApi - [boolean](arguments#boolean)
+`This command is public`
+
+Audit requires API access
+
+`This command has no arguments`
+
+
+---
+
+## \#requiresDiscord - [boolean](arguments#boolean)
+`This command is public`
+
+Audit requries member has discord
 
 `This command has no arguments`
 

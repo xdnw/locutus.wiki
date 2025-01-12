@@ -84,6 +84,26 @@ Timestamp the treaty ends
 
 ---
 
+## \#getExpiresDiscordString - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getExpiresString - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getFrom - [DBAlliance](arguments#DBAlliance)
 `This command is public`
 
@@ -121,7 +141,7 @@ Gets a resource amount from a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
 The name of a resource
@@ -135,7 +155,7 @@ Gets the total resource value for a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 
 ---

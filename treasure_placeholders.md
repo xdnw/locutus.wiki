@@ -144,8 +144,10 @@ Id of nation holding this treasure
 
 Get the nations that are in range of this treasure
 
-`This command has no arguments`
+**Arguments:**
 
+`<maxNationScore>` - [double](arguments#double)
+A decimal number
 
 ---
 
@@ -166,7 +168,7 @@ Gets a resource amount from a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
 The name of a resource
@@ -180,7 +182,7 @@ Gets the total resource value for a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 
 ---

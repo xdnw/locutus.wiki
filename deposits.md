@@ -153,7 +153,7 @@ Offshore balances for alliances or guilds are managed in the offshore's server
 | :books:  Add or subtract from a nation, alliance, guild or tax bracket's account balance... |
 |-|
 
-<details><summary><bold><kbd>/deposits add</kbd><br></bold></summary><p>Add or subtract from a nation, alliance, guild or tax bracket's account balance<br />note: Mutated alliance deposits are only valid if your server is a bank/offshore<br />Use <code>#expire=30d</code> to have the amount expire after X days</p><p><strong>Arguments:</strong></p><p><code>&lt;accounts&gt;</code> - <a href="arguments#setnationorallianceorguildortaxid">Set<NationOrAllianceOrGuildOrTaxid></a><br />A comma separated list of nations, alliances, guild ids and tax ids or urls<br /><code>&lt;amount&gt;</code> - <a href="arguments#mapresourcetype-double">Map&lt;ResourceType, Double&gt;</a><br />A comma separated list of resources and their amounts<br /><code>&lt;note&gt;</code> - <a href="arguments#string">String</a><br />A single line of text<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/deposits add</kbd><br></bold></summary><p>Add or subtract from a nation, alliance, guild or tax bracket's account balance<br />note: Mutated alliance deposits are only valid if your server is a bank/offshore<br />Use <code>#expire=30d</code> to have the amount expire after X days</p><p><strong>Arguments:</strong></p><p><code>&lt;accounts&gt;</code> - <a href="arguments#setnationorallianceorguildortaxid">Set<NationOrAllianceOrGuildOrTaxid></a><br />A comma separated list of nations, alliances, guild ids and tax ids or urls<br /><code>&lt;amount&gt;</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />A comma separated list of resources and their amounts<br /><code>&lt;note&gt;</code> - <a href="arguments#string">String</a><br />A single line of text<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -222,7 +222,7 @@ Allow members to withdraw any resource as long as their balance has a positive m
 | :books:  If members can convert resources to cash.... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in &lt;/deposits check:1312282712324702353&gt;Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -270,7 +270,7 @@ Transfer from the alliance bank (alliance deposits)
 
 `<receiver>` - [NationOrAlliance](arguments#nationoralliance)
 A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
-`<transfer>` - [Map<ResourceType, Double>[AllianceDepositLimit]](arguments#mapresourcetype-doublealliancedepositlimit)
+`<transfer>` - [Map<ResourceType,Double>[AllianceDepositLimit]](arguments#mapresourcetypedoublealliancedepositlimit)
 A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
 `<depositType>` - [DepositTypeInfo](arguments#deposittypeinfo)
 A DepositType optionally with a value and a city tag

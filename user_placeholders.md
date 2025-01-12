@@ -140,10 +140,30 @@ Get user effective name
 
 ---
 
+## \#getId - [long](arguments#long)
+`This command is public`
+
+Discord user id
+
+`This command has no arguments`
+
+
+---
+
 ## \#getMention - [String](arguments#String)
 `This command is public`
 
 Get user mention
+
+`This command has no arguments`
+
+
+---
+
+## \#getName - [String](arguments#String)
+`This command is public`
+
+Discord user name
 
 `This command has no arguments`
 
@@ -188,7 +208,7 @@ Gets a resource amount from a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
 The name of a resource
@@ -202,8 +222,18 @@ Gets the total resource value for a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
+
+---
+
+## \#getRoles - [Set\<String\>](arguments#Set\<String\>)
+`This command is public`
+
+Roles of this user
+
+`This command has no arguments`
+
 
 ---
 

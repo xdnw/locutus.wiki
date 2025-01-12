@@ -840,13 +840,12 @@ The absolute turn of leaving beige
 ---
 
 ## \#getBeigeLootTotal - [double](arguments#double)
+`This command is public`
+
 Total stockpile value based on last war loss or espionage
 
 `This command has no arguments`
 
-
-**Permission:**
-- [Whitelist](permissions#whitelist)
 
 ---
 
@@ -977,7 +976,7 @@ Get the average value of a city attribute for this nation's cities
 
 **Arguments:**
 
-`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+`<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
 A city
 
 ---
@@ -1028,7 +1027,7 @@ Get the maximum value of a city attribute for this nation's cities
 
 **Arguments:**
 
-`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+`<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
 A city
 
 ---
@@ -1040,7 +1039,7 @@ Get the minimum value of a city attribute for this nation's cities
 
 **Arguments:**
 
-`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+`<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
 A city
 
 ---
@@ -1062,7 +1061,7 @@ Get the summed total of a city attribute for this nation's cities
 
 **Arguments:**
 
-`<attribute>` - [TypedFunction&lt;DBCity, Double&gt;](arguments#typedfunctiondbcity-double)
+`<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
 A city
 
 ---
@@ -1595,6 +1594,17 @@ Number of nations
 
 ---
 
+## \#getNextCityCost - [double](arguments#double)
+`This command is public`
+
+Cost of the next city, optionally accounting for cost reduction policies
+
+**Arguments:**
+
+`[costReduction]` - [Boolean](arguments#boolean)
+
+---
+
 ## \#getNukes - [int](arguments#int)
 `This command is public`
 
@@ -1818,6 +1828,20 @@ Relative strength compared to enemies its fighting (1 = equal)
 
 ---
 
+## \#getRemainingUnitBuy - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
+Military unit name
+`[timeSince]` - [Long](arguments#long)
+A whole number
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 
@@ -1825,7 +1849,7 @@ Gets a resource amount from a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 `<resource>` - [ResourceType](arguments#resourcetype)
 The name of a resource
@@ -1839,7 +1863,7 @@ Gets the total resource value for a map of resources
 
 **Arguments:**
 
-`<resources>` - [Map&lt;ResourceType, Double&gt;](arguments#mapresourcetype-double)
+`<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
 
 ---
@@ -1868,6 +1892,16 @@ Daily revenue value of nation per city
 `This command is public`
 
 Nation Score (ns)
+
+`This command has no arguments`
+
+
+---
+
+## \#getSheetUrl - [String](arguments#String)
+`This command is public`
+
+Google sheet named url
 
 `This command has no arguments`
 
@@ -2485,6 +2519,16 @@ A comma separated list of nation projects
 
 ---
 
+## \#hasProvidedIdentity - [boolean](arguments#boolean)
+`This command is public`
+
+If the user has provided IRL identity verification to the game
+
+`This command has no arguments`
+
+
+---
+
 ## \#hasTreasure - [boolean](arguments#boolean)
 `This command is public`
 
@@ -2807,7 +2851,8 @@ If this nation is in war declare range of the current attacking nation
 ## \#isOnline - [boolean](arguments#boolean)
 `This command is public`
 
-If online ingame or discord
+If online ingame within 60m or currently online discord
+Discord activity requires being registered with the bot
 
 `This command has no arguments`
 
