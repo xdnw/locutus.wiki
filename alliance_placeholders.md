@@ -61,7 +61,7 @@ Example: `~enemies`
 
 
 ### Sheet Columns
-A google sheet url with one of the following columns is accepted: `{name}`, `{getid}`, `{getname}`, `{id}`, `alliance`
+A google sheet url with one of the following columns is accepted: `alliance`, `{id}`, `{name}`, `{getname}`, `{getid}`
 
 ---
 
@@ -283,6 +283,26 @@ A unix timestamp, a DMY date or a time difference that will resolve to a timesta
 
 ---
 
+## \#getEstimatedStockpile - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+Estimated stockpile based on last loot info
+
+`This command has no arguments`
+
+
+---
+
+## \#getEstimatedStockpileValue - [double](arguments#double)
+`This command is public`
+
+Estimated stockpile value based on last loot info
+
+`This command has no arguments`
+
+
+---
+
 ## \#getFlag - [String](arguments#String)
 `This command is public`
 
@@ -310,6 +330,18 @@ A unix timestamp, a DMY date or a time difference that will resolve to a timesta
 
 `This command has no arguments`
 
+
+---
+
+## \#getLoot - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+Loot resources for a specific score
+
+**Arguments:**
+
+`<score>` - [double](arguments#double)
+A decimal number
 
 ---
 
@@ -706,6 +738,16 @@ An alliance name id or url
 `This command is public`
 
 Get the alliance's in-game link
+
+`This command has no arguments`
+
+
+---
+
+## \#getWebUrl - [String](arguments#String)
+`This command is public`
+
+Markdown url to the bot's web page for the nation (instead of ingame page)
 
 `This command has no arguments`
 

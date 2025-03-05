@@ -15,7 +15,7 @@ Nation and Tax Bracket deposits can be adjusted by econ or admin, however allian
 | :books:  Displays the account balance for a nation, alliance or guild... |
 |-|
 
-<details><summary><bold><kbd>/deposits check</kbd><br></bold></summary><p>Displays the account balance for a nation, alliance or guild<br />Balance info includes deposits, loans, grants, taxes and escrow</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - <a href="arguments#nationorallianceorguildortaxid">NationOrAllianceOrGuildOrTaxid</a><br />Account to check holdings for<br />(A nation or alliance name, url or id, or a guild id, or a tax id or url)<br /><code>[-a offshores]</code> - <a href="arguments#setdballiance">Set<DBAlliance></a><br />The alliances to check transfers from<br />Otherwise the guild configured ones will be used<br />(A comma separated list of alliances)<br /><code>[-c timeCutoff]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />Only include transfers after this time<br />(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br /><code>[-b includeBaseTaxes]</code> - <a href="arguments#boolean">boolean</a><br />Include all taxes in account balance<br /><code>[-o ignoreInternalOffsets]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include manual offsets in account balance<br /><code>[-t showCategories]</code> - <a href="arguments#boolean">Boolean</a><br />Show separate sections for taxes and deposits<br /><code>[-d replyInDMs]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-e includeExpired]</code> - <a href="arguments#boolean">boolean</a><br />Include expired transfers<br /><code>[-i includeIgnored]</code> - <a href="arguments#boolean">boolean</a><br />Include transfers marked as ignore<br /><code>[-z allowCheckDeleted]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-h hideEscrowed]</code> - <a href="arguments#boolean">boolean</a><br />Hide the escrow balance</p>
+<details><summary><bold><kbd>/deposits check</kbd><br></bold></summary><p>Displays the account balance for a nation, alliance or guild<br />Balance info includes deposits, loans, grants, taxes and escrow</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - <a href="arguments#nationorallianceorguildortaxid">NationOrAllianceOrGuildOrTaxid</a><br />Account to check holdings for<br />(A nation or alliance name, url or id, or a guild id, or a tax id or url)<br /><code>[-a offshores]</code> - <a href="arguments#setdballiance">Set<DBAlliance></a><br />The alliances to check transfers from<br />Otherwise the guild configured ones will be used<br />(A comma separated list of alliances)<br /><code>[-c timeCutoff]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />Only include transfers after this time<br />(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br /><code>[-b includeBaseTaxes]</code> - <a href="arguments#boolean">boolean</a><br />Include all taxes in account balance<br /><code>[-o ignoreInternalOffsets]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include manual offsets in account balance<br /><code>[-t showCategories]</code> - <a href="arguments#boolean">Boolean</a><br />Show separate sections for taxes and deposits<br /><code>[-d replyInDMs]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-e includeExpired]</code> - <a href="arguments#boolean">boolean</a><br />Include expired transfers<br /><code>[-i includeIgnored]</code> - <a href="arguments#boolean">boolean</a><br />Include transfers marked as ignore<br /><code>[-z allowCheckDeleted]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-h hideEscrowed]</code> - <a href="arguments#boolean">boolean</a><br />Hide the escrow balance<br /><code>[-s show_expiring_records]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -111,6 +111,7 @@ Can be applied alongside another modifier, e.g. `#land=2000 #city=-1` would be 2
 - `#grant #land`: A grant for a land level. Can be added with `#city`
 - `#grant #build`: A grant for a city build. The value is optional and is equal to `infra << 32 | land` (see: <https://bit-calculator.com/bit-shift-calculator> ). Can be added with `#city` / `#infra` / `#land`
 - `#grant #warchest`: A grant for war resources
+- `#grant #research`: A grant for research
 - `#grant #raws`: Raw resources for city consumption
 - `#grant #expire`: Will be excluded from deposits after the specified time e.g. `#expire=60d`
 - `#grant #decay`: Expires by reducing linearly over time until 0 e.g. `#decay=60d`
@@ -211,18 +212,66 @@ Set the arguments for the categories you do not wish to reset to false
 
 </details>
 
+Note: You can also create a deposit sheet and use the bulk add balance or reset to adjust balances via a spreadsheet
+
 # Allow members to withdraw or offshore
 
 See: [Locutus/Wiki/banking](../wiki/banking)
 
 # Resource conversion
 
-Allow members to withdraw any resource as long as their balance has a positive market value
+Some of these settings will require member withdrawals to already be enabled
+
+## Allow members to deposit with `#cash` bank note
+
+Allow members to use `#cash` to have resources deposited into their account as their weekly average market value (configurable)
 
 | :books:  If members can convert resources to cash.... |
 |-|
 
 <details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+
+---
+
+</details>
+
+## Set conversion rates
+
+Set the rate (as a percent of market value) each resource converts to cash
+defaults to 100% of weekly market average
+`*` matches all nations. A filter can be e.g. a tax bracket, a discord role, spreadsheet etc.
+
+`/settings_bank_access add_rss_conversion_rate filter: * prices: {food=60, ... }`
+
+## Force conversion of all new deposits
+
+| :books:  If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note... |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access force_rss_conversion</kbd><br></bold></summary><p>If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note<br />This is performed when deposits are checked, and only to new deposits<br />Requires resource conversion to be enabled for the nation</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+
+---
+
+</details>
+
+## View rates
+
+`/settings info key: RSS_CONVERSION_RATES`
+
+## Restrict resource conversion to a discord role
+
+Enable resource conversion for people with a role (instead of everyone)
+
+`/role setalias locutusrole: RESOURCE_CONVERSION discordrole: @discordRole`
+
+## Allow negative resource withdrawals
+
+As long as a member's total balance value remains positive
+
+| :books:  If members can withdraw resources they don't have, so long as the total value of their balance is positive.... |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access allow_negative_resources</kbd><br></bold></summary><p>If members can withdraw resources they don't have, so long as the total value of their balance is positive.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds to convert to #cash</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -309,6 +358,7 @@ The mode for escrowing funds (e.g. if the receiver is blockaded)
 Defaults to never
 (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
 `[-b bypassChecks]` - [boolean](arguments#boolean)
+`[-p ping_when_sent]` - [boolean](arguments#boolean)
 `[-f force]` - [boolean](arguments#boolean)
 
 

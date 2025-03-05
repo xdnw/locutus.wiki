@@ -36,7 +36,7 @@ By default flow breakdown will use all transfers, to specify a note, set  `useFl
 
 # Adjusting Balance Flows
 
-Shift the transfer note notegory flows for a nation.
+Shift the transfer note category flows for a nation.
 
 Does not change overall or note balance unless it is shifted to `#ignore`
 
@@ -44,10 +44,10 @@ By default this will shift it to `DEPOSIT`, though you can specify `noteTo`.
 
 Use a negative amount to subtract, and positive to add.
 
-| :books:  Shift the transfer note notegory flows for a nation.... |
+| :books:  Shift the transfer note category flows for a nation.... |
 |-|
 
-<details><summary><bold><kbd>/deposits shiftflow</kbd><br></bold></summary><p>Shift the transfer note notegory flows for a nation.<br />For adjusting whether amounts are internal, withdrawn or deposited.<br />Does not change overall or note balance unless it is shifted to <code>#ignore</code></p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;noteFrom&gt;</code> - <a href="arguments#deposittype">DepositType</a><br />A note to use for a bank transfer<br /><code>&lt;flowType&gt;</code> - <a href="arguments#flowtype">FlowType</a><br />Bank transaction flow type (internal, withdrawal, depost)<br /><code>&lt;amount&gt;</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />A comma separated list of resources and their amounts<br /><code>[noteTo]</code> - <a href="arguments#deposittype">DepositType</a><br /><code>[-a alliance]</code> - <a href="arguments#dballiance">DBAlliance</a><br />An alliance name id or url<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/deposits shiftflow</kbd><br></bold></summary><p>Shift the transfer note category flows for a nation.<br />For adjusting whether amounts are internal, withdrawn or deposited.<br />Does not change overall or note balance unless it is shifted to <code>#ignore</code></p><p><strong>Arguments:</strong></p><p><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;noteFrom&gt;</code> - <a href="arguments#deposittype">DepositType</a><br />A note to use for a bank transfer<br /><code>&lt;flowType&gt;</code> - <a href="arguments#flowtype">FlowType</a><br />Bank transaction flow type (internal, withdrawal, depost)<br /><code>&lt;amount&gt;</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />A comma separated list of resources and their amounts<br /><code>[noteTo]</code> - <a href="arguments#deposittype">DepositType</a><br /><code>[-a alliance]</code> - <a href="arguments#dballiance">DBAlliance</a><br />An alliance name id or url<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 

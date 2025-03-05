@@ -74,10 +74,10 @@ category: `DEFAULT`
 
 Desc:
 ```
-API key found at the bottom of: <https://politicsandwar.com/account/>
+API key found at the bottom of: <https://test.politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
-![Api Key Example](https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png)
+![Api Key Example](https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true)
 ```
 
 commands:
@@ -173,9 +173,6 @@ The name or id of the CATEGORY you would like embassy channels created in (for `
 commands:
 - `/settings_foreign_affairs embassy_category`
 
-requirements:
-- function:Requires having `ALLIANCE_ID` set here, or `FA_SERVER` set to this guild in another guild.
-
 
 
 ---
@@ -229,9 +226,6 @@ The #channel to receive alerts for blockades
 commands:
 - `/settings_war_alerts blockaded_alerts`
 
-requirements:
-- setting:ALLIANCE_ID
-
 
 
 ---
@@ -250,11 +244,6 @@ To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: 
 
 commands:
 - `/settings_war_alerts defense_war_channel`
-
-requirements:
-- function:No valid alliance or `ALLIES: `Allies`` coalition exists. See: `/settings_default registeralliance` or `/coalition create`
-- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -307,9 +296,6 @@ Whether to hide war alerts for applicants
 commands:
 - `/settings_war_alerts hide_applicant_wars`
 
-requirements:
-- setting:OFFENSIVE_WAR_CHANNEL
-
 
 
 ---
@@ -343,9 +329,6 @@ If the MILCOM role is pinged for defensive wars that are counters
 
 commands:
 - `/settings_war_alerts mention_milcom_counters`
-
-requirements:
-- setting:DEFENSE_WAR_CHANNEL
 
 
 
@@ -383,11 +366,6 @@ Wars against inactive nones do not create alerts
 
 commands:
 - `/settings_war_alerts offensive_war_channel`
-
-requirements:
-- function:No valid alliance or `ALLIES: `Allies`` coalition exists. See: `/settings_default registeralliance` or `/coalition create`
-- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -1302,10 +1280,6 @@ Whether members can withdraw during wartime (true/false)
 commands:
 - `/settings_bank_access member_can_withdraw_wartime`
 
-requirements:
-- coalition:offshore
-- function:No bank is setup (see: `/offshore add`)
-
 
 
 ---
@@ -1442,9 +1416,6 @@ If no value is set for a resource it will default to 100% of weekly market avera
 
 commands:
 - `/settings_bank_access add_rss_conversion_rate`
-
-requirements:
-- setting:RESOURCE_CONVERSION
 
 
 
@@ -1871,9 +1842,6 @@ Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE
 commands:
 - `/settings_role autorole_alliance_rank`
 
-requirements:
-- setting:AUTOROLE_ALLIANCES
-
 
 
 ---
@@ -2065,12 +2033,6 @@ Must also set `/settings_recruit recruit_message_output`
 commands:
 - `/settings_recruit recruit_message_content`
 
-requirements:
-- setting:RECRUIT_MESSAGE_SUBJECT
-- setting:ALLIANCE_ID
-- setting:API_KEY
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
-
 
 
 ---
@@ -2088,11 +2050,6 @@ The amount of time to delay recruitment messages by
 commands:
 - `/settings_recruit recruit_message_delay`
 
-requirements:
-- setting:RECRUIT_MESSAGE_OUTPUT
-- setting:ALLIANCE_ID
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
-
 
 
 ---
@@ -2109,13 +2066,6 @@ The #channel to receive recruitment message output
 
 commands:
 - `/settings_recruit recruit_message_output`
-
-requirements:
-- setting:RECRUIT_MESSAGE_SUBJECT
-- setting:RECRUIT_MESSAGE_CONTENT
-- setting:API_KEY
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
-- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
 
 
 

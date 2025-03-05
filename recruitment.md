@@ -24,10 +24,10 @@
 
 </details>
 
-| :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
+| :books:  API key found at the bottom of: <https://test.politicsandwar.com/account/>... |
 |-|
 
-<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/"><a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a></a><br />Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br />Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br /><img src="https://cdn.discordapp.com/attachments/672310912090243092/1143703860481904691/AAAetVInX_AQsRH_PbhSwx7dANRzZ31ykmtLfBdS0-paNiZN1xt36VWmClVeuhc4FwlpP7gaeNGk_jrfV24mgYUyz3AxTPY6ljLZZKGn1YkE_6vbRztKs512.png" alt="Api Key Example" /></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="arguments#liststringtextarea">List<String>[TextArea]</a><br />Multiple words or text separated by spaces<br />Use quotes for multi-word arguments</p>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://test.politicsandwar.com/account/"><a href="https://test.politicsandwar.com/account/">https://test.politicsandwar.com/account/</a></a><br />Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br />Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br /><img src="https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true" alt="Api Key Example" /></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="arguments#liststringtextarea">List<String>[TextArea]</a><br />Multiple words or text separated by spaces<br />Use quotes for multi-word arguments</p>
 
 ---
 

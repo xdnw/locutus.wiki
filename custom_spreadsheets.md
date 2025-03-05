@@ -113,6 +113,8 @@ Run the command:
 
 </details>
 
+Note: You can prefix the tab name with a description using a bar e.g. `Tab Name | nation:Rose,#position>1`
+
 ## Selection alias
 
 A name you set for a selection

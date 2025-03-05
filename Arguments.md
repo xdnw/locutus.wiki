@@ -66,6 +66,16 @@ Options:
 - **CITY_BUY_10D**
 - **PROJECT_BUY_10D**
 - **PROJECT_VALUE_10D**
+- **RESEARCH_VALUE**
+- **RESEARCH_VALUE_AVG**
+- **RESEARCH_COUNT**
+- **RESEARCH_AVG**
+- **GROUND_COST_AVG**
+- **AIR_COST_AVG**
+- **NAVAL_COST_AVG**
+- **GROUND_CAPACITY_AVG**
+- **AIR_CAPACITY_AVG**
+- **NAVAL_CAPACITY_AVG**
 ---
 ## AllianceMetricMode
 `No description provided`
@@ -120,6 +130,9 @@ Options:
 - **PEACE**
 - **MISSILE**
 - **NUKE**
+- **NAVAL_INFRA**
+- **NAVAL_AIR**
+- **NAVAL_GROUND**
 ---
 ## AuditType
 An audit type
@@ -313,7 +326,7 @@ Options:
 - **WHITELISTED_AUTO: `Auto generated whitelist, any changes will be reverted`**
 - **RAIDPERMS: `Root coalition- for allowing access to raid tools`**
 - **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
-- **GROUND_ALERTS: `The coalition to use for alliance ground alerts. See setting: `AA_GROUND_UNIT_ALERTS``**
+- **GROUND_ALERTS: `The coalition to use for orbis alliance ground alerts (if enabled). See setting: `AA_GROUND_UNIT_ALERTS``**
 - **MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`**
 ---
 ## Color
@@ -445,6 +458,7 @@ Options:
 - **LAND**
 - **BUILD**
 - **WARCHEST**
+- **RESEARCH**
 - **RAWS**
 - **EXPIRE**
 - **DECAY**
@@ -720,6 +734,12 @@ Priority is first to last (so put defaults at the bottom)
 Examples:
 - #cities<10:100/100
 #cities>=10:25/25
+---
+## Map\<[Research](#Research),Integer\>
+A comma separated list of research and their amounts
+
+Examples:
+- {GROUND_COST=12,AIR_CAPACITY=2}
 ---
 ## Map\<[ResourceType](#ResourceType),Double\>
 A comma separated list of resources and their amounts
@@ -1365,6 +1385,17 @@ Options:
 `No examples provided`
 
 ---
+## Research
+A military research
+
+Options:
+- **GROUND_COST**
+- **AIR_COST**
+- **NAVAL_COST**
+- **GROUND_CAPACITY**
+- **AIR_CAPACITY**
+- **NAVAL_CAPACITY**
+---
 ## ResourceType
 The name of a resource
 
@@ -1701,6 +1732,12 @@ A comma separated list of provider types
 `No examples provided`
 
 ---
+## Set\<[Research](#Research)\>
+A comma separated list of military research
+
+`No examples provided`
+
+---
 ## Set\<[ResourceType](#ResourceType)\>
 A comma separated list of resource types
 
@@ -1873,6 +1910,27 @@ Options:
 - **DEPARTURES**
 - **VM_HISTORY**
 - **MULTI_BULK**
+- **ALLIANCE_METRIC_TURN**
+- **MILITARIZATION_TIME**
+- **ALLIANCE_METRIC_AB**
+- **RADIATION_BY_TURN**
+- **ALLIANCE_METRICS_TURN**
+- **METRIC_BY_GROUP**
+- **ALLIANCE_METRIC_DAY**
+- **STRENGTH_TIER**
+- **SPY_TIER**
+- **SCORE_TIER**
+- **CITY_TIER**
+- **ORBIS_STAT_BY_DAY**
+- **WAR_COST_DAY**
+- **WAR_COST_RANKING_DAY**
+- **STOCKPILE_VALUE_DAY**
+- **TRADE_PRICE_DAY**
+- **TRADE_MARGIN_DAY**
+- **TRADE_TOTAL_DAY**
+- **TRADE_VOLUME_DAY**
+- **NTH_LOOT_SCORE_RANGE**
+- **RESEARCH_SHEET**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild
@@ -1970,6 +2028,7 @@ Options:
 - **BUILD**
 - **WARCHEST**
 - **RAWS**
+- **RESEARCH**
 ---
 ## TextChannel
 A discord guild channel name or mention

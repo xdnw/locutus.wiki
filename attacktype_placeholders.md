@@ -46,7 +46,7 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 
 ### attacktype Selectors
 - `ATTACKTYPE`: One of the entity values
-Example: `GROUND`, `VICTORY`, `FORTIFY`, `A_LOOT`, `AIRSTRIKE_INFRA`, `AIRSTRIKE_SOLDIER`, `AIRSTRIKE_TANK`, `AIRSTRIKE_MONEY`, `AIRSTRIKE_SHIP`, `AIRSTRIKE_AIRCRAFT`, `NAVAL`, `PEACE`, `MISSILE`, `NUKE`
+Example: `GROUND`, `VICTORY`, `FORTIFY`, `A_LOOT`, `AIRSTRIKE_INFRA`, `AIRSTRIKE_SOLDIER`, `AIRSTRIKE_TANK`, `AIRSTRIKE_MONEY`, `AIRSTRIKE_SHIP`, `AIRSTRIKE_AIRCRAFT`, `NAVAL`, `PEACE`, `MISSILE`, `NUKE`, `NAVAL_INFRA`, `NAVAL_AIR`, `NAVAL_GROUND`
 
 
 ### Sheet Columns
@@ -90,6 +90,7 @@ A war declaration type
 `[defFortified=false]` - [boolean](arguments#boolean)
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
+`[attGroundControl=false]` - [boolean](arguments#boolean)
 
 ---
 
@@ -114,6 +115,7 @@ A war declaration type
 `[defFortified=false]` - [boolean](arguments#boolean)
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
+`[attGroundControl=false]` - [boolean](arguments#boolean)
 
 ---
 
@@ -138,6 +140,7 @@ A war declaration type
 `[defFortified=false]` - [boolean](arguments#boolean)
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
+`[attGroundControl=false]` - [boolean](arguments#boolean)
 
 ---
 
@@ -162,6 +165,7 @@ A war declaration type
 `[defFortified=false]` - [boolean](arguments#boolean)
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
+`[attGroundControl=false]` - [boolean](arguments#boolean)
 
 ---
 
@@ -186,6 +190,7 @@ A war declaration type
 `[defFortified=false]` - [boolean](arguments#boolean)
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
+`[attGroundControl=false]` - [boolean](arguments#boolean)
 
 ---
 
@@ -210,6 +215,7 @@ A war declaration type
 `[defFortified=false]` - [boolean](arguments#boolean)
 `[equipAttackerSoldiers=true]` - [boolean](arguments#boolean)
 `[equipDefenderSoldiers=true]` - [boolean](arguments#boolean)
+`[attGroundControl=false]` - [boolean](arguments#boolean)
 
 ---
 

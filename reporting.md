@@ -157,10 +157,10 @@ Join the Locutus server and create a ticket to request the IA role
 
 # Administrating reports (Locutus server only)
 
-| :books:  Approv a report for a nation or user |
+| :books:  Approve a report for a nation or user |
 |-|
 
-<details><summary><bold><kbd>/report approve</kbd><br></bold></summary><p>Approv a report for a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="arguments#reportreportperms">Report[ReportPerms]</a><br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/report approve</kbd><br></bold></summary><p>Approve a report for a nation or user</p><p><strong>Arguments:</strong></p><p><code>&lt;report&gt;</code> - <a href="arguments#reportreportperms">Report[ReportPerms]</a><br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 

@@ -59,6 +59,30 @@ A google sheet url with one of the following columns is accepted: `unit`
 ---
 
 
+## \#getBaseCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+Base resource cost of this unit
+
+**Arguments:**
+
+`[amount]` - [Integer](arguments#integer)
+A whole number
+
+---
+
+## \#getBaseMonetaryValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`[amount]` - [Integer](arguments#integer)
+A whole number
+
+---
+
 ## \#getBuffer - [int\[\]](arguments#int\[\])
 `This command is public`
 

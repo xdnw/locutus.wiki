@@ -77,8 +77,8 @@ Example: `123456789012345678`
 Example: `@xdnw`
 - `USER_ID`: A discord user id
 Example: `123456789012345678`
-- `https://politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
-Example: `https://politicsandwar.com/index.php?id=15&tax_id=1234`
+- `https://test.politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
+Example: `https://test.politicsandwar.com/index.php?id=15&tax_id=1234`
 - `TAX_ID`: A tax bracket id or url
 Example: `tax_id=1234`
 - `*`: All nations
@@ -291,7 +291,7 @@ A whole number
 ## \#cityUrl - [String](arguments#String)
 `This command is public`
 
-Get the city url by index
+Get the city url by index (1-indexed)
 
 **Arguments:**
 
@@ -319,6 +319,18 @@ If on the correct MMR for their alliance (if one is set)
 
 **Permission:**
 - [Role(MEMBER)](permissions#role)
+
+---
+
+## \#countCities - [int](arguments#int)
+`This command is public`
+
+Count of cities in nation matching a filter
+
+**Arguments:**
+
+`[filter]` - [Predicate&lt;DBCity&gt;](arguments#predicatedbcity)
+A city
 
 ---
 
@@ -741,6 +753,33 @@ An audit type
 
 ---
 
+## \#getAverage - [double](arguments#double)
+`This command is public`
+
+Average of city attribute for specific cities in nation
+
+**Arguments:**
+
+`<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
+A city
+`[filter]` - [Predicate&lt;DBCity&gt;](arguments#predicatedbcity)
+
+---
+
+## \#getAveragePer - [double](arguments#double)
+`This command is public`
+
+Returns the average value of the given attribute per another attribute (such as infra)
+
+**Arguments:**
+
+`<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
+A city
+`<per>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
+`[filter]` - [Predicate&lt;DBCity&gt;](arguments#predicatedbcity)
+
+---
+
 ## \#getAvgBarracks - [double](arguments#double)
 `This command is public`
 
@@ -1041,6 +1080,16 @@ Get the minimum value of a city attribute for this nation's cities
 
 `<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
 A city
+
+---
+
+## \#getCityRefund - [double](arguments#double)
+`This command is public`
+
+City refund from city planning projects
+
+`This command has no arguments`
+
 
 ---
 
@@ -1431,8 +1480,9 @@ Military unit name
 
 The unique network id of this nation
 
-`This command has no arguments`
+**Arguments:**
 
+`[do_not_fetch]` - [boolean](arguments#boolean)
 
 ---
 
@@ -1659,6 +1709,16 @@ Number of built projects
 
 ---
 
+## \#getNumResearch - [int](arguments#int)
+`This command is public`
+
+The number of research this nation has
+
+`This command has no arguments`
+
+
+---
+
 ## \#getNumWars - [int](arguments#int)
 `This command is public`
 
@@ -1839,6 +1899,68 @@ Relative strength compared to enemies its fighting (1 = equal)
 Military unit name
 `[timeSince]` - [Long](arguments#long)
 A whole number
+
+---
+
+## \#getResearch - [int](arguments#int)
+`This command is public`
+
+The level this nation has for a specified research
+
+**Arguments:**
+
+`<research>` - [Research](arguments#research)
+A military research
+
+---
+
+## \#getResearchBits - [int](arguments#int)
+`This command is public`
+
+The raw data of all the research levels this nation has
+
+`This command has no arguments`
+
+
+---
+
+## \#getResearchCost - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+`This command is public`
+
+Resource cost of all research this nation has
+
+`This command has no arguments`
+
+
+---
+
+## \#getResearchCostFactor - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getResearchLevels - [Map\<Research,Integer\>](arguments#Map\<Research,Integer\>)
+`This command is public`
+
+The research levels this nation has
+
+`This command has no arguments`
+
+
+---
+
+## \#getResearchValue - [double](arguments#double)
+`This command is public`
+
+Market value of all the research this nation has
+
+`This command has no arguments`
+
 
 ---
 
@@ -2097,6 +2219,19 @@ ID of their in-game tax rate bracket
 
 ---
 
+## \#getTotal - [double](arguments#double)
+`This command is public`
+
+Sum of city attribute for specific cities this nation has
+
+**Arguments:**
+
+`<attribute>` - [TypedFunction&lt;DBCity,Double&gt;](arguments#typedfunctiondbcitydouble)
+A city
+`[filter]` - [Predicate&lt;DBCity&gt;](arguments#predicatedbcity)
+
+---
+
 ## \#getTotalLand - [double](arguments#double)
 `This command is public`
 
@@ -2352,6 +2487,16 @@ Total wars lost
 `This command is public`
 
 Total wars won
+
+`This command has no arguments`
+
+
+---
+
+## \#getWebUrl - [String](arguments#String)
+`This command is public`
+
+Markdown url to the bot's web page for the nation (instead of ingame page)
 
 `This command has no arguments`
 

@@ -15,6 +15,7 @@
 - BUILD
 - WARCHEST
 - RAWS
+- RESEARCH
 
 # Creating a template
 
@@ -175,3 +176,5 @@ The following is a list of requirement messages for each grant type.
 <details><summary>WARCHEST Requirements</summary><ul><li>Amount must NOT be negative: <code>{amount}</code></li><li>Amount must NOT exceed remaining allowance: <code>{amount}</code> &gt; <code>{allowance_remaining}</code></li></ul></details>
 
 <details><summary>RAWS Requirements</summary><ul><li>Days granted must NOT exceed: <code>{days}</code></li></ul></details>
+
+<details><summary>RESEARCH Requirements</summary><ul><li>Must NOT have a project timer</li><li>Must not have received a transfer for <code>{research}</code> already</li><li>Requires the project: <code>MILITARY_RESEARCH_CENTER</code></li><li><strong>[Optional]</strong> Requires the project: <code>MILITARY_DOCTRINE</code></li><li><strong>[Optional]</strong> Domestic policy must be <code>TECHNOLOGICAL_ADVANCEMENT</code></li></ul></details>

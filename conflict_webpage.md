@@ -73,7 +73,7 @@ Use `*` for arguments accepting `Set<Conflict>` to specify ALL featured conflict
 | :books:  Import ctowned conflicts into the database... |
 |-|
 
-<details><summary><bold><kbd>/conflict sync ctowned</kbd><br></bold></summary><p>Import ctowned conflicts into the database<br />This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>[useCache=true]</code> - <a href="arguments#boolean">boolean</a><br />If the cached version of the site is used</p>
+<details><summary><bold><kbd>/conflict sync ctowned</kbd><br></bold></summary><p>Import ctowned conflicts into the database<br />This does not push the data to the site</p><p><strong>Arguments:</strong></p><p><code>[conflictName]</code> - <a href="arguments#string">String</a><br />If only updating a single conflict (else, all will be updated)<br />(A single line of text)<br /><code>[useCache=true]</code> - <a href="arguments#boolean">boolean</a><br />If the cached version of the site is used</p>
 
 ---
 
