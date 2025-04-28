@@ -67,6 +67,27 @@ A google sheet url with one of the following columns is accepted: `nations`
 ---
 
 
+## \#getAverageMMR - [double\[\]](arguments#double\[\])
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`[update]` - [Boolean](arguments#boolean)
+
+---
+
+## \#getAverageMMRUnit - [double\[\]](arguments#double\[\])
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 

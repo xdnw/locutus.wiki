@@ -167,7 +167,7 @@ category: `FOREIGN_AFFAIRS`
 
 Desc:
 ```
-The name or id of the CATEGORY you would like embassy channels created in (for `/embassy`)
+The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1366341959886704728>)
 ```
 
 commands:
@@ -549,7 +549,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: `/coalition create` with ENEMIES: `Enemies`
+Also set: </coalition create:1366341960717307914> with ENEMIES: `Enemies`
 ```
 
 commands:
@@ -842,7 +842,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: `/settings_orbis_alerts alliance_exodus_top_x`
+See also: </settings_orbis_alerts alliance_exodus_top_x:1366341960717307916>
 ```
 
 commands:
@@ -923,7 +923,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The channel to receive alerts when any nation or user is reported to the bot
-See `/report add`
+See </report add:1366341961165967442>
 ```
 
 commands:
@@ -1039,7 +1039,7 @@ category: `BANK_ACCESS`
 Desc:
 ```
 If members can withdraw resources they don't have, so long as the total value of their balance is positive.
-This is done virtually in `/deposits check`Resources are converted using market average
+This is done virtually in </deposits check:1366341961165967450>Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds to convert to #cash
 ```
 
@@ -1064,7 +1064,7 @@ commands:
 - `/settings_bank_access allow_unverified_banking`
 
 requirements:
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
 - function:No bank is setup (see: `/offshore add`)
 
 
@@ -1112,14 +1112,14 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-The default account to offshore into via `/offshore send`
+The default account to offshore into via </offshore send:1366341959886704724>
 ```
 
 commands:
 - `/settings_bank_access default_offshore_account`
 
 requirements:
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
 - function:No bank is setup (see: `/offshore add`)
 
 
@@ -1188,7 +1188,7 @@ Desc:
 ```
 The global grant template send limits for each role, limiting how much each granter can send per interval.
 This applies in addition to any limits set in the individual template.
-The ECON role overrides grant template limits. See: `/role setalias`
+The ECON role overrides grant template limits. See: </role setalias:1366341960360525885>
 The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
 ```
 
@@ -1206,7 +1206,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use `/escrow withdraw` to withdraw their escrowed funds
+Whether members can use </escrow withdraw:1366341959500824617> to withdraw their escrowed funds
 ```
 
 commands:
@@ -1223,7 +1223,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use `/offshore send` (true/false)
+Whether members can use </offshore send:1366341959886704724> (true/false)
 ```
 
 commands:
@@ -1240,7 +1240,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use `/transfer resources` or !grant` to access their own funds (true/false)
+Whether members can use </transfer resources:1347078446467125322> or !grant` to access their own funds (true/false)
 ```
 
 commands:
@@ -1343,7 +1343,7 @@ category: `BANK_ACCESS`
 Desc:
 ```
 If members can convert resources to cash.
-This is done virtually in `/deposits check`Resources are converted using market average
+This is done virtually in </deposits check:1366341961165967450>Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds
 ```
 
@@ -1391,7 +1391,7 @@ commands:
 - `/settings_bank_access route_alliance_bank`
 
 requirements:
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
 - function:No bank is setup (see: `/offshore add`)
 
 
@@ -1568,7 +1568,7 @@ category: `TAX`
 
 Desc:
 ```
-Whether members can use `/nation set taxbracket`
+Whether members can use </nation set taxbracket:1366341959009964054>
 ```
 
 commands:
@@ -1586,8 +1586,8 @@ category: `TAX`
 Desc:
 ```
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: `/tax listbracketauto`
-To bulk move nations: `/nation set taxinternalauto`
+To list nations current rates: </tax listbracketauto:1349797883834138666>
+To bulk move nations: </nation set taxinternalauto:1366341959009964054>
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -1614,8 +1614,8 @@ category: `TAX`
 Desc:
 ```
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: `/tax listbracketauto`
-To bulk move nations: `/nation set taxbracketauto`
+To list nations current rates: </tax listbracketauto:1349797883834138666>
+To bulk move nations: </nation set taxbracketauto:1366341959009964054>
 In the form: 
 ```
 #cities<10:1234
@@ -1642,7 +1642,7 @@ Desc:
 ```
 The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.
 Defaults to `100/100` (i.e. no taxes are included in depos).
-Setting is retroactive. See also: `/nation set taxinternal`
+Setting is retroactive. See also: </nation set taxinternal:1366341959009964054>
 ```
 
 commands:
@@ -1775,7 +1775,7 @@ category: `ROLE`
 
 Desc:
 ```
-Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
+Map roles that can be assigned (or removed). See </self create:1366341961165967443> </role removeassignablerole:1366341960360525885> </self add:1366341961165967443> </self remove:1366341961165967443>
 ```
 
 commands:
@@ -1794,7 +1794,7 @@ category: `ROLE`
 Desc:
 ```
 Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
-See also: `/role clearnicks`
+See also: </role clearnicks:1366341960360525885>
 ```
 
 commands:
@@ -1814,10 +1814,10 @@ Desc:
 Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
-- `/role clearallianceroles`
-- `/settings_role autorole_alliance_rank`
-- `/settings_role autorole_member_apps`
-- `/settings_role autorole_top_x`
+- </role clearallianceroles:1366341960360525885>
+- </settings_role autorole_alliance_rank:1366341960717307917>
+- </settings_role autorole_member_apps:1366341960717307917>
+- </settings_role autorole_top_x:1366341960717307917>
 ```
 
 commands:
@@ -1935,7 +1935,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use `/role autoassign` to auto assign
+Use </role autoassign:1366341960360525885> to auto assign
 ```
 
 commands:
@@ -2027,7 +2027,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message body
-Must also set `/settings_recruit recruit_message_output`
+Must also set </settings_recruit recruit_message_output:1366341960360525892>
 ```
 
 commands:
@@ -2079,7 +2079,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message subject
-Must also set `/settings_recruit recruit_message_content`
+Must also set </settings_recruit recruit_message_content:1366341960360525892>
 ```
 
 commands:
@@ -2126,7 +2126,7 @@ category: `INTERVIEW`
 
 Desc:
 ```
-The name or id of the CATEGORY you would like `/channel close current` to move channels to
+The name or id of the CATEGORY you would like </channel close current:1366341959009964056> to move channels to
 ```
 
 commands:
@@ -2243,7 +2243,7 @@ commands:
 - `/settings_artificial_intelligence enable_github_copilot`
 
 requirements:
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
 
 
 

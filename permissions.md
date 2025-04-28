@@ -118,6 +118,9 @@ Has the aliased roles on discord.
 - `guild`: [long](arguments#long)
 > The guild to check roles in (default = same as command)
 
+- `onlyInGuildAlliance`: [boolean](arguments#boolean)
+> Only if this role is required if running in a guild that has a registered alliance
+
 - `root`: [boolean](arguments#boolean)
 > If to use the root guild
 > (not compatible with guild )

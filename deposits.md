@@ -99,6 +99,13 @@ Notes with values go in the form `#expire=60d`
 - `#grant`: Can be excluded from withdrawal limit, considered a loan if no time is specified e.g. `#expire=60d` or `#decay=3w`
 - `#ignore`: Excluded from deposits
 - `#trade`: Sub type of deposits, earmarked as trading funds
+- `#guild`: The guild id this transfer belongs to
+- `#alliance`: The guild id this transfer belongs to
+- `#nation`: Reserved. DO NOT USE
+- `#account`: Reserved. DO NOT USE
+- `#cash`: The value of this transfer in nation balance is converted to cash
+- `#rss`: The bits representing the resources in the transfer. Resource ordinals aare the same as appear in the game's bank records table
+- `#banker`: The nation initiating the transfer
 
 ## Modifier Notes
 
@@ -115,6 +122,8 @@ Can be applied alongside another modifier, e.g. `#land=2000 #city=-1` would be 2
 - `#grant #raws`: Raw resources for city consumption
 - `#grant #expire`: Will be excluded from deposits after the specified time e.g. `#expire=60d`
 - `#grant #decay`: Expires by reducing linearly over time until 0 e.g. `#decay=60d`
+- `#grant #amount`: Meta note for recording an amount of a tag
+- `#deposit #incentive`: Reward for government activity
 
 ## Tracking alliances
 
@@ -186,12 +195,14 @@ For example, moving `#loan` to `#deposit`
 
 </details>
 
-# Converting negative deposits
+# Converting deposits
+
+Specify resource types, rates, and whether to convert negative or all deposits
 
 | :books:  Adjust nation's holdings by converting negative resource values of a specific note to a different resource or money |
 |-|
 
-<details><summary><bold><kbd>/deposits convertnegative</kbd><br></bold></summary><p>Adjust nation's holdings by converting negative resource values of a specific note to a different resource or money</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="arguments#setdbnation">Set<DBNation></a><br />A comma separated list of nations, alliances and filters<br /><strong>Optional: Resources to convert:</strong></p><blockquote><p><code>If no resources are specified, all negative resources are converted to money</code><br /><code>[negativeResources=manu,raws,food]</code> - <a href="arguments#setresourcetype">Set<ResourceType></a><br />The resources to convert<br />(A comma separated list of resource types)<br /><code>[convertTo=money]</code> - <a href="arguments#resourcetype">ResourceType</a><br />What resource to convert to<br />Conversion uses weekly market average prices<br />(The name of a resource)<br /><strong>Optional (max 1): Specify the deposit notes to convert:</strong><br /><code>Defaults to all types, except grants</code><br /><code>[-g includeGrants]</code> - <a href="arguments#boolean">boolean</a><br />If grants are also converted<br /><code>[-t depositType]</code> - <a href="arguments#deposittypeinfo">DepositTypeInfo</a><br />Convert transfers of this note category<br />(A DepositType optionally with a value and a city tag<br />See: <a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes"><a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes">https://github.com/xdnw/locutus/wiki/deposits#transfer-notes</a></a>)<br /><strong>Conversion Options:</strong><br /><code>[-f conversionFactor]</code> - <a href="arguments#double">Double</a><br />What factor to multiple the converted resources by<br />e.g. Use a value below 1.0 to incur a fee<br />(A decimal number)<br /><code>[-n note]</code> - <a href="arguments#string">String</a><br />The transfer note to use for the adjustment<br />(A single line of text)</p></blockquote><p><code>[-s sheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use</p>
+<details><summary><bold><kbd>/deposits convert</kbd><br></bold></summary><p>Adjust nation's holdings by converting negative resource values of a specific note to a different resource or money</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="arguments#setdbnation">Set<DBNation></a><br />A comma separated list of nations, alliances and filters<br /><code>&lt;mode&gt;</code> - <a href="arguments#rssconvertmode">RssConvertMode</a><br />The mode for calculating resource conversion<br /><strong>Optional: Resources to convert:</strong></p><blockquote><p><code>If no resources are specified, all negative resources are converted to money</code><br /><code>[from_resources=manu,raws,food]</code> - <a href="arguments#setresourcetype">Set<ResourceType></a><br />The resources to convert<br />(A comma separated list of resource types)<br /><code>[to_resource=money]</code> - <a href="arguments#resourcetype">ResourceType</a><br />What resource to convert to<br />Conversion uses weekly market average prices<br />(The name of a resource)<br /><strong>Optional (max 1): Specify the deposit notes to convert:</strong><br /><code>Defaults to all types, except grants</code><br /><code>[-g includeGrants]</code> - <a href="arguments#boolean">boolean</a><br />If grants are also converted<br /><code>[-t depositType]</code> - <a href="arguments#deposittypeinfo">DepositTypeInfo</a><br />Convert transfers of this note category<br />(A DepositType optionally with a value and a city tag<br />See: <a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes"><a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes">https://github.com/xdnw/locutus/wiki/deposits#transfer-notes</a></a>)<br /><strong>Conversion Options:</strong><br /><code>[-f conversionFactor]</code> - <a href="arguments#double">Double</a><br />What factor to multiple the converted resources by<br />e.g. Use a value below 1.0 to incur a fee<br />(A decimal number)<br /><code>[-n note]</code> - <a href="arguments#string">String</a><br />The transfer note to use for the adjustment<br />(A single line of text)</p></blockquote><p><code>[-s sheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br /><code>[-force force]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -229,7 +240,7 @@ Allow members to use `#cash` to have resources deposited into their account as t
 | :books:  If members can convert resources to cash.... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in &lt;/deposits check:1366341961165967450&gt;Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -271,7 +282,7 @@ As long as a member's total balance value remains positive
 | :books:  If members can withdraw resources they don't have, so long as the total value of their balance is positive.... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access allow_negative_resources</kbd><br></bold></summary><p>If members can withdraw resources they don't have, so long as the total value of their balance is positive.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds to convert to #cash</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access allow_negative_resources</kbd><br></bold></summary><p>If members can withdraw resources they don't have, so long as the total value of their balance is positive.<br />This is done virtually in &lt;/deposits check:1366341961165967450&gt;Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds to convert to #cash</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 

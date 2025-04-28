@@ -114,6 +114,16 @@ A decimal number
 
 ---
 
+## \#getAgeDays - [double](arguments#double)
+`This command is public`
+
+Days since the alliance was created (decimal)
+
+`This command has no arguments`
+
+
+---
+
 ## \#getAlliance_id - [int](arguments#int)
 `This command is public`
 
@@ -183,6 +193,16 @@ A unix timestamp, a DMY date or a time difference that will resolve to a timesta
 ---
 
 ## \#getColor - [NationColor](arguments#NationColor)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getCostConverted - [double](arguments#double)
 `This command is public`
 
 `No description provided`
@@ -472,6 +492,21 @@ Get value of an alliance metric at a date
 A Bot metric for alliances
 `[date]` - [Long\[Timestamp\]](arguments#longtimestamp)
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+---
+
+## \#getMetricsGraph - [Map\<String,Object\>](arguments#Map\<String,Object\>)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<metrics>` - [Set&lt;AllianceMetric&gt;](arguments#setalliancemetric)
+A comma separated list of alliance metrics
+`[start]` - [Long\[Timestamp\]](arguments#longtimestamp)
+A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+`[end]` - [Long\[Timestamp\]](arguments#longtimestamp)
 
 ---
 

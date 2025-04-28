@@ -59,7 +59,7 @@
 > - Tax accounts & Including taxes in deposits
 > - Manually adding/subtracing balances
 > - Shifting balance notes
-> - Converting negative deposits
+> - Converting deposits
 > - Resetting deposits
 > - Allow members to withdraw or offshore
 > - Resource conversion

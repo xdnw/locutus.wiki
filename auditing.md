@@ -170,10 +170,10 @@ Run audits on a nation, multiple nations, and optionally mail results
 
 # Econ related auditing
 
-| :books:  Get a sheet of members and their revenue (compared to optimal city builds) |
+| :books:  Get a sheet of nations and their revenue (compared to optimal city builds) |
 |-|
 
-<details><summary><bold><kbd>/sheets_econ revenuesheet</kbd><br></bold></summary><p>Get a sheet of members and their revenue (compared to optimal city builds)</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="arguments#nationlist">NationList</a><br />A comma separated list of nations, alliances and filters<br /><code>[-s sheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br /><code>[-i include_untaxable]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-t snapshotTime]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date</p>
+<details><summary><bold><kbd>/sheets_econ revenuesheet</kbd><br></bold></summary><p>Get a sheet of nations and their revenue (compared to optimal city builds)</p><p><strong>Arguments:</strong></p><p><code>&lt;nations&gt;</code> - <a href="arguments#nationlist">NationList</a><br />A comma separated list of nations, alliances and filters<br /><code>[-s sheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br /><code>[-i include_untaxable]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-t snapshotTime]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date</p>
 
 ---
 

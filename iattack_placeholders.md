@@ -66,6 +66,348 @@ A google sheet url with one of the following columns is accepted: `id`, `war_id`
 ---
 
 
+## \#getAllianceIdLooted - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttConsumptionValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttLootValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttLossValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<war>` - [DBWar](arguments#dbwar)
+A war id or url
+
+---
+
+## \#getAttUnitLossValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<war>` - [DBWar](arguments#dbwar)
+A war id or url
+
+---
+
+## \#getAttUnitLosses - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
+Military unit name
+
+---
+
+## \#getAtt_gas_used - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAtt_mun_used - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttack_type - [AttackType](arguments#AttackType)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttacker_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttcas1 - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttcas2 - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getCity_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getCity_infra_before - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDate - [long](arguments#long)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefConsumptionValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefLootValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefLossValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<war>` - [DBWar](arguments#dbwar)
+A war id or url
+
+---
+
+## \#getDefUnitLossValue - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<war>` - [DBWar](arguments#dbwar)
+A war id or url
+
+---
+
+## \#getDefUnitLosses - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
+Military unit name
+
+---
+
+## \#getDef_gas_used - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDef_mun_used - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefcas1 - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefcas2 - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefcas3 - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefender_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getImprovements_destroyed - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getInfra_destroyed - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getInfra_destroyed_percent - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getInfra_destroyed_value - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getLootPercent - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getMoney_looted - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getResistance - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 
@@ -89,5 +431,75 @@ Gets the total resource value for a map of resources
 
 `<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
+
+---
+
+## \#getSuccess - [SuccessType](arguments#SuccessType)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getVictor - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getWar - [DBWar](arguments#DBWar)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getWar_attack_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getWar_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#isAttackerIdGreater - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#toUrl - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
 
 ---

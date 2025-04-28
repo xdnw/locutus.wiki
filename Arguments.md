@@ -76,6 +76,9 @@ Options:
 - **GROUND_CAPACITY_AVG**
 - **AIR_CAPACITY_AVG**
 - **NAVAL_CAPACITY_AVG**
+- **SPIES**
+- **SPIES_AVG**
+- **TREASURE**
 ---
 ## AllianceMetricMode
 `No description provided`
@@ -366,6 +369,8 @@ Options:
 - **MICRO**
 - **NON_MICRO**
 - **GREAT**
+- **MAJOR**
+- **SKIRMISH**
 ---
 ## Continent
 Continent name
@@ -462,6 +467,15 @@ Options:
 - **RAWS**
 - **EXPIRE**
 - **DECAY**
+- **AMOUNT**
+- **INCENTIVE**
+- **GUILD**
+- **ALLIANCE**
+- **NATION**
+- **ACCOUNT**
+- **CASH**
+- **RSS**
+- **BANKER**
 ---
 ## DepositTypeInfo
 A DepositType optionally with a value and a city tag
@@ -1152,7 +1166,6 @@ Options:
 - **VOICE_DEAF_OTHERS**
 - **VOICE_MOVE_OTHERS**
 - **VOICE_USE_VAD**
-- **VOICE_START_ACTIVITIES**
 - **VOICE_USE_SOUNDBOARD**
 - **VOICE_USE_EXTERNAL_SOUNDS**
 - **VOICE_SET_STATUS**
@@ -1468,6 +1481,13 @@ Options:
 - **ESPIONAGE_ALERTS: `Role to receive pings when an alliance member gets spied`**
 - **ENEMY_ALERT_OFFLINE: `Able to receive enemy alerts when offline or invisible on discord (unless opt out, or player setting overrides)`**
 - **RESOURCE_CONVERSION: `Set a required role for accessing resource conversion (if enabled). If no role is set, then all members have access`**
+---
+## RssConvertMode
+The mode for calculating resource conversion
+
+Options:
+- **ALL**
+- **NEGATIVE**
 ---
 ## Safety
 Spy safety level
@@ -2471,10 +2491,21 @@ The mode for calculating war costs
 
 Options:
 - **DEALT**
+- **DEALT_NO_SUBTRACT_LOOT**
 - **NET_DEALT**
 - **PROFIT**
 - **LOSSES**
 - **NET_LOSSES**
+- **ATTACKER_DEALT**
+- **DEFENDER_DEALT**
+- **ATTACKER_LOSSES**
+- **DEFENDER_LOSSES**
+- **ATTACKER_NET_DEALT**
+- **DEFENDER_NET_DEALT**
+- **ATTACKER_NET_LOSSES**
+- **DEFENDER_NET_LOSSES**
+- **ATTACKER_PROFIT**
+- **DEFENDER_PROFIT**
 ---
 ## WarCostStat
 A war attack statistic

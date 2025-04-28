@@ -322,6 +322,18 @@ If on the correct MMR for their alliance (if one is set)
 
 ---
 
+## \#costConverted - [double](arguments#double)
+`This command is public`
+
+The total value of all the assets this nation has
+Includes projects, infra, land, cities, buildings, units, and research
+Does not factor in cost reduction policies or projects
+
+`This command has no arguments`
+
+
+---
+
 ## \#countCities - [int](arguments#int)
 `This command is public`
 
@@ -1452,6 +1464,16 @@ The nation id
 
 ---
 
+## \#getInactiveTurns - [long](arguments#long)
+`This command is public`
+
+Number of turns this nation has been inactive for
+
+`This command has no arguments`
+
+
+---
+
 ## \#getInfra - [double](arguments#double)
 `This command is public`
 
@@ -1506,7 +1528,17 @@ Absolute turn number when leaving Vacation Mode (VM)
 
 ---
 
-## \#getLootRevenueTotal - [double\[\]](arguments#double\[\])
+## \#getLootRevenueConverted - [double](arguments#double)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getLootRevenueTotal - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
 `This command is public`
 
 `No description provided`
@@ -1519,7 +1551,7 @@ Absolute turn number when leaving Vacation Mode (VM)
 ## \#getMMR - [String](arguments#String)
 `This command is public`
 
-Average military unit building capacity (unit mmr) in all cities as a whole number
+Average military building capacity used (unit mmr) in all cities as a whole number
 soldiers tanks aircraft ships
 Maximum is: 5553
 
@@ -1546,6 +1578,18 @@ e.g. 4.9/4.8/4.3/2.5
 The average military buildings (building mmr) in all cities as a whole number
 barracks factories hangars drydocks
 Maximum is: 5553
+
+`This command has no arguments`
+
+
+---
+
+## \#getMMRUnitDecimal - [String](arguments#String)
+`This command is public`
+
+Average military building capacity used (unit mmr) in all cities as a decimal
+soldiers/tanks/aircraft/ships
+e.g. 4.9/4.8/4.3/2.5
 
 `This command has no arguments`
 
@@ -2321,6 +2365,19 @@ Turns remaining until their day change (DC)
 
 `This command has no arguments`
 
+
+---
+
+## \#getUnitCap - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<unit>` - [MilitaryUnit](arguments#militaryunit)
+Military unit name
+`[-c checkBuildingsAndPop]` - [boolean](arguments#boolean)
 
 ---
 
@@ -3304,6 +3361,17 @@ Sum of all bounty values placed on them
 `This command is public`
 
 How many days the treasure is in said nation
+
+`This command has no arguments`
+
+
+---
+
+## \#unitValue - [double](arguments#double)
+`This command is public`
+
+Value of the military units this nation has
+Cost reduction policies are not included
 
 `This command has no arguments`
 

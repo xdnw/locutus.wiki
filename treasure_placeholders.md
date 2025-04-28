@@ -47,6 +47,45 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 ### treasure Selectors
 - `TREASURE`: One of the entity values
 Example: `Sutton Hoo Helmet`, `Warren Cup`, `Onyx`, `Amethyst`, `Tourmaline`, `Statue of David`, `Ain Sakhri Lovers`, `Terracotta Army`, `Vergulde Draeck`, `Mona Lisa`, `Mexican Codex`, `Sapphire`, `Smoky Quartz`, `Akan Drum`, `El Dorado`, `Holy Grail`, `Admonitions Scroll`, `Hammurabi's Code`, `Liberty Bell`, `Honjo Masamune`, `James Ossuary`, `Ruby`, `Citrine`, `Pillar of Ashoka`, `Diamond`, `Rosetta Stone`, `Kakiemon Elephants`, `Hoa Hakananai'a`, `Cymophane`, `Emerald`
+- `nation:NATION_NAME`: A qualified nation name
+Example: `nation:Borg`
+- `leader:NATION_NAME`: A qualified leader name
+Example: `leader:Danzek`
+- `aa:ALLIANCE_NAME`: A qualified alliance name
+Example: `aa:Rose`
+- `alliance:ALLIANCE_NAME`: A qualified alliance name
+Example: `alliance:Eclipse`
+- `nation/id=NATION_ID`: A nation url
+Example: `nation/id=6`
+- `alliance/id=ALLIANCE_ID`: An alliance url
+Example: `alliance/id=790`
+- `coalition:COALITION`: A qualified coalition name
+Example: `coalition:allies`
+- `~COALITION`: A coalition name
+Example: `~enemies`
+- `NATION_NAME`: An unqualified nation name
+Example: `Borg`
+- `LEADER_NAME`: An unqualified leader name
+Example: `Danzek`
+- `NATION_ID`: A nation id
+Example: `189573`
+- `ALLIANCE_ID`: An alliance id
+Example: `790`
+- `@ROLE_MENTION`: A discord role mention or name
+Example: `@Member`
+- `ROLE_ID`: A discord role id
+Example: `123456789012345678`
+- `@USER_MENTION`: A discord user mention or name
+Example: `@xdnw`
+- `USER_ID`: A discord user id
+Example: `123456789012345678`
+- `https://test.politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
+Example: `https://test.politicsandwar.com/index.php?id=15&tax_id=1234`
+- `TAX_ID`: A tax bracket id or url
+Example: `tax_id=1234`
+- `*`: All nations
+- `nation(<timestamp>,<includeVM:bool>):SELECTOR`: As a sheet tab name; a snapshot selector, with optional timestamp and includeVM
+Example: `nation(5d,true):*`
 
 
 ### Sheet Columns

@@ -141,7 +141,7 @@ You can make a copy of member deposits beforehand, and correct any member deposi
 | :books:  The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.... |
 |-|
 
-<details><summary><bold><kbd>/settings_tax tax_base</kbd><br></bold></summary><p>The internal tax amount ($/rss) in the format e.g. <code>25/25</code> to be excluded in deposits.<br />Defaults to <code>100/100</code> (i.e. no taxes are included in depos).<br />Setting is retroactive. See also: <code>/nation set taxinternal</code></p><p><strong>Arguments:</strong></p><p><code>&lt;taxRate&gt;</code> - <a href="arguments#taxrate">TaxRate</a><br />A tax rate in the form of <code>money/rss</code></p>
+<details><summary><bold><kbd>/settings_tax tax_base</kbd><br></bold></summary><p>The internal tax amount ($/rss) in the format e.g. <code>25/25</code> to be excluded in deposits.<br />Defaults to <code>100/100</code> (i.e. no taxes are included in depos).<br />Setting is retroactive. See also: &lt;/nation set taxinternal:1366341959009964054&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;taxRate&gt;</code> - <a href="arguments#taxrate">TaxRate</a><br />A tax rate in the form of <code>money/rss</code></p>
 
 ---
 
@@ -177,7 +177,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  This setting maps nation filters to tax bracket for bulk automation.... |
 |-|
 
-<details><summary><bold><kbd>/settings_tax required_tax_bracket</kbd><br></bold></summary><p>This setting maps nation filters to tax bracket for bulk automation.<br />To list nations current rates: <code>/tax listbracketauto</code><br />To bulk move nations: <code>/nation set taxbracketauto</code><br />In the form:</p><pre>#cities<10:1234<br>#cities>=10:2345<br></pre><p>All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;brackets&gt;</code> - <a href="arguments#mapnationfilterinteger">Map&lt;NationFilter,Integer&gt;</a><br />A map of nation filters to tax ids<br />All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p>
+<details><summary><bold><kbd>/settings_tax required_tax_bracket</kbd><br></bold></summary><p>This setting maps nation filters to tax bracket for bulk automation.<br />To list nations current rates: &lt;/tax listbracketauto:1349797883834138666&gt;<br />To bulk move nations: &lt;/nation set taxbracketauto:1366341959009964054&gt;<br />In the form:</p><pre>#cities<10:1234<br>#cities>=10:2345<br></pre><p>All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;brackets&gt;</code> - <a href="arguments#mapnationfilterinteger">Map&lt;NationFilter,Integer&gt;</a><br />A map of nation filters to tax ids<br />All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p>
 
 ---
 
@@ -206,7 +206,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  This setting maps nation filters to internal tax rate for bulk automation.... |
 |-|
 
-<details><summary><bold><kbd>/settings_tax required_internal_taxrate</kbd><br></bold></summary><p>This setting maps nation filters to internal tax rate for bulk automation.<br />To list nations current rates: <code>/tax listbracketauto</code><br />To bulk move nations: <code>/nation set taxinternalauto</code><br />Tax rate is in the form: <code>money/rss</code><br />In the form:</p><pre>#cities<10:100/100<br>#cities>=10:25/25<br></pre><p>All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#mapnationfiltertaxrate">Map&lt;NationFilter,TaxRate&gt;</a><br />A map of nation filters to tax rates<br />All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p>
+<details><summary><bold><kbd>/settings_tax required_internal_taxrate</kbd><br></bold></summary><p>This setting maps nation filters to internal tax rate for bulk automation.<br />To list nations current rates: &lt;/tax listbracketauto:1349797883834138666&gt;<br />To bulk move nations: &lt;/nation set taxinternalauto:1366341959009964054&gt;<br />Tax rate is in the form: <code>money/rss</code><br />In the form:</p><pre>#cities<10:100/100<br>#cities>=10:25/25<br></pre><p>All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#mapnationfiltertaxrate">Map&lt;NationFilter,TaxRate&gt;</a><br />A map of nation filters to tax rates<br />All nation filters are supported (e.g. roles)<br />Priority is first to last (so put defaults at the bottom)</p>
 
 ---
 
@@ -246,7 +246,7 @@ Use the deposits add command, use a negative amount to subtract
 | :books:  Whether members can use `/nation set taxbracket` |
 |-|
 
-<details><summary><bold><kbd>/settings_tax member_can_set_bracket</kbd><br></bold></summary><p>Whether members can use <code>/nation set taxbracket</code></p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_tax member_can_set_bracket</kbd><br></bold></summary><p>Whether members can use &lt;/nation set taxbracket:1366341959009964054&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
