@@ -66,6 +66,8 @@ Set that alliance as your offshore:
 
 And ask an admin in the offshore alliance to add your alliance to the `OFFSHORING` coalition
 
+Note: Your offshore will updated automatically if a new public offshore is made
+
 <details><summary>Legal/Disclaimer</summary>Offshoring and bot services are non political, and should be assumed to continue operating regardless of any attacks on Borg.
 
 Borg is not an arbitration body. In-game drama or actions are not a concern if they do not break any game rules.
@@ -273,7 +275,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/transfer resources` or !grant` to access their own funds (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary><p>Whether members can use &lt;/transfer resources:1347078446467125322&gt; or !grant` to access their own funds (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access member_can_withdraw</kbd><br></bold></summary><p>Whether members can use <code>/transfer resources</code> or !grant` to access their own funds (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -293,7 +295,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/offshore send` (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use &lt;/offshore send:1366341959886704724&gt; (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use <code>/offshore send</code> (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -302,7 +304,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Send the funds in the alliance bank to an alliance added to the `offshore` coalition in the bot... |
 |-|
 
-<details><summary><bold><kbd>/transfer offshore</kbd><br></bold></summary><p>Send the funds in the alliance bank to an alliance added to the <code>offshore</code> coalition in the bot<br />Optionally specify warchest and offshoring account</p><p><strong>Arguments:</strong></p><p><strong>Account Settings:</strong></p><blockquote><p><code>[to]</code> - <a href="arguments#dballiance">DBAlliance</a><br />Specify an alternative Offshore alliance to send funds in-game to<br />Defaults to the currently set offshore coalition<br />(An alliance name id or url)<br /><code>[account]</code> - <a href="arguments#nationorallianceorguild">NationOrAllianceOrGuild</a><br />Specify an alternative account to offshore with<br />Defaults to the sender alliance<br />(A nation or alliance name, url or id, or a guild id)<br /><strong>Resource Amounts:</strong><br /><code>[keepAmount={}]</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />The amount of resources to keep in the bank<br />Defaults to keep nothing<br />(A comma separated list of resources and their amounts)<br /><code>[sendAmount]</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />Specify specific resource amounts to offshore<br />Defaults to all resources<br />The send amount is auto capped by the resources available and <code>keepAmount</code><br />(A comma separated list of resources and their amounts)</p></blockquote>
+<details><summary><bold><kbd>/transfer offshore</kbd><br></bold></summary><p>Send the funds in the alliance bank to an alliance added to the <code>offshore</code> coalition in the bot<br />Optionally specify warchest and offshoring account</p><p><strong>Arguments:</strong></p><p><strong>Account Settings:</strong></p><blockquote><p><code>[to]</code> - <a href="arguments#dballiance">DBAlliance</a><br />Specify an alternative Offshore alliance to send funds in-game to<br />Defaults to the currently set offshore coalition<br />(An alliance name id or url)<br /><code>[account]</code> - <a href="arguments#nationorallianceorguild">NationOrAllianceOrGuild</a><br />Specify an alternative account to offshore with<br />Defaults to the sender alliance<br />(A nation or alliance name, url or id, or a guild id)<br /><strong>Resource Amounts:</strong><br /><code>[keepAmount]</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />The amount of resources to keep in the bank<br />Defaults to the <code>OFFSHORE_KEEP_AMOUNT</code> setting, else nothing<br />(A comma separated list of resources and their amounts)<br /><code>[sendAmount]</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />Specify specific resource amounts to offshore<br />Defaults to all resources<br />The send amount is auto capped by the resources available and <code>keepAmount</code><br />(A comma separated list of resources and their amounts)</p></blockquote>
 
 ---
 

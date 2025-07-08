@@ -65,6 +65,8 @@
 > - Resource conversion
 > - Alerts
 > - Transfer command arguments
+### [resource_conversion](../wiki/resource_conversion)
+> - 
 ### [bank_flows](../wiki/bank_flows)
 > - Balance Flow types
 > - Viewing Balance Flow breakdown

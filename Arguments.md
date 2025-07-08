@@ -269,6 +269,12 @@ A discord category name or mention
 Examples:
 - category-name
 ---
+## ChatModel
+A GPT model name
+
+`No examples provided`
+
+---
 ## CityBuild
 City build json or url
 
@@ -331,6 +337,7 @@ Options:
 - **FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`**
 - **GROUND_ALERTS: `The coalition to use for orbis alliance ground alerts (if enabled). See setting: `AA_GROUND_UNIT_ALERTS``**
 - **MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`**
+- **EXTENSION: `Counts as a member for the autorole tasks`**
 ---
 ## Color
 A color name or hex code
@@ -871,44 +878,6 @@ Options:
 - **NUKE**
 - **SPIES**
 - **INFRASTRUCTURE**
----
-## ModelType
-A GPT model name
-
-Options:
-- **GPT_4**
-- **GPT_4_32K**
-- **GPT_3_5_TURBO**
-- **GPT_3_5_TURBO_16K**
-- **TEXT_DAVINCI_003**
-- **TEXT_DAVINCI_002**
-- **TEXT_DAVINCI_001**
-- **TEXT_CURIE_001**
-- **TEXT_BABBAGE_001**
-- **TEXT_ADA_001**
-- **DAVINCI**
-- **CURIE**
-- **BABBAGE**
-- **ADA**
-- **CODE_DAVINCI_002**
-- **CODE_DAVINCI_001**
-- **CODE_CUSHMAN_002**
-- **CODE_CUSHMAN_001**
-- **DAVINCI_CODEX**
-- **CUSHMAN_CODEX**
-- **TEXT_DAVINCI_EDIT_001**
-- **CODE_DAVINCI_EDIT_001**
-- **TEXT_EMBEDDING_ADA_002**
-- **TEXT_SIMILARITY_DAVINCI_001**
-- **TEXT_SIMILARITY_CURIE_001**
-- **TEXT_SIMILARITY_BABBAGE_001**
-- **TEXT_SIMILARITY_ADA_001**
-- **TEXT_SEARCH_DAVINCI_DOC_001**
-- **TEXT_SEARCH_CURIE_DOC_001**
-- **TEXT_SEARCH_BABBAGE_DOC_001**
-- **TEXT_SEARCH_ADA_DOC_001**
-- **CODE_SEARCH_BABBAGE_CODE_001**
-- **CODE_SEARCH_ADA_CODE_001**
 ---
 ## NationAttribute
 A completed nation attribute that accepts no arguments, returns an object, typically a string, number, boolean or enum
@@ -1481,6 +1450,7 @@ Options:
 - **ESPIONAGE_ALERTS: `Role to receive pings when an alliance member gets spied`**
 - **ENEMY_ALERT_OFFLINE: `Able to receive enemy alerts when offline or invisible on discord (unless opt out, or player setting overrides)`**
 - **RESOURCE_CONVERSION: `Set a required role for accessing resource conversion (if enabled). If no role is set, then all members have access`**
+- **WITHDRAW_ALERT_NO_NOTE: `Alert this role when a withdrawal occurs without a valid note, in the configured withdrawal alert channel`**
 ---
 ## RssConvertMode
 The mode for calculating resource conversion
@@ -1951,6 +1921,9 @@ Options:
 - **TRADE_VOLUME_DAY**
 - **NTH_LOOT_SCORE_RANGE**
 - **RESEARCH_SHEET**
+- **RESEARCH_CITY**
+- **EXPIRE_RECORD_SHEET**
+- **BUILD_SHEET**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild
@@ -2030,12 +2003,6 @@ A tax rate in the form of `money/rss`
 
 Examples:
 - 25/25
----
-## TaxRate\[Autoparse\]
-`No description provided`
-
-`No examples provided`
-
 ---
 ## TemplateTypes
 A category for a grant template
@@ -2441,12 +2408,6 @@ Universally Unique IDentifier
 Examples:
 - 8-4-4-4-12
 ---
-## UUID\[Autoparse\]
-`No description provided`
-
-`No examples provided`
-
----
 ## User
 A discord user mention, or if a nation name, id or url if they are registered
 
@@ -2480,7 +2441,10 @@ Options:
 - **AIRSTRIKE_SHIP**
 - **AIRSTRIKE_AIRCRAFT**
 - **AIRSTRIKE**
-- **NAVAL**
+- **NAVAL_SHIP**
+- **NAVAL_AIR**
+- **NAVAL_GROUND**
+- **NAVAL_INFRA**
 - **MISSILE_SUCCESS**
 - **NUKE_SUCCESS**
 - **IT_ATTACKS**
@@ -2528,7 +2492,10 @@ Options:
 - **AIRSTRIKE_MONEY**
 - **AIRSTRIKE_SHIP**
 - **AIRSTRIKE_AIRCRAFT**
-- **NAVAL**
+- **NAVAL_SHIP**
+- **NAVAL_AIR**
+- **NAVAL_GROUND**
+- **NAVAL_INFRA**
 - **PEACE**
 - **MISSILE_ATTACK**
 - **NUKE_ATTACK**

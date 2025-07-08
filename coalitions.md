@@ -27,6 +27,7 @@
 - FROZEN_FUNDS: `Funds frozen by game admin or by member ban ingame`
 - GROUND_ALERTS: `The coalition to use for orbis alliance ground alerts (if enabled). See setting: `AA_GROUND_UNIT_ALERTS``
 - MANAGE_CONFLICTS: `Users with MILCOM role in this coalition can manage the featured conflicts`
+- EXTENSION: `Counts as a member for the autorole tasks`
 
 # Adding to in-built coalition
 

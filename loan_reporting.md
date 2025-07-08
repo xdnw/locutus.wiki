@@ -98,7 +98,7 @@ To mark all loans as updated, use the following command
 | :books:  The channel to receive alerts when any nation or user is reported to the bot... |
 |-|
 
-<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary><p>The channel to receive alerts when any nation or user is reported to the bot<br />See &lt;/report add:1366341961165967442&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
+<details><summary><bold><kbd>/settings_orbis_alerts report_alert_channel</kbd><br></bold></summary><p>The channel to receive alerts when any nation or user is reported to the bot<br />See &lt;/report add:1370622260301533322&gt;</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
 
 ---
 

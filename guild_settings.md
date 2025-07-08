@@ -167,7 +167,7 @@ category: `FOREIGN_AFFAIRS`
 
 Desc:
 ```
-The name or id of the CATEGORY you would like embassy channels created in (for </embassy:1366341959886704728>)
+The name or id of the CATEGORY you would like embassy channels created in (for `/embassy`)
 ```
 
 commands:
@@ -549,7 +549,7 @@ c10+:INACTIVE,VACATION_MODE,APPLICANT
 - DO_NOT_RAID: Try to peace nations that are on the Do Not Raid list
 - NO_REASON: 
 
-Also set: </coalition create:1366341960717307914> with ENEMIES: `Enemies`
+Also set: `/coalition create` with ENEMIES: `Enemies`
 ```
 
 commands:
@@ -842,7 +842,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: </settings_orbis_alerts alliance_exodus_top_x:1366341960717307916>
+See also: `/settings_orbis_alerts alliance_exodus_top_x`
 ```
 
 commands:
@@ -923,7 +923,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The channel to receive alerts when any nation or user is reported to the bot
-See </report add:1366341961165967442>
+See `/report add`
 ```
 
 commands:
@@ -1039,7 +1039,7 @@ category: `BANK_ACCESS`
 Desc:
 ```
 If members can withdraw resources they don't have, so long as the total value of their balance is positive.
-This is done virtually in </deposits check:1366341961165967450>Resources are converted using market average
+This is done virtually in `/deposits check`Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds to convert to #cash
 ```
 
@@ -1064,7 +1064,7 @@ commands:
 - `/settings_bank_access allow_unverified_banking`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 - function:No bank is setup (see: `/offshore add`)
 
 
@@ -1112,14 +1112,14 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-The default account to offshore into via </offshore send:1366341959886704724>
+The default account to offshore into via `/offshore send`
 ```
 
 commands:
 - `/settings_bank_access default_offshore_account`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 - function:No bank is setup (see: `/offshore add`)
 
 
@@ -1136,6 +1136,8 @@ Desc:
 If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note
 This is performed when deposits are checked, and only to new deposits
 Requires resource conversion to be enabled for the nation
+If no RESOURCE_CONVERSION role is set, then this applies to everyone
+See also:`/deposits convert`
 ```
 
 commands:
@@ -1188,7 +1190,7 @@ Desc:
 ```
 The global grant template send limits for each role, limiting how much each granter can send per interval.
 This applies in addition to any limits set in the individual template.
-The ECON role overrides grant template limits. See: </role setalias:1366341960360525885>
+The ECON role overrides grant template limits. See: `/role setalias`
 The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
 ```
 
@@ -1206,7 +1208,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use </escrow withdraw:1366341959500824617> to withdraw their escrowed funds
+Whether members can use `/escrow withdraw` to withdraw their escrowed funds
 ```
 
 commands:
@@ -1223,7 +1225,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use </offshore send:1366341959886704724> (true/false)
+Whether members can use `/offshore send` (true/false)
 ```
 
 commands:
@@ -1240,7 +1242,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members can use </transfer resources:1347078446467125322> or !grant` to access their own funds (true/false)
+Whether members can use `/transfer resources` or !grant` to access their own funds (true/false)
 ```
 
 commands:
@@ -1318,6 +1320,23 @@ commands:
 
 ---
 
+### `OFFSHORE_KEEP_AMOUNT`
+type: `Map<ResourceType,Double>`
+
+category: `BANK_ACCESS`
+
+Desc:
+```
+Amount of warchest to retain in the alliance bank when running `/offshore send`
+```
+
+commands:
+- `/settings_bank_access offshore_keep_amount`
+
+
+
+---
+
 ### `PUBLIC_OFFSHORING`
 type: `Boolean`
 
@@ -1343,7 +1362,7 @@ category: `BANK_ACCESS`
 Desc:
 ```
 If members can convert resources to cash.
-This is done virtually in </deposits check:1366341961165967450>Resources are converted using market average
+This is done virtually in `/deposits check`Resources are converted using market average
 Use `#cash` as the note when depositing or transferring funds
 ```
 
@@ -1391,7 +1410,7 @@ commands:
 - `/settings_bank_access route_alliance_bank`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 - function:No bank is setup (see: `/offshore add`)
 
 
@@ -1406,7 +1425,9 @@ category: `BANK_ACCESS`
 Desc:
 ```
 Set the rate (as a percent of market value) each resource converts to cash
-Conversion rates can be set for different nations or roles. Use `*` to apply to everyoneIn the form: `*:{FOOD=75, COAL=90, OIL=90, URANIUM=90, LEAD=90, IRON=90, BAUXITE=90, GASOLINE=80, MUNITIONS=80, STEEL=80, ALUMINUM=80}`
+Conversion rates can be set for different nations or roles. Use `*` to apply to everyone
+- note: If a discord role is set for RESOURCE_CONVERSION, they will still need that role
+In the form: `*:{FOOD=75, COAL=90, OIL=90, URANIUM=90, LEAD=90, IRON=90, BAUXITE=90, GASOLINE=80, MUNITIONS=80, STEEL=80, ALUMINUM=80}`
 See: <https://github.com/xdnw/locutus/wiki/Nation_placeholders>
 A value of 75 = 75%
 Set to 0 to disable conversion for that resource
@@ -1568,7 +1589,7 @@ category: `TAX`
 
 Desc:
 ```
-Whether members can use </nation set taxbracket:1366341959009964054>
+Whether members can use `/nation set taxbracket`
 ```
 
 commands:
@@ -1586,8 +1607,8 @@ category: `TAX`
 Desc:
 ```
 This setting maps nation filters to internal tax rate for bulk automation.
-To list nations current rates: </tax listbracketauto:1349797883834138666>
-To bulk move nations: </nation set taxinternalauto:1366341959009964054>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxinternalauto`
 Tax rate is in the form: `money/rss`
 In the form: 
 ```
@@ -1599,8 +1620,8 @@ Priority is first to last (so put defaults at the bottom)
 ```
 
 commands:
-- `/settings_tax required_internal_taxrate`
 - `/settings_tax addrequiredinternaltaxrate`
+- `/settings_tax required_internal_taxrate`
 
 
 
@@ -1614,8 +1635,8 @@ category: `TAX`
 Desc:
 ```
 This setting maps nation filters to tax bracket for bulk automation.
-To list nations current rates: </tax listbracketauto:1349797883834138666>
-To bulk move nations: </nation set taxbracketauto:1366341959009964054>
+To list nations current rates: `/tax listbracketauto`
+To bulk move nations: `/nation set taxbracketauto`
 In the form: 
 ```
 #cities<10:1234
@@ -1626,8 +1647,8 @@ Priority is first to last (so put defaults at the bottom)
 ```
 
 commands:
-- `/settings_tax required_tax_bracket`
 - `/settings_tax addrequiredbracket`
+- `/settings_tax required_tax_bracket`
 
 
 
@@ -1642,7 +1663,7 @@ Desc:
 ```
 The internal tax amount ($/rss) in the format e.g. `25/25` to be excluded in deposits.
 Defaults to `100/100` (i.e. no taxes are included in depos).
-Setting is retroactive. See also: </nation set taxinternal:1366341959009964054>
+Setting is retroactive. See also: `/nation set taxinternal`
 ```
 
 commands:
@@ -1667,6 +1688,23 @@ A comma separated list of audit types to ignore:
 
 commands:
 - `/settings_audit disabled_member_audits`
+
+
+
+---
+
+### `MAIL_DEMOTED_MEMBERS`
+type: `Boolean`
+
+category: `AUDIT`
+
+Desc:
+```
+If demoted applicants should be sent an ingame mail with instructions on how to re-join the discord
+```
+
+commands:
+- `/settings_audit mail_demoted_members`
 
 
 
@@ -1742,8 +1780,8 @@ Use `*` as the filter to match all nations.
 ```
 
 commands:
-- `/settings_audit addrequiredmmr`
 - `/settings_audit required_mmr`
+- `/settings_audit addrequiredmmr`
 
 
 
@@ -1775,12 +1813,12 @@ category: `ROLE`
 
 Desc:
 ```
-Map roles that can be assigned (or removed). See </self create:1366341961165967443> </role removeassignablerole:1366341960360525885> </self add:1366341961165967443> </self remove:1366341961165967443>
+Map roles that can be assigned (or removed). See `/self create` `/role removeassignablerole` `/self add` `/self remove`
 ```
 
 commands:
-- `/settings_role addassignablerole`
 - `/settings_role assignable_roles`
+- `/settings_role addassignablerole`
 
 
 
@@ -1794,7 +1832,7 @@ category: `ROLE`
 Desc:
 ```
 Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }
-See also: </role clearnicks:1366341960360525885>
+See also: `/role clearnicks`
 ```
 
 commands:
@@ -1814,10 +1852,10 @@ Desc:
 Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
-- </role clearallianceroles:1366341960360525885>
-- </settings_role autorole_alliance_rank:1366341960717307917>
-- </settings_role autorole_member_apps:1366341960717307917>
-- </settings_role autorole_top_x:1366341960717307917>
+- `/role clearallianceroles`
+- `/settings_role autorole_alliance_rank`
+- `/settings_role autorole_member_apps`
+- `/settings_role autorole_top_x`
 ```
 
 commands:
@@ -1935,7 +1973,7 @@ In the form:
 ```
 Use `*` as the filter to match all nations.
 Only alliance members can be given roles
-Use </role autoassign:1366341960360525885> to auto assign
+Use `/role autoassign` to auto assign
 ```
 
 commands:
@@ -2027,7 +2065,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message body
-Must also set </settings_recruit recruit_message_output:1366341960360525892>
+Must also set `/settings_recruit recruit_message_output`
 ```
 
 commands:
@@ -2079,7 +2117,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message subject
-Must also set </settings_recruit recruit_message_content:1366341960360525892>
+Must also set `/settings_recruit recruit_message_content`
 ```
 
 commands:
@@ -2126,11 +2164,28 @@ category: `INTERVIEW`
 
 Desc:
 ```
-The name or id of the CATEGORY you would like </channel close current:1366341959009964056> to move channels to
+The name or id of the CATEGORY you would like `/channel close current` to move channels to
 ```
 
 commands:
 - `/settings_interview archive_category`
+
+
+
+---
+
+### `INTERVIEW_CATEGORY`
+type: `Category`
+
+category: `INTERVIEW`
+
+Desc:
+```
+The name or id of the CATEGORY you would like to use for new interviews
+```
+
+commands:
+- `/settings_interview interview_category`
 
 
 
@@ -2243,7 +2298,7 @@ commands:
 - `/settings_artificial_intelligence enable_github_copilot`
 
 requirements:
-- function:No valid alliance is setup (see: </settings_default registeralliance:1366341959500824622>)
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -2287,7 +2342,7 @@ commands:
 ---
 
 ### `OPENAI_MODEL`
-type: `ModelType`
+type: `ChatModel`
 
 category: `ARTIFICIAL_INTELLIGENCE`
 
@@ -2295,7 +2350,7 @@ Desc:
 ```
 OpenAI model type
 Used for chat responses and completion
-Valid values: GPT_4, GPT_4_32K, GPT_3_5_TURBO, GPT_3_5_TURBO_16K, TEXT_DAVINCI_003, TEXT_DAVINCI_002, TEXT_DAVINCI_001, TEXT_CURIE_001, TEXT_BABBAGE_001, TEXT_ADA_001, DAVINCI, CURIE, BABBAGE, ADA, CODE_DAVINCI_002, CODE_DAVINCI_001, CODE_CUSHMAN_002, CODE_CUSHMAN_001, DAVINCI_CODEX, CUSHMAN_CODEX, TEXT_DAVINCI_EDIT_001, CODE_DAVINCI_EDIT_001, TEXT_EMBEDDING_ADA_002, TEXT_SIMILARITY_DAVINCI_001, TEXT_SIMILARITY_CURIE_001, TEXT_SIMILARITY_BABBAGE_001, TEXT_SIMILARITY_ADA_001, TEXT_SEARCH_DAVINCI_DOC_001, TEXT_SEARCH_CURIE_DOC_001, TEXT_SEARCH_BABBAGE_DOC_001, TEXT_SEARCH_ADA_DOC_001, CODE_SEARCH_BABBAGE_CODE_001, CODE_SEARCH_ADA_CODE_001
+Valid values: GPT_4_1, GPT_4_1_MINI, GPT_4_1_NANO, GPT_4_1_2025_04_14, GPT_4_1_MINI_2025_04_14, GPT_4_1_NANO_2025_04_14, O4_MINI, O4_MINI_2025_04_16, O3, O3_2025_04_16, O3_MINI, O3_MINI_2025_01_31, O1, O1_2024_12_17, O1_PREVIEW, O1_PREVIEW_2024_09_12, O1_MINI, O1_MINI_2024_09_12, GPT_4O, GPT_4O_2024_11_20, GPT_4O_2024_08_06, GPT_4O_2024_05_13, GPT_4O_AUDIO_PREVIEW, GPT_4O_AUDIO_PREVIEW_2024_10_01, GPT_4O_AUDIO_PREVIEW_2024_12_17, GPT_4O_MINI_AUDIO_PREVIEW, GPT_4O_MINI_AUDIO_PREVIEW_2024_12_17, GPT_4O_SEARCH_PREVIEW, GPT_4O_MINI_SEARCH_PREVIEW, GPT_4O_SEARCH_PREVIEW_2025_03_11, GPT_4O_MINI_SEARCH_PREVIEW_2025_03_11, CHATGPT_4O_LATEST, CODEX_MINI_LATEST, GPT_4O_MINI, GPT_4O_MINI_2024_07_18, GPT_4_TURBO, GPT_4_TURBO_2024_04_09, GPT_4_0125_PREVIEW, GPT_4_TURBO_PREVIEW, GPT_4_1106_PREVIEW, GPT_4_VISION_PREVIEW, GPT_4, GPT_4_0314, GPT_4_0613, GPT_4_32K, GPT_4_32K_0314, GPT_4_32K_0613, GPT_3_5_TURBO, GPT_3_5_TURBO_16K, GPT_3_5_TURBO_0301, GPT_3_5_TURBO_0613, GPT_3_5_TURBO_1106, GPT_3_5_TURBO_0125, GPT_3_5_TURBO_16K_0613
 ```
 
 commands:

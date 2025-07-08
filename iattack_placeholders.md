@@ -338,6 +338,16 @@ Military unit name
 
 ---
 
+## \#getId - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getImprovements_destroyed - [int](arguments#int)
 `This command is public`
 

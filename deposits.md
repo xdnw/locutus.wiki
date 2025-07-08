@@ -231,62 +231,7 @@ See: [Locutus/Wiki/banking](../wiki/banking)
 
 # Resource conversion
 
-Some of these settings will require member withdrawals to already be enabled
-
-## Allow members to deposit with `#cash` bank note
-
-Allow members to use `#cash` to have resources deposited into their account as their weekly average market value (configurable)
-
-| :books:  If members can convert resources to cash.... |
-|-|
-
-<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in &lt;/deposits check:1366341961165967450&gt;Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
-
----
-
-</details>
-
-## Set conversion rates
-
-Set the rate (as a percent of market value) each resource converts to cash
-defaults to 100% of weekly market average
-`*` matches all nations. A filter can be e.g. a tax bracket, a discord role, spreadsheet etc.
-
-`/settings_bank_access add_rss_conversion_rate filter: * prices: {food=60, ... }`
-
-## Force conversion of all new deposits
-
-| :books:  If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note... |
-|-|
-
-<details><summary><bold><kbd>/settings_bank_access force_rss_conversion</kbd><br></bold></summary><p>If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note<br />This is performed when deposits are checked, and only to new deposits<br />Requires resource conversion to be enabled for the nation</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
-
----
-
-</details>
-
-## View rates
-
-`/settings info key: RSS_CONVERSION_RATES`
-
-## Restrict resource conversion to a discord role
-
-Enable resource conversion for people with a role (instead of everyone)
-
-`/role setalias locutusrole: RESOURCE_CONVERSION discordrole: @discordRole`
-
-## Allow negative resource withdrawals
-
-As long as a member's total balance value remains positive
-
-| :books:  If members can withdraw resources they don't have, so long as the total value of their balance is positive.... |
-|-|
-
-<details><summary><bold><kbd>/settings_bank_access allow_negative_resources</kbd><br></bold></summary><p>If members can withdraw resources they don't have, so long as the total value of their balance is positive.<br />This is done virtually in &lt;/deposits check:1366341961165967450&gt;Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds to convert to #cash</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
-
----
-
-</details>
+See: [Locutus/Wiki/resource_conversion](../wiki/resource_conversion)
 
 # Alerts
 

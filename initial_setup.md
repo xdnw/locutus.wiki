@@ -121,6 +121,7 @@ Here is a list of all the roles:
 - `ESPIONAGE_ALERTS`  | requires setting `DEFENSE_WAR_CHANNEL` - Role to receive pings when an alliance member gets spied
 - `ENEMY_ALERT_OFFLINE`  | requires setting `BEIGE_ALERT_CHANNEL` - Able to receive enemy alerts when offline or invisible on discord (unless opt out, or player setting overrides)
 - `RESOURCE_CONVERSION`  | requires setting `RESOURCE_CONVERSION` - Set a required role for accessing resource conversion (if enabled). If no role is set, then all members have access
+- `WITHDRAW_ALERT_NO_NOTE`  | requires setting `WITHDRAW_ALERT_CHANNEL` - Alert this role when a withdrawal occurs without a valid note, in the configured withdrawal alert channel
 
 
 # Remove a role alias
