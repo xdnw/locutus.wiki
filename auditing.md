@@ -92,7 +92,9 @@ Set an opt out role on discord
 
 ## List of Audit Types
 
-<details><summary>CLick to show</summary>- [WARNING] CHECK_RANK: Not a member of the alliance in-game
+<details><summary>CLick to show</summary>
+
+- [WARNING] CHECK_RANK: Not a member of the alliance in-game
 - [DANGER] INACTIVE: Two or more days inactive
 - [WARNING] FINISH_OBJECTIVES: Has one city in-game
 - [WARNING] FIX_COLOR: Not on the alliance color or beige
