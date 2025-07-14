@@ -104,13 +104,13 @@ Obtain the id of the tax bracket from the alliance's tax page
 
 ### Withdrawing from the tax bracket account
 
-Use e.g. `taxAccount: tax_id=1234` argument in any transfer slash command e.g.
+Use e.g. `tax_account: tax_id=1234` argument in any transfer slash command e.g.
 
-`/transfer resources receiver: Borg transfer: food=100 taxaccount: tax_id=1234`
+`/transfer resources receiver: Borg transfer: food=100 tax_account: tax_id=1234`
 
-Or use e.g. `existingTaxAccount: True` argument to withdraw from the bracket the receiver is currently on
+Or use e.g. `use_receiver_tax_account: True` argument to withdraw from the bracket the receiver is currently on
 
-`/transfer resources receiver: Alex transfer: {coal=100,money=10} existingtaxaccount: True force: true`
+`/transfer resources receiver: Alex transfer: {coal=100,money=10} use_receiver_tax_account: True force: true`
 
 For the legacy transfer commands `!` add e.g. `tax_id:1234` for a specific tax account, or add `-t` for the receiver's tax account
 

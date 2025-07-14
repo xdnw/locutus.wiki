@@ -90,6 +90,52 @@ Set an opt out role on discord
 
 # Create or send audit reports
 
+## List of Audit Types
+
+<details><summary>CLick to show</summary>- [WARNING] CHECK_RANK: Not a member of the alliance in-game
+- [DANGER] INACTIVE: Two or more days inactive
+- [WARNING] FINISH_OBJECTIVES: Has one city in-game
+- [WARNING] FIX_COLOR: Not on the alliance color or beige
+- [WARNING] CHANGE_CONTINENT: Not in a continent that can build uranium (needed for self sufficient city power)
+- [WARNING] FIX_WAR_POLICY: War policy must be either fortress if no wars, or pirate
+- [WARNING] RAID: Must have at least 4 raids going, or no suitable nations in range
+- [WARNING] UNUSED_MAP: Has 12 MAP in raids against inactives
+- [WARNING] BARRACKS: Has <5 barracks and is either below city 10, or is fighting an active nation
+- [WARNING] INCORRECT_MMR: Does not match the REQUIRED_MMR set by the guild
+- [WARNING] BUY_SOLDIERS: Has barracks, but has not bought soldiers OR has not bought barracks and the alliance is at war
+- [WARNING] BUY_HANGARS: Nation is c10 or higher, with >1.7k infra, at peace, and has <5 avg. hangars
+- [WARNING] BUY_PLANES: Nation is c10 or higher, with >1.7k infra, at peace, and has not bought planes in its hangars
+- [WARNING] BUY_SHIPS: Nation is at war with a pirate (weaker air and <4 ships), and has no ships
+- [INFO] BEIGE_LOOT: Has not used the bot to find beige targets to raid
+- [INFO] RAID_TURN_CHANGE: Has not declared a war at turn change
+- [WARNING] BUY_SPIES: Nation is below spy cap and has not bought in 2 or more days
+- [INFO] GATHER_INTEL: Nation has not used the `/spy find intel` command
+- [INFO] SPY_COMMAND: Nation has not used the `/nation spies` command
+- [INFO] LOOT_COMMAND: Nation has not used the `/nation loot` command
+- [WARNING] DAILY_SPYOPS: Nation has not done a spy op in 3 days nor pinged the bot with a spy report (if no api tracking is available)
+- [WARNING] DEPOSIT_RESOURCES: Nation has NEVER deposited resources into the alliance bank
+- [INFO] CHECK_DEPOSITS: Nation has NEVER checked their balance using the command
+- [INFO] WITHDRAW_DEPOSITS: Nation has never received funds from the alliance
+- [DANGER] OBTAIN_RESOURCES: Missing resources for nation upkeep
+- [WARNING] SAFEKEEP: Exceeds 3x alliance warchest, and 7d of nation upkeep
+- [WARNING] OBTAIN_WARCHEST: C10+, Has >80% planes and has below the warchest requirements
+- [INFO] BUY_CITY: Nation is c10+ or has raided $200M, is at peace, and has no city timer
+- [INFO] BUY_PROJECT: Nation has no project timer and free project slots
+- [WARNING] ACTIVITY_CENTER: Nation is above AC city cutoff OR nation has not purchased activity center and has free project slots and no timer
+- [WARNING] BUY_INFRA: Nation has less than 1.2k infra worth of buildings in their cities (bot does not recommend rebuilding damaged infra)
+- [WARNING] BUY_LAND: Nation has below 800 land, or >33% less land than infra in their cities and less than 2k land
+- [DANGER] UNPOWERED: Nation has unpowered cities
+- [DANGER] OVERPOWERED: Nation has cities with excess power plants
+- [WARNING] NOT_NUCLEAR: Nation has cities with no nuclear power plants
+- [DANGER] FREE_SLOTS: Nation has cities with free building slots
+- [DANGER] NEGATIVE_REVENUE: Nation has cities with negative revenue
+- [WARNING] MISSING_PRODUCTION_BONUS: Nation has cities with two or more resources missing production bonus
+- [WARNING] EXCESS_HOSPITAL: Nation has cities with excess hospitals
+- [WARNING] EXCESS_POLICE: Nation has cities with excess police stations
+- [WARNING] EXCESS_RECYCLING: Nation has cities with excess recycling centers
+- [INFO] GENERATE_CITY_BUILDS: Nation has not used the bot to generate city builds
+- [WARNING] BLOCKADED: Nation is blockaded by other nations</details>
+
 Run audits on a nation, multiple nations, and optionally mail results
 
 | :books:  Generate an audit report of a list of nations |

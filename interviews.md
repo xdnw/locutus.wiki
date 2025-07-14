@@ -100,10 +100,10 @@ OR use a discord bot such as MEE6 to give an applicant role
 
 You can manually delete channels, or use commands
 
-| :books:  Force an update of all interview channels and print the results |
+| :books:  Force an update of all interview channels, delete unused channels and print the results |
 |-|
 
-<details><summary><bold><kbd>/interview syncinterviews</kbd><br></bold></summary><p>Force an update of all interview channels and print the results</p><p><code>This command has no arguments</code></p>
+<details><summary><bold><kbd>/interview syncinterviews</kbd><br></bold></summary><p>Force an update of all interview channels, delete unused channels and print the results</p><p><code>This command has no arguments</code></p>
 
 ---
 

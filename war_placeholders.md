@@ -64,7 +64,172 @@ A google sheet url with one of the following columns is accepted: `id`, `war_id`
 ---
 
 
+## \#getAirControl - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttCities - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttResearch - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<research>` - [Research](arguments#research)
+A military research
+
+---
+
+## \#getAttResearchBits - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttacker_aa - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getAttacker_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getBlockader - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getCostBits - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getDate - [long](arguments#long)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefCities - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefResearch - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<research>` - [Research](arguments#research)
+A military research
+
+---
+
+## \#getDefResearchBits - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefender_aa - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDefender_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getGroundControl - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getNation - [DBNation](arguments#DBNation)
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`<attacker>` - [Boolean](arguments#boolean)
+
+---
+
+## \#getResearchBits - [int](arguments#int)
 `This command is public`
 
 `No description provided`
@@ -97,5 +262,85 @@ Gets the total resource value for a map of resources
 
 `<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
+
+---
+
+## \#getStatus - [WarStatus](arguments#WarStatus)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getTurnsLeft - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getWarId - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getWarType - [WarType](arguments#WarType)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#isActive - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#possibleEndDate - [long](arguments#long)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#shouldBeExpired - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#toUrl - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
 
 ---

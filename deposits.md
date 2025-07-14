@@ -24,7 +24,7 @@ Nation and Tax Bracket deposits can be adjusted by econ or admin, however allian
 | :books:  Get a sheet with member nations and their deposits... |
 |-|
 
-<details><summary><bold><kbd>/deposits sheet</kbd><br></bold></summary><p>Get a sheet with member nations and their deposits<br />Each nation's safekeep should match the total balance given by deposits commandAdd <code>-b</code> to<br />Add <code>-o</code> to not include any manual deposit offsets<br />Add <code>-d</code> to not include deposits<br />Add <code>-t</code> to not include taxes<br />Add <code>-l</code> to not include loans<br />Add <code>-g</code> to not include grants<br />Add <code>-p</code> to include past depositors<br />Add <code>-f</code> to force an update</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - <a href="arguments#setdbnation">Set<DBNation></a><br />A comma separated list of nations, alliances and filters<br /><code>[offshores]</code> - <a href="arguments#setdballiance">Set<DBAlliance></a><br />The alliances to track transfers from<br />(A comma separated list of alliances)<br /><code>[-b ignoreTaxBase]</code> - <a href="arguments#boolean">boolean</a><br />use 0/0 as the tax base<br /><code>[-o ignoreOffsets]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include any manual deposit offsets<br /><code>[-ex includeExpired]</code> - <a href="arguments#boolean">boolean</a><br />Include ALL #expire and #decay transfers<br /><code>[-i includeIgnored]</code> - <a href="arguments#boolean">boolean</a><br />Include #ignore transfers<br /><code>[-t noTaxes]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include taxes<br /><code>[-l noLoans]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include loans<br /><code>[-g noGrants]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include grants<br /><code>[-d noDeposits]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include deposits<br /><code>[-p includePastDepositors]</code> - <a href="arguments#setinteger">Set<Integer></a><br />Include past depositors<br /><code>[-e noEscrowSheet]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include escrow sheet<br /><code>[-n useFlowNote]</code> - <a href="arguments#deposittype">DepositType</a><br />Only show the flow for this note<br />i.e. To only see funds marked as #TRADE<br />This is for transfer flow breakdown internal, withdrawal, and deposit<br />(A note to use for a bank transfer)<br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/deposits sheet</kbd><br></bold></summary><p>Get a sheet with member nations and their deposits<br />Each nation's safekeep should match the total balance given by deposits command</p><p><strong>Arguments:</strong></p><p><code>[nations]</code> - <a href="arguments#setdbnation">Set<DBNation></a><br />A comma separated list of nations, alliances and filters<br /><strong>Deposit Tracking:</strong></p><blockquote><p><code>[offshores]</code> - <a href="arguments#setdballiance">Set<DBAlliance></a><br />The alliances to track transfers from<br />(A comma separated list of alliances)<br /><code>[-p includePastDepositors]</code> - <a href="arguments#setinteger">Set<Integer></a><br />Include past depositors<br /><strong>Transaction Filtering:</strong><br /><code>[-b ignoreTaxBase]</code> - <a href="arguments#boolean">boolean</a><br />Use 0/0 as the tax base<br /><code>[-o ignoreOffsets]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include any manual deposit offsets<br /><code>[-ex includeExpired]</code> - <a href="arguments#boolean">boolean</a><br />Include ALL #expire and #decay transfers<br /><code>[-i includeIgnored]</code> - <a href="arguments#boolean">boolean</a><br />Include #ignore transfers<br /><code>[-t noTaxes]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include taxes<br /><code>[-l noLoans]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include loans<br /><code>[-g noGrants]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include grants<br /><code>[-d noDeposits]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include deposits<br /><code>[-e noEscrowSheet]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include escrow sheet<br /><strong>Flow Options:</strong><br /><code>[-n useFlowNote]</code> - <a href="arguments#deposittype">DepositType</a><br />Only show the flow for this note<br />i.e. To only see funds marked as #TRADE<br />This is for transfer flow breakdown internal, withdrawal, and deposit<br />(A note to use for a bank transfer)</p></blockquote><p><code>[-f force]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -269,53 +269,59 @@ See: [Locutus/Wiki/resource_conversion](../wiki/resource_conversion)
 # Transfer command arguments
 
 ### `/transfer resources`
-Transfer from the alliance bank (alliance deposits)
+Transfer the resources specified to a desired nation or alliance
 
 **Arguments:**
 
-`<receiver>` - [NationOrAlliance](arguments#nationoralliance)
-A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id
-`<transfer>` - [Map<ResourceType,Double>[AllianceDepositLimit]](arguments#mapresourcetypedoublealliancedepositlimit)
-A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance
-`<depositType>` - [DepositTypeInfo](arguments#deposittypeinfo)
-A DepositType optionally with a value and a city tag
-See: <https://github.com/xdnw/locutus/wiki/deposits#transfer-notes>
-`[-n nationAccount]` - [DBNation](arguments#dbnation)
-The nation account to deduct from
-(nation id, name or url)
-`[-a senderAlliance]` - [DBAlliance](arguments#dballiance)
-The alliance bank to send from
-Defaults to the offshore
-(An alliance name id or url)
-`[-o allianceAccount]` - [DBAlliance](arguments#dballiance)
-The alliance account to deduct from
-Alliance must be registered to this guild
-Defaults to all the alliances of this guild
-(An alliance name id or url)
-`[-t taxAccount]` - [TaxBracket](arguments#taxbracket)
-The tax account to deduct from
-(A tax id or url)
-`[-ta existingTaxAccount]` - [boolean](arguments#boolean)
-Deduct from the receiver's tax bracket account
-`[-m onlyMissingFunds]` - [boolean](arguments#boolean)
-Only send funds the receiver is lacking from the amount
-`[-e expire]` - [Long[Timediff]](arguments#longtimediff)
-Have the transfer ignored from nation holdings after a timeframe
-(A time difference or unix timestamp which will resolve as a difference relative to the current date)
-`[-d decay]` - [Long[Timediff]](arguments#longtimediff)
-Have the transfer decrease linearly to zero for balances over a timeframe
-(A time difference or unix timestamp which will resolve as a difference relative to the current date)
-`[-g token]` - [UUID](arguments#uuid)
-Universally Unique IDentifier
-`[-c convertCash]` - [boolean](arguments#boolean)
-Transfer valued at cash equivalent in nation holdings
-`[-em escrow_mode]` - [EscrowMode](arguments#escrowmode)
-The mode for escrowing funds (e.g. if the receiver is blockaded)
-Defaults to never
-(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
-`[-b bypassChecks]` - [boolean](arguments#boolean)
+__Transfer Details:__
+> `<receiver>` - [NationOrAlliance](arguments#nationoralliance)
+> The nation or alliance to receive the transfer
+> (A nation or alliance name, url or id. Prefix with `AA:` or `nation:` to avoid ambiguity if there exists both by the same name or id)
+> `<transfer>` - [Map<ResourceType,Double>[AllianceDepositLimit]](arguments#mapresourcetypedoublealliancedepositlimit)
+> The resources to transfer
+> (A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance)
+> `<bank_note>` - [DepositTypeInfo](arguments#deposittypeinfo)
+> The note to categorize the transfer
+> (A DepositType optionally with a value and a city tag
+> See: <https://github.com/xdnw/locutus/wiki/deposits#transfer-notes>)
+__Account Options:__
+> `[-n nation_account]` - [DBNation](arguments#dbnation)
+> The nation account to deduct from
+> (nation id, name or url)
+> `[-a ingame_bank]` - [DBAlliance](arguments#dballiance)
+> The alliance bank to send from
+> Defaults to the offshore
+> (An alliance name id or url)
+> `[-o offshore_account]` - [DBAlliance](arguments#dballiance)
+> The alliance account to deduct from
+> Alliance must be registered to this guild
+> Defaults to all the alliances of this guild
+> (An alliance name id or url)
+> `[-t tax_account]` - [TaxBracket](arguments#taxbracket)
+> The tax account to deduct from
+> (A tax id or url)
+> `[-ta use_receiver_tax_account]` - [boolean](arguments#boolean)
+> Deduct from the receiver's tax bracket account
+__Transfer Note/Behavior:__
+> `[-m onlyMissingFunds]` - [boolean](arguments#boolean)
+> Only send funds the receiver is lacking from the amount
+> `[-e expire]` - [Long[Timediff]](arguments#longtimediff)
+> Have the transfer ignored from nation holdings after a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+> `[-d decay]` - [Long[Timediff]](arguments#longtimediff)
+> Have the transfer decrease linearly to zero for balances over a timeframe
+> (A time difference or unix timestamp which will resolve as a difference relative to the current date)
+> `[-c deduct_as_cash]` - [boolean](arguments#boolean)
+> Transfer valued at cash equivalent in nation holdings
+> `[-em escrow_mode]` - [EscrowMode](arguments#escrowmode)
+> The mode for escrowing funds (e.g. if the receiver is blockaded)
+> Defaults to never
+> (The mode for escrowing funds for a transfer, such as when a receiver is blockaded)
+
+`[-b bypass_checks]` - [boolean](arguments#boolean)
 `[-p ping_when_sent]` - [boolean](arguments#boolean)
-`[-f force]` - [boolean](arguments#boolean)
+`<force>` - [boolean](arguments#boolean)
+`<calling_command>` - [JSONObject](arguments#jsonobject)
 
 
 ---

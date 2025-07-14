@@ -89,6 +89,7 @@ To view a config option, use:
 Here is a list of all the roles:
 
 - `ADMIN`  - Admin has access to alliance / guild management commands
+- `ECON_GRANT_ALERTS`  | requires setting `GRANT_REQUEST_CHANNEL` - Gets pinged for member grant requests
 - `ECON_DEPOSIT_ALERTS`  | requires setting `DEPOSIT_ALERT_CHANNEL` - Gets pinged when there is a deposit
 - `ECON_WITHDRAW_ALERTS`  | requires setting `WITHDRAW_ALERT_CHANNEL` - Gets pinged when there is a withdrawal
 - `ECON_WITHDRAW_SELF`  | requires setting `MEMBER_CAN_WITHDRAW` - Can withdraw own funds

@@ -46,7 +46,7 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 
 ### nationcolor Selectors
 - `NATIONCOLOR`: One of the entity values
-Example: `AQUA`, `BEIGE`, `BLACK`, `BLUE`, `BROWN`, `GRAY`, `GREEN`, `LIME`, `MAROON`, `OLIVE`, `ORANGE`, `PINK`, `PURPLE`, `RED`, `WHITE`, `YELLOW`
+Example: `AQUA`, `BEIGE`, `BLACK`, `BLUE`, `BROWN`, `GRAY`, `GREEN`, `LIME`, `MAROON`, `OLIVE`, `ORANGE`, `PINK`, `PURPLE`, `RED`, `WHITE`, `YELLOW`, `MINT`, `LAVENDER`, `TURQUOISE`, `GOLD`
 
 
 ### Sheet Columns

@@ -842,7 +842,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: `/settings_orbis_alerts alliance_exodus_top_x`
+See also: /settings_orbis_alerts ALLIANCE_EXODUS_TOP_X
 ```
 
 commands:
@@ -1529,6 +1529,74 @@ commands:
 
 ---
 
+### `GRANT_REQUEST_DECAY`
+type: `Long`
+
+category: `BANK_INFO`
+
+Desc:
+```
+A #decay duration to apply to grant requests approved via the grant request channel
+```
+
+commands:
+- `/settings_bank_info grant_request_decay`
+
+
+
+---
+
+### `GRANT_REQUEST_EXPIRE`
+type: `Long`
+
+category: `BANK_INFO`
+
+Desc:
+```
+An #expire duration to apply to grant requests approved via the grant request channel
+```
+
+commands:
+- `/settings_bank_info grant_request_expire`
+
+
+
+---
+
+### `GRANT_REQUEST_NOTE`
+type: `DepositTypeInfo`
+
+category: `BANK_INFO`
+
+Desc:
+```
+The default note to apply to approved grant requests, such as `#ignore`
+```
+
+commands:
+- `/settings_bank_info grant_request_note`
+
+
+
+---
+
+### `GRANT_REQUEST_TAX_ACCOUNT`
+type: `Boolean`
+
+category: `BANK_INFO`
+
+Desc:
+```
+Use the tax account of the nation requesting a grant for grants requested via the grant request channel
+```
+
+commands:
+- `/settings_bank_info grant_request_tax_account`
+
+
+
+---
+
 ### `LARGE_TRANSFERS_CHANNEL`
 type: `MessageChannel`
 
@@ -1853,9 +1921,9 @@ Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
 - `/role clearallianceroles`
-- `/settings_role autorole_alliance_rank`
-- `/settings_role autorole_member_apps`
-- `/settings_role autorole_top_x`
+- /settings_role AUTOROLE_ALLIANCE_RANK
+- /settings_role AUTOROLE_MEMBER_APPS
+- /settings_role AUTOROLE_TOP_X
 ```
 
 commands:
@@ -2065,7 +2133,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message body
-Must also set `/settings_recruit recruit_message_output`
+Must also set /settings_recruit RECRUIT_MESSAGE_OUTPUT
 ```
 
 commands:
@@ -2117,7 +2185,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message subject
-Must also set `/settings_recruit recruit_message_content`
+Must also set /settings_recruit RECRUIT_MESSAGE_CONTENT
 ```
 
 commands:

@@ -548,6 +548,12 @@ Examples:
 - document:1X2Y3Z4
 - https://docs.google.com/document/d/1X2Y3Z4/edit
 ---
+## GrantRequest
+A grant request id
+
+`No examples provided`
+
+---
 ## GrowthAsset
 A Growth Asset (cities, projects, infra, land)
 
@@ -640,6 +646,12 @@ Examples:
 - 3*4-6/2
 - 50.3m
 ---
+## JSONObject
+`No description provided`
+
+`No examples provided`
+
+---
 ## List\<[Integer](#Integer)\>
 A list of whole numbers (comma separated)
 
@@ -677,6 +689,13 @@ Examples:
 - 1w10h3m25s
 - dd/MM/yyyy
 - timestamp:1682013943000
+---
+## MMRBuyMode
+`No description provided`
+
+Options:
+- **DAILY_BUY**
+- **FULL**
 ---
 ## MMRDouble
 4 decimal numbers representing barracks, factory, hangar, drydock
@@ -921,6 +940,10 @@ Options:
 - **RED**
 - **WHITE**
 - **YELLOW**
+- **MINT**
+- **LAVENDER**
+- **TURQUOISE**
+- **GOLD**
 ---
 ## NationFilter
 A comma separated list of filters (can include nations and alliances)
@@ -1414,6 +1437,7 @@ Options:
 - **MILCOM_NO_PINGS: `Access to milcom related commands- doesn't receive pings`**
 - **ECON: `Has access to econ gov commands`**
 - **ECON_STAFF: `Has access to economy information commands`**
+- **ECON_GRANT_ALERTS: `Gets pinged for member grant requests`**
 - **ECON_DEPOSIT_ALERTS: `Gets pinged when there is a deposit`**
 - **ECON_WITHDRAW_ALERTS: `Gets pinged when there is a withdrawal`**
 - **ECON_WITHDRAW_SELF: `Can withdraw own funds`**
