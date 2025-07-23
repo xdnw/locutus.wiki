@@ -46,7 +46,7 @@ Use the discord slash command `/deposits check nationorallianceorguild:` with yo
 
 ## 5. Withdrawing
 Go to the [#withdraw-funds](https://discord.com/channels/647252780817448972/975814380170133574/) channel
-- `/transfer self transfer:food=3,coal=1,money=2`
+- `/transfer self amount:food=3,coal=1,money=2`
 
 > To send to another nation or alliance:
 - `/transfer resources receiver:Borg transfer:food=3,coal=1,money=2 bank_note:DEPOSIT`
