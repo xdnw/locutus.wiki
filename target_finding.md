@@ -36,7 +36,7 @@ Set the `ENEMIES` coalition. See: [Locutus/Wiki/coalitions](../wiki/coalitions)
 | :books:  Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets |
 |-|
 
-<details><summary><bold><kbd>/embed template raid</kbd><br></bold></summary><p>Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
+<details><summary><bold><kbd>/embed template raid</kbd><br></bold></summary><p>Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention<br /><code>[behavior]</code> - <a href="arguments#commandbehavior">CommandBehavior</a><br />The behavior for a command button</p>
 
 ---
 

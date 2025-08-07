@@ -77,8 +77,8 @@ Example: `123456789012345678`
 Example: `@xdnw`
 - `USER_ID`: A discord user id
 Example: `123456789012345678`
-- `https://test.politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
-Example: `https://test.politicsandwar.com/index.php?id=15&tax_id=1234`
+- `https://politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
+Example: `https://politicsandwar.com/index.php?id=15&tax_id=1234`
 - `TAX_ID`: A tax bracket id or url
 Example: `tax_id=1234`
 - `*`: All nations

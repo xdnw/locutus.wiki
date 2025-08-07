@@ -60,6 +60,58 @@ A google sheet url with one of the following columns is accepted: `guild`
 ---
 
 
+## \#getAlliance_id - [int](arguments#int)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getDelegateServer - [GuildDB](arguments#GuildDB)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getIdLong - [long](arguments#long)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getName - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#getOffshoredBalance - [Map\<ResourceType,Double\>](arguments#Map\<ResourceType,Double\>)
+Resources offshored
+
+**Arguments:**
+
+`[-u update]` - [boolean](arguments#boolean)
+
+**Permission:**
+- [Role(ECON_STAFF)](permissions#role)
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 
@@ -83,5 +135,65 @@ Gets the total resource value for a map of resources
 
 `<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
+
+---
+
+## \#hasAlliance - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#isAlliance - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#isDelegateServer - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#isOffshore - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#isOwnerActive - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
+## \#isValidAlliance - [boolean](arguments#boolean)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
 
 ---

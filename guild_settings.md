@@ -32,16 +32,19 @@ To delete a setting
 - [ORBIS_ALERTS](#category-orbis_alerts)
 - [WAR_ROOM](#category-war_room)
 - [BANK_ACCESS](#category-bank_access)
+- [BANK_CONVERSION](#category-bank_conversion)
+- [BANK_OFFSHORE](#category-bank_offshore)
+- [BANK_GRANTS](#category-bank_grants)
 - [BANK_INFO](#category-bank_info)
 - [TAX](#category-tax)
 - [AUDIT](#category-audit)
-- [ROLE](#category-role)
+- [SELF_ROLE](#category-self_role)
+- [AUTO_ROLE](#category-auto_role)
 - [REWARD](#category-reward)
 - [RECRUIT](#category-recruit)
 - [INTERVIEW](#category-interview)
 - [BOUNTY](#category-bounty)
 - [TRADE](#category-trade)
-- [GUILD_MANAGEMENT](#category-guild_management)
 - [ARTIFICIAL_INTELLIGENCE](#category-artificial_intelligence)
 
 
@@ -74,7 +77,7 @@ category: `DEFAULT`
 
 Desc:
 ```
-API key found at the bottom of: <https://test.politicsandwar.com/account/>
+API key found at the bottom of: <https://politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
 ![Api Key Example](https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true)
@@ -473,25 +476,6 @@ commands:
 
 ---
 
-### `WAR_ROOM_FILTER`
-type: `NationFilter`
-
-category: `WAR_ALERTS`
-
-Desc:
-```
-A an additional filter to limit which nations are allowed for a war room.
-War rooms are only created and maintained when attacker and defender match this filter
-
-```
-
-commands:
-- `/settings_war_alerts war_room_filter`
-
-
-
----
-
 ### `WON_WAR_CHANNEL`
 type: `MessageChannel`
 
@@ -842,7 +826,7 @@ category: `ORBIS_ALERTS`
 Desc:
 ```
 The #channel to receive alerts when multiple 5+ members leave an alliance
-See also: /settings_orbis_alerts ALLIANCE_EXODUS_TOP_X
+See also: `/settings_orbis_alerts alliance_exodus_top_x`
 ```
 
 commands:
@@ -995,6 +979,25 @@ commands:
 
 ---
 
+### `WAR_ROOM_FILTER`
+type: `NationFilter`
+
+category: `WAR_ROOM`
+
+Desc:
+```
+A an additional filter to limit which nations are allowed for a war room.
+War rooms are only created and maintained when attacker and defender match this filter
+
+```
+
+commands:
+- `/settings_war_room war_room_filter`
+
+
+
+---
+
 ### `WAR_ROOM_LOG`
 type: `MessageChannel`
 
@@ -1031,46 +1034,6 @@ commands:
 
 ## Category BANK_ACCESS
 
-### `ALLOW_NEGATIVE_RESOURCES`
-type: `Boolean`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-If members can withdraw resources they don't have, so long as the total value of their balance is positive.
-This is done virtually in `/deposits check`Resources are converted using market average
-Use `#cash` as the note when depositing or transferring funds to convert to #cash
-```
-
-commands:
-- `/settings_bank_access allow_negative_resources`
-
-
-
----
-
-### `ALLOW_UNVERIFIED_BANKING`
-type: `Boolean`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-Allow unregistered nations to withdraw via a web banking portal
-```
-
-commands:
-- `/settings_bank_access allow_unverified_banking`
-
-requirements:
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
-- function:No bank is setup (see: `/offshore add`)
-
-
-
----
-
 ### `BANKER_WITHDRAW_LIMIT`
 type: `Long`
 
@@ -1105,102 +1068,6 @@ commands:
 
 ---
 
-### `DEFAULT_OFFSHORE_ACCOUNT`
-type: `NationOrAllianceOrGuild`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-The default account to offshore into via `/offshore send`
-```
-
-commands:
-- `/settings_bank_access default_offshore_account`
-
-requirements:
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
-- function:No bank is setup (see: `/offshore add`)
-
-
-
----
-
-### `FORCE_RSS_CONVERSION`
-type: `Long`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-If set, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note
-This is performed when deposits are checked, and only to new deposits
-Requires resource conversion to be enabled for the nation
-If no RESOURCE_CONVERSION role is set, then this applies to everyone
-See also:`/deposits convert`
-```
-
-commands:
-- `/settings_bank_access force_rss_conversion`
-
-
-
----
-
-### `GRANT_LIMIT_DELAY`
-type: `Long`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a user can grant using templates over this timeframe.
-```
-
-commands:
-- `/settings_bank_access grant_limit_delay`
-
-
-
----
-
-### `GRANT_TEMPLATE_BLACKLIST`
-type: `Set<Integer>`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-The id of the member you want to add to the blacklist
-```
-
-commands:
-- `/settings_bank_access togglegrants`
-
-
-
----
-
-### `GRANT_TEMPLATE_LIMITS`
-type: `Map<Long,Double>`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-The global grant template send limits for each role, limiting how much each granter can send per interval.
-This applies in addition to any limits set in the individual template.
-The ECON role overrides grant template limits. See: `/role setalias`
-The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
-```
-
-commands:
-- `/settings_bank_access addgranttemplatelimit`
-
-
-
----
-
 ### `MEMBER_CAN_ESCROW`
 type: `Boolean`
 
@@ -1213,23 +1080,6 @@ Whether members can use `/escrow withdraw` to withdraw their escrowed funds
 
 commands:
 - `/settings_bank_access member_can_escrow`
-
-
-
----
-
-### `MEMBER_CAN_OFFSHORE`
-type: `Boolean`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-Whether members can use `/offshore send` (true/false)
-```
-
-commands:
-- `/settings_bank_access member_can_offshore`
 
 
 
@@ -1259,7 +1109,7 @@ category: `BANK_ACCESS`
 
 Desc:
 ```
-Whether members's withdraw limit ignores their expiring grants (true/false)
+Whether members's withdraw limit ignores their expiring/decaying grants (true/false)
 ```
 
 commands:
@@ -1320,59 +1170,6 @@ commands:
 
 ---
 
-### `OFFSHORE_KEEP_AMOUNT`
-type: `Map<ResourceType,Double>`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-Amount of warchest to retain in the alliance bank when running `/offshore send`
-```
-
-commands:
-- `/settings_bank_access offshore_keep_amount`
-
-
-
----
-
-### `PUBLIC_OFFSHORING`
-type: `Boolean`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-Public offshores allow other alliances to see and register to use this alliance as an offshore without approval
-```
-
-commands:
-- `/settings_bank_access public_offshoring`
-
-
-
----
-
-### `RESOURCE_CONVERSION`
-type: `Boolean`
-
-category: `BANK_ACCESS`
-
-Desc:
-```
-If members can convert resources to cash.
-This is done virtually in `/deposits check`Resources are converted using market average
-Use `#cash` as the note when depositing or transferring funds
-```
-
-commands:
-- `/settings_bank_access resource_conversion`
-
-
-
----
-
 ### `RESOURCE_REQUEST_CHANNEL`
 type: `Map<Long,MessageChannel>`
 
@@ -1396,22 +1193,62 @@ commands:
 
 ---
 
-### `ROUTE_ALLIANCE_BANK`
+## Category BANK_CONVERSION
+
+### `ALLOW_NEGATIVE_RESOURCES`
 type: `Boolean`
 
-category: `BANK_ACCESS`
+category: `BANK_CONVERSION`
 
 Desc:
 ```
-If true, all transfers from the offshore will send via the alliance bank
+If members can withdraw resources they don't have, so long as the total value of their balance is positive.
+This is done virtually in `/deposits check`Resources are converted using market average
+Use `#cash` as the note when depositing or transferring funds to convert to #cash
 ```
 
 commands:
-- `/settings_bank_access route_alliance_bank`
+- `/settings_bank_conversion allow_negative_resources`
 
-requirements:
-- function:No valid alliance is setup (see: `/settings_default registeralliance`)
-- function:No bank is setup (see: `/offshore add`)
+
+
+---
+
+### `FORCE_RSS_CONVERSION`
+type: `Long`
+
+category: `BANK_CONVERSION`
+
+Desc:
+```
+If set, upon depositing, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note
+This is performed when deposits are checked, and only to new deposits
+Requires resource conversion to be enabled for the nation
+If no RESOURCE_CONVERSION role is set, then this applies to everyone
+See also:`/deposits convert`
+```
+
+commands:
+- `/settings_bank_conversion force_rss_conversion`
+
+
+
+---
+
+### `RESOURCE_CONVERSION`
+type: `Boolean`
+
+category: `BANK_CONVERSION`
+
+Desc:
+```
+If members can convert resources to cash.
+This is done virtually in `/deposits check`Resources are converted using market average
+Use `#cash` as the note when depositing or transferring funds
+```
+
+commands:
+- `/settings_bank_conversion resource_conversion`
 
 
 
@@ -1420,7 +1257,7 @@ requirements:
 ### `RSS_CONVERSION_RATES`
 type: `Map<NationFilter,Map>`
 
-category: `BANK_ACCESS`
+category: `BANK_CONVERSION`
 
 Desc:
 ```
@@ -1436,7 +1273,243 @@ If no value is set for a resource it will default to 100% of weekly market avera
 ```
 
 commands:
-- `/settings_bank_access add_rss_conversion_rate`
+- `/settings_bank_conversion add_rss_conversion_rate`
+
+
+
+---
+
+## Category BANK_OFFSHORE
+
+### `DEFAULT_OFFSHORE_ACCOUNT`
+type: `NationOrAllianceOrGuild`
+
+category: `BANK_OFFSHORE`
+
+Desc:
+```
+The default account to offshore into via `/offshore send`
+```
+
+commands:
+- `/settings_bank_offshore default_offshore_account`
+
+requirements:
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:No bank is setup (see: `/offshore add`)
+
+
+
+---
+
+### `MEMBER_CAN_OFFSHORE`
+type: `Boolean`
+
+category: `BANK_OFFSHORE`
+
+Desc:
+```
+Whether members can use `/offshore send` (true/false)
+```
+
+commands:
+- `/settings_bank_offshore member_can_offshore`
+
+
+
+---
+
+### `OFFSHORE_KEEP_AMOUNT`
+type: `Map<ResourceType,Double>`
+
+category: `BANK_OFFSHORE`
+
+Desc:
+```
+Amount of warchest to retain in the alliance bank when running `/offshore send`
+```
+
+commands:
+- `/settings_bank_offshore offshore_keep_amount`
+
+
+
+---
+
+### `PUBLIC_OFFSHORING`
+type: `Boolean`
+
+category: `BANK_OFFSHORE`
+
+Desc:
+```
+Public offshores allow other alliances to see and register to use this alliance as an offshore without approval
+```
+
+commands:
+- `/settings_bank_offshore public_offshoring`
+
+
+
+---
+
+### `ROUTE_ALLIANCE_BANK`
+type: `Boolean`
+
+category: `BANK_OFFSHORE`
+
+Desc:
+```
+If true, all transfers from the offshore will send via the alliance bank
+```
+
+commands:
+- `/settings_bank_offshore route_alliance_bank`
+
+requirements:
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:No bank is setup (see: `/offshore add`)
+
+
+
+---
+
+## Category BANK_GRANTS
+
+### `GRANT_LIMIT_DELAY`
+type: `Long`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+The timeframe the GRANT_TEMPLATE_LIMITS is for, which restricts max funds that a user can grant using templates over this timeframe.
+```
+
+commands:
+- `/settings_bank_grants grant_limit_delay`
+
+
+
+---
+
+### `GRANT_REQUEST_CHANNEL`
+type: `MessageChannel`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+The #channel for users to request grants in. No additional functionality is added, you can setup a ticket bot or an embed there
+```
+
+commands:
+- `/settings_bank_grants grant_request_channel`
+
+
+
+---
+
+### `GRANT_REQUEST_DECAY`
+type: `Long`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+A #decay duration to apply to grant requests approved via the grant request channel
+```
+
+commands:
+- `/settings_bank_grants grant_request_decay`
+
+
+
+---
+
+### `GRANT_REQUEST_EXPIRE`
+type: `Long`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+An #expire duration to apply to grant requests approved via the grant request channel
+```
+
+commands:
+- `/settings_bank_grants grant_request_expire`
+
+
+
+---
+
+### `GRANT_REQUEST_NOTE`
+type: `DepositTypeInfo`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+The default note to apply to approved grant requests, such as `#ignore`
+```
+
+commands:
+- `/settings_bank_grants grant_request_note`
+
+
+
+---
+
+### `GRANT_REQUEST_TAX_ACCOUNT`
+type: `Boolean`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+Use the tax account of the nation requesting a grant for grants requested via the grant request channel
+```
+
+commands:
+- `/settings_bank_grants grant_request_tax_account`
+
+
+
+---
+
+### `GRANT_TEMPLATE_BLACKLIST`
+type: `Set<Integer>`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+The id of the member you want to add to the blacklist
+```
+
+commands:
+- `/settings_bank_grants togglegrants`
+
+
+
+---
+
+### `GRANT_TEMPLATE_LIMITS`
+type: `Map<Long,Double>`
+
+category: `BANK_GRANTS`
+
+Desc:
+```
+The global grant template send limits for each role, limiting how much each granter can send per interval.
+This applies in addition to any limits set in the individual template.
+The ECON role overrides grant template limits. See: `/role setalias`
+The highest value for each resource will be usedFormat: `role_id:resource1,resource2,resource3`
+```
+
+commands:
+- `/settings_bank_grants addgranttemplatelimit`
 
 
 
@@ -1507,91 +1580,6 @@ Whether members's deposits are displayed by default with a breakdown of each cat
 
 commands:
 - `/settings_bank_info display_itemized_deposits`
-
-
-
----
-
-### `GRANT_REQUEST_CHANNEL`
-type: `MessageChannel`
-
-category: `BANK_INFO`
-
-Desc:
-```
-The #channel for users to request grants in. No additional functionality is added, you can setup a ticket bot or an embed there
-```
-
-commands:
-- `/settings_bank_info grant_request_channel`
-
-
-
----
-
-### `GRANT_REQUEST_DECAY`
-type: `Long`
-
-category: `BANK_INFO`
-
-Desc:
-```
-A #decay duration to apply to grant requests approved via the grant request channel
-```
-
-commands:
-- `/settings_bank_info grant_request_decay`
-
-
-
----
-
-### `GRANT_REQUEST_EXPIRE`
-type: `Long`
-
-category: `BANK_INFO`
-
-Desc:
-```
-An #expire duration to apply to grant requests approved via the grant request channel
-```
-
-commands:
-- `/settings_bank_info grant_request_expire`
-
-
-
----
-
-### `GRANT_REQUEST_NOTE`
-type: `DepositTypeInfo`
-
-category: `BANK_INFO`
-
-Desc:
-```
-The default note to apply to approved grant requests, such as `#ignore`
-```
-
-commands:
-- `/settings_bank_info grant_request_note`
-
-
-
----
-
-### `GRANT_REQUEST_TAX_ACCOUNT`
-type: `Boolean`
-
-category: `BANK_INFO`
-
-Desc:
-```
-Use the tax account of the nation requesting a grant for grants requested via the grant request channel
-```
-
-commands:
-- `/settings_bank_info grant_request_tax_account`
 
 
 
@@ -1872,12 +1860,12 @@ commands:
 
 ---
 
-## Category ROLE
+## Category SELF_ROLE
 
 ### `ASSIGNABLE_ROLES`
 type: `Map<Role,Set<Role>>`
 
-category: `ROLE`
+category: `SELF_ROLE`
 
 Desc:
 ```
@@ -1885,17 +1873,19 @@ Map roles that can be assigned (or removed). See `/self create` `/role removeass
 ```
 
 commands:
-- `/settings_role assignable_roles`
-- `/settings_role addassignablerole`
+- `/settings_self_role assignable_roles`
+- `/settings_self_role addassignablerole`
 
 
 
 ---
 
+## Category AUTO_ROLE
+
 ### `AUTONICK`
 type: `AutoNickOption`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -1904,7 +1894,7 @@ See also: `/role clearnicks`
 ```
 
 commands:
-- `/settings_role autonick`
+- `/settings_auto_role autonick`
 
 
 
@@ -1913,7 +1903,7 @@ commands:
 ### `AUTOROLE_ALLIANCES`
 type: `AutoRoleOption`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -1921,13 +1911,13 @@ Options: { FALSE,ALL,ALLIES }
 See also:
 - `/coalition create coalitionname: MASKEDALLIANCES`
 - `/role clearallianceroles`
-- /settings_role AUTOROLE_ALLIANCE_RANK
-- /settings_role AUTOROLE_MEMBER_APPS
-- /settings_role AUTOROLE_TOP_X
+- `/settings_auto_role autorole_alliance_rank`
+- `/settings_auto_role autorole_member_apps`
+- `/settings_auto_role autorole_top_x`
 ```
 
 commands:
-- `/settings_role autorole_alliances`
+- `/settings_auto_role autorole_alliances`
 
 
 
@@ -1936,7 +1926,7 @@ commands:
 ### `AUTOROLE_ALLIANCE_RANK`
 type: `Rank`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -1946,7 +1936,7 @@ Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE
 ```
 
 commands:
-- `/settings_role autorole_alliance_rank`
+- `/settings_auto_role autorole_alliance_rank`
 
 
 
@@ -1955,7 +1945,7 @@ commands:
 ### `AUTOROLE_ALLY_GOV`
 type: `Boolean`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -1963,7 +1953,7 @@ Whether to give gov/member roles to allies (this is intended for coalition serve
 ```
 
 commands:
-- `/settings_role autorole_ally_gov`
+- `/settings_auto_role autorole_ally_gov`
 
 
 
@@ -1972,7 +1962,7 @@ commands:
 ### `AUTOROLE_ALLY_ROLES`
 type: `Roles`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -1981,7 +1971,7 @@ List of roles to autorole from ally servers
 ```
 
 commands:
-- `/settings_role autorole_ally_roles`
+- `/settings_auto_role autorole_ally_roles`
 
 
 
@@ -1990,7 +1980,7 @@ commands:
 ### `AUTOROLE_MEMBER_APPS`
 type: `Boolean`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -2000,7 +1990,7 @@ Cannot be used in conjuction with `AUTOROLE_ALLY_GOV`
 ```
 
 commands:
-- `/settings_role autorole_member_apps`
+- `/settings_auto_role autorole_member_apps`
 
 
 
@@ -2009,7 +1999,7 @@ commands:
 ### `AUTOROLE_TOP_X`
 type: `Integer`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -2018,7 +2008,7 @@ Alliances added to `MASKEDALLIANCES: `Additional alliances to mask with `/role a
 ```
 
 commands:
-- `/settings_role autorole_top_x`
+- `/settings_auto_role autorole_top_x`
 
 
 
@@ -2027,7 +2017,7 @@ commands:
 ### `CONDITIONAL_ROLES`
 type: `Map<NationFilter,Role>`
 
-category: `ROLE`
+category: `AUTO_ROLE`
 
 Desc:
 ```
@@ -2045,8 +2035,8 @@ Use `/role autoassign` to auto assign
 ```
 
 commands:
-- `/settings_role addconditionalrole`
-- `/settings_role conditional_roles`
+- `/settings_auto_role addconditionalrole`
+- `/settings_auto_role conditional_roles`
 
 
 
@@ -2133,7 +2123,8 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message body
-Must also set /settings_recruit RECRUIT_MESSAGE_OUTPUT
+Must also set `/settings_recruit recruit_message_output`
+Note: Provide a discord attachment url for the value to set a message longer than 2000 characters
 ```
 
 commands:
@@ -2185,7 +2176,7 @@ category: `RECRUIT`
 Desc:
 ```
 The recruit message subject
-Must also set /settings_recruit RECRUIT_MESSAGE_CONTENT
+Must also set `/settings_recruit recruit_message_content`
 ```
 
 commands:
@@ -2418,7 +2409,7 @@ Desc:
 ```
 OpenAI model type
 Used for chat responses and completion
-Valid values: GPT_4_1, GPT_4_1_MINI, GPT_4_1_NANO, GPT_4_1_2025_04_14, GPT_4_1_MINI_2025_04_14, GPT_4_1_NANO_2025_04_14, O4_MINI, O4_MINI_2025_04_16, O3, O3_2025_04_16, O3_MINI, O3_MINI_2025_01_31, O1, O1_2024_12_17, O1_PREVIEW, O1_PREVIEW_2024_09_12, O1_MINI, O1_MINI_2024_09_12, GPT_4O, GPT_4O_2024_11_20, GPT_4O_2024_08_06, GPT_4O_2024_05_13, GPT_4O_AUDIO_PREVIEW, GPT_4O_AUDIO_PREVIEW_2024_10_01, GPT_4O_AUDIO_PREVIEW_2024_12_17, GPT_4O_MINI_AUDIO_PREVIEW, GPT_4O_MINI_AUDIO_PREVIEW_2024_12_17, GPT_4O_SEARCH_PREVIEW, GPT_4O_MINI_SEARCH_PREVIEW, GPT_4O_SEARCH_PREVIEW_2025_03_11, GPT_4O_MINI_SEARCH_PREVIEW_2025_03_11, CHATGPT_4O_LATEST, CODEX_MINI_LATEST, GPT_4O_MINI, GPT_4O_MINI_2024_07_18, GPT_4_TURBO, GPT_4_TURBO_2024_04_09, GPT_4_0125_PREVIEW, GPT_4_TURBO_PREVIEW, GPT_4_1106_PREVIEW, GPT_4_VISION_PREVIEW, GPT_4, GPT_4_0314, GPT_4_0613, GPT_4_32K, GPT_4_32K_0314, GPT_4_32K_0613, GPT_3_5_TURBO, GPT_3_5_TURBO_16K, GPT_3_5_TURBO_0301, GPT_3_5_TURBO_0613, GPT_3_5_TURBO_1106, GPT_3_5_TURBO_0125, GPT_3_5_TURBO_16K_0613
+Valid values: GPT_4_1, GPT_4_1_MINI, GPT_4_1_NANO, GPT_4_1_2025_04_14, GPT_4_1_MINI_2025_04_14, GPT_4_1_NANO_2025_04_14, O4_MINI, O4_MINI_2025_04_16, O3, O3_2025_04_16, O3_MINI, O3_MINI_2025_01_31, O1, O1_2024_12_17, O1_PREVIEW, O1_PREVIEW_2024_09_12, O1_MINI, O1_MINI_2024_09_12, GPT_4O, GPT_4O_2024_11_20, GPT_4O_2024_08_06, GPT_4O_2024_05_13, GPT_4O_AUDIO_PREVIEW, GPT_4O_AUDIO_PREVIEW_2024_10_01, GPT_4O_AUDIO_PREVIEW_2024_12_17, GPT_4O_AUDIO_PREVIEW_2025_06_03, GPT_4O_MINI_AUDIO_PREVIEW, GPT_4O_MINI_AUDIO_PREVIEW_2024_12_17, GPT_4O_SEARCH_PREVIEW, GPT_4O_MINI_SEARCH_PREVIEW, GPT_4O_SEARCH_PREVIEW_2025_03_11, GPT_4O_MINI_SEARCH_PREVIEW_2025_03_11, CHATGPT_4O_LATEST, CODEX_MINI_LATEST, GPT_4O_MINI, GPT_4O_MINI_2024_07_18, GPT_4_TURBO, GPT_4_TURBO_2024_04_09, GPT_4_0125_PREVIEW, GPT_4_TURBO_PREVIEW, GPT_4_1106_PREVIEW, GPT_4_VISION_PREVIEW, GPT_4, GPT_4_0314, GPT_4_0613, GPT_4_32K, GPT_4_32K_0314, GPT_4_32K_0613, GPT_3_5_TURBO, GPT_3_5_TURBO_16K, GPT_3_5_TURBO_0301, GPT_3_5_TURBO_0613, GPT_3_5_TURBO_1106, GPT_3_5_TURBO_0125, GPT_3_5_TURBO_16K_0613
 ```
 
 commands:

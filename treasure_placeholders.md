@@ -46,7 +46,7 @@ When the return type is boolean (true/false), it will be resolved to either 1 or
 
 ### treasure Selectors
 - `TREASURE`: One of the entity values
-Example: `Sutton Hoo Helmet`, `Warren Cup`, `Onyx`, `Amethyst`, `Tourmaline`, `Statue of David`, `Ain Sakhri Lovers`, `Terracotta Army`, `Vergulde Draeck`, `Mona Lisa`, `Mexican Codex`, `Sapphire`, `Smoky Quartz`, `Akan Drum`, `El Dorado`, `Holy Grail`, `Admonitions Scroll`, `Hammurabi's Code`, `Liberty Bell`, `Honjo Masamune`, `James Ossuary`, `Ruby`, `Citrine`, `Pillar of Ashoka`, `Diamond`, `Rosetta Stone`, `Kakiemon Elephants`, `Hoa Hakananai'a`, `Cymophane`, `Emerald`
+Example: `Sutton Hoo Helmet`, `Warren Cup`, `Mask of Tutankhamun`, `Onyx`, `Amethyst`, `Tourmaline`, `Statue of David`, `Ain Sakhri Lovers`, `Terracotta Army`, `Vergulde Draeck`, `Mona Lisa`, `Topaz`, `Mexican Codex`, `Sapphire`, `Smoky Quartz`, `Akan Drum`, `Dead Sea Scrolls`, `El Dorado`, `Atlantis`, `Holy Grail`, `Admonitions Scroll`, `Nebra Sky Disk`, `Hammurabi's Code`, `Liberty Bell`, `The Ark of the Covenant`, `Honjo Masamune`, `James Ossuary`, `Ruby`, `Citrine`, `Pillar of Ashoka`, `Hope Diamond`, `Diamond`, `Rosetta Stone`, `Kakiemon Elephants`, `Hoa Hakananai'a`, `Cymophane`, `Crown Jewels`, `Emerald`
 - `nation:NATION_NAME`: A qualified nation name
 Example: `nation:Borg`
 - `leader:NATION_NAME`: A qualified leader name
@@ -79,8 +79,8 @@ Example: `123456789012345678`
 Example: `@xdnw`
 - `USER_ID`: A discord user id
 Example: `123456789012345678`
-- `https://test.politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
-Example: `https://test.politicsandwar.com/index.php?id=15&tax_id=1234`
+- `https://politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
+Example: `https://politicsandwar.com/index.php?id=15&tax_id=1234`
 - `TAX_ID`: A tax bracket id or url
 Example: `tax_id=1234`
 - `*`: All nations

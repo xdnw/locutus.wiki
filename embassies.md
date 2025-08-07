@@ -16,7 +16,7 @@ The name or id of the CATEGORY you would like embassy channels created in (for `
 | :books:  The ingame rank required to get an alliance role.... |
 |-|
 
-<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br />Default: member<br />Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - <a href="arguments#rank">Rank</a><br />One of the default in-game position levels</p>
+<details><summary><bold><kbd>/settings_auto_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br />Default: member<br />Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - <a href="arguments#rank">Rank</a><br />One of the default in-game position levels</p>
 
 ---
 

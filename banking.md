@@ -24,10 +24,10 @@ If you are an alliance:
 
 If you want to run your own offshore, or use the local bank:
 
-| :books:  API key found at the bottom of: <https://test.politicsandwar.com/account/>... |
+| :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
 |-|
 
-<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://test.politicsandwar.com/account/"><a href="https://test.politicsandwar.com/account/">https://test.politicsandwar.com/account/</a></a><br />Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br />Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br /><img src="https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true" alt="Api Key Example" /></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="arguments#liststringtextarea">List<String>[TextArea]</a><br />Multiple words or text separated by spaces<br />Use quotes for multi-word arguments</p>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/"><a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a></a><br />Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br />Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br /><img src="https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true" alt="Api Key Example" /></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="arguments#liststringtextarea">List<String>[TextArea]</a><br />Multiple words or text separated by spaces<br />Use quotes for multi-word arguments</p>
 
 ---
 
@@ -295,7 +295,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/offshore send` (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use <code>/offshore send</code> (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_offshore member_can_offshore</kbd><br></bold></summary><p>Whether members can use <code>/offshore send</code> (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -333,14 +333,69 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 - last one, if their withdrawal limit ignores their grants when calculating total deposits
 
 
-| :books:  Whether members's withdraw limit ignores their expiring grants (true/false) |
+| :books:  Whether members's withdraw limit ignores their expiring/decaying grants (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access withdraw_ignores_expire</kbd><br></bold></summary><p>Whether members's withdraw limit ignores their expiring grants (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access withdraw_ignores_expire</kbd><br></bold></summary><p>Whether members's withdraw limit ignores their expiring/decaying grants (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
 </details>
+
+### Enable member grant requests
+
+| :books:  The #channel for users to request grants in. No additional functionality is added, you can setup a ticket bot or an embed there |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_grants grant_request_channel</kbd><br></bold></summary><p>The #channel for users to request grants in. No additional functionality is added, you can setup a ticket bot or an embed there</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
+
+---
+
+</details>
+
+The role that gets pinged for grant requests (they must still have econ to approve them)
+
+`/role setalias locutusrole: ECON_GRANT_ALERTS discordrole: @someRole`
+
+**To configure the bank notes and tax account applied to approved grant requests:**
+
+| :books:  A #decay duration to apply to grant requests approved via the grant request channel |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_grants grant_request_decay</kbd><br></bold></summary><p>A #decay duration to apply to grant requests approved via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;expire&gt;</code> - <a href="arguments#longtimediff">long[Timediff]</a><br />A time difference or unix timestamp which will resolve as a difference relative to the current date</p>
+
+---
+
+</details>
+
+| :books:  An #expire duration to apply to grant requests approved via the grant request channel |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_grants grant_request_expire</kbd><br></bold></summary><p>An #expire duration to apply to grant requests approved via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;expire&gt;</code> - <a href="arguments#longtimediff">long[Timediff]</a><br />A time difference or unix timestamp which will resolve as a difference relative to the current date</p>
+
+---
+
+</details>
+
+| :books:  The default note to apply to approved grant requests, such as `#ignore` |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_grants grant_request_note</kbd><br></bold></summary><p>The default note to apply to approved grant requests, such as <code>#ignore</code></p><p><strong>Arguments:</strong></p><p><code>&lt;bank_note&gt;</code> - <a href="arguments#deposittypeinfo">DepositTypeInfo</a><br />A DepositType optionally with a value and a city tag<br />See: <a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes"><a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes">https://github.com/xdnw/locutus/wiki/deposits#transfer-notes</a></a></p>
+
+---
+
+</details>
+
+| :books:  Use the tax account of the nation requesting a grant for grants requested via the grant request channel |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_grants grant_request_tax_account</kbd><br></bold></summary><p>Use the tax account of the nation requesting a grant for grants requested via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+
+---
+
+</details>
+
+[Locutus/Wiki/Deposits#transfer-notes](../wiki/Deposits#transfer-notes)
 
 # Transfer commands
 
@@ -356,7 +411,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Transfer the resources specified to a desired nation or alliance |
 |-|
 
-<details><summary><bold><kbd>/transfer resources</kbd><br></bold></summary><p>Transfer the resources specified to a desired nation or alliance</p><p><strong>Arguments:</strong></p><p><strong>Transfer Details:</strong></p><blockquote><p><code>&lt;receiver&gt;</code> - <a href="arguments#nationoralliance">NationOrAlliance</a><br />The nation or alliance to receive the transfer<br />(A nation or alliance name, url or id. Prefix with <code>AA:</code> or <code>nation:</code> to avoid ambiguity if there exists both by the same name or id)<br /><code>&lt;transfer&gt;</code> - <a href="arguments#mapresourcetypedoublealliancedepositlimit">Map&lt;ResourceType,Double&gt;[AllianceDepositLimit]</a><br />The resources to transfer<br />(A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance)<br /><code>&lt;bank_note&gt;</code> - <a href="arguments#deposittypeinfo">DepositTypeInfo</a><br />The note to categorize the transfer<br />(A DepositType optionally with a value and a city tag<br />See: <a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes"><a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes">https://github.com/xdnw/locutus/wiki/deposits#transfer-notes</a></a>)<br /><strong>Account Options:</strong><br /><code>[-n nation_account]</code> - <a href="arguments#dbnation">DBNation</a><br />The nation account to deduct from<br />(nation id, name or url)<br /><code>[-a ingame_bank]</code> - <a href="arguments#dballiance">DBAlliance</a><br />The alliance bank to send from<br />Defaults to the offshore<br />(An alliance name id or url)<br /><code>[-o offshore_account]</code> - <a href="arguments#dballiance">DBAlliance</a><br />The alliance account to deduct from<br />Alliance must be registered to this guild<br />Defaults to all the alliances of this guild<br />(An alliance name id or url)<br /><code>[-t tax_account]</code> - <a href="arguments#taxbracket">TaxBracket</a><br />The tax account to deduct from<br />(A tax id or url)<br /><code>[-ta use_receiver_tax_account]</code> - <a href="arguments#boolean">boolean</a><br />Deduct from the receiver's tax bracket account<br /><strong>Transfer Note/Behavior:</strong><br /><code>[-m onlyMissingFunds]</code> - <a href="arguments#boolean">boolean</a><br />Only send funds the receiver is lacking from the amount<br /><code>[-e expire]</code> - <a href="arguments#longtimediff">Long[Timediff]</a><br />Have the transfer ignored from nation holdings after a timeframe<br />(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br /><code>[-d decay]</code> - <a href="arguments#longtimediff">Long[Timediff]</a><br />Have the transfer decrease linearly to zero for balances over a timeframe<br />(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br /><code>[-c deduct_as_cash]</code> - <a href="arguments#boolean">boolean</a><br />Transfer valued at cash equivalent in nation holdings<br /><code>[-em escrow_mode]</code> - <a href="arguments#escrowmode">EscrowMode</a><br />The mode for escrowing funds (e.g. if the receiver is blockaded)<br />Defaults to never<br />(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)</p></blockquote><p><code>[-b bypass_checks]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-p ping_when_sent]</code> - <a href="arguments#boolean">boolean</a><br /><code>&lt;force&gt;</code> - <a href="arguments#boolean">boolean</a><br /><code>&lt;calling_command&gt;</code> - <a href="arguments#jsonobject">JSONObject</a></p>
+<details><summary><bold><kbd>/transfer resources</kbd><br></bold></summary><p>Transfer the resources specified to a desired nation or alliance</p><p><strong>Arguments:</strong></p><p><strong>Transfer Details:</strong></p><blockquote><p><code>&lt;receiver&gt;</code> - <a href="arguments#nationoralliance">NationOrAlliance</a><br />The nation or alliance to receive the transfer<br />(A nation or alliance name, url or id. Prefix with <code>AA:</code> or <code>nation:</code> to avoid ambiguity if there exists both by the same name or id)<br /><code>&lt;transfer&gt;</code> - <a href="arguments#mapresourcetypedoublealliancedepositlimit">Map&lt;ResourceType,Double&gt;[AllianceDepositLimit]</a><br />The resources to transfer<br />(A comma separated list of resources and their amounts, which will be restricted by an alliance's account balance)<br /><code>&lt;bank_note&gt;</code> - <a href="arguments#deposittypeinfo">DepositTypeInfo</a><br />The note to categorize the transfer<br />(A DepositType optionally with a value and a city tag<br />See: <a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes"><a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes">https://github.com/xdnw/locutus/wiki/deposits#transfer-notes</a></a>)<br /><strong>Account Options:</strong><br /><code>[-n nation_account]</code> - <a href="arguments#dbnation">DBNation</a><br />The nation account to deduct from<br />(nation id, name or url)<br /><code>[-a ingame_bank]</code> - <a href="arguments#dballiance">DBAlliance</a><br />The alliance bank to send from<br />Defaults to the offshore<br />(An alliance name id or url)<br /><code>[-o offshore_account]</code> - <a href="arguments#dballiance">DBAlliance</a><br />The alliance account to deduct from<br />Alliance must be registered to this guild<br />Defaults to all the alliances of this guild<br />(An alliance name id or url)<br /><code>[-t tax_account]</code> - <a href="arguments#taxbracket">TaxBracket</a><br />The tax account to deduct from<br />(A tax id or url)<br /><code>[-ta use_receiver_tax_account]</code> - <a href="arguments#boolean">boolean</a><br />Deduct from the receiver's tax bracket account<br /><strong>Transfer Note/Behavior:</strong><br /><code>[-m onlyMissingFunds]</code> - <a href="arguments#boolean">boolean</a><br />Only send funds the receiver is lacking from the amount<br /><code>[-e expire]</code> - <a href="arguments#longtimediff">Long[Timediff]</a><br />Have the transfer ignored from nation holdings after a timeframe<br />(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br /><code>[-d decay]</code> - <a href="arguments#longtimediff">Long[Timediff]</a><br />Have the transfer decrease linearly to zero for balances over a timeframe<br />(A time difference or unix timestamp which will resolve as a difference relative to the current date)<br /><code>[-c deduct_as_cash]</code> - <a href="arguments#boolean">boolean</a><br />Transfer valued at cash equivalent in nation holdings<br /><code>[-em escrow_mode]</code> - <a href="arguments#escrowmode">EscrowMode</a><br />The mode for escrowing funds (e.g. if the receiver is blockaded)<br />Defaults to never<br />(The mode for escrowing funds for a transfer, such as when a receiver is blockaded)</p></blockquote><p><code>[-b bypass_checks]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-p ping_when_sent]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-f force]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-cmd calling_command]</code> - <a href="arguments#jsonobject">JSONObject</a></p>
 
 ---
 
@@ -430,7 +485,7 @@ Set the interval the limit applies to (e.g. 1h)
 | :books:  If true, all transfers from the offshore will send via the alliance bank |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_access route_alliance_bank</kbd><br></bold></summary><p>If true, all transfers from the offshore will send via the alliance bank</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_offshore route_alliance_bank</kbd><br></bold></summary><p>If true, all transfers from the offshore will send via the alliance bank</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 

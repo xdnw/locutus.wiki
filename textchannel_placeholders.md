@@ -162,8 +162,8 @@ A discord user mention, or if a nation name, id or url if they are registered
 
 **Arguments:**
 
-`<user>` - [User](arguments#user)
-A discord user mention, or if a nation name, id or url if they are registered
+`<role>` - [Role](arguments#role)
+A discord role name or mention
 `<permission>` - [Permission](arguments#permission)
 A discord role permission
 

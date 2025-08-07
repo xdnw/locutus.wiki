@@ -77,8 +77,8 @@ Example: `123456789012345678`
 Example: `@xdnw`
 - `USER_ID`: A discord user id
 Example: `123456789012345678`
-- `https://test.politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
-Example: `https://test.politicsandwar.com/index.php?id=15&tax_id=1234`
+- `https://politicsandwar.com/index.php?id=15&tax_id=TAX_ID`: A full tax url
+Example: `https://politicsandwar.com/index.php?id=15&tax_id=1234`
 - `TAX_ID`: A tax bracket id or url
 Example: `tax_id=1234`
 - `*`: All nations
@@ -417,6 +417,16 @@ Days since last specified consecutive daily logins
 `<checkPastXDays>` - [long](arguments#long)
 A whole number
 `<sequentialDays>` - [int](arguments#int)
+
+---
+
+## \#daysSinceCreationNotLoggedIn - [int](arguments#int)
+`This command is public`
+
+Number of days since creation this nation has not logged in for
+
+`This command has no arguments`
+
 
 ---
 
@@ -1757,6 +1767,16 @@ Number of built projects
 `This command is public`
 
 The number of research this nation has
+
+`This command has no arguments`
+
+
+---
+
+## \#getNumTreasures - [int](arguments#int)
+`This command is public`
+
+Get the number of treasures in this nation
 
 `This command has no arguments`
 

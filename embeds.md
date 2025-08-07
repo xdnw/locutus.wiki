@@ -23,7 +23,7 @@ See:
 | :books:  Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets |
 |-|
 
-<details><summary><bold><kbd>/embed template spy_sheets</kbd><br></bold></summary><p>Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets</p><p><strong>Arguments:</strong></p><p><code>[allies=spyops]</code> - <a href="arguments#stringguildcoalition">String[GuildCoalition]</a><br />A name for a default or custom Bot coalition<br /><code>[outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention<br /><code>[spySheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use</p>
+<details><summary><bold><kbd>/embed template spy_sheets</kbd><br></bold></summary><p>Discord embed for sheet to update ally and enemy spy counts, generate and send spy blitz targets</p><p><strong>Arguments:</strong></p><p><code>[allies=spyops]</code> - <a href="arguments#stringguildcoalition">String[GuildCoalition]</a><br />A name for a default or custom Bot coalition<br /><code>[outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention<br /><code>[spySheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br /><code>[behavior]</code> - <a href="arguments#commandbehavior">CommandBehavior</a><br />The behavior for a command button</p>
 
 ---
 
@@ -86,7 +86,7 @@ See:
 | :books:  Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds |
 |-|
 
-<details><summary><bold><kbd>/embed template deposits</kbd><br></bold></summary><p>Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds</p><p><strong>Arguments:</strong></p><p><code>[bankerNation]</code> - <a href="arguments#dbnation">DBNation</a><br />Only applicable to corporate servers. The nation accepting trades for bank deposits. Defaults to the bot owner's nation<br />(nation id, name or url)<br /><code>[-c outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
+<details><summary><bold><kbd>/embed template deposits</kbd><br></bold></summary><p>Discord embed for checking deposits, withdrawing funds, viewing your stockpile, depositing resources and offshoring funds</p><p><strong>Arguments:</strong></p><p><code>[bankerNation]</code> - <a href="arguments#dbnation">DBNation</a><br />Only applicable to corporate servers. The nation accepting trades for bank deposits. Defaults to the bot owner's nation<br />(nation id, name or url)<br /><code>[-c outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention<br /><code>[behavior]</code> - <a href="arguments#commandbehavior">CommandBehavior</a><br />The behavior for a command button</p>
 
 ---
 
@@ -95,7 +95,7 @@ See:
 | :books:  Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets |
 |-|
 
-<details><summary><bold><kbd>/embed template raid</kbd><br></bold></summary><p>Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
+<details><summary><bold><kbd>/embed template raid</kbd><br></bold></summary><p>Makes a raid panel, which is a discord embed with buttons for different options for finding raid targets</p><p><strong>Arguments:</strong></p><p><code>[outputChannel]</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention<br /><code>[behavior]</code> - <a href="arguments#commandbehavior">CommandBehavior</a><br />The behavior for a command button</p>
 
 ---
 

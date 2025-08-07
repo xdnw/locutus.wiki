@@ -15,7 +15,7 @@ Nation and Tax Bracket deposits can be adjusted by econ or admin, however allian
 | :books:  Displays the account balance for a nation, alliance or guild... |
 |-|
 
-<details><summary><bold><kbd>/deposits check</kbd><br></bold></summary><p>Displays the account balance for a nation, alliance or guild<br />Balance info includes deposits, loans, grants, taxes and escrow</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - <a href="arguments#nationorallianceorguildortaxid">NationOrAllianceOrGuildOrTaxid</a><br />Account to check holdings for<br />(A nation or alliance name, url or id, or a guild id, or a tax id or url)<br /><code>[-a offshores]</code> - <a href="arguments#setdballiance">Set<DBAlliance></a><br />The alliances to check transfers from<br />Otherwise the guild configured ones will be used<br />(A comma separated list of alliances)<br /><code>[-c timeCutoff]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />Only include transfers after this time<br />(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br /><code>[-b includeBaseTaxes]</code> - <a href="arguments#boolean">boolean</a><br />Include all taxes in account balance<br /><code>[-o ignoreInternalOffsets]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include manual offsets in account balance<br /><code>[-t showCategories]</code> - <a href="arguments#boolean">Boolean</a><br />Show separate sections for taxes and deposits<br /><code>[-d replyInDMs]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-e includeExpired]</code> - <a href="arguments#boolean">boolean</a><br />Include expired transfers<br /><code>[-i includeIgnored]</code> - <a href="arguments#boolean">boolean</a><br />Include transfers marked as ignore<br /><code>[-z allowCheckDeleted]</code> - <a href="arguments#boolean">boolean</a><br /><code>[-h hideEscrowed]</code> - <a href="arguments#boolean">boolean</a><br />Hide the escrow balance<br /><code>[-s show_expiring_records]</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/deposits check</kbd><br></bold></summary><p>Displays the account balance for a nation, alliance or guild<br />Balance info includes deposits, loans, grants, taxes and escrow</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - <a href="arguments#nationorallianceorguildortaxid">NationOrAllianceOrGuildOrTaxid</a><br />Account to check holdings for<br />(A nation or alliance name, url or id, or a guild id, or a tax id or url)<br /><strong>Account Selection:</strong></p><blockquote><p><code>[-a offshores]</code> - <a href="arguments#setdballiance">Set<DBAlliance></a><br />The alliances to check transfers from. Defaults to guild-configured offshores.<br />(A comma separated list of alliances)<br /><code>[-c start_time]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />Only include transfers after this time<br />(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br /><code>[-et end_time]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br /><code>[-z allowCheckDeleted]</code> - <a href="arguments#boolean">boolean</a><br />Allow checking deleted records<br /><strong>Source &amp; Time Filters:</strong><br /><code>[-b includeBaseTaxes]</code> - <a href="arguments#boolean">boolean</a><br />Include all taxes in account balance<br /><code>[-o ignoreInternalOffsets]</code> - <a href="arguments#boolean">boolean</a><br />Exclude manual offsets from balance<br /><code>[-e includeExpired]</code> - <a href="arguments#boolean">boolean</a><br />Include expired transfers<br /><code>[-i includeIgnored]</code> - <a href="arguments#boolean">boolean</a><br />Include ignored transfers<br /><code>[-h hideEscrowed]</code> - <a href="arguments#boolean">boolean</a><br />Hide escrowed balance section<br /><strong>Balance Options:</strong><br /><code>[-t showCategories]</code> - <a href="arguments#boolean">Boolean</a><br />Separate sections for taxes and deposits<br /><code>[-d replyInDMs]</code> - <a href="arguments#boolean">boolean</a><br />Reply via direct message<br /><code>[-s show_expiring_records]</code> - <a href="arguments#boolean">boolean</a><br />Show records nearing expiration</p></blockquote>
 
 ---
 
@@ -59,7 +59,7 @@ Use the argument in the deposits command, or set the following
 | :books:  Get a sheet of a nation or alliances transactions (excluding taxes) |
 |-|
 
-<details><summary><bold><kbd>/bank records</kbd><br></bold></summary><p>Get a sheet of a nation or alliances transactions (excluding taxes)</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - <a href="arguments#nationorallianceorguildortaxid">NationOrAllianceOrGuildOrTaxid</a><br />A nation or alliance name, url or id, or a guild id, or a tax id or url<br /><strong>Optional: Specify timeframe:</strong></p><blockquote><p><code>[timeframe=%epoch%]</code> - <a href="arguments#longtimestamp">long[Timestamp]</a><br />Only show transactions after this time<br />(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)<br /><strong>Display Options:</strong><br /><code>[useTaxBase=false]</code> - <a href="arguments#boolean">boolean</a><br />Do NOT include the tax record resources below the internal tax rate<br />Default: False<br /><code>[useOffset=true]</code> - <a href="arguments#boolean">boolean</a><br />Include balance offset records (i.e. from commands)<br />Default: True</p></blockquote><p><code>[-s sheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br /><code>[-o onlyOffshoreTransfers]</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/bank records</kbd><br></bold></summary><p>Get a sheet of a nation or alliances transactions (excluding taxes)</p><p><strong>Arguments:</strong></p><p><code>&lt;nationOrAllianceOrGuild&gt;</code> - <a href="arguments#nationorallianceorguildortaxid">NationOrAllianceOrGuildOrTaxid</a><br />A nation or alliance name, url or id, or a guild id, or a tax id or url<br /><strong>Optional: Specify timeframe:</strong></p><blockquote><p><code>[start_time]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />Only show transactions after this time<br />(A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date)</p></blockquote><p><code>[end_time]</code> - <a href="arguments#longtimestamp">Long[Timestamp]</a><br />A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date<br /><strong>Display Options:</strong></p><blockquote><p><code>[includeTaxBase=false]</code> - <a href="arguments#boolean">boolean</a><br />Include the tax record resources below the internal tax rate<br />Default: False<br /><code>[useOffset=true]</code> - <a href="arguments#boolean">boolean</a><br />Include balance offset records (i.e. from commands)<br />Default: True</p></blockquote><p><code>[-s sheet]</code> - <a href="arguments#spreadsheet">SpreadSheet</a><br />A google spreadsheet id or url<br />For shorthand, use a comma when specifying the sheet tab e.g. <code>sheet:ID,TAB_NAME</code>For a url, append <code>#gid=1234</code> or <code>#tab=tabName</code> to specify the id of the tab to use<br /><code>[-o onlyOffshoreTransfers]</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -124,6 +124,17 @@ Can be applied alongside another modifier, e.g. `#land=2000 #city=-1` would be 2
 - `#grant #decay`: Expires by reducing linearly over time until 0 e.g. `#decay=60d`
 - `#grant #amount`: Meta note for recording an amount of a tag
 - `#deposit #incentive`: Reward for government activity
+
+## Excluding expiring/decaying grants from deposits
+
+| :books:  Whether members's withdraw limit ignores their expiring/decaying grants (true/false) |
+|-|
+
+<details><summary><bold><kbd>/settings_bank_access withdraw_ignores_expire</kbd><br></bold></summary><p>Whether members's withdraw limit ignores their expiring/decaying grants (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+
+---
+
+</details>
 
 ## Tracking alliances
 
@@ -320,8 +331,8 @@ __Transfer Note/Behavior:__
 
 `[-b bypass_checks]` - [boolean](arguments#boolean)
 `[-p ping_when_sent]` - [boolean](arguments#boolean)
-`<force>` - [boolean](arguments#boolean)
-`<calling_command>` - [JSONObject](arguments#jsonobject)
+`[-f force]` - [boolean](arguments#boolean)
+`[-cmd calling_command]` - [JSONObject](arguments#jsonobject)
 
 
 ---

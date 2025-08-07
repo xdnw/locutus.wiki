@@ -70,9 +70,9 @@ Options:
 - **RESEARCH_VALUE_AVG**
 - **RESEARCH_COUNT**
 - **RESEARCH_AVG**
-- **GROUND_COST_AVG**
-- **AIR_COST_AVG**
-- **NAVAL_COST_AVG**
+- **GROUND_EFFICIENCY_AVG**
+- **AIR_EFFICIENCY_AVG**
+- **NAVAL_EFFICIENCY_AVG**
 - **GROUND_CAPACITY_AVG**
 - **AIR_CAPACITY_AVG**
 - **NAVAL_CAPACITY_AVG**
@@ -599,16 +599,19 @@ Options:
 - **ORBIS_ALERTS**
 - **WAR_ROOM**
 - **BANK_ACCESS**
+- **BANK_CONVERSION**
+- **BANK_OFFSHORE**
+- **BANK_GRANTS**
 - **BANK_INFO**
 - **TAX**
 - **AUDIT**
-- **ROLE**
+- **SELF_ROLE**
+- **AUTO_ROLE**
 - **REWARD**
 - **RECRUIT**
 - **INTERVIEW**
 - **BOUNTY**
 - **TRADE**
-- **GUILD_MANAGEMENT**
 - **ARTIFICIAL_INTELLIGENCE**
 ---
 ## ICategorizableChannel
@@ -1394,9 +1397,9 @@ Options:
 A military research
 
 Options:
-- **GROUND_COST**
-- **AIR_COST**
-- **NAVAL_COST**
+- **GROUND_EFFICIENCY**
+- **AIR_EFFICIENCY**
+- **NAVAL_EFFICIENCY**
 - **GROUND_CAPACITY**
 - **AIR_CAPACITY**
 - **NAVAL_CAPACITY**
@@ -1948,6 +1951,8 @@ Options:
 - **RESEARCH_CITY**
 - **EXPIRE_RECORD_SHEET**
 - **BUILD_SHEET**
+- **GUILD_CULLING**
+- **COLOR_REVENUE**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild

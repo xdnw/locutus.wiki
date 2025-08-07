@@ -133,7 +133,7 @@ Here is an example of unlinking the registered role
 
 # Setting your API Key
 
-API key found at the bottom of: <https://test.politicsandwar.com/account/>
+API key found at the bottom of: <https://politicsandwar.com/account/>
 Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)
 Needed for alliance functions and information access, such as calculating resource dispersal, sending mail
 ![Api Key Example](https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true)

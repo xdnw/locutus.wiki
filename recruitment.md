@@ -24,10 +24,10 @@
 
 </details>
 
-| :books:  API key found at the bottom of: <https://test.politicsandwar.com/account/>... |
+| :books:  API key found at the bottom of: <https://politicsandwar.com/account/>... |
 |-|
 
-<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://test.politicsandwar.com/account/"><a href="https://test.politicsandwar.com/account/">https://test.politicsandwar.com/account/</a></a><br />Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br />Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br /><img src="https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true" alt="Api Key Example" /></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="arguments#liststringtextarea">List<String>[TextArea]</a><br />Multiple words or text separated by spaces<br />Use quotes for multi-word arguments</p>
+<details><summary><bold><kbd>/settings_default registerapikey</kbd><br></bold></summary><p>API key found at the bottom of: <a href="https://politicsandwar.com/account/"><a href="https://politicsandwar.com/account/">https://politicsandwar.com/account/</a></a><br />Be sure to enable all access you wish the bot to have, and have a sufficient position in-game (e.g. leader)<br />Needed for alliance functions and information access, such as calculating resource dispersal, sending mail<br /><img src="https://github.com/xdnw/locutus/blob/master/src/main/resources/img/api_key.png?raw=true" alt="Api Key Example" /></p><p><strong>Arguments:</strong></p><p><code>&lt;apiKeys&gt;</code> - <a href="arguments#liststringtextarea">List<String>[TextArea]</a><br />Multiple words or text separated by spaces<br />Use quotes for multi-word arguments</p>
 
 ---
 
@@ -38,7 +38,7 @@
 | :books:  The recruit message subject... |
 |-|
 
-<details><summary><bold><kbd>/settings_recruit recruit_message_subject</kbd><br></bold></summary><p>The recruit message subject<br />Must also set /settings_recruit RECRUIT_MESSAGE_CONTENT</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
+<details><summary><bold><kbd>/settings_recruit recruit_message_subject</kbd><br></bold></summary><p>The recruit message subject<br />Must also set <code>/settings_recruit recruit_message_content</code></p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
 
 ---
 
@@ -47,7 +47,7 @@
 | :books:  The recruit message body... |
 |-|
 
-<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br />Must also set /settings_recruit RECRUIT_MESSAGE_OUTPUT</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
+<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br />Must also set <code>/settings_recruit recruit_message_output</code><br />Note: Provide a discord attachment url for the value to set a message longer than 2000 characters</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
 
 ---
 
