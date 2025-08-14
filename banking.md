@@ -295,7 +295,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  Whether members can use `/offshore send` (true/false) |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_offshore member_can_offshore</kbd><br></bold></summary><p>Whether members can use <code>/offshore send</code> (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access member_can_offshore</kbd><br></bold></summary><p>Whether members can use <code>/offshore send</code> (true/false)</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -347,7 +347,7 @@ Note: If a new offshore is created, use offshore add to add it. You should keep 
 | :books:  The #channel for users to request grants in. No additional functionality is added, you can setup a ticket bot or an embed there |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_grants grant_request_channel</kbd><br></bold></summary><p>The #channel for users to request grants in. No additional functionality is added, you can setup a ticket bot or an embed there</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
+<details><summary><bold><kbd>/settings_bank_info grant_request_channel</kbd><br></bold></summary><p>The #channel for users to request grants in. No additional functionality is added, you can setup a ticket bot or an embed there</p><p><strong>Arguments:</strong></p><p><code>&lt;channel&gt;</code> - <a href="arguments#messagechannel">MessageChannel</a><br />A discord channel name or mention</p>
 
 ---
 
@@ -362,7 +362,7 @@ The role that gets pinged for grant requests (they must still have econ to appro
 | :books:  A #decay duration to apply to grant requests approved via the grant request channel |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_grants grant_request_decay</kbd><br></bold></summary><p>A #decay duration to apply to grant requests approved via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;expire&gt;</code> - <a href="arguments#longtimediff">long[Timediff]</a><br />A time difference or unix timestamp which will resolve as a difference relative to the current date</p>
+<details><summary><bold><kbd>/settings_bank_info grant_request_decay</kbd><br></bold></summary><p>A #decay duration to apply to grant requests approved via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;expire&gt;</code> - <a href="arguments#longtimediff">long[Timediff]</a><br />A time difference or unix timestamp which will resolve as a difference relative to the current date</p>
 
 ---
 
@@ -371,7 +371,7 @@ The role that gets pinged for grant requests (they must still have econ to appro
 | :books:  An #expire duration to apply to grant requests approved via the grant request channel |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_grants grant_request_expire</kbd><br></bold></summary><p>An #expire duration to apply to grant requests approved via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;expire&gt;</code> - <a href="arguments#longtimediff">long[Timediff]</a><br />A time difference or unix timestamp which will resolve as a difference relative to the current date</p>
+<details><summary><bold><kbd>/settings_bank_info grant_request_expire</kbd><br></bold></summary><p>An #expire duration to apply to grant requests approved via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;expire&gt;</code> - <a href="arguments#longtimediff">long[Timediff]</a><br />A time difference or unix timestamp which will resolve as a difference relative to the current date</p>
 
 ---
 
@@ -380,7 +380,7 @@ The role that gets pinged for grant requests (they must still have econ to appro
 | :books:  The default note to apply to approved grant requests, such as `#ignore` |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_grants grant_request_note</kbd><br></bold></summary><p>The default note to apply to approved grant requests, such as <code>#ignore</code></p><p><strong>Arguments:</strong></p><p><code>&lt;bank_note&gt;</code> - <a href="arguments#deposittypeinfo">DepositTypeInfo</a><br />A DepositType optionally with a value and a city tag<br />See: <a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes"><a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes">https://github.com/xdnw/locutus/wiki/deposits#transfer-notes</a></a></p>
+<details><summary><bold><kbd>/settings_bank_info grant_request_note</kbd><br></bold></summary><p>The default note to apply to approved grant requests, such as <code>#ignore</code></p><p><strong>Arguments:</strong></p><p><code>&lt;bank_note&gt;</code> - <a href="arguments#deposittypeinfo">DepositTypeInfo</a><br />A DepositType optionally with a value and a city tag<br />See: <a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes"><a href="https://github.com/xdnw/locutus/wiki/deposits#transfer-notes">https://github.com/xdnw/locutus/wiki/deposits#transfer-notes</a></a></p>
 
 ---
 
@@ -389,7 +389,7 @@ The role that gets pinged for grant requests (they must still have econ to appro
 | :books:  Use the tax account of the nation requesting a grant for grants requested via the grant request channel |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_grants grant_request_tax_account</kbd><br></bold></summary><p>Use the tax account of the nation requesting a grant for grants requested via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_info grant_request_tax_account</kbd><br></bold></summary><p>Use the tax account of the nation requesting a grant for grants requested via the grant request channel</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -485,7 +485,7 @@ Set the interval the limit applies to (e.g. 1h)
 | :books:  If true, all transfers from the offshore will send via the alliance bank |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_offshore route_alliance_bank</kbd><br></bold></summary><p>If true, all transfers from the offshore will send via the alliance bank</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access route_alliance_bank</kbd><br></bold></summary><p>If true, all transfers from the offshore will send via the alliance bank</p><p><strong>Arguments:</strong></p><p><code>&lt;value&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 

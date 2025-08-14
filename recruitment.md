@@ -47,7 +47,7 @@
 | :books:  The recruit message body... |
 |-|
 
-<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br />Must also set <code>/settings_recruit recruit_message_output</code><br />Note: Provide a discord attachment url for the value to set a message longer than 2000 characters</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
+<details><summary><bold><kbd>/settings_recruit recruit_message_content</kbd><br></bold></summary><p>The recruit message body<br />Must also set <code>/settings_recruit recruit_message_output</code><br />Note: Provide a discord attachment url with <code>.txt</code> extension for the value to set a message longer than 2000 characters<br />Note: In-game uses a sanitized subset of HTML for formatting</p><p><strong>Arguments:</strong></p><p><code>&lt;message&gt;</code> - <a href="arguments#string">String</a><br />A single line of text</p>
 
 ---
 
@@ -72,6 +72,20 @@ Optional:
 ---
 
 </details>
+
+## Example Messages
+
+- <a href="recruit1.png"><img src="recruit1.png" alt="Example 1" width="100"/></a>
+
+- <a href="recruit2.png"><img src="recruit2.png" alt="Example 2" width="100"/></a>
+
+- <a href="recruit3.png"><img src="recruit3.png" alt="Example 3" width="100"/></a>
+
+- <a href="recruit4.png"><img src="recruit4.png" alt="Example 4" width="100"/></a>
+
+- <a href="recruit5.png"><img src="recruit5.png" alt="Example 5" width="100"/></a>
+
+- <a href="recruit6.png"><img src="recruit6.png" alt="Example 6" width="100"/></a>
 
 # Send a test message
 

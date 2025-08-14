@@ -599,19 +599,16 @@ Options:
 - **ORBIS_ALERTS**
 - **WAR_ROOM**
 - **BANK_ACCESS**
-- **BANK_CONVERSION**
-- **BANK_OFFSHORE**
-- **BANK_GRANTS**
 - **BANK_INFO**
 - **TAX**
 - **AUDIT**
-- **SELF_ROLE**
-- **AUTO_ROLE**
+- **ROLE**
 - **REWARD**
 - **RECRUIT**
 - **INTERVIEW**
 - **BOUNTY**
 - **TRADE**
+- **GUILD_MANAGEMENT**
 - **ARTIFICIAL_INTELLIGENCE**
 ---
 ## ICategorizableChannel

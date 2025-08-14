@@ -28,7 +28,7 @@ Have an alliance set OR delegate to a server with an alliance OR set the `allies
 | :books:  Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }... |
 |-|
 
-<details><summary><bold><kbd>/settings_auto_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br />See also: <code>/role clearnicks</code></p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - <a href="arguments#autonickoption">AutoNickOption</a><br />Mode for automatically giving discord nicknames</p>
+<details><summary><bold><kbd>/settings_role autonick</kbd><br></bold></summary><p>Options: { FALSE,LEADER,NATION,DISCORD,NICKNAME }<br />See also: <code>/role clearnicks</code></p><p><strong>Arguments:</strong></p><p><code>&lt;mode&gt;</code> - <a href="arguments#autonickoption">AutoNickOption</a><br />Mode for automatically giving discord nicknames</p>
 
 ---
 
@@ -66,12 +66,12 @@ Options
 - ALL: `Alliance roles created for all (see: `AUTOROLE_TOP_X`)`
 - ALLIES: `Alliance roles created for allies (see: `allies` coalition)`
 
-`/settings_auto_role autorole_alliances mode: ALL`
+`/settings_role autorole_alliances mode: ALL`
 
 | :books:  The ingame rank required to get an alliance role.... |
 |-|
 
-<details><summary><bold><kbd>/settings_auto_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br />Default: member<br />Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - <a href="arguments#rank">Rank</a><br />One of the default in-game position levels</p>
+<details><summary><bold><kbd>/settings_role autorole_alliance_rank</kbd><br></bold></summary><p>The ingame rank required to get an alliance role.<br />Default: member<br />Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE }</p><p><strong>Arguments:</strong></p><p><code>&lt;allianceRank&gt;</code> - <a href="arguments#rank">Rank</a><br />One of the default in-game position levels</p>
 
 ---
 
@@ -82,7 +82,7 @@ Options
 | :books:  The number of top alliances to provide roles for, defaults to `0`... |
 |-|
 
-<details><summary><bold><kbd>/settings_auto_role autorole_top_x</kbd><br></bold></summary><p>The number of top alliances to provide roles for, defaults to <code>0</code><br />Alliances added to <code>MASKEDALLIANCES:</code>Additional alliances to mask with <code>/role autoassign</code> (if alliance masking is enabled)`` are still included outside this range</p><p><strong>Arguments:</strong></p><p><code>&lt;topScoreRank&gt;</code> - <a href="arguments#integer">Integer</a><br />A whole number</p>
+<details><summary><bold><kbd>/settings_role autorole_top_x</kbd><br></bold></summary><p>The number of top alliances to provide roles for, defaults to <code>0</code><br />Alliances added to <code>MASKEDALLIANCES:</code>Additional alliances to mask with <code>/role autoassign</code> (if alliance masking is enabled)`` are still included outside this range</p><p><strong>Arguments:</strong></p><p><code>&lt;topScoreRank&gt;</code> - <a href="arguments#integer">Integer</a><br />A whole number</p>
 
 ---
 
@@ -119,7 +119,7 @@ Create the roles on discord:
 
 Enable auto role for member and applicant:
 
-`/settings_auto_role autorole_member_apps enabled: true`
+`/settings_role autorole_member_apps enabled: true`
 
 # City Range roles
 
@@ -160,7 +160,7 @@ Use `/role autoassign` to auto assign
 | :books:  Auto assign roles based on conditions... |
 |-|
 
-<details><summary><bold><kbd>/settings_auto_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br />See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders"><a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a></a><br />Accepts a list of filters to a role.<br />In the form:</p><pre>#cities<10:@someRole<br>#cities>=10:@otherRole<br></pre><p>Use <code>*</code> as the filter to match all nations.<br />Only alliance members can be given roles<br />Use <code>/role autoassign</code> to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - <a href="arguments#nationfilter">NationFilter</a><br />A comma separated list of filters (can include nations and alliances)<br /><code>&lt;role&gt;</code> - <a href="arguments#role">Role</a><br />A discord role name or mention</p>
+<details><summary><bold><kbd>/settings_role addconditionalrole</kbd><br></bold></summary><p>Auto assign roles based on conditions<br />See: <a href="https://github.com/xdnw/locutus/wiki/nation_placeholders"><a href="https://github.com/xdnw/locutus/wiki/nation_placeholders">https://github.com/xdnw/locutus/wiki/nation_placeholders</a></a><br />Accepts a list of filters to a role.<br />In the form:</p><pre>#cities<10:@someRole<br>#cities>=10:@otherRole<br></pre><p>Use <code>*</code> as the filter to match all nations.<br />Only alliance members can be given roles<br />Use <code>/role autoassign</code> to auto assign</p><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - <a href="arguments#nationfilter">NationFilter</a><br />A comma separated list of filters (can include nations and alliances)<br /><code>&lt;role&gt;</code> - <a href="arguments#role">Role</a><br />A discord role name or mention</p>
 
 ---
 
@@ -180,14 +180,14 @@ Set the allies coalition:
 
 Enable ally gov roles:
 
-`/settings_auto_role autorole_ally_gov enabled: true`
+`/settings_role autorole_ally_gov enabled: true`
 
 Specify the roles
 
 | :books:  List of roles to autorole from ally servers... |
 |-|
 
-<details><summary><bold><kbd>/settings_auto_role autorole_ally_roles</kbd><br></bold></summary><p>List of roles to autorole from ally servers<br />(this is intended for coalition servers to give gov roles to allies)</p><p><strong>Arguments:</strong></p><p><code>&lt;roles&gt;</code> - <a href="arguments#setroles">Set<Roles></a><br />A comma separated list of bot Roles</p>
+<details><summary><bold><kbd>/settings_role autorole_ally_roles</kbd><br></bold></summary><p>List of roles to autorole from ally servers<br />(this is intended for coalition servers to give gov roles to allies)</p><p><strong>Arguments:</strong></p><p><code>&lt;roles&gt;</code> - <a href="arguments#setroles">Set<Roles></a><br />A comma separated list of bot Roles</p>
 
 ---
 

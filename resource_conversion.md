@@ -31,7 +31,7 @@ Allow members to deposit or withdraw using `#cash` (e.g. via the `convertCash` a
 | :books:  If members can convert resources to cash.... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_conversion resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access resource_conversion</kbd><br></bold></summary><p>If members can convert resources to cash.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -44,7 +44,7 @@ Allow nations to withdraw resources into the negative as long as the overall mar
 | :books:  If members can withdraw resources they don't have, so long as the total value of their balance is positive.... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_conversion allow_negative_resources</kbd><br></bold></summary><p>If members can withdraw resources they don't have, so long as the total value of their balance is positive.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds to convert to #cash</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access allow_negative_resources</kbd><br></bold></summary><p>If members can withdraw resources they don't have, so long as the total value of their balance is positive.<br />This is done virtually in <code>/deposits check</code>Resources are converted using market average<br />Use <code>#cash</code> as the note when depositing or transferring funds to convert to #cash</p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
@@ -59,7 +59,7 @@ Use `*` to apply to all allowed nations or specify a filter: [Locutus/Wiki/natio
 | :books:  Set the rate (as a percent of market value) each resource converts to cash... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_conversion add_rss_conversion_rate filter: * prices: {food=60, coal=90, oil=90, uranium=90}</kbd><br></bold></summary><p>Set the rate (as a percent of market value) each resource converts to cash<br />Conversion rates can be set for different nations or roles. Use <code>*</code> to apply to everyone</p><ul><li>note: If a discord role is set for RESOURCE_CONVERSION, they will still need that role<br />In the form: <code>*:{FOOD=75, COAL=90, OIL=90, URANIUM=90, LEAD=90, IRON=90, BAUXITE=90, GASOLINE=80, MUNITIONS=80, STEEL=80, ALUMINUM=80}</code><br />See: <a href="https://github.com/xdnw/locutus/wiki/Nation_placeholders"><a href="https://github.com/xdnw/locutus/wiki/Nation_placeholders">https://github.com/xdnw/locutus/wiki/Nation_placeholders</a></a><br />A value of 75 = 75%<br />Set to 0 to disable conversion for that resource<br />If no value is set for a resource it will default to 100% of weekly market average<br /><strong>It is recommended to set both a default <code>*</code> and a specific value for each resource</strong></li></ul><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - <a href="arguments#nationfilter">NationFilter</a><br />A comma separated list of filters (can include nations and alliances)<br /><code>&lt;prices&gt;</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />A comma separated list of resources and their amounts</p>
+<details><summary><bold><kbd>/settings_bank_access add_rss_conversion_rate filter: * prices: {food=60, coal=90, oil=90, uranium=90}</kbd><br></bold></summary><p>Set the rate (as a percent of market value) each resource converts to cash<br />Conversion rates can be set for different nations or roles. Use <code>*</code> to apply to everyone</p><ul><li>note: If a discord role is set for RESOURCE_CONVERSION, they will still need that role<br />In the form: <code>*:{FOOD=75, COAL=90, OIL=90, URANIUM=90, LEAD=90, IRON=90, BAUXITE=90, GASOLINE=80, MUNITIONS=80, STEEL=80, ALUMINUM=80}</code><br />See: <a href="https://github.com/xdnw/locutus/wiki/Nation_placeholders"><a href="https://github.com/xdnw/locutus/wiki/Nation_placeholders">https://github.com/xdnw/locutus/wiki/Nation_placeholders</a></a><br />A value of 75 = 75%<br />Set to 0 to disable conversion for that resource<br />If no value is set for a resource it will default to 100% of weekly market average<br /><strong>It is recommended to set both a default <code>*</code> and a specific value for each resource</strong></li></ul><p><strong>Arguments:</strong></p><p><code>&lt;filter&gt;</code> - <a href="arguments#nationfilter">NationFilter</a><br />A comma separated list of filters (can include nations and alliances)<br /><code>&lt;prices&gt;</code> - <a href="arguments#mapresourcetypedouble">Map&lt;ResourceType,Double&gt;</a><br />A comma separated list of resources and their amounts</p>
 
 ---
 
@@ -74,7 +74,7 @@ Automatically convert all new deposits regardless of `#cash` note:
 | :books:  If set, upon depositing, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note... |
 |-|
 
-<details><summary><bold><kbd>/settings_bank_conversion force_rss_conversion</kbd><br></bold></summary><p>If set, upon depositing, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note<br />This is performed when deposits are checked, and only to new deposits<br />Requires resource conversion to be enabled for the nation<br />If no RESOURCE_CONVERSION role is set, then this applies to everyone<br />See also:<code>/deposits convert</code></p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
+<details><summary><bold><kbd>/settings_bank_access force_rss_conversion</kbd><br></bold></summary><p>If set, upon depositing, all allowed resources will be converted to cash at the rates set, regardless of #cash being present as a note<br />This is performed when deposits are checked, and only to new deposits<br />Requires resource conversion to be enabled for the nation<br />If no RESOURCE_CONVERSION role is set, then this applies to everyone<br />See also:<code>/deposits convert</code></p><p><strong>Arguments:</strong></p><p><code>&lt;enabled&gt;</code> - <a href="arguments#boolean">boolean</a></p>
 
 ---
 
