@@ -1441,7 +1441,6 @@ Options:
 - **ECON_DEPOSIT_ALERTS: `Gets pinged when there is a deposit`**
 - **ECON_WITHDRAW_ALERTS: `Gets pinged when there is a withdrawal`**
 - **ECON_WITHDRAW_SELF: `Can withdraw own funds`**
-- **ECON_GRANT_SELF: `Role to allow member to grant themselves`**
 - **FOREIGN_AFFAIRS: `Role required to see other alliance's embassy channel`**
 - **FOREIGN_AFFAIRS_STAFF: `Role for some basic FA commands`**
 - **INTERNAL_AFFAIRS: `Access to IA related commands`**
@@ -1950,6 +1949,8 @@ Options:
 - **BUILD_SHEET**
 - **GUILD_CULLING**
 - **COLOR_REVENUE**
+- **PROJECT_COST**
+- **CONVERSION_RATES**
 ---
 ## SheetTemplate
 A sheet template name that has been created in this guild
@@ -2077,6 +2078,7 @@ Options:
 - **NAP**
 - **NPT**
 - **EXTENSION**
+- **OFFSHORE**
 ---
 ## TypedFunction\<[AttackType](#AttackType),Double\>
 A war attack type
@@ -2451,6 +2453,8 @@ Options:
 - **CONSUMPTION**
 - **MUNITIONS**
 - **GASOLINE**
+- **STEEL**
+- **ALUMINUM**
 - **UNIT**
 - **NUKE**
 - **MISSILE**

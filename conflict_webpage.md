@@ -181,6 +181,26 @@ You may need to run `/conflict sync website conflicts:  upload_graph: true reini
 
 </details>
 
+#### Add all alliances for a specific nation
+
+| :books:  Add all alliances this nation fought from during the conflict window.... |
+|-|
+
+<details><summary><bold><kbd>/conflict alliance add_all_for_nation</kbd><br></bold></summary><p>Add all alliances this nation fought from during the conflict window.<br />Determines the nation side by counting wars on coalition\1 and coalition\2.<br />Skips wars not involving either coalition.<br />Errors if the nation fought BOTH sides (shows counts) or NONE.<br />This does NOT update conflict stats</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - <a href="arguments#conflict">Conflict</a><br />The name of a stored conflict between two coalitions<br /><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url</p>
+
+---
+
+</details>
+
+| :books:  Add all wars declared from none to a conflict if the opposing alliance matches a conflict's participants |
+|-|
+
+<details><summary><bold><kbd>/conflict edit add_none_war</kbd><br></bold></summary><p>Add all wars declared from none to a conflict if the opposing alliance matches a conflict's participants</p><p><strong>Arguments:</strong></p><p><code>&lt;conflict&gt;</code> - <a href="arguments#conflict">Conflict</a><br />The name of a stored conflict between two coalitions<br /><code>&lt;nation&gt;</code> - <a href="arguments#dbnation">DBNation</a><br />nation id, name or url<br /><code>&lt;mark_as_alliance&gt;</code> - <a href="arguments#dballiance">DBAlliance</a><br />An alliance name id or url</p>
+
+---
+
+</details>
+
 #### Individual alliance start/end dates
 
 Use `-1` for the start/end date to match the conflict start/end date

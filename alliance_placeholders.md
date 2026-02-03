@@ -150,6 +150,27 @@ A comma separated list of filters (can include nations and alliances)
 
 ---
 
+## \#getAverageMMR - [double\[\]](arguments#double\[\])
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`[update]` - [Boolean](arguments#boolean)
+
+---
+
+## \#getAverageMMRUnit - [double\[\]](arguments#double\[\])
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getAveragePer - [double](arguments#double)
 `This command is public`
 

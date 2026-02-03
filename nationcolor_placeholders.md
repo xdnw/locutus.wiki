@@ -59,6 +59,27 @@ A google sheet url with one of the following columns is accepted: `color`
 ---
 
 
+## \#getAverageMMR - [double\[\]](arguments#double\[\])
+`This command is public`
+
+`No description provided`
+
+**Arguments:**
+
+`[update]` - [Boolean](arguments#boolean)
+
+---
+
+## \#getAverageMMRUnit - [double\[\]](arguments#double\[\])
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getName - [String](arguments#String)
 `This command is public`
 

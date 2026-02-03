@@ -173,6 +173,9 @@ The name or id of the CATEGORY you would like embassy channels created in (for `
 commands:
 - `/settings_foreign_affairs embassy_category`
 
+requirements:
+- function:Requires having `ALLIANCE_ID` set here, or `FA_SERVER` set to this guild in another guild.
+
 
 
 ---
@@ -226,6 +229,9 @@ The #channel to receive alerts for blockades
 commands:
 - `/settings_war_alerts blockaded_alerts`
 
+requirements:
+- setting:ALLIANCE_ID
+
 
 
 ---
@@ -244,6 +250,10 @@ To set the `MILCOM` role, see: `/role setalias locutusrole: MILCOM discordrole: 
 
 commands:
 - `/settings_war_alerts defense_war_channel`
+
+requirements:
+- function:No valid alliance or `ALLIES: `Allies`` coalition exists. See: `/settings_default registeralliance` or `/coalition create`
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
 
 
 
@@ -279,6 +289,11 @@ The channel to get alerts when a member has their units spied successfully
 commands:
 - `/settings_war_alerts espionage_alert_channel`
 
+requirements:
+- setting:API_KEY
+- setting:ALLIANCE_ID
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+
 
 
 ---
@@ -295,6 +310,9 @@ Whether to hide war alerts for applicants
 
 commands:
 - `/settings_war_alerts hide_applicant_wars`
+
+requirements:
+- setting:OFFENSIVE_WAR_CHANNEL
 
 
 
@@ -367,6 +385,11 @@ Wars against inactive nones do not create alerts
 commands:
 - `/settings_war_alerts offensive_war_channel`
 
+requirements:
+- function:No valid alliance or `ALLIES: `Allies`` coalition exists. See: `/settings_default registeralliance` or `/coalition create`
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+
 
 
 ---
@@ -383,6 +406,10 @@ Whether to show defensive war alerts for allies (true/false)
 
 commands:
 - `/settings_war_alerts show_ally_defensive_wars`
+
+requirements:
+- setting:DEFENSE_WAR_CHANNEL
+- coalition:allies
 
 
 
@@ -417,6 +444,10 @@ The #channel to receive alerts for unblockades
 
 commands:
 - `/settings_war_alerts unblockaded_alerts`
+
+requirements:
+- setting:BLOCKADED_ALERTS
+- setting:ALLIANCE_ID
 
 
 
@@ -468,6 +499,9 @@ The #channel to receive alerts for changes to any war peace offers
 
 commands:
 - `/settings_war_alerts war_peace_alerts`
+
+requirements:
+- setting:ALLIANCE_ID
 
 
 
@@ -615,6 +649,12 @@ Requirements for receiving alerts:
 commands:
 - `/settings_beige_alerts enemy_alert_channel`
 
+requirements:
+- setting:ALLIANCE_ID
+- coalition:enemies
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+
 
 
 ---
@@ -635,6 +675,9 @@ Options:
 
 commands:
 - `/settings_beige_alerts enemy_alert_channel_mode`
+
+requirements:
+- setting:ENEMY_ALERT_CHANNEL
 
 
 
@@ -670,6 +713,10 @@ The #channel to receive alerts when an enemy gets beiged
 
 commands:
 - `/settings_beige_alerts enemy_beiged_alert`
+
+requirements:
+- coalition:enemies
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -1084,6 +1131,9 @@ The daily withdraw limit (from the offshore) of non admins
 commands:
 - `/settings_bank_access banker_withdraw_limit`
 
+requirements:
+- function:No bank is setup (see: `/offshore add`)
+
 
 
 ---
@@ -1248,6 +1298,10 @@ Whether members can use `/transfer resources` or !grant` to access their own fun
 commands:
 - `/settings_bank_access member_can_withdraw`
 
+requirements:
+- coalition:offshore
+- function:No bank is setup (see: `/offshore add`)
+
 
 
 ---
@@ -1264,6 +1318,10 @@ Whether members's withdraw limit ignores their expiring/decaying grants (true/fa
 
 commands:
 - `/settings_bank_access withdraw_ignores_expire`
+
+requirements:
+- coalition:offshore
+- function:No bank is setup (see: `/offshore add`)
 
 
 
@@ -1369,6 +1427,9 @@ Use `#cash` as the note when depositing or transferring funds
 commands:
 - `/settings_bank_access resource_conversion`
 
+requirements:
+- setting:ALLIANCE_ID
+
 
 
 ---
@@ -1391,6 +1452,10 @@ alliance1:#channel
 
 commands:
 - `/settings_bank_access addresourcechannel`
+
+requirements:
+- coalition:offshore
+- function:No bank is setup (see: `/offshore add`)
 
 
 
@@ -1474,6 +1539,9 @@ The #channel to receive alerts when a nation makes a deposit (this will no longe
 commands:
 - `/settings_bank_info deposit_alert_channel`
 
+requirements:
+- setting:ALLIANCE_ID
+
 
 
 ---
@@ -1524,6 +1592,10 @@ The #channel for users to request grants in. No additional functionality is adde
 
 commands:
 - `/settings_bank_info grant_request_channel`
+
+requirements:
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:No bank is setup (see: `/offshore add`)
 
 
 
@@ -1626,6 +1698,9 @@ The #channel to receive alerts when a nation requests a transfer
 
 commands:
 - `/settings_bank_info withdraw_alert_channel`
+
+requirements:
+- setting:ALLIANCE_ID
 
 
 
@@ -1737,6 +1812,11 @@ Setting is retroactive. See also: `/nation set taxinternal`
 commands:
 - `/settings_tax tax_base`
 
+requirements:
+- setting:ALLIANCE_ID
+- setting:API_KEY
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+
 
 
 ---
@@ -1790,6 +1870,10 @@ The #channel to ping members about audits
 
 commands:
 - `/settings_audit member_audit_alerts`
+
+requirements:
+- setting:ALLIANCE_ID
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -1948,6 +2032,9 @@ Options: { LEADER,HEIR,OFFICER,MEMBER,APPLICANT,REMOVE,BAN,UNBAN,INVITE,UNINVITE
 commands:
 - `/settings_role autorole_alliance_rank`
 
+requirements:
+- setting:AUTOROLE_ALLIANCES
+
 
 
 ---
@@ -1964,6 +2051,11 @@ Whether to give gov/member roles to allies (this is intended for coalition serve
 
 commands:
 - `/settings_role autorole_ally_gov`
+
+requirements:
+- coalition:allies
+- function:Cannot be used with ALLIANCE_ID set. Unset via `/settings info`
+- function:Cannot be used with AUTOROLE_MEMBER_APPS set. Unset via `/settings info`
 
 
 
@@ -1982,6 +2074,11 @@ List of roles to autorole from ally servers
 
 commands:
 - `/settings_role autorole_ally_roles`
+
+requirements:
+- setting:AUTOROLE_ALLY_GOV
+- coalition:allies
+- function:Cannot be used with ALLIANCE_ID set. Unset via `/settings info`
 
 
 
@@ -2107,6 +2204,24 @@ commands:
 
 ---
 
+### `MAIL_NEW_APPLICANTS_SUBJECT`
+type: `String`
+
+category: `RECRUIT`
+
+Desc:
+```
+The message subject to send to new applicants via in-game mail.
+Supports nation placeholders, see: <https://github.com/xdnw/locutus/wiki/nation_placeholders>
+```
+
+commands:
+- `/settings_recruit mail_new_applicants_subject`
+
+
+
+---
+
 ### `MAIL_NEW_APPLICANTS_TEXT`
 type: `String`
 
@@ -2140,6 +2255,12 @@ Note: In-game uses a sanitized subset of HTML for formatting
 
 commands:
 - `/settings_recruit recruit_message_content`
+
+requirements:
+- setting:RECRUIT_MESSAGE_SUBJECT
+- setting:ALLIANCE_ID
+- setting:API_KEY
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -2175,6 +2296,13 @@ The #channel to receive recruitment message output
 commands:
 - `/settings_recruit recruit_message_output`
 
+requirements:
+- setting:RECRUIT_MESSAGE_SUBJECT
+- setting:RECRUIT_MESSAGE_CONTENT
+- setting:API_KEY
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
+
 
 
 ---
@@ -2192,6 +2320,11 @@ Must also set `/settings_recruit recruit_message_content`
 
 commands:
 - `/settings_recruit recruit_message_subject`
+
+requirements:
+- setting:API_KEY
+- setting:ALLIANCE_ID
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
 
 
 
@@ -2257,6 +2390,9 @@ The name or id of the CATEGORY you would like to use for new interviews
 commands:
 - `/settings_interview interview_category`
 
+requirements:
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+
 
 
 ---
@@ -2291,6 +2427,10 @@ The channel to receive alerts when a member requests an interview
 commands:
 - `/settings_interview interview_pending_alerts`
 
+requirements:
+- function:No valid alliance is setup (see: `/settings_default registeralliance`)
+- function:Please set one of the roles:INTERVIEWER, MENTOR, INTERNAL_AFFAIRS_STAFF, INTERNAL_AFFAIRS via `/role setalias`
+
 
 
 ---
@@ -2309,6 +2449,9 @@ The channel to receive alerts when a bounty is placed
 
 commands:
 - `/settings_bounty bounty_alert_channel`
+
+requirements:
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
 
 
 
@@ -2345,6 +2488,10 @@ The #channel to receive alerts for trades
 
 commands:
 - `/settings_trade trade_alert_channel`
+
+requirements:
+- function:This guild is not whitelisted by the bot developer (this feature may not be ready for public use yet)
+- function:Guild owner must be registered to an active nation, or registered to an alliance with an active nation in a leader/heir position
 
 
 

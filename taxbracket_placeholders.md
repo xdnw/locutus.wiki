@@ -104,6 +104,16 @@ Id of the tax bracket
 
 ---
 
+## \#getMarkdownUrl - [String](arguments#String)
+`This command is public`
+
+Get the markdown url for this
+
+`This command has no arguments`
+
+
+---
+
 ## \#getMoneyRate - [int](arguments#int)
 `This command is public`
 
@@ -166,6 +176,16 @@ A comma separated list of resources and their amounts
 `This command is public`
 
 Resource tax rate
+
+`This command has no arguments`
+
+
+---
+
+## \#getSheetUrl - [String](arguments#String)
+`This command is public`
+
+Get the sheet url for this
 
 `This command has no arguments`
 

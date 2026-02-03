@@ -900,6 +900,16 @@ The absolute turn of leaving beige
 
 ---
 
+## \#getBeigeDamageFactor - [double](arguments#double)
+`This command is public`
+
+The modifier for beige nation damage taken
+
+`This command has no arguments`
+
+
+---
+
 ## \#getBeigeLootTotal - [double](arguments#double)
 `This command is public`
 
@@ -1027,6 +1037,18 @@ Number of cities built since date
 
 `<time>` - [long\[Timestamp\]](arguments#longtimestamp)
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
+
+---
+
+## \#getCity - [DBCity](arguments#DBCity)
+`This command is public`
+
+Get a city by its index
+
+**Arguments:**
+
+`<index>` - [int](arguments#int)
+A whole number
 
 ---
 
@@ -3064,6 +3086,16 @@ nation id, name or url
 `This command is public`
 
 If this nation is in war declare range of the current attacking nation
+
+`This command has no arguments`
+
+
+---
+
+## \#isMember - [boolean](arguments#boolean)
+`This command is public`
+
+If the nation is a member or above not in vacation mode
 
 `This command has no arguments`
 

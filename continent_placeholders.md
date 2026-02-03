@@ -219,7 +219,7 @@ Returns the season modifier for this continent at the given date
 
 **Arguments:**
 
-`<date>` - [long\[Timestamp\]](arguments#longtimestamp)
+`<instant>` - [long\[Timestamp\]](arguments#longtimestamp)
 A unix timestamp, a DMY date or a time difference that will resolve to a timestamp from the current date
 
 ---

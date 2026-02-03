@@ -216,6 +216,16 @@ Get city mmr
 
 ---
 
+## \#getMarkdownUrl - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getNation - [DBNation](arguments#DBNation)
 `This command is public`
 
@@ -316,6 +326,16 @@ Get the required infrastructure level for the number of buildings
 
 ---
 
+## \#getRequiredInfraWithoutMilitaryAndPower - [int](arguments#int)
+`This command is public`
+
+Get the required infrastructure level for the number of buildings without military buildings
+
+`This command has no arguments`
+
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 
@@ -362,6 +382,16 @@ Get the monetary value of the cities income
 
 ---
 
+## \#getSheetUrl - [String](arguments#String)
+`This command is public`
+
+`No description provided`
+
+`This command has no arguments`
+
+
+---
+
 ## \#getUrl - [String](arguments#String)
 `This command is public`
 
@@ -369,5 +399,16 @@ Url of this city
 
 `This command has no arguments`
 
+
+---
+
+## \#toJson - [String](arguments#String)
+`This command is public`
+
+The city build json
+
+**Arguments:**
+
+`[pretty]` - [Boolean](arguments#boolean)
 
 ---

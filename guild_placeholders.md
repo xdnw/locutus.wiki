@@ -60,6 +60,16 @@ A google sheet url with one of the following columns is accepted: `guild`
 ---
 
 
+## \#getMarkdownUrl - [String](arguments#String)
+`This command is public`
+
+Get the markdown url for this
+
+`This command has no arguments`
+
+
+---
+
 ## \#getResource - [double](arguments#double)
 `This command is public`
 
@@ -83,5 +93,15 @@ Gets the total resource value for a map of resources
 
 `<resources>` - [Map&lt;ResourceType,Double&gt;](arguments#mapresourcetypedouble)
 A comma separated list of resources and their amounts
+
+---
+
+## \#getSheetUrl - [String](arguments#String)
+`This command is public`
+
+Get the sheet url for this
+
+`This command has no arguments`
+
 
 ---
